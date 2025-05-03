@@ -13,6 +13,7 @@
     --winblows: 46, 134, 211;
     --halt: 244, 68, 68;
     --loonix: 213, 187, 35;
+    --firefox: 244, 130, 68;
     --amd: 232, 35, 35;
     --amd-old: 120, 65, 65;
     --intel: 22, 119, 255;
@@ -114,6 +115,11 @@ details content {
 .bg.loonix {background: rgb(var(--loonix))}
 .hollow.loonix {background: transparent; border: 1px solid rgb(var(--loonix));transition: all 200ms ease-in-out;color: rgb(var(--loonix));}
 .hollow.loonix:hover {background: rgb(var(--loonix)); border: 1px solid rgb(var(--loonix));color: rgba(0, 0, 0, 0.65);}
+
+.color.firefox {color: rgb(var(--firefox));}
+.bg.firefox {background: rgb(var(--firefox))}
+.hollow.firefox {background: transparent; border: 1px solid rgb(var(--firefox));transition: all 200ms ease-in-out;color: rgb(var(--firefox));}
+.hollow.firefox:hover {background: rgb(var(--firefox)); border: 1px solid rgb(var(--firefox));color: rgba(0, 0, 0, 0.65);}
 
 .color.starfield {color: rgb(var(--starfield));}
 .bg.starfield {background: rgb(var(--starfield))}
@@ -443,24 +449,26 @@ box-section items item:hover {background: rgba(var(--terminal), 0.1);opacity: 1;
 box-section.nebula items item:hover {background: rgba(var(--nebula), 0.1);opacity: 1;}
 
 box-section items item pre-x {
-    flex: 0 0 100px;
+    flex: 1 0 30px;
     font-weight: 600;
     color: rgb(var(--terminal));
     display: flex;
     align-items: center;
+    text-transform: uppercase;
 }
 box-section.nebula items item pre-x {color: rgb(var(--nebula));}
 
 box-section items item item-meta {
     display: flex;
     flex-flow: column;
-    flex: 1 1;
+    flex: 2 1;
+    margin-right: 15px;
 }
 box-section items item item-meta name {font-weight: 600;text-transform: uppercase;color: rgb(var(--neutron));}
 box-section items item item-meta detail {font-size: 13px;font-weight: 100;opacity: 0.7;text-transform: uppercase;}
 box-section items item > name {flex: 1 1 100px;font-weight: 600;}
 
-box-section items item tags {flex: 2 1 100px;align-content: center;display: flex;flex-flow: wrap;}
+box-section items item tags {flex: 4 1 300px;align-content: center;display: flex;flex-flow: wrap;}
 box-section items item tags tag {
     padding: 2px 8px;
     border-radius: 4px;
@@ -471,6 +479,7 @@ box-section items item tags tag {
     display: flex;
     flex-flow: row;
     align-content: center;
+    text-transform: uppercase;
 }
 
 box-section items item tags tag i {font-size: 14px;}
@@ -492,6 +501,8 @@ box-section items item bar-wrapper bar {
 box-section items item bar-wrapper bar name {display: flex;font-weight: 600;color: rgba(var(--void), 1)}
 box-section items item bar-wrapper bar per {font-weight: 400;color: rgba(var(--void), 1)}
 box-section items item bar-wrapper bar per::after {content: "%";}
+
+box-section items item .button {margin-left: 10px;flex: 0 0 64px;}
 
 
 
