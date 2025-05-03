@@ -225,8 +225,8 @@ alerts alert dismiss:hover {opacity: 1;}
 .section.heading.dark {color: #212121;}
 
 .flex {display: flex}
-.flex.row {flex-direction: row}
-.flex.column {flex-direction: column;}
+.flex.row {flex-flow: row}
+.flex.column {flex-flow: column;}
 .flex.justify-center {justify-content: center;}
 .flex.align-center {align-content: center;align-items: center;}
 .flex.align-baseline {align-content: baseline;align-items: baseline;}

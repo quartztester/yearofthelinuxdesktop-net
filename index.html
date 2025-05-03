@@ -325,7 +325,7 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag class="bg hollow nebula">HDR Support</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag>
                         <tag>Wayland</tag>
                         <tag>Floating Windows</tag>
                         <tag>App Suite</tag>
@@ -344,7 +344,7 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow nebula">HDR Support</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag>
                         <tag>Wayland</tag>
                         <tag>Floating Windows</tag>
                         <tag>App Suite</tag>
@@ -375,7 +375,7 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow loonix"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
-                        <tag class="bg hollow nebula">HDR Support Planned</tag>
+                        <tag class="bg hollow nebula">HDR Planned</tag>
                         <tag>Wayland</tag>
                         <tag>Window Tiling</tag>
                         <tag>Floating Windows</tag>
@@ -393,7 +393,7 @@
                     <tags>
                         <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag class="bg hollow nebula">HDR Support</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag>
                         <tag>Wayland</tag>
                         <tag>Window Tiling</tag>
                         <tag>Customizable</tag>
@@ -494,6 +494,15 @@
             </items>
             <box-notes>
                 <notes>
+                    <tags class="flex row align-baseline space-between">
+                        <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Solid experience for anyone</span>
+                        <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> This is what Mike uses</span>
+                        <span><tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag> HDR Display Supported</span>
+                        <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Only for advanced users</span>
+                        <span><tag class="bg hollow loonix"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable and/or feature incomplete</span>
+                        <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Inactively maintained or a poor experience</span>
+                    </tags>
+                    <div class="spacer"></div>
                     <h4>Notes</h4>
                     <p>These are not all the Desktop Environments or Window Managers available. These are just some of the most prominent and/or ones that support modern features going forward.</p>
                 </notes>
@@ -711,6 +720,24 @@
                 <item>
                     <pre-x class="color winblows">KDE Plasma</pre-x>
                     <item-meta>
+                        <name>Fedora</name>
+                        <detail>Red Hat Family</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag>Fast Releasing</tag>
+                        <tag>Flatpak</tag>
+                        <tag>dnf</tag>
+                        <tag>RPM</tag>
+                        <tag>systemd</tag>
+                        <tag>wayland</tag>
+                        <tag>pipewire</tag> 
+                    </tags>
+                    <a href="" class="button small hollow terminal" target="_blank">Link</a>
+                </item>
+                <item>
+                    <pre-x class="color winblows">KDE Plasma</pre-x>
+                    <item-meta>
                         <name>CachyOS</name>
                         <detail>Arch Family</detail>
                     </item-meta>
@@ -727,24 +754,6 @@
                     <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Link</a>
                 </item>
                 <item>
-                    <pre-x class="color winblows">KDE Plasma</pre-x>
-                    <item-meta>
-                        <name>Fedora</name>
-                        <detail>Red Hat Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag>Fast Releasing</tag>
-                        <tag>Flatpak</tag>
-                        <tag>dnf</tag>
-                        <tag>RPM</tag>
-                        <tag>systemd</tag>
-                        <tag>wayland</tag>
-                        <tag>pipewire</tag> 
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Link</a>
-                </item>
-                <item>
                     <pre-x class="color halt">GNOME</pre-x>
                     <item-meta>
                         <name>Fedora</name>
@@ -756,24 +765,6 @@
                         <tag>Flatpak</tag>
                         <tag>dnf</tag>
                         <tag>RPM</tag>
-                        <tag>systemd</tag>
-                        <tag>wayland</tag>
-                        <tag>pipewire</tag> 
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Link</a>
-                </item>
-                <item>
-                    <pre-x class="color halt">GNOME</pre-x>
-                    <item-meta>
-                        <name>Ubuntu</name>
-                        <detail>Debian/Ubuntu Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag>LTS Releases</tag>
-                        <tag>Flatpak</tag>
-                        <tag>apt</tag>
-                        <tag>DEB</tag>
                         <tag>systemd</tag>
                         <tag>wayland</tag>
                         <tag>pipewire</tag> 
@@ -801,15 +792,14 @@
                 <item>
                     <pre-x class="color loonix">COSMIC</pre-x>
                     <item-meta>
-                        <name>PopOS</name>
-                        <detail>Debian/Ubuntu Family</detail>
+                        <name>CachyOS</name>
+                        <detail>Arch Family</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow loonix"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
-                        <tag>LTS Releases</tag>
+                        <tag>Rolling Release</tag>
                         <tag>Flatpak</tag>
-                        <tag>apt</tag>
-                        <tag>DEB</tag>
+                        <tag>pacman</tag>
                         <tag>systemd</tag>
                         <tag>wayland</tag>
                         <tag>pipewire</tag> 
@@ -823,8 +813,8 @@
                         <detail>Arch Family</detail>
                     </item-meta>
                     <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> 
                         <tag>Rolling Release</tag>
                         <tag>Flatpak</tag>
                         <tag>pacman</tag>
@@ -955,8 +945,19 @@
             </items>
             <box-notes>
                 <notes>
+                    <tags class="flex row align-baseline space-between">
+                        <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Solid experience for anyone</span>
+                        <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> This is what Mike uses</span>
+                        <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Only for advanced users</span>
+                        <span><tag class="bg hollow loonix"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable and/or feature incomplete</span>
+                        <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Inactively maintained or a poor experience</span>
+                    </tags>
+                    <div class="spacer"></div>
                     <h4>Notes</h4>
-                    <p>Ubuntu has a modified GNOME Desktop Environment. Generally this list is either an easy and good Arch distro like CachyOS, Linux Mint, Fedora, and distros with more bespoke DEs. Window Managers should usually be used on an Arch based system.</p>
+                    <p>While I use KDE Plasma on CachyOS, an Arch based distro, I Highly Recommend Fedora for both KDE and GNOME for most people or Cinnamon on Lnux Mint. If you don't mind tinkering, use CachyOS.</p>
+                    <p>Window managers like Hyprland and Sway should be for Advanced Users who know what they're doing.</p>
+                    <p>Ubuntu has a modified GNOME Desktop Environment with some tweaks but Ubuntu, though popular, isn't that great anymore.</p>
+                    <p>Generally this list is either an easy and good Arch distro like CachyOS, Linux Mint, Fedora, and distros with more bespoke DEs. Window Managers should usually be used on an Arch based system.</p>
                 </notes>
             </box-notes>
         </box-section>
