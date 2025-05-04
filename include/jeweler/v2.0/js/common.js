@@ -9,3 +9,15 @@ function sidebarmenu() {
 function hide() {
     document.getElementsByClassName('alert')[0].classList.toggle('hide');
 };
+
+let copy = (textId) => {
+    const text = document.getElementById(textId).value;
+    navigator.clipboard.writeText(text)
+      .then(() => {
+        console.log("Text copied to clipboard");
+      })
+      .catch((err) => {
+        console.error("Failed to copy text: ", err);
+      });
+  };
+  

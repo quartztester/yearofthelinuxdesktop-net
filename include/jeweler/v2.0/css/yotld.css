@@ -34,47 +34,7 @@ h5 {font-size: 16px;}
 h2, h3, h4, h5 {margin: 15px 0px 15px;text-transform: uppercase;}
 p {margin: 7px 0;line-height: 26px;}
 p a {color: rgb(var(--winblows)); text-decoration: underline;}
-code {
-    font-family: 'Oxygen Mono';
-    background: #101010;
-    padding: 0px 6px;
-    border-radius: 4px;
-    color: rgb(var(--terminal));
-    border: 1px solid darkslategray;
-}
 
-details {
-    border: 1px solid rgb(var(--nebula));
-    background: rgba(var(--nebula),0.1);
-    margin: 0 0 20px 0;
-    transition: all 200ms ease-in-out;
-    
-}
-
-details summary {
-    display: flex;
-    flex-flow: row;
-    align-items: center;
-    justify-content: space-between;
-    padding: 15px;
-    transition: all 200ms ease-in-out;
-    font-weight: 600;
-}
-summary:hover {background: rgba(var(--nebula),0.1);}
-details summary::after {
-    content: "Click to Expand";
-    font-weight: 500;
-    opacity: 0.7;
-}
-details summary::marker {display: none;}
-details summary:first-of-type {list-style: none;cursor: pointer;} 
-
-details content {
-    border-top: 1px solid rgb(var(--nebula));
-    padding: 20px;
-    display: flex;
-    flex-flow: column;
-}
 
 
 
@@ -135,6 +95,134 @@ details content {
 .bg.neutron {background: rgb(var(--neutron));}
 .hollow.neutron {background: transparent; border: 1px solid rgb(var(--neutron));transition: background 200ms ease-in-out;color: rgb(var(--neutron));}
 .hollow.neutron:hover {background: rgb(var(--neutron)); border: 1px solid rgb(var(--neutron));color: inherit;}
+
+
+code {
+    font-family: 'Oxygen Mono';
+    background: #101010;
+    padding: 0px 6px;
+    border-radius: 4px;
+    color: rgb(var(--terminal));
+    border: 1px solid darkslategray;
+}
+
+details {
+    border: 1px solid rgb(var(--nebula));
+    background: rgba(var(--nebula),0.1);
+    margin: 0 0 20px 0;
+    transition: all 200ms ease-in-out;
+    
+}
+
+details summary {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    transition: all 200ms ease-in-out;
+    font-weight: 600;
+}
+summary:hover {background: rgba(var(--nebula),0.1);}
+details summary::after {
+    content: "Click to Expand";
+    font-weight: 500;
+    opacity: 0.7;
+}
+details summary::marker {display: none;}
+details summary:first-of-type {list-style: none;cursor: pointer;} 
+
+details content {
+    border-top: 1px solid rgb(var(--nebula));
+    padding: 20px;
+    display: flex;
+    flex-flow: column;
+}
+
+button, .button {
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+}
+button.small, .button.small {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+button i, .button i {
+    margin-right: 8px;
+    margin-top: 2px;
+}
+.unavailable {
+    opacity: 40%;
+    cursor: not-allowed !important;
+}
+
+.copy-box {
+    position: relative;
+    display: flex;
+    flex-flow: row;
+    background: rgba(var(--void), 1);
+    color: rgba(var(--terminal), 0.75);
+    border: 1px solid rgba(var(--terminal), 0.75);
+    cursor: pointer;
+    transition: all 200ms linear;
+}
+
+.copy-box:hover {border: 1px solid rgba(var(--winblows), 0.75);}
+.copy-box:active {border: 1px solid rgba(var(--loonix), 0.75);}
+
+.copy-box input {
+    background: none;
+    border: none;
+    padding: 0px 10px;
+    font-family: 'Oxygen Mono', monospace;
+    color: rgba(var(--terminal), 0.75);
+    cursor: pointer;
+    transition: all 200ms ease-in-out;
+}
+
+.copy-box:hover input {color: rgba(var(--winblows), 1);}
+
+.copy-box button {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    padding: 5px 10px;
+    background: none;
+    border: none;
+    color: rgba(var(--neutron), 0.75);
+    transition: all 200ms ease-in-out;
+}
+
+.copy-box:hover > button {color: rgba(var(--winblows, 1))}
+.copy-box:active > button {color: rgba(var(--loonix, 1))}
+
+.copy-box span {
+    visibility: hidden;
+    position: absolute;
+    top: -30px;
+    /*right: -19%;*/
+    left: 25%;
+    background: rgba(16, 18, 26, 0.8);
+    color: rgba(var(--winblows));
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+    box-shadow: 0px 2px 7px -2px black;
+    opacity: 0;
+    transition: all 200ms linear;
+}
+.copy-box:hover > span {visibility: visible;opacity: 1;top: -34px;}
+.copy-box:active > span {color: rgba(var(--loonix, 1));}
 
 topbar {
     max-width: 1250px;
@@ -254,32 +342,7 @@ sidebar suite_nav {
     flex: 0;
 }
 
-button, .button {
-    padding: 15px;
-    font-size: 16px;
-    font-weight: 600;
-    cursor: pointer;
-    display: flex;
-    flex-flow: row;
-    justify-content: center;
-}
-button.small, .button.small {
-    padding: 10px 15px;
-    font-size: 16px;
-    font-weight: 400;
-    cursor: pointer;
-    display: flex;
-    align-self: flex-end;
-}
 
-button i, .button i {
-    margin-right: 8px;
-    margin-top: 2px;
-}
-.unavailable {
-    opacity: 40%;
-    cursor: not-allowed;
-}
 topbar main_menu nav a.portal {
     color: #dedede;
     border: 2px solid rgb(var(--bluenova));
@@ -434,9 +497,11 @@ box-section.nebula box-meta name {color: rgb(var(--nebula));}
 
 box-section items {display: flex; flex-flow: column;}
 box-section items item {
-    padding: 8px 10px;
     display: flex;
     flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 10px;
     border-radius: 5px;
     transition: all 200ms ease-in-out;
     opacity: 1;
@@ -449,7 +514,7 @@ box-section items item:hover {background: rgba(var(--terminal), 0.1);opacity: 1;
 box-section.nebula items item:hover {background: rgba(var(--nebula), 0.1);opacity: 1;}
 
 box-section items item pre-x {
-    flex: 1 0 30px;
+    flex: 1 0;
     font-weight: 600;
     color: rgb(var(--terminal));
     display: flex;
@@ -468,7 +533,8 @@ box-section items item item-meta name {font-weight: 600;text-transform: uppercas
 box-section items item item-meta detail {font-size: 13px;font-weight: 100;opacity: 0.7;text-transform: uppercase;}
 box-section items item > name {flex: 1 1 100px;font-weight: 600;}
 
-tags {flex: 4 1 300px;align-content: center;display: flex;flex-flow: wrap;}
+
+tags {flex: 5 1;align-content: center;display: flex;flex-flow: wrap;}
 tags tag {
     padding: 3px 8px;
     border-radius: 4px;
@@ -506,7 +572,7 @@ box-section items item bar-wrapper bar name {display: flex;font-weight: 600;colo
 box-section items item bar-wrapper bar per {font-weight: 400;color: rgba(var(--void), 1)}
 box-section items item bar-wrapper bar per::after {content: "%";}
 
-box-section items item .button {margin-left: 10px;flex: 0 0 64px;}
+box-section items item .button.small {margin-left: 15px;flex: 0 0 64px;padding: 4px 15px;}
 
 
 

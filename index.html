@@ -4,6 +4,7 @@
     <link rel="stylesheet" href="include/jeweler/v2.0/css/base.css">
     <link rel="stylesheet" href="include/jeweler/v2.0/css/yotld.css">
     <link rel="stylesheet" href="include/jeweler/v2.0/fonts/boxicons/2.1.4/css/boxicons.min.css">
+    <script src="include/jeweler/v2.0/js/common.js"></script> 
     <link rel="shortcut icon" href="include/img/favicon.png">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
@@ -1137,10 +1138,17 @@
 
         <a href="#apps"><h2 id="apps" class="color terminal"><i class='bx bxs-rocket' ></i> Apps for Linux</h2></a>
 
+        <div class="spacer"></div>
+        <tags class="flex row align-baseline space-between">
+            <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Solid experience for anyone</span>
+            <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> This is what Mike uses</span>
+            <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Only for advanced users</span>
+            <span><tag class="bg hollow loonix"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable and/or feature incomplete</span>
+            <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Inactively maintained or a poor experience</span>
+        </tags>
+        <div class="spacer"></div>
 
-
-
-        <box-section>
+        <box-section id="apps-web-browsers">
             <box-meta>
                 <name>Web Browsers</name>
             </box-meta>
@@ -1155,12 +1163,14 @@
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>Chromium</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
                     </tags>
-                    <a href="https://vivaldi.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-vivaldi')">
+                        <input type="text" readonly id="flatpak-vivaldi" value="flatpak install flathub com.vivaldi.Vivaldi" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.vivaldi.Vivaldi" class="button small hollow terminal">Install</a>
+                    <a href="https://vivaldi.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1171,12 +1181,14 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag>Chromium</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
                     </tags>
-                    <a href="https://www.google.com/chrome/" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-chrome')">
+                        <input type="text" readonly id="flatpak-chrome" value="flatpak install flathub com.google.Chrome" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.google.Chrome" class="button small hollow terminal">Install</a>
+                    <a href="https://www.google.com/chrome/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1187,11 +1199,14 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag>Firefox</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
                     </tags>
-                    <a href="https://firefox.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-firefox')">
+                        <input type="text" readonly id="flatpak-firefox" value="flatpak install flathub org.mozilla.firefox" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.mozilla.firefox" class="button small hollow terminal">Install</a>
+                    <a href="https://firefox.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1202,12 +1217,14 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag>Firefox</tag>
-                        <tag>Flatpak</tag>
-                        <tag>AppImage</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
                     </tags>
-                    <a href="https://zen-browser.app" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-zen')">
+                        <input type="text" readonly id="flatpak-zen" value="flatpak install flathub app.zen_browser.zen" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://app.zen_browser.zen" class="button small hollow terminal">Install</a>
+                    <a href="https://zen-browser.app" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1217,12 +1234,14 @@
                     </item-meta>
                     <tags>
                         <tag>Chromium</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
                     </tags>
-                    <a href="https://brave.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-brave')">
+                        <input type="text" readonly id="flatpak-brave" value="flatpak install flathub com.brave.Browser" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.brave.Browser" class="button small hollow terminal">Install</a>
+                    <a href="https://brave.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1232,12 +1251,14 @@
                     </item-meta>
                     <tags>
                         <tag>Chromium</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
                     </tags>
-                    <a href="https://www.chromium.org/getting-involved/download-chromium/" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-chromium')">
+                        <input type="text" readonly id="flatpak-chromium" value="flatpak install flathub org.chromium.Chromium" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.chromium.Chromium" class="button small hollow terminal">Install</a>
+                    <a href="https://www.chromium.org/getting-involved/download-chromium/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1248,11 +1269,14 @@
                     <tags>
                         <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
                         <tag>Chromium</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
                     </tags>
-                    <a href="https://www.opera.com/opera" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-opera')">
+                        <input type="text" readonly id="flatpak-opera" value="flatpak install flathub com.opera.Opera" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://www.opera.com/opera" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1265,7 +1289,12 @@
                         <tag>LibWeb</tag>
                         <tag>Compile from Git</tag>
                     </tags>
-                    <a href="https://ladybird.org/" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a href="https://ladybird.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
             </items>
@@ -1293,7 +1322,12 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>Web Based</tag>
                     </tags>
-                    <a href="https://drive.google.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a href="https://drive.google.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1304,12 +1338,14 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
-                        <tag>Arch</tag>
-                        <tag>tar</tag>
                     </tags>
-                    <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-onlyoffice')">
+                        <input type="text" readonly id="flatpak-onlyoffice" value="flatpak install flathub org.onlyoffice.desktopeditors" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1318,15 +1354,14 @@
                         <detail>Freeware</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>AppImage</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
-                        <tag>Arch</tag>
                     </tags>
-                    <a href="https://www.wps.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-wps')">
+                        <input type="text" readonly id="flatpak-wps" value="flatpak install flathub com.wps.Office" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://www.wps.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1337,7 +1372,12 @@
                     <tags>
                         <tag>Web based</tag>
                     </tags>
-                    <a href="https://www.office.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a href="https://www.office.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1346,15 +1386,14 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>AppImage</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
-                        <tag>Arch repo</tag>
                     </tags>
-                    <a href="https://www.libreoffice.org" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-libreoffice')">
+                        <input type="text" readonly id="flatpak-libreoffice" value="flatpak install flathub org.libreoffice.LibreOffice" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://www.libreoffice.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1363,11 +1402,13 @@
                         <detail>Freeware</detail>
                     </item-meta>
                     <tags>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
-                        <tag>tar</tag>
                     </tags>
-                    <a href="https://www.freeoffice.com/en/" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a href="https://www.freeoffice.com/en/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1378,7 +1419,12 @@
                     <tags>
                         <tag>Web based</tag>
                     </tags>
-                    <a href="https://www.zoho.com/workplace/" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a href="https://www.zoho.com/workplace/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                                 
             </items>
@@ -1406,7 +1452,12 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>Web Based</tag>
                     </tags>
-                    <a class="button small hollow terminal">-</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a class="button small hollow terminal unavailable">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1417,12 +1468,14 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
-                        <tag>Arch</tag>
-                        <tag>tar</tag>
                     </tags>
-                    <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-onlyoffice')">
+                        <input type="text" readonly id="flatpak-onlyoffice" value="flatpak install flathub org.onlyoffice.desktopeditors" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1433,13 +1486,14 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
-                        <tag>arch</tag>
                     </tags>
-                    <a href="https://okular.kde.org" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-okular')">
+                        <input type="text" readonly id="flatpak-okular" value="flatpak install flathub org.kde.okular" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://okular.kde.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1448,13 +1502,14 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>deb</tag>
-                        <tag>rpm</tag>
-                        <tag>arch</tag>
                     </tags>
-                    <a href="https://apps.gnome.org/en/Evince/" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-evince')">
+                        <input type="text" readonly id="flatpak-evince" value="flatpak install flathub org.gnome.Evince" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://apps.gnome.org/en/Evince/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
             </items>
             <box-notes>
@@ -1473,7 +1528,7 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">TaxHawk / FreeTaxUSA</name>
+                        <name class="color winblows">TaxHawk FreeTaxUSA</name>
                         <detail>Web</detail>
                     </item-meta>
                     <tags>
@@ -1481,24 +1536,34 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>Web Based</tag>
                     </tags>
-                    <a href="https://www.freetaxusa.com" class="button small hollow terminal">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a href="https://www.freetaxusa.com" class="button small hollow terminal">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color halt">Intuit TurboTax Online</name>
+                        <name class="color halt">Intuit TurboTax</name>
                         <detail>Web</detail>
                     </item-meta>
                     <tags>
                         <tag>Web Based</tag>
                     </tags>
-                    <a href="https://turbotax.intuit.com/" class="button small hollow terminal" target="_blank">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-zohoworkplace" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow terminal unavailable">Install</a>
+                    <a href="https://turbotax.intuit.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>You can do your Taxes online! My dad doesn't believe it. He still downloads TurboTax for Windows.</p>
+                    <p>You can do your Taxes online! My dad doesn't believe it! He still downloads TurboTax for Windows!</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -1517,23 +1582,16 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
+                        <tag>CalDAV / CardDAV / WebDAV</tag>
+                        <tag>Exchange</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
-                </item>
-                <item>
-                    <pre-x>ICON</pre-x>
-                    <item-meta>
-                        <name class="color winblows">BlueMail</name>
-                        <detail>Freeware</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag>Flatpak</tag>
-                        <tag>Snap</tag>
-                        <tag>rpm</tag>
-                    </tags>
-                    <a href="https://bluemail.me" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-thunderbird')">
+                        <input type="text" readonly id="flatpak-thunderbird" value="flatpak install flathub org.mozilla.Thunderbird" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://www.thunderbird.net/" class="button small hollow terminal">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1543,10 +1601,34 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-mailspring')">
+                        <input type="text" readonly id="flatpak-mailspring" value="flatpak install flathub com.getmailspring.Mailspring" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://www.getmailspring.com" class="button small hollow terminal">Website</a>
                 </item>
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">BlueMail</name>
+                        <detail>Freeware</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>CalDAV / CardDAV / WebDAV</tag>
+                        <tag>Exchange</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-bluemail')">
+                        <input type="text" readonly id="flatpak-bluemail" value="flatpak install flathub net.blix.BlueMail" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://bluemail.me" class="button small hollow terminal">Website</a>
+                </item>
+                
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
@@ -1556,7 +1638,13 @@
                     <tags>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-mekuro')">
+                        <input type="text" readonly id="flatpak-mekuro" value="flatpak install flathub net.blix.BlueMail" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
                 </item>
                 
                 <item>
@@ -1568,7 +1656,13 @@
                     <tags>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-vivaldi')">
+                        <input type="text" readonly id="flatpak-vivaldi" value="flatpak install com.vivaldi.Vivaldi" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://vivaldi.com" class="button small hollow terminal">Website</a>
                 </item>
             </items>
             <box-notes>
@@ -1595,7 +1689,8 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1609,7 +1704,8 @@
                         <tag>Snap</tag>
                         <tag>rpm</tag>
                     </tags>
-                    <a href="https://bluemail.me" class="button small hollow terminal">Link</a>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://bluemail.me" class="button small hollow terminal">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1620,7 +1716,25 @@
                     <tags>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
+                </item>
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">GNOME Calendar</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>CalDAV / WebDAV</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-gnome-calendar')">
+                        <input type="text" readonly id="flatpak-gnome-calendar" value="flatpak install flathub org.gnome.Calendar" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.opera.Opera" class="button small hollow terminal">Install</a>
+                    <a href="https://apps.gnome.org/Calendar/" class="button small hollow terminal">Website</a>
                 </item>
                 <item>
                     <pre-x>ICON</pre-x>
@@ -1631,7 +1745,13 @@
                     <tags>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-vivaldi')">
+                        <input type="text" readonly id="flatpak-vivaldi" value="flatpak install com.vivaldi.Vivaldi" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.vivaldi.Vivaldi" class="button small hollow terminal">Install</a>
+                    <a href="https://vivaldi.com" class="button small hollow terminal">Website</a>
                 </item>
             </items>
             </items>
@@ -1659,7 +1779,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
                 </item>
             </items>
             <box-notes>
@@ -1686,7 +1806,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
                 </item>
             </items>
             <box-notes>
@@ -1713,7 +1833,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
                 </item>
             </items>
             <box-notes>
@@ -1740,7 +1860,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
                 </item>
             </items>
             <box-notes>
@@ -1767,7 +1887,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <a href="LINKURL" class="button small hollow terminal">Website</a>
                 </item>
             </items>
             <box-notes>
