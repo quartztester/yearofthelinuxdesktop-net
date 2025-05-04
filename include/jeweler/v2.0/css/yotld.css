@@ -568,7 +568,8 @@ box-section items item bar-wrapper bar {
     text-shadow: 1px 1px 1px rgb(255 255 255 / 40%);
 }
 
-box-section items item bar-wrapper bar name {display: flex;font-weight: 600;color: rgba(var(--void), 1)}
+box-section items item bar-wrapper bar name {display: flex;align-items: center;font-weight: 600;color: rgba(var(--void), 1)}
+box-section items item bar-wrapper bar name i {padding-right: 10px;}
 box-section items item bar-wrapper bar per {font-weight: 400;color: rgba(var(--void), 1)}
 box-section items item bar-wrapper bar per::after {content: "%";}
 
