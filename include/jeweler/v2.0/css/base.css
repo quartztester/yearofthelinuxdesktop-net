@@ -230,7 +230,7 @@ alerts alert dismiss:hover {opacity: 1;}
 .flex.justify-center {justify-content: center;}
 .flex.align-center {align-content: center;align-items: center;}
 .flex.align-baseline {align-content: baseline;align-items: baseline;}
-.flex.end {justify-content: flex-end;}
+.flex.end {align-self: flex-end;}
 .flex.start {justify-content: flex-start;}
 .flex.space-around {justify-content: space-around;}
 .flex.space-between {justify-content: space-between;}
