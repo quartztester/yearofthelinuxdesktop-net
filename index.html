@@ -1103,10 +1103,11 @@
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-remote-desktop">Remote Desktop</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-audio-editing">Audio Editing & Production, DAWs (Digital Audio Workstations)</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-video-editing">Video Editing</a></li>
+                    <li><i class='bx bxs-chevron-right'></i><a href="#apps-encoding">Media Encoding</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-3d-modeling">3D Modeling</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-game-dev">Game Development</a></li>
-                    <li><i class='bx bxs-chevron-right'></i><a href="#apps-coding">Text Editors, Coding, Programming</a></li>
-                    <li><i class='bx bxs-chevron-right'></i><a href="#apps-coding-tools">Programming Tools</a></li>
+                    <li><i class='bx bxs-chevron-right'></i><a href="#apps-coding">Text Editors and IDEs for Coding & Programming</a></li>
+                    <li><i class='bx bxs-chevron-right'></i><a href="#apps-dev-tools">Development Tools</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-utilities">Utilities & Tools</a></li>
                 </ul>
             </content>
@@ -2369,7 +2370,7 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag>Simple</tag>
+                        <tag class="bg hollow nebula">Super Simple</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-pinta')">
                         <input type="text" readonly id="flatpak-pinta" value="flatpak install flathub com.github.PintaProject.Pinta" />
@@ -2483,7 +2484,7 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag>Simple</tag>
+                        <tag class="color nebula">Simple</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-pinta')">
                         <input type="text" readonly id="flatpak-pinta" value="flatpak install flathub com.github.PintaProject.Pinta" />
@@ -2735,7 +2736,7 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>Simple</tag>
+                        <tag class="bg hollow nebula">Super Simple</tag>
                         <tag>Video</tag>
                         <tag>Audio</tag>
                         <tag>Mic</tag>
@@ -2947,6 +2948,8 @@
             </box-meta>
             <items>
 
+                <h5 class="color nebula" style="padding-left: 10px;">Video Editors</h5>
+
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
@@ -2973,12 +2976,60 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
+                        <name class="color loonix">Lightworks</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>Effects</tag>
+                        <tag>Color Grading</tag>
+                        <tag>HDR Mastering</tag>
+                    </tags>
+                    <div class="copy-box unavailable" onclick="copy('flatpak-unavailable')">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://www.blackmagicdesign.com/products/davinciresolve" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">Blender</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>3D Modeling</tag>
+                        <tag>Composited Effects</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-blender')">
+                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
+                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
                         <name class="color winblows">Kdenlive</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>FFmpeg Based</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-kdenlive')">
                         <input type="text" readonly id="flatpak-kdenlive" value="flatpak install flathub org.kde.kdenlive" />
@@ -2989,11 +3040,448 @@
                     <a href="https://kdenlive.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Flowblade</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-flowblade')">
+                        <input type="text" readonly id="flatpak-flowblade" value="flatpak install flathub io.github.jliljebl.Flowblade" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.github.jliljebl.Flowblade" class="button small hollow winblows">Install</a>
+                    <a href="https://jliljebl.github.io/flowblade/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Shotcut</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-shotcut')">
+                        <input type="text" readonly id="flatpak-shotcut" value="flatpak install flathub org.shotcut.Shotcut" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.shotcut.Shotcut" class="button small hollow winblows">Install</a>
+                    <a href="https://www.shotcut.org/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Olive</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-olive')">
+                        <input type="text" readonly id="flatpak-olive" value="flatpak install flathub org.olivevideoeditor.Olive" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.olivevideoeditor.Olive" class="button small hollow winblows">Install</a>
+                    <a href="https://olivevideoeditor.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">OpenShot</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="color nebula">Simple</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-openshot')">
+                        <input type="text" readonly id="flatpak-openshot" value="flatpak install flathub org.openshot.OpenShot" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.openshot.OpenShot" class="button small hollow winblows">Install</a>
+                    <a href="https://www.openshot.org/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Pitivi</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow nebula">SUPER Simple</tag>
+                        <tag>iMovie-like</tag>
+                        <tag>Windows Movie Maker-like</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Clipping</tag>
+                        <tag>GStreamer Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-pitivi')">
+                        <input type="text" readonly id="flatpak-pitivi" value="flatpak install flathub org.pitivi.Pitivi" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.pitivi.Pitivi" class="button small hollow winblows">Install</a>
+                    <a href="https://www.pitivi.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <div class="divider"></div>
+                <h5 class="color winblows" style="padding-left: 10px;">Video Trimming</h5>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color neutron">LosslessCut</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>Lossless</tag>
+                        <tag>Video</tag>
+                        <tag>Audio</tag>
+                        <tag>Multi-Cuts</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-losslesscut')">
+                        <input type="text" readonly id="flatpak-losslesscut" value="flatpak install flathub no.mifi.losslesscut" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://no.mifi.losslesscut" class="button small hollow winblows">Install</a>
+                    <a href="https://mifi.no/losslesscut/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Footage</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="bg hollow nebula">Very Simple</tag>
+                        <tag>Lossless Option</tag>
+                        <tag>Trim</tag>
+                        <tag>Resize</tag>
+                        <tag>Flip</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-footage')">
+                        <input type="text" readonly id="flatpak-footage" value="flatpak install flathub io.gitlab.adhami3310.Footage" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.gitlab.adhami3310.Footage" class="button small hollow winblows">Install</a>
+                    <a href="https://gitlab.com/adhami3310/Footage" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">VidCutter</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="color nebula">Simple</tag>
+                        <tag>Clip Cut + Join</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-vidcutter')">
+                        <input type="text" readonly id="flatpak-vidcutter" value="flatpak install flathub com.ozmartians.VidCutter" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.ozmartians.VidCutter" class="button small hollow winblows">Install</a>
+                    <a href="https://vidcutter.ozmartians.com/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Video Trimmer</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow nebula">SUPER Simple</tag>
+                        <tag>Trim</tag>
+                        <tag>Lossless Option</tag>
+                        <tag>FFmpeg Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-videotrimmer')">
+                        <input type="text" readonly id="flatpak-videotrimmer" value="flatpak install flathub org.gnome.gitlab.YaLTeR.VideoTrimmer" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.gnome.gitlab.YaLTeR.VideoTrimmer" class="button small hollow winblows">Install</a>
+                    <a href="https://gitlab.gnome.org/YaLTeR/video-trimmer" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Davinci Resolve is an industry leading video editor and supports Linux! They distribute it as an installer file. If you run Arch, you may want to consider the AUR install, but if you use the official installer you will need <code>fuse2</code> and launch it with <code>LD_PRELOAD="/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so" /opt/resolve/bin/resolve</code>. For the icon, set in Envrionment Variables: <code>LD_PRELOAD="/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so"</code></p>
+                    <h5 class="color halt">Video Editing</h5>
+                    <p>Davinci Resolve is an industry leading video editor and supports Linux! They distribute it as an installer file. They officially support Red Hat distros, but it probably installs fine on Ubuntu ones too. If you run Arch, you may want to consider the AUR install, but if you use the official installer you will need <code>fuse2</code> and launch it with <code>LD_PRELOAD="/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so" /opt/resolve/bin/resolve</code>. I did this and it <span class="color loonix strong bold">works on my machine</span>. For the icon, set in Envrionment Variables: <code>LD_PRELOAD="/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so"</code></p>
+                    <p>Lightworks is another industry level video editor with a ton of featurss you'd expect from a paid product. The free version is very limited. It supports Debian/Ubuntu and Fedora/Red Hat for installs. Arch users need the AUR to install it.</p>
+                    <p>Kdenlive is a decent video editor that is easier to install and use. It's not as full featured as Adobe Premiere and not as easy as Final Cut Pro but for the typical video editor for content creators, it gets it done.</p>
+                    <p>Blender is amazing and extremely powerful but it is complex for video editing since it's designed for 3D modeling and 3D animation. But if you can learn it, it's industry leading.</p>
+                    <p>Flowblade looks great, seems like the UI is nice and it seems comparable to Kdenlive.</p>
+                    <p>Pitivi would be for very simple iMovie/Movie Maker like experience.</p>
+                    
+
+                    <h5 class="color winblows">Video Trimming</h5>
+                    <p>LosslessCut is one of the best tools if you're trimming videos to work with later for editing or encoding. It's very precise and just works.</p>
+                    <p>Footage is is my recommendation. It can transcode or losslessly trim video and it stays simple while providing options and looks good.</p>
+                    <p>Video Trimmer is VERY basic and simple for clipping a video. Like how Twitch Clips work.</p>
+
+                </notes>
+            </box-notes>
+        </box-section>
+
+        <box-section id="apps-encoding">
+            <box-meta>
+                <name>Media Encoding</name>
+                <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
+            </box-meta>
+            <items>
+
+                <h5 class="color halt" style="padding-left: 10px;">Video + Audio Encoding</h5>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Handbrake</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="color nebula">Simple</tag>
+                        <tag>Video</tag>
+                        <tag>Audio</tag>
+                        <tag class="bg hollow terminal">Multi-Codec</tag>
+                        <tag>Filters</tag>
+                        <tag>Cross-Platform</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-handbrake')">
+                        <input type="text" readonly id="flatpak-handbrake" value="flatpak install flathub fr.handbrake.ghb" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://fr.handbrake.ghb" class="button small hollow winblows">Install</a>
+                    <a href="https://handbrake.fr/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Aviator</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="bg hollow nebula">SUPER Simple</tag>
+                        <tag>Video</tag>
+                        <tag>Audio</tag>
+                        <tag class="bg hollow loonix">AV1</tag>
+                        <tag class="bg hollow neutron">Opus</tag>
+                        <tag>SVT-AV1-PSY</tag>
+                        <tag>FFmpeg</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-aviator')">
+                        <input type="text" readonly id="flatpak-aviator" value="flatpak install flathub net.natesales.Aviator" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://net.natesales.Aviator" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/gianni-rosato/aviator" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Av1an</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bx-terminal'></i> Terminal CLI Tool</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>Parallel Encoding</tag>
+                        <tag>Video</tag>
+                        <tag>Audio</tag>
+                        <tag class="bg hollow terminal">Multi-Codec</tag>
+                        <tag class="bg hollow loonix">AV1</tag>
+                        <tag>FFmpeg</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('cargo-av1an')">
+                        <input type="text" readonly id="cargo-av1an" value="cargo install av1an" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://github.com/rust-av/Av1an" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">FFmpeg</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bx-terminal'></i> Terminal CLI Tool</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>Multi-Threaded Encoding</tag>
+                        <tag>Video</tag>
+                        <tag>Audio</tag>
+                        <tag>Image</tag>
+                        <tag>Containers</tag>
+                        <tag class="bg hollow terminal">Multi-Codec</tag>
+                        <tag class="bg hollow terminal">Multi-Format</tag>
+                        <tag>FFmpeg</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://ffmpeg.org/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <div class="divider"></div>
+                <h5 class="color winblows" style="padding-left: 10px;">Image Encoding</h5>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Switcheroo</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="bg hollow nebula">SUPER Simple</tag>
+                        <tag>Image</tag>
+                        <tag>Batch</tag>
+                        <tag class="bg hollow terminal">Multi-Codec</tag>
+                        <tag class="bg hollow loonix">AVIF</tag>
+                        <tag class="bg hollow nebula">JPEG XL</tag>
+                        <tag class="bg hollow terminal">WEBP</tag>
+                        <tag class="bg hollow winblows">HEIF</tag>
+                        <tag class="bg hollow firefox">PNG</tag>
+                        <tag class="bg hollow neutron">JPEG</tag>
+                        <tag>ImageMagick</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-switcharoo')">
+                        <input type="text" readonly id="flatpak-switcharoo" value="flatpak install flathub io.gitlab.adhami3310.Converter" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.gitlab.adhami3310.Converter" class="button small hollow winblows">Install</a>
+                    <a href="https://apps.gnome.org/Converter/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">GIMP</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag>Filters</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-gimp')">
+                        <input type="text" readonly id="flatpak-gimp" value="flatpak install flathub org.gimp.GIMP" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.gimp.GIMP" class="button small hollow winblows">Install</a>
+                    <a href="https://www.gimp.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">XL Converter</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="color nebula">Simple</tag>
+                        <tag>Image</tag>
+                        <tag>Batch</tag>
+                        <tag class="bg hollow loonix">AVIF</tag>
+                        <tag class="bg hollow nebula">JPEG XL</tag>
+                        <tag class="bg hollow terminal">WEBP</tag>
+                        <tag class="bg hollow firefox">PNG</tag>
+                        <tag class="bg hollow neutron">JPEG</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-xl-converter')">
+                        <input type="text" readonly id="flatpak-xl-converter" value="flatpak install flathub eu.codepoems.xl-converter" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://eu.codepoems.xl-converter" class="button small hollow winblows">Install</a>
+                    <a href="https://codepoems.eu/xl-converter" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">ImageMagick</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bx-terminal'></i> Terminal CLI Tool</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>Image</tag>
+                        <tag class="bg hollow terminal">Multi-Codec</tag>
+                        <tag>ImageMagick</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://imagemagick.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+            </items>
+            <box-notes>
+                <notes>
+                    <h4>Notes</h4>
+                    <h5 class="color halt">Video Encoding</h5>
+                    <p>Handbrake is Ubiquitous, easy, and supports just about any codec and fomat you want.</p>
+                    <p>Av1ator provides a super simple AV1 and Opus (modern codecs) encoding option.</p>
+                    <h5 class="color winblows">Image Encoding</h5>
+                    <p>Switcheroo offers the easiest and fastest image conversion. GIMP may offer more encoding options for each format but it's a little more cumbersome.</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -3004,24 +3492,173 @@
                 <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
             </box-meta>
             <items>
+                
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">APPNAME</name>
+                        <name class="color firefox">Blender</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
+                        <tag>3D Modeling</tag>
+                        <tag>Physics VFX Simmulations</tag>
+                        <tag>CAD</tag>
+                        <tag>Animation & Rigging</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>Composited Effects</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-blender')">
+                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
+                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">JangaFX Elemental Suite</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="color nebula">Game Industry Physics Simmulation VFX</tag>
+                        <tag>Animation & Rigging</tag>
+                        <tag>Composited Effects</tag>
+                        <tag>GPU Accelerated Physics</tag>
+                    </tags>
+                    <div class="copy-box unavailable" onclick="copy('flatpak-unavailable')">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://jangafx.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">SideFX Houdini</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="color terminal">Movie Industry Physics VFX Simmulations</tag>
+                        <tag>3D Modeling</tag>
+                        <tag>Animation & Rigging</tag>
+                        <tag>Composited Effects</tag>
+                    </tags>
+                    <div class="copy-box unavailable" onclick="copy('flatpak-unavailable')">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://www.sidefx.com/products/houdini/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Foundry Suite - Mari</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag>3D Modeling</tag>
+                        <tag>Animation & Rigging</tag>
+                        <tag>Composited Effects</tag>
+                    </tags>
+                    <div class="copy-box unavailable" onclick="copy('flatpak-unavailable')">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://www.foundry.com/products/mari" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">AutoDesk Maya</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag>3D Modeling</tag>
+                        <tag>Animation & Rigging</tag>
+                        <tag>Composited Effects</tag>
+                    </tags>
+                    <div class="copy-box unavailable" onclick="copy('flatpak-unavailable')">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://www.autodesk.com/products/maya/overview" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Bforartists</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="color firefox">Blender-based</tag>
+                        <tag>3D Modeling</tag>
+                        <tag>Animation & Rigging</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Editing</tag>
+                        <tag>Composited Effects</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-bforartists')">
+                        <input type="text" readonly id="flatpak-bforartists" value="flatpak install flathub de.bforartists.Bforartists" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://de.bforartists.Bforartists" class="button small hollow winblows">Install</a>
+                    <a href="https://www.bforartists.de" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Vectary</name>
+                        <detail>Web - Freemium</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
+                        <tag>3D Modeling</tag>
+                        <tag>CAD</tag>
+                    </tags>
+                    <div class="copy-box unavailable" onclick="copy('flatpak-unavailable')">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://app.vectary.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.vectary.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>Blender is an industry leading 3D modeling and animation app that's popular and gaining a lot of traction. Many game studios and animation studios are using Blender in-house.</p>
+                    <p>SideFX Houdini is an industry leading movie grade Visual FX, 3D Modeling, and Physics Simulation tool used for actual movies.</p>
+                    <p>JangaFX specializes in real-time GPU accelerated elemental physics simulation VFX that is heavily used in video games and 3D animated projects.</p>
+                    <p>Foundry has a movie industry suite for 3D modeling, VFX, and studio set production.</p>
+                    <p>AutoDesk Maya works on Linux. It's one of the only AutoDesk tools that does though.</p>
+                    <p>Bforartists is a fork of Blender to have a more user friendly UI.</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -3056,7 +3693,7 @@
 
         <box-section id="apps-coding">
             <box-meta>
-                <name>Text Editors, Coding, Programming, IDEs</name>
+                <name>Text Editors and IDEs for Coding & Programming</name>
                 <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
             </box-meta>
             <items>
@@ -3082,9 +3719,9 @@
             </box-notes>
         </box-section>
 
-        <box-section id="apps-coding-tools">
+        <box-section id="apps-dev-tools">
             <box-meta>
-                <name>Programming Tools</name>
+                <name>Development Tools</name>
                 <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
             </box-meta>
             <items>
