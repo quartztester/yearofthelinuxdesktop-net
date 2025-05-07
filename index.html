@@ -1108,6 +1108,7 @@
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-video-editing">Video Editing</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-encoding">Media Encoding</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-3d-modeling">3D Modeling</a></li>
+                    <li><i class='bx bxs-chevron-right'></i><a href="#apps-cad">CAD</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-game-dev">Game Development</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-coding">Text Editors and IDEs for Coding & Programming</a></li>
                     <li><i class='bx bxs-chevron-right'></i><a href="#apps-dev-tools">Development Tools</a></li>
@@ -1808,18 +1809,146 @@
             </box-meta>
             <items>
 
+                <h5 class="color halt" style="padding-left: 10px;">Group Communication and Conferencing</h5>
+
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">APPNAME</name>
+                        <name class="color nebula">Discord</name>
+                        <detail>Free</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Web App</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-discord')">
+                        <input type="text" readonly id="flatpak-discord" value="flatpak install com.discordapp.Discord" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.discordapp.Discord" class="button small hollow winblows">Install</a>
+                    <a href="https://discord.com/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Slack</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-slack')">
+                        <input type="text" readonly id="flatpak-slack" value="flatpak install com.slack.Slack" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.slack.Slack" class="button small hollow winblows">Install</a>
+                    <a href="https://slack.com/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Rocket Chat</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
+                        <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hosted</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal" target="_blank">Website</a>
+                    <div class="copy-box" onclick="copy('flatpak-rocket-chat')">
+                        <input type="text" readonly id="flatpak-rocket-chat" value="flatpak install chat.rocket.RocketChat" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://chat.rocket.RocketChat" class="button small hollow winblows">Install</a>
+                    <a href="https://www.rocket.chat" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Zoom</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-zoom')">
+                        <input type="text" readonly id="flatpak-zoom" value="flatpak install us.zoom.Zoom" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://us.zoom.Zoom" class="button small hollow winblows">Install</a>
+                    <a href="https://zoom.us/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Teams</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Web App</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-teams')">
+                        <input type="text" readonly id="flatpak-teams" value="flatpak install com.github.IsmaelMartinez.teams_for_linux" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="https://teams.microsoft.com/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://teams.microsoft.com/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Cisco Webex</name>
+                        <detail>Free</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-jitsi-meet" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://www.webex.com/downloads.html" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.webex.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Jitsi Meet</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hosted</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-jitsi-meet')">
+                        <input type="text" readonly id="flatpak-jitsi-meet" value="flatpak install org.jitsi.jitsi-meet" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.jitsi.jitsi-meet" class="button small hollow winblows">Install</a>
+                    <a href="https://jitsi.org/jitsi-meet/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Tencent Wemeet</name>
+                        <detail>Free</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="color halt">Chinese Only</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-jitsi-meet')">
+                        <input type="text" readonly id="flatpak-jitsi-meet" value="flatpak install com.tencent.wemeet" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.tencent.wemeet" class="button small hollow winblows">Install</a>
+                    <a href="https://meeting.tencent.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
             </items>
@@ -1993,6 +2122,7 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-gnome-videos')">
                         <input type="text" readonly id="flatpak-gnome-videos" value="flatpak install flathub org.gnome.Totem" />
@@ -2134,6 +2264,7 @@
                         
                         <tag class="bg hollow winblows"><i class='bx bx-broadcast'></i> STREAMING</tag>
                         <tag class="bg hollow halt">Apple Music</tag>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-cider1')">
                         <input type="text" readonly id="flatpak-cider1" value="flatpak install flathub sh.cider.Cider" />
@@ -3088,10 +3219,34 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
+                        <name class="color nebula">Pitivi</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow nebula">SUPER Simple</tag>
+                        <tag>iMovie-like</tag>
+                        <tag>Windows Movie Maker-like</tag>
+                        <tag>Video Editing</tag>
+                        <tag>Audio Clipping</tag>
+                        <tag>GStreamer Based</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-pitivi')">
+                        <input type="text" readonly id="flatpak-pitivi" value="flatpak install flathub org.pitivi.Pitivi" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.pitivi.Pitivi" class="button small hollow winblows">Install</a>
+                    <a href="https://www.pitivi.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
                         <name class="color terminal">Olive</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
                         <tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
                         <tag>Video Editing</tag>
                         <tag>Audio Editing</tag>
@@ -3113,6 +3268,7 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
                         <tag class="color nebula">Simple</tag>
                         <tag>Video Editing</tag>
                         <tag>Audio Editing</tag>
@@ -3126,29 +3282,7 @@
                     <a href="appstream://org.openshot.OpenShot" class="button small hollow winblows">Install</a>
                     <a href="https://www.openshot.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
-
-                <item>
-                    <pre-x>ICON</pre-x>
-                    <item-meta>
-                        <name class="color nebula">Pitivi</name>
-                        <detail>Open Source</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow nebula">SUPER Simple</tag>
-                        <tag>iMovie-like</tag>
-                        <tag>Windows Movie Maker-like</tag>
-                        <tag>Video Editing</tag>
-                        <tag>Audio Clipping</tag>
-                        <tag>GStreamer Based</tag>
-                    </tags>
-                    <div class="copy-box" onclick="copy('flatpak-pitivi')">
-                        <input type="text" readonly id="flatpak-pitivi" value="flatpak install flathub org.pitivi.Pitivi" />
-                        <button><i class='bx bx-copy' ></i></button>
-                        <span>Copy Command</span>
-                    </div>
-                    <a href="appstream://org.pitivi.Pitivi" class="button small hollow winblows">Install</a>
-                    <a href="https://www.pitivi.org" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                
 
                 <div class="divider"></div>
                 <h5 class="color winblows" style="padding-left: 10px;">Video Trimming</h5>
@@ -3660,6 +3794,36 @@
             </box-notes>
         </box-section>
 
+        <box-section id="apps-cad">
+            <box-meta>
+                <name>CAD</name>
+                <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
+            </box-meta>
+            <items>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">APPNAME</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>TAG</tag>
+                    </tags>
+                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                </item>
+                
+            </items>
+            <box-notes>
+                <notes>
+                    <h4>Notes</h4>
+                    <p>Notes To-Do</p>
+                </notes>
+            </box-notes>
+        </box-section>
+
         <box-section id="apps-game-dev">
             <box-meta>
                 <name>Game Development</name>
@@ -3916,41 +4080,42 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">Visual Studio Code</name>
+                        <name class="color winblows">VSCodium</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-
+                        <tag class="bg hollow winblows">VS Code</tag>
+                        <tag>Open VSX</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box" onclick="copy('flatpak-vscodium')">
+                        <input type="text" readonly id="flatpak-vscodium" value="flatpak install flathub com.vscodium.codium" />
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="appstream://com.vscodium.codium" class="button small hollow winblows">Install</a>
+                    <a href="https://vscodium.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">Code</name>
-                        <detail>Open Source</detail>
+                        <name class="color winblows">VS Code</name>
+                        <detail>Freeware</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-
+                        <tag class="bg hollow halt">Microsoft Services</tag>
+                        <tag class="bg hollow winblows">VS Code</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box" onclick="copy('flatpak-vscode-ms')">
+                        <input type="text" readonly id="flatpak-vscode-ms" value="flatpak install flathub com.visualstudio.code" />
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="appstream://com.visualstudio.code" class="button small hollow winblows">Install</a>
+                    <a href="https://code.visualstudio.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -3962,35 +4127,93 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-
+                        <tag class="bg hollow firefox"><i class='bx bx-error' ></i> BETA STATUS</tag>
+                        <tag class="color firefox">Sublime Text-like</tag>
+                        <tag class="color terminal"><i class='bx bxs-rocket'></i>Fast</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box" onclick="copy('flatpak-zed')">
+                        <input type="text" readonly id="flatpak-zed" value="flatpak install flathub dev.zed.Zed" />
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="appstream://dev.zed.Zed" class="button small hollow winblows">Install</a>
+                    <a href="https://zed.dev/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Lapce</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox"><i class='bx bx-error' ></i> BETA STATUS</tag>
+                        <tag class="color firefox">Sublime Text-like</tag>
+                        <tag class="color terminal"><i class='bx bxs-rocket'></i>Fast</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-lapce')">
+                        <input type="text" readonly id="flatpak-lapce" value="flatpak install flathub dev.lapce.lapce" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://dev.lapce.lapce" class="button small hollow winblows">Install</a>
+                    <a href="https://lap.dev/lapce/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">Phoenix Code</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
+                        <tag class="color winblows">Wev Dev</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('install-phoenix-code')">
+                        <input type="text" readonly id="install-phoenix-code" value="wget -qO- https://updates.phcode.io/linux/installer.sh | bash" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="https://phcode.dev" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://phcode.io/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">JetBrains Fleet</name>
+                        <detail>Free in Preview - Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="bg hollow firefox"><i class='bx bx-error' ></i> BETA STATUS</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-goland')">
+                        <input type="text" readonly id="flatpak-goland" value="flatpak install flathub com.jetbrains.GoLand" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.GoLand" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/go/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
                         <name class="color firefox">Sublime Text</name>
-                        <detail>Open Source</detail>
+                        <detail>Freemium</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-
+                        <tag class="color terminal"><i class='bx bxs-rocket'></i>Fast</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
-                        <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="https://www.sublimetext.com/docs/linux_repositories.html" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.sublimetext.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -4000,17 +4223,17 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-
+                        <tag class="bg hollow firefox"><i class='bx bx-error' ></i> BETA STATUS</tag>
+                        <tag class="color firefox">Sublime Text-like</tag>
+                        <tag class="color terminal"><i class='bx bxs-rocket'></i>Fast</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box" onclick="copy('flatpak-cudatext')">
+                        <input type="text" readonly id="flatpak-cudatext" value="flatpak install flathub io.github.cudatext.CudaText-Qt" />
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="appstream://io.github.cudatext.CudaText-Qt" class="button small hollow winblows">Install</a>
+                    <a href="https://cudatext.github.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -4020,26 +4243,383 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>LSP Support</tag>
+                        <tag class="color winblows">VS Code-like</tag>
 
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box" onclick="copy('flatpak-kate')">
+                        <input type="text" readonly id="flatpak-kate" value="flatpak install flathub org.kde.kate" />
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="appstream://org.kde.kate" class="button small hollow winblows">Install</a>
+                    <a href="https://kate-editor.org/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Howl</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Keyboard Oriented</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-howl')">
+                        <input type="text" readonly id="flatpak-howl" value="flatpak install flathub io.howl.Editor" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.howl.Editor" class="button small hollow winblows">Install</a>
+                    <a href="https://howl.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <div class="divider"></div>
-                <h5 class="color halt" style="padding-left: 10px;">IDEs</h5>
+                <h5 class="color nebula" style="padding-left: 10px;">AI Editors</h5>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Windsurf</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt">AI Services</tag>
+                        <tag class="bg hollow winblows">VS Code</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Download AppImage" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://windsurf.com/editor/download-linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://windsurf.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Trae</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt">AI Services</tag>
+                        <tag class="bg hollow winblows">VS Code</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Download AppImage" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://www.trae.ai/download" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.trae.ai/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color neutron">Cursor</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt">AI Services</tag>
+                        <tag class="bg hollow winblows">VS Code</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Download AppImage" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://www.cursor.com" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.cursor.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <div class="divider"></div>
+                <h5 class="color halt" style="padding-left: 10px;">Specific IDEs</h5>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Android Studio</name>
+                        <detail>Freeware</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow terminal">Android</tag>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color firefox">Java</tag>
+                        <tag class="color loonix">Kotlin</tag>
+                        <tag class="color winblows">C</tag>
+                        <tag class="color winblows">C++</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-android-studio')">
+                        <input type="text" readonly id="flatpak-android-studio" value="flatpak install flathub com.google.AndroidStudio" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.google.AndroidStudio" class="button small hollow winblows">Install</a>
+                    <a href="https://developer.android.com/studio" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">JetBrains GoLand</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color terminal">Go</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-goland')">
+                        <input type="text" readonly id="flatpak-goland" value="flatpak install flathub com.jetbrains.GoLand" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.GoLand" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/go/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">JetBrains RustRover</name>
+                        <detail>Free - Paid Commercial</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color firefox">Rust</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-rustrover')">
+                        <input type="text" readonly id="flatpak-rustrover" value="flatpak install flathub com.jetbrains.RustRover" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.RustRover" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/rust/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">JetBrains PyCharm</name>
+                        <detail>Free - Paid Commercial</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color loonix">Python</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-pycharm')">
+                        <input type="text" readonly id="flatpak-pycharm" value="flatpak install flathub com.jetbrains.PyCharm-Professional" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.PyCharm-Professional" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/pycharm/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">JetBrains RubyMine</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color halt">Ruby</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-rubymine')">
+                        <input type="text" readonly id="flatpak-rubymine" value="flatpak install flathub com.jetbrains.RubyMine" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.RubyMine" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/ruby/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">JetBrains IntelliJ IDEA</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color firefox">Java</tag>
+                        <tag class="color nebula">Kotlin</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-intellij-idea')">
+                        <input type="text" readonly id="flatpak-intellij-idea" value="flatpak install flathub ccom.jetbrains.IntelliJ-IDEA-Ultimate" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.IntelliJ-IDEA-Ultimate" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/idea/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">JetBrains PhpStorm</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color nebula">PHP</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-phpstorm')">
+                        <input type="text" readonly id="flatpak-phpstorm" value="flatpak install flathub com.jetbrains.PhpStorm" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.PhpStorm" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/phpstorm/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">JetBrains WebStorm</name>
+                        <detail>Free - Paid Commercial</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color loonix">JavaScript</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-webstorm')">
+                        <input type="text" readonly id="flatpak-webstorm" value="flatpak install flathub com.jetbrains.WebStorm" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.WebStorm" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/webstorm/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">JetBrains CLion</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color winblows">C</tag>
+                        <tag class="color winblows">C++</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-clion')">
+                        <input type="text" readonly id="flatpak-clion" value="flatpak install flathub com.jetbrains.CLion" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.CLion" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/clion/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">JetBrains Rider</name>
+                        <detail>Free - Paid Commercial</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">JetBrains</tag>
+                        <tag class="color winblows">.NET</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-jetrider')">
+                        <input type="text" readonly id="flatpak-jetrider" value="flatpak install flathub com.jetbrains.Rider" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.jetbrains.Rider" class="button small hollow winblows">Install</a>
+                    <a href="https://www.jetbrains.com/rider/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Qt Creator</name>
+                        <detail>Free - Paid Commercial</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow terminal">Qt</tag>
+                        <tag class="color winblows">C++</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-qtcreator')">
+                        <input type="text" readonly id="flatpak-qtcreator" value="flatpak install flathub io.qt.QtCreator" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.qt.QtCreator" class="button small hollow winblows">Install</a>
+                    <a href="https://www.qt.io/product/development-tools" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">GNOME Builder</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt">GNOME</tag>
+                        <tag class="color halt">GTK+</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-gnome-builder')">
+                        <input type="text" readonly id="flatpak-gnome-builder" value="flatpak install flathub org.gnome.Builder" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.gnome.Builder" class="button small hollow winblows">Install</a>
+                    <a href="https://apps.gnome.org/Builder/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Eclipse</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                        <tag class="color firefox">Java</tag>
+                        <tag class="color loonix">JavaScript</tag>
+                        <tag class="color winblows">TypeScript</tag>
+                        <tag class="color winblows">C</tag>
+                        <tag class="color winblows">C++</tag>
+                        <tag class="color nebula">PHP</tag>
+                        <tag class="color firefox">Rust</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-eclipse')">
+                        <input type="text" readonly id="flatpak-eclipse" value="flatpak install flathub org.eclipse.Java" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.eclipse.Java" class="button small hollow winblows">Install</a>
+                    <a href="https://eclipseide.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Apache NetBeans</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                        <tag class="color firefox">Java</tag>
+                        <tag class="color loonix">JavaScript</tag>
+                        <tag class="color winblows">TypeScript</tag>
+                        <tag class="color winblows">HTML + CSS</tag>
+                        <tag class="color nebula">PHP</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-netbeans')">
+                        <input type="text" readonly id="flatpak-netbeans" value="flatpak install flathub org.apache.netbeans" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.apache.netbeans" class="button small hollow winblows">Install</a>
+                    <a href="https://netbeans.apache.org/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
 
 
 
                 <div class="divider"></div>
-                <h5 class="color loonix" style="padding-left: 10px;">CLI Editors</h5>
+                <h5 class="color loonix" style="padding-left: 10px;">Terminal CLI Editors</h5>
 
                 <item>
                     <pre-x>ICON</pre-x>
@@ -4049,36 +4629,17 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-
+                        <tag>LSP Support</tag>
+                        <tag class="color terminal">Vim-like</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
-                        <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
-
-                <item>
-                    <pre-x>ICON</pre-x>
-                    <item-meta>
-                        <name class="color nebula">Helix</name>
-                        <detail>Open Source</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-
-                    </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
-                        <button><i class='bx bx-copy' ></i></button>
-                        <span>Copy Command</span>
-                    </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="https://github.com/neovim/neovim/blob/master/INSTALL.md#arch-linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://neovim.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -4088,24 +4649,92 @@
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag>LSP Support</tag>
 
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-blender')">
-                        <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender" />
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
-                        <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
-                    <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="https://www.gnu.org/software/emacs/download.html#gnu-linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.gnu.org/software/emacs/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Helix</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag>LSP Support</tag>
+                        <tag class="color terminal">Neovim-like</tag>
+                        <tag class="color firefox">Kakoune-like</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://docs.helix-editor.com/package-managers.html" class="button small hollow winblows">Install</a>
+                    <a href="https://helix-editor.com/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">Kakoune</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag class="color terminal">Vim-like</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://github.com/mawww/kakoune?tab=readme-ov-file#installing" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://kakoune.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Vim</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                        <tag class="color terminal">Vim-like</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://www.vim.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>VSCodium is just VS Code without Microsoft telemetry data.</p>
+                    <p>Zed is a new upcoming open source editor backed by a company that is native built in rust making it very fast and a replacement for Sublime Text. In active early development so there may be issues but it looks extremely promising.</p>
+                    <p>Kate (by KDE) is great as a quick editor for text files and configuration files. While it has a VS Code like environment and a lot of features, I wouldn't personally use it over VSCodium.</p>
+
+                    <p>I don't use AI editors but they work on Linux if you want them.</p>
+
+                    <p>There's a lot of specific IDEs, mainly from JetBrains. You can install them on Linux and they all have Flatpak versions.</p>
+
+                    <p>Terminal CLI Editors are very popular for advanced programmers and are fast and keyboard oriented for speed and efficiency. Many backend and system language developers usually wind up on them.</p>
+                    <p>NeoVim has become a developer favorite for being modern Vim with support for extensions and LSP servers making it very powerful. There's no reason to use Vim over NeoVim.</p>
+                    <p>Emacs is a cult classic and extremely powerful. Wizards use it. Not for the weak hearted.</p>
+                    <p>Helix is a NeoVim alternative.</p>
                 </notes>
             </box-notes>
         </box-section>
