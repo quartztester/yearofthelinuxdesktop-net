@@ -55,7 +55,7 @@
     <main class="home">
         <featured>
             <featured-content>
-                <h2>Updated: <date>May 4th, 2025</date></h2>
+                <h2>Updated: <date>May 7th, 2025</date></h2>
                 <h1>Is it the year of the <span class="color loonix">Linux</span> Desktop yet?</h1>
                 <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal"><strong>YES</strong></span>.</span></answer>
             </featured-content>
@@ -2256,7 +2256,10 @@
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>All my friends are using Discord, fortunately and unfortunately.</p>
+                    <p>Rocket Chat and Jitsi are open source slef hostable options that are quite good for those that care.</p>
+                    <p>Messaging Apps are Messaging Apps. You probably need most of them to keep in touch with specific people. Do know that Signal is one of the only apps that has the most trusted encryption setup.</p>
+                    <p>For Matrix, it's honestly a mess and toss up. Element has the most features but it's slow. Cinny is very nice and fast and almost as feature complete. Fluffychat is nice but a little more simple.</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -2278,8 +2281,10 @@
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-lock' ></i>End-to-End Encrypted</tag>
+                        <tag>Team Collaboration</tag>
                         <tag>Note Mapping</tag>
-                        <tag>To-Dos</tag>
+                        <tag>Tasks</tag>
                         <tag>Git-able Local Files</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-obsidian')">
@@ -2304,7 +2309,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-lock' ></i>End-to-End Encrypted</tag>
                         <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
                         <tag>Note Linking</tag>
-                        <tag>To-Dos</tag>
+                        <tag>Tasks</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-notesnook')">
                         <input type="text" readonly id="flatpak-notesnook" value="flatpak install com.notesnook.Notesnook" />
@@ -2318,15 +2323,21 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color loonix">AppFlowy</name>
+                        <name class="color halt">AppFlowy</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hostable Server</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
+                        <tag class="color halt">Notion-like</tag>
+                        <tag>Kanban</tag>
+                        <tag>Tasks</tag>
                         <tag>Note Linking</tag>
                         <tag>Local Storage</tag>
                         <tag>Private Sync</tag>
+                        <tag>Team Collaboration</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-appflowy')">
                         <input type="text" readonly id="flatpak-appflowy" value="flatpak install io.appflowy.AppFlowy" />
@@ -2334,7 +2345,7 @@
                         <span>Copy Command</span>
                     </div>
                     <a href="appstream://io.appflowy.AppFlowy" class="button small hollow winblows">Install</a>
-                    <a href="https://standardnotes.com" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="https://appflowy.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -2347,7 +2358,7 @@
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
                         <tag>Note Mapping</tag>
-                        <tag>To-Dos</tag>
+                        <tag>Tasks</tag>
                         <tag>Git-able Local Files</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-tangent')">
@@ -2371,7 +2382,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-lock' ></i>End-to-End Encrypted</tag>
                         <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
                         <tag>Note Linking</tag>
-                        <tag>To-Dos</tag>
+                        <tag>Tasks</tag>
                     </tags>
                     <div class="copy-box" onclick="copy('flatpak-standard-notes')">
                         <input type="text" readonly id="flatpak-standard-notes" value="flatpak install org.standardnotes.standardnotes" />
@@ -2404,11 +2415,53 @@
                     <a href="https://standardnotes.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Joplin</name>
+                        <detail>Free</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Team Collaboration</tag>
+                        <tag>Tasks</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-joplin')">
+                        <input type="text" readonly id="flatpak-joplin" value="flatpak install net.cozic.joplin_desktop" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://net.cozic.joplin_desktop" class="button small hollow winblows">Install</a>
+                    <a href="https://joplinapp.orgm" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Simplenote</name>
+                        <detail>Free</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
+                        <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
+                        <tag>Team Collaboration</tag>
+                        <tag>Tasks</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-simplenote" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://app.simplenote.com/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://simplenote.com/"" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>Obsidian is a notes monster. Tangent is an open source clone of it.</p>
+                    <p>If you're doing notes with a team, AppFlowy may be what you're looking for more</p>
+                    <p>NotesNook is, in my opinion, a better app than Standard Notes even though Standard Notes has unique features to it. Features I don't know why a notes app has, though.</p>
+                    <p>Beaver Notes is a prime choice if you just need a simple but feature rich note taking app.</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -2423,22 +2476,168 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">APPNAME</name>
+                        <name class="color halt">AppFlowy</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hostable Server</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
+                        <tag class="color halt">Notion-like</tag>
+                        <tag>Kanban</tag>
+                        <tag>Tasks</tag>
+                        <tag>Note Linking</tag>
+                        <tag>Local Storage</tag>
+                        <tag>Private Sync</tag>
+                        <tag>Team Collaboration</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-appflowy')">
+                        <input type="text" readonly id="flatpak-appflowy" value="flatpak install io.appflowy.AppFlowy" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.appflowy.AppFlowy" class="button small hollow winblows">Install</a>
+                    <a href="https://appflowy.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Obsidian</name>
+                        <detail>Free - Paid Sync</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-lock' ></i>End-to-End Encrypted</tag>
+                        <tag>Team Collaboration</tag>
+                        <tag>Note Mapping</tag>
+                        <tag>Tasks</tag>
+                        <tag>Git-able Local Files</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-obsidian')">
+                        <input type="text" readonly id="flatpak-obsidian" value="flatpak install md.obsidian.Obsidian" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://md.obsidian.Obsidian" class="button small hollow winblows">Install</a>
+                    <a href="https://obsidian.md" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color neutron">Plane</name>
+                        <detail>Freemium - Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hostable Server</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag>Project Management</tag>
+                        <tag>Team Collaboration</tag>
+                        <tag>Kanban</tag>
+                        <tag>Tickets</tag>
+                        <tag>Wiki</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-ticktick')">
+                        <input type="text" readonly id="flatpak-ticktick" value="flatpak install com.ticktick.TickTick" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.ticktick.TickTick" class="button small hollow winblows">Install</a>
+                    <a href="https://plane.so" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Planify</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
+                        <tag class="bg hollow winblows"><i class='bx bxs-cloud' ></i> Nextcloud Sync</tag>
+                        <tag class="bg hollow halt"><i class='bx bx-check-square' ></i> Todoist Sync</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Website</a>
+                    <div class="copy-box" onclick="copy('flatpak-planify')">
+                        <input type="text" readonly id="flatpak-planify" value="flatpak install io.github.alainm23.planify" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.github.alainm23.planify" class="button small hollow winblows">Install</a>
+                    <a href="https://useplanify.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">TickTick</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Calendar View</tag>
+                        <tag>Team Collaboration</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-ticktick')">
+                        <input type="text" readonly id="flatpak-ticktick" value="flatpak install com.ticktick.TickTick" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.ticktick.TickTick" class="button small hollow winblows">Install</a>
+                    <a href="https://ticktick.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Todoist</name>
+                        <detail>Freemium</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> Markdown</tag>
+                        <tag class="bg hollow halt"><i class='bx bx-check-square' ></i> Todoist Sync</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-todoist')">
+                        <input type="text" readonly id="flatpak-todoist" value="flatpak install com.todoist.Todoist" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.todoist.Todoist" class="button small hollow winblows">Install</a>
+                    <a href="https://www.todoist.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Tasks</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow nebula">Super Simple</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-ed-tasks')">
+                        <input type="text" readonly id="flatpak-ed-tasks" value="flatpak install dev.edfloreshz.Tasks" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://dev.edfloreshz.Tasks" class="button small hollow winblows">Install</a>
+                    <a href="https://tasks.edfloreshz.dev" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>If you like Notion, AppFlowy is the real open deal.</p>
+                    <p>Obsidian is very powerful and works good for task and project management.</p>
+                    <p>Plane is a full featured project management setup and can be self-hosted too.</p>
+                    <p>Planify is great for personal use and use with Nextcloud instances and Todist accounts. also has it's own local task saving without those.</p>
+                    <p>Tasks is super simple and nice for simple personal use.</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -2450,25 +2649,163 @@
             </box-meta>
             <items>
 
+                <h5 class="color halt" style="padding-left: 10px;">Business Accounting</h5>
+
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">APPNAME</name>
+                        <name class="color winblows">Frappe Books</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
+                        <tag class="bg hollow nebula">Simple</tag>
+                        <tag class="bg hollow winblows">Business Accounting</tag>
+                        <tag>Invoicing</tag>
+                        <tag>Local</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Website</a>
+                    <div class="copy-box" onclick="copy('flatpak-fbooks')">
+                        <input type="text" readonly id="flatpak-fbooks" value="flatpak install io.frappe.books" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.frappe.books" class="button small hollow winblows">Install</a>
+                    <a href="https://frappe.io/books" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Wave</name>
+                        <detail>Freemium - Web App</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
+                        <tag class="bg hollow winblows">Business Accounting</tag>
+                        <tag>Payroll</tag>
+                        <tag>Invoicing</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://www.waveapps.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.waveapps.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Freshbooks</name>
+                        <detail>Paid - Web App</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
+                        <tag class="bg hollow winblows">Business Accounting</tag>
+                        <tag>Payroll</tag>
+                        <tag>Invoicing</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://www.freshbooks.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.freshbooks.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Zoho Books</name>
+                        <detail>Freemium - Web App</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
+                        <tag class="bg hollow winblows">Business Accounting</tag>
+                        <tag>Payroll</tag>
+                        <tag>Invoicing</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://books.zoho.com/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.zoho.com/us/books/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Quickbooks Online</name>
+                        <detail>Paid - Web App</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
+                        <tag class="bg hollow winblows">Business Accounting</tag>
+                        <tag>Payroll</tag>
+                        <tag>Invoicing</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://quickbooks.intuit.com/login/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://quickbooks.intuit.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <h5 class="color winblows" style="padding-left: 10px;">Personal Finance</h5>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">Denaro</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula">Simple</tag>
+                        <tag class="bg hollow firefox">Personal Finances</tag>
+                        <tag>Local</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-denaro')">
+                        <input type="text" readonly id="flatpak-denaro" value="flatpak install org.nickvision.money" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.nickvision.money" class="button small hollow winblows">Install</a>
+                    <a href="https://flathub.org/apps/org.nickvision.money" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Portfolio Performance
+                        </name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow firefox">Personal Finances</tag>
+                        <tag>Portfolio Tracking</tag>
+                        <tag>Local</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-denaro')">
+                        <input type="text" readonly id="flatpak-denaro" value="flatpak install info.portfolio_performance.PortfolioPerformance" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://info.portfolio_performance.PortfolioPerformance" class="button small hollow winblows">Install</a>
+                    <a href="https://www.portfolio-performance.info/en/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>Frappe offers open source business finance stuff and their Business Accounting software has a local Linux app. The rest of their suite for stuff like HR & payroll and loan management are web apps.</p>
+                    <p>Wave seems like a good small business option. Freshbooks and Zoho may be as good though.</p>
+                    <p>Personally, as someone who has dealt with Quickbooks and Quickbooks Enterprise servers, avoid Quickbooks. But sometimes we don't make those decisions.</p>
+                    <p>Denaro looks like a really nicely designed personal finance app.</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -3422,6 +3759,8 @@
                         <tag>P2P</tag>
                         <tag>Encrypted</tag>
                         <tag>Cross-Platform</tag>
+                        <tag>Business</tag>
+                        <tag>Business IT</tag>
                         <tag class="bg hollow loonix">AV1</tag>
                         <tag class="bg hollow winblows">HEVC</tag>
                         <tag class="bg hollow terminal">VP9</tag>
@@ -3433,6 +3772,25 @@
                     </div>
                     <a href="appstream://com.rustdesk.RustDesk" class="button small hollow winblows">Install</a>
                     <a href="https://rustdesk.com/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">AnyDesk</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Business</tag>
+                        <tag>Business IT</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-anydesk')">
+                        <input type="text" readonly id="flatpak-anydesk" value="flatpak install flathub com.anydesk.Anydesk" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.anydesk.Anydesk" class="button small hollow winblows">Install</a>
+                    <a href="https://anydesk.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -3476,7 +3834,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.rustdesk.RustDesk" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.devolutions.RDM" class="button small hollow winblows">Install</a>
                     <a href="https://devolutions.net/remote-desktop-manager/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3496,24 +3854,210 @@
                 <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
             </box-meta>
             <items>
+
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">APPNAME</name>
+                        <name class="color nebula">Waveform</name>
+                        <detail>Free & Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-headphone' ></i> Digital Audio Workstation</tag>
+                        <tag class="bg hollow firefox"><i class='bx bxs-disc' ></i> DJ Deck</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://www.tracktion.com" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.tracktion.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Mixbus</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-headphone' ></i> Digital Audio Workstation</tag>
+                        <tag class="bg hollow neutron"><i class='bx bx-circle'></i> Dolby Atmos</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://store.harrisonaudio.com/all-products/mixbus-11-daw?tab=downloads" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://store.harrisonaudio.com/all-products/mixbus-11-daw" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">Bitwig Studio</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-headphone' ></i> Digital Audio Workstation</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-bitwig')">
+                        <input type="text" readonly id="flatpak-bitwig" value="flatpak install flathub com.bitwig.BitwigStudio" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.bitwig.BitwigStudio" class="button small hollow winblows">Install</a>
+                    <a href="https://www.bitwig.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">REAPER</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-headphone' ></i> Digital Audio Workstation</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-reaper')">
+                        <input type="text" readonly id="flatpak-reaper" value="flatpak install flathub fm.reaper.Reaper" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://fm.reaper.Reaper" class="button small hollow winblows">Install</a>
+                    <a href="https://www.reaper.fm" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">ZRYTHM</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-headphone' ></i> Digital Audio Workstation</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-zrythm')">
+                        <input type="text" readonly id="flatpak-zrythm" value="flatpak install flathub org.zrythm.Zrythm" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.zrythm.Zrythm" class="button small hollow winblows">Install</a>
+                    <a href="https://www.zrythm.org/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">Renoise + Redux</name>
+                        <detail>Paid</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-headphone' ></i> Digital Audio Workstation</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://www.renoise.com/download" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.renoise.com/"" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Ardour</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bx-headphone' ></i> Digital Audio Workstation</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-ardour')">
+                        <input type="text" readonly id="flatpak-ardour" value="flatpak install flathub org.ardour.Ardour" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.ardour.Ardour" class="button small hollow winblows">Install</a>
+                    <a href="https://ardour.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">MIXXX</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow firefox"><i class='bx bxs-disc' ></i> DJ Deck</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-mixxx')">
+                        <input type="text" readonly id="flatpak-mixxx" value="flatpak install flathub org.mixxx.Mixxx" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.mixxx.Mixxx" class="button small hollow winblows">Install</a>
+                    <a href="https://mixxx.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Audacity</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
+                        <tag class="bg hollow loonix"><i class='bx bxs-music' ></i> Audio Editing</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-audacity')">
+                        <input type="text" readonly id="flatpak-audacity" value="flatpak install flathub org.audacityteam.Audacity" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.audacityteam.Audacity" class="button small hollow winblows">Install</a>
+                    <a href="https://www.audacityteam.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Tenacity</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="color winblows">Audacity Based</tag>
+                        <tag class="bg hollow loonix"><i class='bx bxs-music' ></i> Audio Editing</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-tenacity')">
+                        <input type="text" readonly id="flatpak-tenacity" value="flatpak install flathub org.tenacityaudio.Tenacity" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.tenacityaudio.Tenacity" class="button small hollow winblows">Install</a>
+                    <a href="https://tenacityaudio.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>ZRYTHM and Ardour are free and open source digital audio workstations and work well for most project needs.</p>
+                    <p>Mixbus is used in studios for recording and has Dolby Atmos spatial audio functionality.</p>
+                    <p>Waveform seems to have a ton of features in the pro version with a capable free version.</p>
+                    <p>Bitwig and REAPER offer a professional audio workstation experience.</p>
+                    <p>For most typical audio editing needs, Aucadity is more than enough.</p>
+                    <p>MIXXX is a full features live and recorded DJ deck software.</p>
                 </notes>
             </box-notes>
         </box-section>
@@ -4408,6 +4952,31 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
+                        <name class="color loonix">Source Engine</name>
+                        <detail>Free non-commercial - Source Available</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="color winblows">Steam Release Only</tag>
+                        <tag>3D Games</tag>
+                        <tag>Android</tag>
+                        <tag>Windows</tag>
+                        <tag>macOS</tag>
+                        <tag>Linux</tag>
+                        <tag>Nintendo Switch</tag>
+                        <tag>Playstation</tag>
+                        <tag>Xbox</tag>
+                    </tags>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://github.com/ValveSoftware/source-sdk-2013" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://developer.valvesoftware.com/wiki/Source" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
                         <name class="color firefox">Blender UPBGE</name>
                         <detail>Open Source</detail>
                     </item-meta>
@@ -4505,7 +5074,7 @@
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>Notes To-Do</p>
+                    <p>Gonna be honest, this is a personal/team decision.</p>
                 </notes>
             </box-notes>
         </box-section>
