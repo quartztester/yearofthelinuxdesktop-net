@@ -170,7 +170,7 @@
 
         <a href="#step-0"><h3 id="step-0"><i class='bx bxs-hand-right' ></i> <span class="color halt">Step 0</span> - Understand what you're getting into</h3></a>
 
-        <p>First, it's important to understand that using another Operating System than what you already know and use will <strong>ALWAYS</strong> have a learning curve and change of habits and usage. If you switched from Windows to macOS or vice-versa, you can't do things the exact same way, whether better or for worse. The same goes for Android and iPhone/iOS. If you switch to Linux you will have to change your habits.</p>
+        <p>First, it's important to understand that using another Operating System than what you already know and use will <strong class="color loonix">ALWAYS</strong> have a learning curve and change of habits in how you do things. If you switched from Windows to macOS or vice-versa, you can't do things the exact same way, whether better or for worse. The same goes for Android and iPhone/iOS. If you switch to Linux you will have to change your habits a bit.</p>
 
         <h4>Differences and things to know</h4>
 
@@ -179,23 +179,23 @@
             <content>
                 <p>Installing the apps you use on Linux is different than Windows, much like it is different on macOS than Windows. There's typically multiple options for most applications. Sometimes it's only one option. On Windows you usually download the installer <code>EXE</code> or <code>MSI</code> and install it. Sometimes you use the Microsoft Store. On macOS the App Store is used half the time. The other half is downloading a DMG image, opening it, and moving the app in <code>/Applications</code>.</p>
 
-                <p><strong>App Center/Store</strong> - Believe or not, Linux came up with the "app store" concept. Since almost every Linux distro works on the basis of software repositories for software distribution, it was relatively easy to come up with just a GUI (graphical user interface) to display the software available to install, what is installed, and to uninstall. Most distros have an app center on them. They pull from traditional package repositories, flatpak repos, and/or snap repos.</p>
+                <p><strong class="color nebula">App Center/Store</strong> - Believe or not, Linux came up with the "app store" concept. Since almost every Linux distro works on the basis of software repositories for software distribution, it was relatively easy to come up with just a GUI (graphical user interface) to display the software available to install, what is installed, and to uninstall. Most distros have an app center on them. They pull from traditional package repositories, flatpak repos, and/or snap repos.</p>
 
-                <p><strong>Package Manager + Repositories</strong> - This is the main way applications and their dependencies are installed. They are provided by a repository or repo that is set, but configurable, by the distro maintainers. It is always accessible by the command line and often by a GUI store app on most distros.</p>
+                <p><strong class="color terminal">Package Manager + Repositories</strong> - This is the main way applications and their dependencies are installed. They are provided by a repository or repo that is set, but configurable, by the distro maintainers. It is always accessible by the command line and often by a GUI store app on most distros.</p>
 
-                <p><strong>Flatpak</strong> - A relatively new and modern way to distribute applications on Linux and it has gained a lot of support by Linux users. Flatpak supports utilizing 1 or more Flatpak repositories or installing a <code>.flatpak</code> standalone file. The de facto and official repository is <a href="https://flathub.org" target="_blank">Flathub</a> ran by the <a href="https://foundation.gnome.org" target="_blank">GNOME Foundation</a>. Applications are bundled with their dependencies and sandboxed. Updates are done in deltas and you choose when to update them.</p>
+                <p><strong class="color winblows">Flatpak</strong> - A relatively new and modern way to distribute applications on Linux and it has gained a lot of support by Linux users. Flatpak supports utilizing 1 or more Flatpak repositories or installing a <code>.flatpak</code> standalone file. The de facto and official repository is <a href="https://flathub.org" target="_blank">Flathub</a> ran by the <a href="https://foundation.gnome.org" target="_blank">GNOME Foundation</a>. Applications are bundled with their dependencies and sandboxed. Updates are done in deltas and you choose when to update them.</p>
 
-                <p><strong>Snap</strong> - A relatively new and modern way to distribute applications on Linux. This is the primary way to install proprietary or commercial apps on Linux. It's less favored than Flatpak because of how it works and the fact that it only works with <a href="https://snapcraft.io/" target="_blank">The Snap Store</a> ran by <a href="https://canonical.com" target="_blank">Canonical</a>, the company behind Ubuntu. Some apps are only available with Snaps like JetBrain IDEs and Slack. Applications are bundled with their dependencies and sandboxed. Updates are applied automatically by the <code>snapd</code> manager. All snaps must be install and updated with the Snap Store.</p>
+                <p><strong class="color firefox">Snap</strong> - A relatively new and modern way to distribute applications on Linux. This is the primary way to install proprietary or commercial apps on Linux. It's less favored than Flatpak because of how it works and the fact that it only works with <a href="https://snapcraft.io/" target="_blank">The Snap Store</a> ran by <a href="https://canonical.com" target="_blank">Canonical</a>, the company behind Ubuntu. Some apps are only available with Snaps like JetBrain IDEs and Slack. Applications are bundled with their dependencies and sandboxed. Updates are applied automatically by the <code>snapd</code> manager. All snaps must be install and updated with the Snap Store.</p>
 
-                <p><strong>Appimage</strong> - While not new at all, this format is what inspired Flatpaks and Snaps. Apps are contained in a package file and executable from that file and not installed. This is similar to how you can run portable Windows apps or run a macOS <code>.app</code> application. Apps can still update themselves.</p>
+                <p><strong class="color loonix">Appimage</strong> - While not new at all, this format is what inspired Flatpaks and Snaps. Apps are contained in a package file and executable from that file and not installed. This is similar to how you can run portable Windows apps or run a macOS <code>.app</code> application. Apps can still update themselves.</p>
 
-                <p><strong>Package File</strong> - These are bundled package manager files for apps. They come in formats like <code>.deb</code> for apt or <code>.rpm</code> for dnf/yum/yast (<code>.tar</code> for Pacman). You can install an application by downloading these and installing them, usually by CLI, but often a GUI option exists if you double click it. Many enterprise and commercial apps are distributed by package manager files downloaded on their website. For example AutoDesk Maya and Slack offer <code>.rpm</code> downloads.</p>
+                <p><strong class="color halt">Package File</strong> - These are bundled package manager files for apps. They come in formats like <code>.deb</code> for apt or <code>.rpm</code> for dnf/yum/yast (<code>.tar</code> for Pacman). You can install an application by downloading these and installing them, usually by CLI, but often a GUI option exists if you double click it. Many enterprise and commercial apps are distributed by package manager files downloaded on their website. For example AutoDesk Maya and Slack offer <code>.rpm</code> downloads.</p>
 
-                <p><strong>AUR</strong> - A unique package system for Arch systems, called the Arch User Repository. Anyone can compile or package something for distribution. While this can be convinent, the AUR is also the primary reason why an Arch install can break. Avoid when another option exists.</p>
+                <p><strong class="color winblows">AUR</strong> - A unique package system for Arch systems, called the Arch User Repository. Anyone can compile or package something for distribution. While this can be convinent, the AUR is also the primary reason why an Arch install can break. Avoid when another option exists.</p>
 
-                <p><strong>Executable Binary</strong> - You can think of this as similar to a Windows <code>.EXE</code>. Executable binaries don't usually have a file extension, but many are set with a <code>.run</code> extension. These are compiled applications and you can just run them. Sometimes they're the actually application itself. Sometimes, in the case of Nvidia proprietary drivers, are the installer.</p>
+                <p><strong class="color nebula">Executable Binary</strong> - You can think of this as similar to a Windows <code>.EXE</code>. Executable binaries don't usually have a file extension, but many are set with a <code>.run</code> extension. These are compiled applications and you can just run them. Sometimes they're the actually application itself. Sometimes, in the case of Nvidia proprietary drivers, are the installer.</p>
 
-                <p><strong>Compiling from Source</strong> - You almost never have to deal with compiling your own application. This is usually for bleeding edge advanced open source software. This process can be simple or complex and I won't go into it here. Compiling can be done with various tools, depending on the project and language, like <code>GCC</code>, <code>CMake</code>, <code>clang</code>, <code>meson</code>, <code>ninja</code>, <code>cargo</code>, <code>zig</code>, <code>go</code>.</p>
+                <p><strong class="color terminal">Compiling from Source</strong> - You almost never have to deal with compiling your own application. This is usually for bleeding edge advanced open source software. This process can be simple or complex and I won't go into it here. Compiling can be done with various tools, depending on the project and language, like <code>GCC</code>, <code>CMake</code>, <code>clang</code>, <code>meson</code>, <code>ninja</code>, <code>cargo</code>, <code>zig</code>, <code>go</code>.</p>
             </content>
         </details>
 
@@ -258,6 +258,10 @@
         </ul>
 
         <p>Your distro will determine what your primary package manager is, where some system-wide configuration files are located, the default Desktop Environment, whether updates are released versions (eg: Ubuntu 24.04 LTS is a long term support versioned release where only bug fix and security versions are released, not new major versions) or rolling (Arch, openSUSE Tumble, and Debian Sid are rolling releases that update packages as soon as possible)</p>
+
+        <a href="include/img/Pick_Linux_Distro-20250508.png" class="space-top large">
+            <img class="full" src="include/img/Pick_Linux_Distro-20250508.svg"/>
+        </a>
 
         <a href="#os" class="button hollow terminal space-top">View Distro Options</a>
         <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
@@ -3131,6 +3135,28 @@
                     <a href="https://music.apple.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color nebula">Nuclear</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        
+                        <tag class="bg hollow winblows"><i class='bx bx-broadcast'></i> STREAMING</tag>
+                        <tag class="bg hollow halt">YouTube</tag>
+                        <tag class="bg hollow firefox">Soundcloud</tag>
+                        <tag class="bg hollow terminal">Bandcamp</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-nuclear')">
+                        <input type="text" readonly id="flatpak-nuclear" value="flatpak install flathub org.js.nuclear.Nuclear" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.js.nuclear.Nuclear" class="button small hollow winblows">Install</a>
+                    <a href="https://nuclearplayer.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
                 <div class="divider"></div>
                 <h5 class="color winblows" style="padding-left: 10px;">Media Server Streaming</h5>
 
@@ -3255,7 +3281,27 @@
                 </item>
 
                 <div class="divider"></div>
-                <h5 class="color loonix" style="padding-left: 10px;">Local Video Files</h5>
+                <h5 class="color loonix" style="padding-left: 10px;">Local Music/Audio Files</h5>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Audio Player</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                        <tag class="bg hollow nebula">Super Simple</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-gnome-audio')">
+                        <input type="text" readonly id="flatpak-gnome-audio" value="flatpak install flathub org.gnome.Decibels" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.gnome.Decibels" class="button small hollow winblows">Install</a>
+                    <a href="https://apps.gnome.org/Decibels/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
 
             </items>
             <box-notes>
@@ -4915,8 +4961,8 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
-                    <a href="https://www.unrealengine.com/en-US/linux" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="https://www.unrealengine.com/en-US/linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.unrealengine.com/en-US/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -4943,7 +4989,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://docs.unity3d.com/hub/manual/InstallHub.html#install-hub-linux" class="button small hollow winblows" target="_blank">Install</a>
                     <a href="https://unity.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4963,7 +5009,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a href="https://unigine.com/get-unigine/" class="button small hollow winblows" target="_blank">Install</a>
                     <a href="https://unigine.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
