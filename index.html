@@ -152,8 +152,8 @@
         </box-section>
 
         <notices>
-            <notice>
-                <heading>Things preventing 100% rating</heading>
+            <notice class="info">
+                <heading><i class='bx bxs-info-square' ></i>Things preventing 100% rating</heading>
                 <content>
                     <ul>
                         <li>- Popular apps not supported and requiring switching to alternatives that may not be as good (or necessary)</li>
@@ -237,6 +237,12 @@
         <p>Ubuntu, which uses a modified Gnome, has a different experience from Fedora which has a pure Gnome experience. Ubuntu also has different flavors like Kubuntu for KDE, and Lubuntu for LXQt, and Xubuntu for Xfce. But there's also KDE Neon, based on Ubuntu but it is the latest KDE always, unlike Ubuntu itself. Linux Mint is popular for new Linux users cause it is stable and easy with the Cinnamon DE, but also offers MATE and Xfce. Hyprland doesn't work well on Ubuntu or Debian, which is why it's recommended to use it on distros that are more up-to-date like Arch, Fedora, OpenSUSE, Nix, etc</p>
 
         <a href="#env" class="button hollow terminal space-top">View Desktop Environments Options</a>
+
+        <a href="include/img/Linux_DE_Chart-20250508.png" class="space-top large">
+            <img class="full" src="include/img/Linux_DE_Chart-20250508.svg"/>
+        </a>
+
+        <a href="#env" class="button hollow terminal space-top">View Desktop Environments Options</a>
         <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
 
 
@@ -262,6 +268,8 @@
 
         <p>Your distro will determine what your primary package manager is, where some system-wide configuration files are located, the default Desktop Environment, whether updates are released versions (eg: Ubuntu 24.04 LTS is a long term support versioned release where only bug fix and security versions are released, not new major versions) or rolling (Arch, openSUSE Tumble, and Debian Sid are rolling releases that update packages as soon as possible)</p>
 
+        <a href="#os" class="button hollow terminal space-top">View Distro Options</a>
+
         <a href="include/img/Pick_Linux_Distro-20250508.png" class="space-top large">
             <img class="full" src="include/img/Pick_Linux_Distro-20250508.svg"/>
         </a>
@@ -280,14 +288,6 @@
         <p>Download the <strong class="color loonix">ISO</strong> for the Distro you picked. Or multiple ISOs if you want to try different ones</p>
         <p>Now pick a method below based on your operating system you're using to setup the USB installer</p>
 
-
-        <notices>
-            <notice class="info">
-                <heading><i class='bx bxs-info-square' ></i> Minimum 16GB USB Drive Required <a href="https://www.amazon.com/dp/B07BPG9YX9" class="button small hollow winblows" target="_blank"><i class='bx bxl-amazon'></i> Recommended USB Drive</a></heading>
-                <content>You need at least a 16GB USB Drive. You can get a 128GB Samsung Flash Drive for $15. a 16GB is $10 so might as well go bigger, especially for Ventoy. I linked to an Amazon listing. Not an affiliate link.</content>
-            </notice>
-        </notices>
-
         <notices>
             <notice class="halt">
                 <heading><i class='bx bxs-error' ></i> USB Drive will be WIPED</heading>
@@ -295,6 +295,14 @@
             </notice>
         </notices>
 
+
+        <notices>
+            <notice class="info">
+                <heading><i class='bx bxs-info-square' ></i> Minimum 16GB USB Drive Required <a href="https://www.amazon.com/dp/B07BPG9YX9" class="button small hollow winblows" target="_blank"><i class='bx bxl-amazon'></i> Recommended USB Drive</a></heading>
+                <content>You need at least a 16GB USB Drive. You can get a 128GB Samsung Flash Drive for $15. a 16GB is $10 so might as well go bigger, especially for Ventoy. I linked to an Amazon listing. Not an affiliate link.</content>
+            </notice>
+        </notices>
+        
         <details>
             <summary><span><i class='bx bx-usb'></i> Method A: Ventoy <tags style="margin-left: 20px"><tag class="bg hollow winblows"><i class='bx bxs-star color loonix' ></i> HIGHLY RECOMMENDED</tag><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag><tag class="bg hollow winblows">Windows</tag><tag class="bg hollow loonix">Linux</tag></tags></span></summary>
             <content>
@@ -503,6 +511,17 @@
 
         <p></p>
 
+        <div class="spacer"></div>
+        <tags class="flex row align-baseline space-between">
+            <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Great Experience</span>
+            <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> What Mike uses</span>
+            <span><tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag> HDR Display Supported</span>
+            <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Advanced Users Only</span>
+            <span><tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
+            <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Poor Experience</span>
+        </tags>
+        <div class="spacer"></div>
+
         <box-section>
             <box-meta>
                 <name>Desktop Environments and Window Managers</name>
@@ -518,7 +537,7 @@
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag>
                         <tag>Wayland</tag>
-                        <tag>Customizable</tag>
+                        <tag>Very Customizable</tag>
                         <tag>Windows-like</tag>
                     </tags>
                     <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
@@ -545,6 +564,7 @@
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag>Wayland</tag>
+                        <tag>Customizable</tag>
                         <tag>windows-like</tag>
                     </tags>
                     <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
@@ -555,12 +575,13 @@
                         <detail>Window Manager</detail>
                     </item-meta>
                     <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
                         <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
                         <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                         <tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag>
                         <tag>Wayland</tag>
                         <tag>Window Tiling</tag>
-                        <tag>Customizable</tag>
+                        <tag>Highly Customizable</tag>
                         <tag>Keyboard Oriented</tag>
                     </tags>
                     <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
@@ -664,15 +685,6 @@
             </items>
             <box-notes>
                 <notes>
-                    <tags class="flex row align-baseline space-between">
-                        <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Solid experience for anyone</span>
-                        <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> This is what Mike uses</span>
-                        <span><tag class="bg hollow nebula"><i class='bx bxs-sun'></i> HDR</tag> HDR Display Supported</span>
-                        <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Only for advanced users</span>
-                        <span><tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable and/or feature incomplete</span>
-                        <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Inactively maintained or a poor experience</span>
-                    </tags>
-                    <div class="spacer"></div>
                     <h4>Notes</h4>
                     <p>These are not all the Desktop Environments or Window Managers available. These are just some of the most prominent and/or ones that support modern features going forward.</p>
                 </notes>
@@ -882,6 +894,17 @@
 
         <p>This will not be an extensive list because <a href="https://files.catbox.moe/hzaxd4.avif" target="_blank">there are A LOT of Linux Distros</a>. I'll go over the most notable ones and what I recommend. If you want to dive deeper on your own, more power to you.</p>
 
+        <div class="spacer"></div>
+        <tags class="flex row align-baseline space-between">
+            <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Great Experience</span>
+            <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> What Mike uses</span>
+            <span><tag class="bg hollow nebula"><i class='bx bxs-happy' ></i> Well Supported</tag> Commercial App Support</span>
+            <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Advanced Users Only</span>
+            <span><tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
+            <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Poor Experience</span>
+        </tags>
+        <div class="spacer"></div>
+
         <box-section>
             <box-meta>
                 <name>Recommended Distros based on Desktop Environment</name>
@@ -895,7 +918,7 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star color loonix' ></i> HIGHLY RECOMMENDED</tag>
-                        <tag class="bg hollow nebula">Well Supported</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-happy' ></i> Well Supported</tag>
                         <tag>Fast Releasing</tag>
                         <tag>dnf</tag>
                         <tag>RPM</tag>
@@ -926,7 +949,7 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow nebula">Well Supported</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-happy' ></i> Well Supported</tag>
                         <tag>Fast Releasing</tag>
                         <tag>dnf</tag>
                         <tag>RPM</tag>
@@ -942,7 +965,7 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow nebula">Well Supported</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-happy' ></i> Well Supported</tag>
                         <tag>Long Term Support</tag>
                         <tag>apt</tag>
                         <tag>DEB</tag>
@@ -1029,6 +1052,7 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-happy' ></i> Well Supported</tag>
                         <tag>Long Term Support</tag>
                         <tag>apt</tag>
                         <tag>DEB</tag>
@@ -1044,6 +1068,7 @@
                     </item-meta>
                     <tags>
                         <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                        <tag class="bg hollow nebula"><i class='bx bxs-happy' ></i> Well Supported</tag>
                         <tag>Long Term Support</tag>
                         <tag>apt</tag>
                         <tag>DEB</tag>
@@ -1081,14 +1106,6 @@
             </items>
             <box-notes>
                 <notes>
-                    <tags class="flex row align-baseline space-between">
-                        <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Solid experience for anyone</span>
-                        <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> This is what Mike uses</span>
-                        <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Only for advanced users</span>
-                        <span><tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable and/or feature incomplete</span>
-                        <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Inactively maintained or a poor experience</span>
-                    </tags>
-                    <div class="spacer"></div>
                     <h4>Notes</h4>
                     <p>While I use KDE Plasma on CachyOS, an Arch based distro, I Highly Recommend Fedora for both KDE and GNOME for most people or Cinnamon on Linux Mint. If you don't mind tinkering, use CachyOS.</p>
                     <p>Window managers like Hyprland and Sway should be for Advanced Users who know what they're doing.</p>
@@ -1309,11 +1326,11 @@
 
         <div class="spacer"></div>
         <tags class="flex row align-baseline space-between">
-            <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Great app, I recommend it</span>
-            <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> This is what Mike uses</span>
-            <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Only for advanced users</span>
-            <span><tag class="bg hollow loonix"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable and/or feature incomplete</span>
-            <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Inactively maintained or a poor experience</span>
+            <span><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag> Great Experience</span>
+            <span><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag> What Mike uses</span>
+            <span><tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag> Advanced Users Only</span>
+            <span><tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
+            <span><tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag> Poor Experience</span>
         </tags>
         <div class="spacer"></div>
 
@@ -6184,6 +6201,8 @@
             </item>
 
         </faq>
+
+        <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
         
         
     </main>
