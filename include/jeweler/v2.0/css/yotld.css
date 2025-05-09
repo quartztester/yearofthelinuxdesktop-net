@@ -35,7 +35,47 @@ h2, h3, h4, h5 {margin: 15px 0px 15px;text-transform: uppercase;}
 p {margin: 7px 0;line-height: 26px;}
 p a {color: rgb(var(--winblows)); text-decoration: underline;}
 
-
+ol {
+    --sl-line-height: 1.5;
+    --bullet-size: calc(var(--sl-line-height)* 1rem);
+    --bullet-margin: 5px;
+    list-style: none;
+    counter-reset: steps-counter var(--sl-steps-start, 0);
+    padding-inline-start: 0;
+}
+ol li {
+    counter-increment: steps-counter;
+    position: relative;
+    padding-inline-start: calc(var(--bullet-size) + 1rem);
+    padding-bottom: 15px;
+    min-height: calc(var(--bullet-size) + var(--bullet-margin));
+}
+ol li:before {
+    content: counter(steps-counter);
+    position: absolute;
+    top: -1px;
+    inset-inline-start: 0;
+    width: var(--bullet-size);
+    height: var(--bullet-size);
+    line-height: var(--bullet-size);
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    color: rgb(var(--neutron));
+    background-color: rgba(var(--nebula), 0.3);
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px rgba(var(--nebula), 1);
+}
+ol li:after {
+    --guide-width: 1px;
+    content: "";
+    position: absolute;
+    top: calc(var(--bullet-size) + var(--bullet-margin));
+    bottom: var(--bullet-margin);
+    inset-inline-start: calc((var(--bullet-size) - var(--guide-width)) / 2);
+    width: var(--guide-width);
+    background-color: var(--sl-color-hairline-light);
+}
 
 
 .divider {
@@ -889,18 +929,43 @@ notices notice {
     margin-bottom: 15px;
     transition: all 300ms ease-in-out;
 }
+notices notice.halt {border: 1px solid rgba(var(--halt), 0.4);background: rgba(var(--halt), 0.05);}
+notices notice.info {border: 1px solid rgba(var(--winblows), 0.4);background: rgba(var(--winblows), 0.05);}
+notices notice.warn {border: 1px solid rgba(var(--loonix), 0.4);background: rgba(var(--loonix), 0.05);}
+notices notice.good {border: 1px solid rgba(var(--terminal), 0.4);background: rgba(var(--terminal), 0.05);}
 
 notices notice:hover {box-shadow: 0px 1px 15px -3px rgba(var(--loonix),0.4);}
+notices notice.halt:hover {box-shadow: 0px 1px 15px -3px rgba(var(--halt),0.4);}
+notices notice.info:hover {box-shadow: 0px 1px 15px -3px rgba(var(--winblows),0.4);}
+notices notice.warn:hover {box-shadow: 0px 1px 15px -3px rgba(var(--loonix),0.4);}
+notices notice.good:hover {box-shadow: 0px 1px 15px -3px rgba(var(--terminal),0.4);}
 
 notices notice heading {
+    display: flex;
+    align-items: center;
     font-size: 18px;
     font-weight: 800;
     padding: 15px;
-    border-bottom: 1px solid rgba(var(--loonix), 0.4);
     background: rgba(var(--loonix),0.05);
 }
+notices notice.halt heading {background: rgba(var(--halt),0.05);}
+notices notice.info heading {background: rgba(var(--winblows),0.05);}
+notices notice.warn heading {background: rgba(var(--loonix),0.05);}
+notices notice.good heading {background: rgba(var(--terminal),0.05);}
 
-notices notice content {padding: 15px;}
+notices notice heading > i {margin-right: 10px;font-size: 22px;}
+notices notice.halt heading > i {color: rgba(var(--halt), 1);}
+notices notice.info heading > i {color: rgba(var(--winblows), 1);}
+notices notice.warn heading > i {color: rgba(var(--loonix), 1);}
+notices notice.good heading > i {color: rgba(var(--terminal), 1);}
+
+notices notice heading .button {margin-left: auto;}
+
+notices notice content {padding: 15px;border-top: 1px solid rgba(var(--loonix), 0.4);}
+notices notice.halt content {border-top: 1px solid rgba(var(--halt), 0.4);}
+notices notice.info content {border-top: 1px solid rgba(var(--winblows), 0.4);}
+notices notice.warn content {border-top: 1px solid rgba(var(--loonix), 0.4);}
+notices notice.good content {border-top: 1px solid rgba(var(--terminal), 0.4);}
 
 faq {
     display: flex;

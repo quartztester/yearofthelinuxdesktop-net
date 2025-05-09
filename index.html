@@ -55,7 +55,7 @@
     <main class="home">
         <featured>
             <featured-content>
-                <h2>Updated: <date>May 7th, 2025</date></h2>
+                <h2>Updated: <date>May 9th, 2025</date></h2>
                 <h1>Is it the year of the <span class="color loonix">Linux</span> Desktop yet?</h1>
                 <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal"><strong>YES</strong></span>.</span></answer>
             </featured-content>
@@ -63,8 +63,8 @@
 
 
         <notices>
-            <notice>
-                <heading><i class='bx bx-error'></i> Site Preview</heading>
+            <notice class="warn">
+                <heading><i class='bx bxs-error'></i> Site Preview</heading>
                 <content>
                     <p>I am actively working on this site. There is a lot to do. This is visible purely for feedback and previewing.</p>
                 </content>
@@ -202,6 +202,9 @@
         <details>
             <summary><span><i class='bx bxs-lock' ></i> Permissions and Escalating to Administrator Access</span></summary>
             <content>
+                <a href="include/img/Linux_Permissions-20250508.png" class="space-top large">
+                    <img class="full" src="include/img/Linux_Permissions-20250508.svg"/>
+                </a>        
             </content>
         </details>
 
@@ -272,9 +275,192 @@
         <div class="divider"></div>
 
 
-        <a href="#step-3"><h3 id="step-3"><i class='bx bxs-hand-right' ></i> <span class="color winblows">Step 3</span> - Download and Create a Bootable USB</h3></a>
+        <a href="#step-3"><h3 id="step-3"><i class='bx bxs-hand-right' ></i> <span class="color winblows">Step 3</span> - Download a Distro and Create a Bootable USB Drive</h3></a>
 
-        <p>To-Do</p>
+        <p>Download the <strong class="color loonix">ISO</strong> for the Distro you picked. Or multiple ISOs if you want to try different ones</p>
+        <p>Now pick a method below based on your operating system you're using to setup the USB installer</p>
+
+
+        <notices>
+            <notice class="info">
+                <heading><i class='bx bxs-info-square' ></i> Minimum 16GB USB Drive Required <a href="https://www.amazon.com/dp/B07BPG9YX9" class="button small hollow winblows" target="_blank"><i class='bx bxl-amazon'></i> Recommended USB Drive</a></heading>
+                <content>You need at least a 16GB USB Drive. You can get a 128GB Samsung Flash Drive for $15. a 16GB is $10 so might as well go bigger, especially for Ventoy. I linked to an Amazon listing. Not an affiliate link.</content>
+            </notice>
+        </notices>
+
+        <notices>
+            <notice class="halt">
+                <heading><i class='bx bxs-error' ></i> USB Drive will be WIPED</heading>
+                <content>Backup anything important from your USB Drive. The USB Drive contents will be ERASED</content>
+            </notice>
+        </notices>
+
+        <details>
+            <summary><span><i class='bx bx-usb'></i> Method A: Ventoy <tags style="margin-left: 20px"><tag class="bg hollow winblows"><i class='bx bxs-star color loonix' ></i> HIGHLY RECOMMENDED</tag><tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag><tag class="bg hollow winblows">Windows</tag><tag class="bg hollow loonix">Linux</tag></tags></span></summary>
+            <content>
+                <a href="https://github.com/ventoy/Ventoy/releases/latest" class="button hollow winblows" target="_blank"><i class='bx bx-download'></i> Ventoy for <i class='bx bxl-windows' style="margin-left: 10px;"></i>🐧</a>
+
+                <h5 class="space-top">Why use it</h5>
+                <p>It's easy and faster to load your ISO (you just copy the file on to it) to and you can have multiple ISO files, not just Linux ISOs, on it and it shows you a boot menu list and you can choose. Very handy!</p>
+                <p>My Ventoy USB Drive has Windows ISOs, various Linux ISOs, and hardware troubleshooting ISO tools like memtest86 Pro. I can add new ISOs by just copying them and remove old ones I don't need.</p>
+
+                
+                
+                <h5 class="space-top">How to use it </h5>
+                <ol>
+                    <li>Download Ventoy for Windows <code>[windows.zip]</code> or Linux <code>[linux.tar.gz]</code></li>
+                    <li>Plug in your USB Drive.</li>
+                    <li>Extract the archive <code>.zip</code> on Windows or <code>.tar.gz</code> on Linux.</li>
+                    <li>Run <code>Ventoy2Disk.exe</code> on <span class="color winblows">Windows</span>. For <span class="color loonix">Linux</span> open terminal, <code>cd</code> to the extracted ventoy folder, and <code>./VentoyGUI.x86_64</code></li>
+                    <li>Select the USB Drive in the Device dropdown</li>
+                    <li>Click in the top menu: <code>Option > Partition Style > GPT</code></li>
+                    <li>When ready, click Install. There will be 2 confirmation checks.</li>
+                    <li>When it finishes, close Ventoy.</li>
+                    <li>Now a new <code>Ventoy</code> USB drive should show up. Open it in File Explorer.</li>
+                    <li>Copy & Paste or Drag & Drop your Linux Distro ISO file from your Downloads to that directory.</li>
+                    <li>When it finishes copying, eject the USB Drive.</li>
+                </ol>
+
+                <notices>
+                    <notice class="good">
+                        <heading><i class='bx bxs-check-circle'></i> Done <a href="#step-4" class="button small hollow terminal"><i class='bx bxs-skip-next-circle'></i> Next Step</a></heading>
+                        <content class="flex row space-between">
+                            <p>You can now continue on to the next step.</p>
+                        </content>
+                    </notice>
+                </notices>
+
+                <notices>
+                    <notice class="info">
+                        <heading><i class='bx bxs-info-square'></i> Spruce up your Ventoy <a href="https://gitgud.io/mike/ventoy-multipass/-/archive/1.0.0/ventoy-multipass-1.0.0.zip" class="button small hollow winblows"><i class='bx bx-download'></i> Mike's Ventoy Theme</a></heading>
+                        <content class="flex row space-between">
+                            <p style="flex: 2 1; padding-right: 30px;">You can use folders to organize your ISOs file wise but also for finding them on the boot menu. I have a custom ventoy config and theme too to make it nicer. Download and extract the <code>.zip</code>, and place the <code>ventoy</code> folder at the root (top level) on the Ventoy USB drive and it will just work. That's it.</p>
+                        </content>
+                    </notice>
+                </notices>
+                
+
+                <h5 class="space-top">Video guide on using Ventoy</h5>
+                <iframe width="100%" height="680" src="https://www.youtube.com/embed/10L8aCY3VBs?si=9mbIqawjcAscgUxG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </content>
+        </details>
+
+        <details>
+            <summary><span><i class='bx bx-usb'></i> Method B: Fedora Media Writer <tags style="margin-left: 20px"><tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag><tag class="bg hollow nebula">Super Simple</tag><tag class="bg hollow winblows">Windows</tag><tag class="bg hollow neutron">macOS</tag><tag class="bg hollow loonix">Linux</tag></tags></span></summary>
+            <content>
+                <a href="https://github.com/FedoraQt/MediaWriter/releases/latest" class="button hollow winblows" target="_blank"><i class='bx bx-download'></i> Fedora Media Writer for <i class='bx bxl-windows' style="margin-left: 10px;"></i><i class='bx bxl-apple'></i></a>
+                <a href="https://flathub.org/apps/org.fedoraproject.MediaWriter" class="button hollow loonix space-top" target="_blank"><i class='bx bx-download'></i> Fedora Media Writer for 🐧</a>
+                
+                <h5 class="space-top">Why use it</h5>
+                <p>It's easy to use, especially if you chose Fedora.</p>
+
+                <h5 class="space-top">How to use it</h5>
+                <ol>
+                    <li>Download Fedora Media Writer for Windows <code>[win64 .exe]</code>, macOS Apple Silicon <code>[osx arm64 .dmg]</code>, and macOS Intel <code>[osx .dmg]</code></li>
+                    <li>Plug in your USB Drive.</li>
+                    <li>Install the application and run it.</li>
+                    <li>If you want Fedora as your Distro, select Download automatically. Otherwise, to use another Distro ISO, or your pre-downloaded Fedora ISO, choose Select .iso file.</li>
+                    <li>Select your ISO, select the USB if not pre-select and click Write. For Fedora, choose your Desktop Environment version, Next, and click Write.</li>
+                    <li>It will now write to the USB. It will say when it's finished.</li>
+                </ol>
+
+                <notices>
+                    <notice class="good">
+                        <heading><i class='bx bxs-check-circle'></i> Done <a href="#step-4" class="button small hollow terminal"><i class='bx bxs-skip-next-circle'></i> Next Step</a></heading>
+                        <content class="flex row space-between">
+                            <p>You can now continue on to the next step.</p>
+                        </content>
+                    </notice>
+                </notices>
+
+                <h5 class="space-top">Video guide on using Fedora Media Writer</h5>
+
+                <iframe width="100%" height="680" src="https://www.youtube.com/embed/uPFsPeMHP9w?si=s7xVBtZsQS3bYAOz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </content>
+        </details>
+
+        <details>
+            <summary><span><i class='bx bx-usb'></i> Method C: Rufus <tags style="margin-left: 20px"><tag class="bg hollow nebula">Super Simple</tag><tag class="bg hollow winblows">Windows</tag></tags></span></summary>
+            <content>
+                <a href="https://rufus.ie/en/" class="button hollow winblows" target="_blank"><i class='bx bx-download'></i> Rufus for <i class='bx bxl-windows' style="margin-left: 10px;"></i></a>
+
+                <h5 class="space-top">Why use it</h5>
+                <p>Pretty dead simple to use and pretty reliable.</p>
+                
+                <h5 class="space-top">How to use it</h5>
+                <ol>
+                    <li>Download Rufus. The "Portable Windows x64" one should be fine.</li>
+                    <li>Plug in your USB Drive.</li>
+                    <li>Run Rufus.</li>
+                    <li>Make sure the Device up top is your USB Drive</li>
+                    <li>Click the SELECT button to pick your Linux ISO file.</li>
+                    <li>Now click START.</li>
+                    <li>Keep it in the Recommended Write in ISO Image mode". and Click OK</li>
+                    <li>If you get "Download Required" window, click Yes</li>
+                    <li>A Warning will show about USB Drive Data will be deleted. Click OK if the listed USB Drive is the correct one.</li>
+                    <li>It will now write to the USB Drive with a progress bar. It will say READY in the progress bar when it's finished.</li>
+                </ol>
+
+                <notices>
+                    <notice class="good">
+                        <heading><i class='bx bxs-check-circle'></i> Done</heading>
+                        <content class="flex row space-between">
+                            <p>You can now continue on to the next step.</p>
+                            <a href="#step-4" class="button small hollow terminal"><i class='bx bxs-skip-next-circle'></i> Next Step</a>
+                        </content>
+                    </notice>
+                </notices>
+
+                <h5 class="space-top">Video guide on using Rufus</h5>
+
+                <iframe width="100%" height="680" src="https://www.youtube.com/embed/RBC72byLDAA?si=1aTauwhHCTjkNU3p&amp;start=123" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </content>
+        </details>
+
+        <details>
+            <summary><span><i class='bx bx-usb'></i> Method D: balenaEtcher <tags style="margin-left: 20px"><tag class="bg hollow nebula">Super Simple</tag><tag class="bg hollow winblows">Windows</tag><tag class="bg hollow neutron">macOS</tag><tag class="bg hollow loonix">Linux</tag></tags></span></summary>
+            <content>
+                <a href="https://etcher.balena.io" class="button hollow winblows" target="_blank"><i class='bx bx-download'></i> balenaEtcher for <i class='bx bxl-windows' style="margin-left: 10px;"></i><i class='bx bxl-apple'></i> 🐧</a>
+
+                <h5 class="space-top">Why use it</h5>
+                <p>The simpliest option and the only easy option on macOS. Sometimes it doesn't always work right for certain Linux ISOs.</p>
+                
+                <h5 class="space-top">How to use it</h5>
+                <ol>
+                    <li>Download balenaEtcher for your Operating System.</li>
+                    <li>Plug in your USB Drive.</li>
+                    <li>Install the application and run it.</li>
+                    <li>Make sure your USB Drive is listed in the middle.</li>
+                    <li>Drag and Drop your Linux ISO in balenaEtcher (or use the file selector).</li>
+                    <li>Click Flash!</li>
+                    <li>If balenaEtcher asks for administrator privileges, give it access, it needs it to write to the USB Drive.</li>
+                    <li>It will now write to the USB Drive with a progress bar. It will say when it's finished.</li>
+                </ol>
+
+                <notices>
+                    <notice class="good">
+                        <heading><i class='bx bxs-check-circle'></i> Done</heading>
+                        <content class="flex row space-between">
+                            <p>You can now continue on to the next step.</p>
+                            <a href="#step-4" class="button small hollow terminal"><i class='bx bxs-skip-next-circle'></i> Next Step</a>
+                        </content>
+                    </notice>
+                </notices>
+
+                <h5 class="space-top">Video guide on using balenaEtcher</h5>
+
+                <iframe width="100%" height="680" src="https://www.youtube.com/embed/c0TK0ynXLOo?si=S2bqPiMwuh2OUUBi&amp;start=123" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </content>
+        </details>
+
+        <notices>
+            <notice class="info">
+                <heading><i class='bx bxs-info-square' ></i> Fedora Media Writer</heading>
+                <content>
+                    <p>Despite it's name, it can be used to setup a USB installer for any Distro.</p>
+                </content>
+            </notice>
+        </notices>
         
 
         <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
@@ -284,7 +470,7 @@
         <div class="divider"></div>
 
 
-        <a href="#step-4"><h3 id="step-4"><i class='bx bxs-hand-right' ></i> <span class="color winblows">Step 4</span> - Boot and Install</h3></a>
+        <a href="#step-4"><h3 id="step-4"><i class='bx bxs-hand-right' ></i> <span class="color winblows">Step 4</span> - Boot the USB Drive and Install</h3></a>
 
         <p>To-Do</p>
         
