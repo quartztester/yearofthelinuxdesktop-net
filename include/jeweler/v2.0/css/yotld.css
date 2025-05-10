@@ -479,7 +479,7 @@ featured featured-content h1 {font-size: 42px;font-weight: 600 ;text-transform: 
 featured featured-content answer {font-weight: 600; font-size: 32px; padding-top: 20px;}
 featured featured-content answer span {font-weight: 300;}
 featured featured-content updated {font-size: 16px;font-weight: 600; text-transform: uppercase;margin: 0;color: #9f9f9f;}
-featured featured-content updated date {font-weight: 200; color: rgb(var(--terminal));}
+featured featured-content updated date {font-weight: 600; color: rgb(var(--terminal));}
 featured featured-content p {font-size: 20px; font-weight: 500;max-width: 730px;color: #9c9c9c;}
 featured featured-content p.highlight {color: #58AC81;}
 
