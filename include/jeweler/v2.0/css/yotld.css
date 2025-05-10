@@ -31,7 +31,12 @@ h2 {font-size: 32px; margin: 10px 0;}
 h3 {font-size: 24px}
 h4 {font-size: 20px;}
 h5 {font-size: 16px;}
-h2, h3, h4, h5 {margin: 15px 0px 15px;text-transform: uppercase;}
+h2, h3, h4, h5 {
+    margin: 15px 0px 15px;
+    text-transform: uppercase;
+}
+h2 i, h3 i, h4 i, h5 i {position: relative;top: 2px;}
+
 p {margin: 7px 0;line-height: 26px;}
 p a {color: rgb(var(--winblows)); text-decoration: underline;}
 
@@ -92,47 +97,47 @@ ol li:after {
 .color.nvidia.old {color: rgb(var(--nvidia-old));}
 
 .color.nebula {color: rgb(var(--nebula));}
-.bg.nebula {background: rgb(var(--nebula));}
+.bg.nebula {background: rgb(var(--nebula));color: rgb(var(--void));}
 .hollow.nebula {background: transparent; border: 1px solid rgb(var(--nebula));transition: background 200ms ease-in-out;color: rgb(var(--nebula));}
 .hollow.nebula:hover {background: rgb(var(--nebula)); border: 1px solid rgb(var(--nebula));color: inherit;}
 
 .color.terminal {color: rgb(var(--terminal));}
-.bg.terminal {background: rgb(var(--terminal));}
+.bg.terminal {background: rgb(var(--terminal));color: rgb(var(--void));}
 .hollow.terminal {background: transparent; border: 1px solid rgb(var(--terminal));transition: all 200ms ease-in-out;color: rgb(var(--terminal));}
 .hollow.terminal:hover {background: rgb(var(--terminal)); border: 1px solid rgb(var(--terminal));color: rgba(0, 0, 0, 0.65);}
 
 .color.winblows {color: rgb(var(--winblows));}
-.bg.winblows {background: rgb(var(--winblows));}
+.bg.winblows {background: rgb(var(--winblows));color: rgb(var(--void));}
 .hollow.winblows {background: transparent; border: 1px solid rgb(var(--winblows));transition: all 200ms ease-in-out;color: rgb(var(--winblows));}
 .hollow.winblows:hover {background: rgb(var(--winblows)); border: 1px solid rgb(var(--winblows));color: rgba(0, 0, 0, 0.65);}
 
 .color.halt {color: rgb(var(--halt));}
-.bg.halt {background: rgb(var(--halt));}
+.bg.halt {background: rgb(var(--halt));color: rgb(var(--void));}
 .hollow.halt {background: transparent; border: 1px solid rgb(var(--halt));transition: background 200ms ease-in-out;color: rgb(var(--halt));}
 .hollow.halt:hover {background: rgb(var(--halt)); border: 1px solid rgb(var(--halt));color: inherit;}
 
 .color.loonix {color: rgb(var(--loonix));}
-.bg.loonix {background: rgb(var(--loonix))}
+.bg.loonix {background: rgb(var(--loonix));color: rgb(var(--void));}
 .hollow.loonix {background: transparent; border: 1px solid rgb(var(--loonix));transition: all 200ms ease-in-out;color: rgb(var(--loonix));}
 .hollow.loonix:hover {background: rgb(var(--loonix)); border: 1px solid rgb(var(--loonix));color: rgba(0, 0, 0, 0.65);}
 
 .color.firefox {color: rgb(var(--firefox));}
-.bg.firefox {background: rgb(var(--firefox))}
+.bg.firefox {background: rgb(var(--firefox));color: rgb(var(--void));}
 .hollow.firefox {background: transparent; border: 1px solid rgb(var(--firefox));transition: all 200ms ease-in-out;color: rgb(var(--firefox));}
 .hollow.firefox:hover {background: rgb(var(--firefox)); border: 1px solid rgb(var(--firefox));color: rgba(0, 0, 0, 0.65);}
 
 .color.starfield {color: rgb(var(--starfield));}
-.bg.starfield {background: rgb(var(--starfield))}
+.bg.starfield {background: rgb(var(--starfield));color: rgb(var(--void));}
 .hollow.starfield {background: transparent; border: 1px solid rgb(var(--starfield));transition: background 200ms ease-in-out;color: rgb(var(--starfield));}
 .hollow.starfield:hover {background: rgb(var(--starfield)); border: 1px solid rgb(var(--starfield));color: rgba(0, 0, 0, 0.65);;}
 
 .color.void {color: rgb(var(--void));}
-.bg.void {background: rgb(var(--void));}
+.bg.void {background: rgb(var(--void));color: rgb(var(--neutron));}
 .hollow.void {background: transparent; border: 1px solid rgb(var(--void));transition: background 200ms ease-in-out;color: rgb(var(--void));}
 .hollow.void:hover {background: rgb(var(--void)); border: 1px solid rgb(var(--void));color: rgba(0, 0, 0, 0.65);;}
 
 .color.neutron {color: rgb(var(--neutron));}
-.bg.neutron {background: rgb(var(--neutron));}
+.bg.neutron {background: rgb(var(--neutron));color: rgb(var(--void));}
 .hollow.neutron {background: transparent; border: 1px solid rgb(var(--neutron));transition: background 200ms ease-in-out;color: rgb(var(--neutron));}
 .hollow.neutron:hover {background: rgb(var(--neutron)); border: 1px solid rgb(var(--neutron));color: rgba(0, 0, 0, 0.65);;}
 
@@ -144,6 +149,30 @@ code {
     border-radius: 4px;
     color: rgb(var(--terminal));
     border: 1px solid darkslategray;
+}
+
+quote {
+    display: flex;
+    flex-flow: column;
+    margin-top: 10px;
+    padding: 15px 20px;
+    background: rgba(var(--starfield), 0.3);
+    border-radius: 7px;
+    border-left: 4px solid rgba(var(--winblows));
+    border-right: 4px solid rgba(var(--winblows));
+}
+quote message {
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+}
+quote message::before,quote message::after {content: '"';font-size: 32px;font-weight: 600;}
+quote message::before {padding-right: 15px;}
+quote message::after {padding-left: 15px;}
+
+quote by {
+    font-family: cursive;
+    text-align: right;
 }
 
 details {
@@ -164,11 +193,17 @@ details summary {
     font-weight: 600;
 }
 summary:hover {background: rgba(var(--nebula),0.1);}
+
 details summary::after {
     content: "Click to Expand";
     font-weight: 500;
-    opacity: 0.7;
+    transition: all 200ms ease-in-out;
+    color: rgba(var(--neutron), 0.7);
 }
+summary:hover::after {color: rgba(var(--loonix), 1)}
+
+details[open] > summary::after {content: "Click to Close";}
+
 details summary::marker {display: none;}
 details summary:first-of-type {list-style: none;cursor: pointer;} 
 details summary span {display: flex;align-items: center;}
@@ -443,8 +478,8 @@ featured featured-content {
 featured featured-content h1 {font-size: 42px;font-weight: 600 ;text-transform: uppercase;margin: 0;color: rgb(var(--neutron))}
 featured featured-content answer {font-weight: 600; font-size: 32px; padding-top: 20px;}
 featured featured-content answer span {font-weight: 300;}
-featured featured-content h2 {font-size: 16px;font-weight: 600; text-transform: uppercase;margin: 0;color: #9f9f9f;}
-featured featured-content h2 date {font-weight: 200; color: rgb(var(--terminal));}
+featured featured-content updated {font-size: 16px;font-weight: 600; text-transform: uppercase;margin: 0;color: #9f9f9f;}
+featured featured-content updated date {font-weight: 200; color: rgb(var(--terminal));}
 featured featured-content p {font-size: 20px; font-weight: 500;max-width: 730px;color: #9c9c9c;}
 featured featured-content p.highlight {color: #58AC81;}
 
