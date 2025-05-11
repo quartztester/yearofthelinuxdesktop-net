@@ -11,13 +11,17 @@ function hide() {
 };
 
 let copy = (textId) => {
-    const text = document.getElementById(textId).value;
-    navigator.clipboard.writeText(text)
-      .then(() => {
-        console.log("Text copied to clipboard");
-      })
-      .catch((err) => {
-        console.error("Failed to copy text: ", err);
-      });
-  };
-  
+  const text = document.getElementById(textId).value;
+  navigator.clipboard.writeText(text)
+    .then(() => {
+      console.log("Text copied to clipboard");
+    })
+    .catch((err) => {
+      console.error("Failed to copy text: ", err);
+    });
+};
+
+let playVid = (vidId) => {
+  const vid = document.getElementById(vidId);
+  vid.play();
+};

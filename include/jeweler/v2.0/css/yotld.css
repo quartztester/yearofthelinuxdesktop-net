@@ -41,7 +41,7 @@ p {margin: 7px 0;line-height: 26px;}
 p a {color: rgb(var(--winblows)); text-decoration: underline;}
 
 ol {
-    --sl-line-height: 1.5;
+    --sl-line-height: 1.7;
     --bullet-size: calc(var(--sl-line-height)* 1rem);
     --bullet-margin: 5px;
     list-style: none;
@@ -52,8 +52,9 @@ ol li {
     counter-increment: steps-counter;
     position: relative;
     padding-inline-start: calc(var(--bullet-size) + 1rem);
-    padding-bottom: 15px;
+    padding-bottom: 10px;
     min-height: calc(var(--bullet-size) + var(--bullet-margin));
+    line-height: 26px;
 }
 ol li:before {
     content: counter(steps-counter);
@@ -68,7 +69,7 @@ ol li:before {
     text-align: center;
     color: rgb(var(--neutron));
     background-color: rgba(var(--nebula), 0.3);
-    border-radius: 4px;
+    border-radius: 20px;
     box-shadow: inset 0 0 0 1px rgba(var(--nebula), 1);
 }
 ol li:after {
@@ -149,6 +150,21 @@ code {
     border-radius: 4px;
     color: rgb(var(--terminal));
     border: 1px solid darkslategray;
+}
+
+key {
+    padding: 3px 5px;
+    margin: 0px 4px;
+    background: rgba(var(--starfield), 1);
+    border-radius: 7px;
+    box-shadow: 1px -1px 7px #0e0e0e;
+    border-bottom: 4px solid #404040;
+    border-right: 3px solid #202020;
+    border-left: 3px solid #2c2c2c;
+    font-family: 'Oxygen Mono', monospace;
+    font-size: 13px;
+    position: relative;
+    top: -3px;
 }
 
 quote {
