@@ -56,7 +56,7 @@
     <main class="home">
         <featured>
             <featured-content>
-                <updated>Updated: <date>May 11th, 2025</date></updated>
+                <updated>Updated: <date>May 12th, 2025</date></updated>
                 <h1>Is <span class="color winblows">2025</span> the year of the <span class="color loonix">Linux</span> Desktop?</h1>
                 <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal underline"><strong>YES</strong></span>?</span></answer>
             </featured-content>
@@ -218,25 +218,31 @@
 
                 <div class="divider"></div>
 
+                <h4>Installing Methods</h4>
+
                 <p><strong class="color nebula">App Center/Store</strong> - Believe or not, Linux came up with the "app store" concept. Since almost every Linux distro works on the basis of software repositories for software distribution, it was relatively easy to come up with just a GUI (graphical user interface) to display the software available to install, what is installed, and to uninstall. Most distros have an app center on them. They pull from traditional package repositories, flatpak repos, and/or snap repos.</p>
 
                 <p><strong class="color terminal">Package Manager + Repositories</strong> - This is the main way applications and their dependencies are installed. They are provided by a repository or repo that is set, but configurable, by the distro maintainers. It is always accessible by the command line and often by a GUI store app on most distros.</p>
 
                 <div class="divider"></div>
 
-                <p><strong class="color winblows">Flatpak</strong> - A relatively new and modern way to distribute applications on Linux and it has gained a lot of support by Linux users. Flatpak supports utilizing 1 or more Flatpak repositories or installing a <code>.flatpak</code> standalone file. The de facto and official repository is <a href="https://flathub.org" target="_blank">Flathub</a> ran by the <a href="https://foundation.gnome.org" target="_blank">GNOME Foundation</a>. Applications are bundled with their dependencies and sandboxed. Updates are done in deltas and you choose when to update them.</p>
+                <h4>Packaged Apps</h4>
 
-                <p><strong class="color firefox">Snap</strong> - A relatively new and modern way to distribute applications on Linux. This is the primary way to install proprietary or commercial apps on Linux. It's less favored than Flatpak because of how it works and the fact that it only works with <a href="https://snapcraft.io/" target="_blank">The Snap Store</a> ran by <a href="https://canonical.com" target="_blank">Canonical</a>, the company behind Ubuntu. Some apps are only available with Snaps like JetBrain IDEs and Slack. Applications are bundled with their dependencies and sandboxed. Updates are applied automatically by the <code>snapd</code> manager. All snaps must be install and updated with the Snap Store.</p>
+                <p><strong class="color winblows">Flatpak</strong> - The Recommended universal way to install an App. A relatively new and modern way to distribute applications on Linux and it has gained a lot of support by Linux users. Flatpak supports utilizing 1 or more Flatpak repositories or installing a <code>.flatpak</code> standalone file. The de facto and official repository is <a href="https://flathub.org" target="_blank">Flathub</a> ran by the <a href="https://foundation.gnome.org" target="_blank">GNOME Foundation</a>. Applications are bundled with their dependencies and sandboxed. Updates are done in deltas and you choose when to update them.</p>
+
+                <p><strong class="color firefox">Snap</strong> - A relatively new and modern way to distribute applications on Linux. Almost exclusively used on Ubuntu. This is the primary way to install proprietary or commercial apps on Linux. It's less favored than Flatpak because of how it works and the fact that it only works with <a href="https://snapcraft.io/" target="_blank">The Snap Store</a> ran by <a href="https://canonical.com" target="_blank">Canonical</a>, the company behind Ubuntu. Some apps are only available with Snaps like JetBrain IDEs and Slack. Applications are bundled with their dependencies and sandboxed. Updates are applied automatically by the <code>snapd</code> manager. All snaps must be install and updated with the Snap Store.</p>
 
                 <p><strong class="color loonix">Appimage</strong> - While not new at all, this format is what inspired Flatpaks and Snaps. Apps are contained in a packaged image file, executable from that file, and not installed. This is similar to how you can run portable Windows apps or run a macOS <code>.app</code> application. Apps can still update themselves.</p>
 
-                <div class="divider"></div>
-
                 <p><strong class="color halt">Package File</strong> - These are bundled package manager files for apps. They come in formats like <code>.deb</code> for apt or <code>.rpm</code> for dnf/yum/yast (<code>.tar</code> for Pacman). You can install an application by downloading these and installing them, usually by CLI, but often a GUI option exists if you double click it. Many enterprise and commercial apps are distributed by package manager files downloaded on their website. For example AutoDesk Maya and Slack offer <code>.rpm</code> downloads.</p>
 
-                <p><strong class="color winblows">AUR</strong> - A unique package system for Arch systems, called the Arch User Repository. Anyone can compile or package something for distribution. While this can be convenient, the AUR is also the primary reason why an Arch install can break. Avoid when another option above exists.</p>
+                <p><strong class="color nebula">Executable File</strong> - You can think of this as similar to a Windows <code>.EXE</code>. Executable binaries don't usually have a file extension, but many are set with a <code>.run</code> extension. These are compiled applications and you can just run them. Sometimes they're the actually application itself. Sometimes, in the case of NVIDIA proprietary drivers, are the installer.</p>
 
-                <p><strong class="color nebula">Executable Binary</strong> - You can think of this as similar to a Windows <code>.EXE</code>. Executable binaries don't usually have a file extension, but many are set with a <code>.run</code> extension. These are compiled applications and you can just run them. Sometimes they're the actually application itself. Sometimes, in the case of NVIDIA proprietary drivers, are the installer.</p>
+                <div class="divider"></div>
+
+                <h4>Advanced Methods</h4>
+
+                <p><strong class="color winblows">AUR</strong> - A unique package system for Arch systems, called the Arch User Repository. Anyone can compile or package something for distribution. While this can be convenient, the AUR is also the primary reason why an Arch install can break. Avoid when another option above exists.</p>
 
                 <p><strong class="color terminal">Compiling from Source</strong> - You almost never have to deal with compiling your own application. This is usually for bleeding edge advanced open source software. This process can be simple or complex and I won't go into it here. Compiling can be done with various tools, depending on the project and language, like <code>GCC</code>, <code>CMake</code>, <code>clang</code>, <code>meson</code>, <code>ninja</code>, <code>cargo</code>, <code>zig</code>, <code>go</code>.</p>
             </content>
@@ -245,6 +251,9 @@
         <details>
             <summary><span><i class='bx bxs-lock' ></i> Permissions and Escalating to Administrator Access</span></summary>
             <content>
+                <p>Running an app or changing something sensitive may prompt for your user password. This is the app requesting permission to escalate to an "Adminstrator" level to perform a task or tasks. This is similar to when you run an app on Windows with the shield icon and it makes you say Allow or Disallow in the security prompt called UAC. Apps can not do actions to your full system without you not only allowing it but also can not without your password. Both a protection from a malicious app or script and protection from someone accessing your unlocked desktop.</p>
+                <p>On the terminal command line, to run something as an administrator, you run a command or script prefixed with <code>sudo</code>. For example, if I wanted to install firefox on Fedora, the command is <code>dnf install firefox</code> HOWEVER since I am running as a normal user and not the admin user (root), that won't work. I must type: <code>sudo dnf install firefox</code></p>
+                <p>Additionally files and folders can be set to specific users and groups and specific granular permissions. Depending on the context, I may have to elevate myself with <code>sudo</code> to read or modify someone else's file set to their user.</p>
                 <a href="include/img/Linux_Permissions-20250508.avif" class="space-top large center">
                     <img class="fluid max" src="include/img/Linux_Permissions-20250508.svg" title="Click for Image Version">
                 </a>        
@@ -712,7 +721,7 @@
             </box-meta>
             <items>
 
-                <h5 class="color terminal" style="padding-left: 10px;">The Four Nations</h5>
+                <h5 style="padding-left: 10px;">The Four Nations</h5>
 
                 <item>
                     <item-meta>
@@ -726,7 +735,7 @@
                         <tag>Very Customizable</tag>
                         <tag>Windows-like</tag>
                     </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
+                    <a href="https://kde.org/plasma-desktop/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -739,7 +748,7 @@
                         <tag>Customizable</tag>
                         <tag>windows-like</tag>
                     </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
+                    <a href="https://en.wikipedia.org/wiki/Cinnamon_(desktop_environment)" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -753,7 +762,7 @@
                         <tag>macOS-like</tag>
                         <tag>Laptop Optimized</tag>
                     </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
+                    <a href="https://www.gnome.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -770,117 +779,118 @@
                         <tag>Highly Customizable</tag>
                         <tag>Keyboard Oriented</tag>
                     </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
+                    <a href="https://hyprland.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <div class="divider"></div>
 
-                <h5 class="color loonix" style="padding-left: 10px;">Decent Alternatives</h5>
+                <details>
+                    <summary>Other Desktop Options</summary>
+                    <content>
 
-                <item>
-                    <item-meta>
-                        <name class="color neutron">Pantheon</name>
-                        <detail>Desktop Environment</detail>
-                    </item-meta>
-                    <tags>
-                        <tag>macOS-like</tag>
-                        <tag>Laptop Optimized</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
+                        <item>
+                            <item-meta>
+                                <name class="color neutron">Pantheon</name>
+                                <detail>Desktop Environment</detail>
+                            </item-meta>
+                            <tags>
+                                <tag>macOS-like</tag>
+                                <tag>Laptop Optimized</tag>
+                            </tags>
+                            <a href="https://elementary.io" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <item-meta>
-                        <name class="color firefox">COSMIC</name>
-                        <detail>Desktop Environment</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
-                        <tag class="bg hollow nebula">HDR Planned</tag>
-                        <tag>Dynamic Window Tiling Option</tag>
-                        <tag>macOS-like</tag>
-                        <tag>Laptop Optimized</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
+                        <item>
+                            <item-meta>
+                                <name class="color firefox">COSMIC</name>
+                                <detail>Desktop Environment</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
+                                <tag class="bg hollow nebula">HDR Planned</tag>
+                                <tag>Dynamic Window Tiling Option</tag>
+                                <tag>macOS-like</tag>
+                                <tag>Laptop Optimized</tag>
+                            </tags>
+                            <a href="https://system76.com/cosmic/" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <div class="divider"></div>
+                        <item>
+                            <item-meta>
+                                <name class="color loonix">Sway</name>
+                                <detail>Window Manager</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                                <tag>Window Tiling</tag>
+                                <tag>Customizable</tag>
+                                <tag>Keyboard Oriented</tag>
+                            </tags>
+                            <a href="https://swaywm.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <h5 class="color halt" style="padding-left: 10px;">I Would Avoid</h5>
+                        <item>
+                            <item-meta>
+                                <name class="color winblows">Xfce</name>
+                                <detail>Desktop Environment</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Windows-like</tag>
+                            </tags>
+                            <a href="https://xfce.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <item-meta>
-                        <name class="color loonix">Sway</name>
-                        <detail>Window Manager</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
-                        <tag>Window Tiling</tag>
-                        <tag>Customizable</tag>
-                        <tag>Keyboard Oriented</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
+                        <item>
+                            <item-meta>
+                                <name class="color winblows">Budgie</name>
+                                <detail>Desktop Environment</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Windows-like</tag>
+                            </tags>
+                            <a href="https://buddiesofbudgie.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <item-meta>
-                        <name class="color winblows">Xfce</name>
-                        <detail>Desktop Environment</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Windows-like</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
+                        <item>
+                            <item-meta>
+                                <name class="color terminal">Mate</name>
+                                <detail>Desktop Environment</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Windows-like</tag>
+                            </tags>
+                            <a href="https://mate-desktop.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <item-meta>
-                        <name class="color winblows">Budgie</name>
-                        <detail>Desktop Environment</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Windows-like</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
+                        <item>
+                            <item-meta>
+                                <name class="color nebula">LXQt</name>
+                                <detail>Desktop Environment</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Windows-like</tag>
+                            </tags>
+                            <a href="https://lxqt-project.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <item-meta>
-                        <name class="color terminal">Mate</name>
-                        <detail>Desktop Environment</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Windows-like</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
+                        <item>
+                            <item-meta>
+                                <name class="color winblows">Deepin</name>
+                                <detail>Desktop Environment</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Windows-like</tag>
+                            </tags>
+                            <a href="https://www.deepin.org/en/dde/" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <item-meta>
-                        <name class="color nebula">LXQt</name>
-                        <detail>Desktop Environment</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Windows-like</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
-
-                <item>
-                    <item-meta>
-                        <name class="color winblows">Deepin</name>
-                        <detail>Desktop Environment</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Windows-like</tag>
-                    </tags>
-                    <a href="" class="button small hollow terminal" target="_blank">Screenshots</a>
-                </item>
+                    </content>
+                </details>
                 
             </items>
             <box-notes>
@@ -1181,8 +1191,6 @@
             </box-meta>
             <items>
 
-                <h5 class="color terminal" style="padding-left: 10px;">You should consider these</h5>
-
                 <item>
                     <pre-x class="color winblows">KDE Plasma</pre-x>
                     <item-meta>
@@ -1241,7 +1249,7 @@
 
                 <div class="divider"></div>
 
-                <h5 class="color winblows" style="padding-left: 10px;">Special Cases</h5>
+                <h5 style="padding-left: 10px;">Special Cases</h5>
 
 
                 <item>
@@ -1274,121 +1282,123 @@
 
                 <div class="divider"></div>
 
-                <h5 class="color loonix" style="padding-left: 10px;">Decent Alternatives</h5>
-                
-                <item>
-                    <pre-x class="color neutron">Pantheon</pre-x>
-                    <item-meta>
-                        <name>elementary OS</name>
-                        <detail>Debian/Ubuntu Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag>Long Term Support - Slow Updates</tag>
-                    </tags>
-                    <a href="https://elementary.io" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                <details>
+                    <summary>Other Distro Options</summary>
+                    <content>
+                        
+                        <item>
+                            <pre-x class="color neutron">Pantheon</pre-x>
+                            <item-meta>
+                                <name>elementary OS</name>
+                                <detail>Debian/Ubuntu Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag>Long Term Support - Slow Updates</tag>
+                            </tags>
+                            <a href="https://elementary.io" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <pre-x class="color firefox">COSMIC</pre-x>
-                    <item-meta>
-                        <name>CachyOS</name>
-                        <detail>Arch Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
-                        <tag>Latest Updates</tag>
-                    </tags>
-                    <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                        <item>
+                            <pre-x class="color firefox">COSMIC</pre-x>
+                            <item-meta>
+                                <name>CachyOS</name>
+                                <detail>Arch Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow firefox"><i class='bx bx-error' ></i> ALPHA STATUS</tag>
+                                <tag>Latest Updates</tag>
+                            </tags>
+                            <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <div class="divider"></div>
+                        
+                        <item>
+                            <pre-x class="color loonix">Sway</pre-x>
+                            <item-meta>
+                                <name>CachyOS</name>
+                                <detail>Arch Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
+                                <tag>Latest Updates</tag>
+                            </tags>
+                            <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <h5 class="color halt" style="padding-left: 10px;">I Would Avoid</h5>
-                
-                <item>
-                    <pre-x class="color loonix">Sway</pre-x>
-                    <item-meta>
-                        <name>CachyOS</name>
-                        <detail>Arch Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow halt"><i class='bx bx-error'></i> ADVANCED</tag>
-                        <tag>Latest Updates</tag>
-                    </tags>
-                    <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                        <item>
+                            <pre-x class="color winblows">Budgie</pre-x>
+                            <item-meta>
+                                <name>CachyOS</name>
+                                <detail>Arch Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Latest Updates</tag>
+                            </tags>
+                            <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <pre-x class="color winblows">Budgie</pre-x>
-                    <item-meta>
-                        <name>CachyOS</name>
-                        <detail>Arch Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Latest Updates</tag>
-                    </tags>
-                    <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                        <item>
+                            <pre-x class="color winblows">Xfce</pre-x>
+                            <item-meta>
+                                <name>Linux Mint</name>
+                                <detail>Debian/Ubuntu Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Long Term Support - Slow Updates</tag>
+                            </tags>
+                            <a href="https://www.linuxmint.com" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <pre-x class="color winblows">Xfce</pre-x>
-                    <item-meta>
-                        <name>Linux Mint</name>
-                        <detail>Debian/Ubuntu Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Long Term Support - Slow Updates</tag>
-                    </tags>
-                    <a href="https://www.linuxmint.com" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                        <item>
+                            <pre-x class="color terminal">Mate</pre-x>
+                            <item-meta>
+                                <name>Linux Mint</name>
+                                <detail>Debian/Ubuntu Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Long Term Support - Slow Updates</tag>
+                            </tags>
+                            <a href="https://www.linuxmint.com" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
+                        <item>
+                            <pre-x class="color nebula">LXQt</pre-x>
+                            <item-meta>
+                                <name>CachyOS</name>
+                                <detail>Arch Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Latest Updates</tag>
+                            </tags>
+                            <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <pre-x class="color terminal">Mate</pre-x>
-                    <item-meta>
-                        <name>Linux Mint</name>
-                        <detail>Debian/Ubuntu Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Long Term Support - Slow Updates</tag>
-                    </tags>
-                    <a href="https://www.linuxmint.com" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
-                <item>
-                    <pre-x class="color nebula">LXQt</pre-x>
-                    <item-meta>
-                        <name>CachyOS</name>
-                        <detail>Arch Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Latest Updates</tag>
-                    </tags>
-                    <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                        <item>
+                            <pre-x class="color winblows">Deepin</pre-x>
+                            <item-meta>
+                                <name>CachyOS</name>
+                                <detail>Arch Family</detail>
+                            </item-meta>
+                            <tags>
+                                <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
+                                <tag>Latest Updates</tag>
+                            </tags>
+                            <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
+                        </item>
 
-                <item>
-                    <pre-x class="color winblows">Deepin</pre-x>
-                    <item-meta>
-                        <name>CachyOS</name>
-                        <detail>Arch Family</detail>
-                    </item-meta>
-                    <tags>
-                        <tag class="bg hollow loonix"><i class='bx bx-error'></i> NOT RECOMENDED</tag>
-                        <tag>Latest Updates</tag>
-                    </tags>
-                    <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
+                    </content>
+                </details>
                 
             </items>
             <box-notes>
                 <notes>
                     <h4>Notes</h4>
-                    <p>While I use KDE Plasma on CachyOS, an Arch based distro, I Highly Recommend Fedora for both KDE and GNOME for most people or Cinnamon on Linux Mint. If you don't mind tinkering, use CachyOS.</p>
-                    <p>Bazzite is the best gaming oriented distro. Nearly everything is done for you out-of-the-box. CachyOS is great too, technically even better, but you have to put a tiny bit of effort.</p>
-                    <p>Window managers like Hyprland and Sway should be for only Advanced Users who know what they're doing.</p>
+                    <p>While I use KDE Plasma on CachyOS, an Arch based distro, I Highly Recommend Fedora for either KDE and GNOME for most people or Cinnamon on Linux Mint. If you don't mind tinkering, use CachyOS.</p>
+                    <p class="strong bold">Bazzite is the best gaming oriented distro. Nearly everything is done for you out-of-the-box. CachyOS is great too, technically even better, but you have to put a tiny bit of effort.</p>
+                    <p>Window managers like Hyprland should be for only Advanced Users who know what they're doing.</p>
                     <p>Ubuntu has a modified GNOME Desktop Environment with some tweaks but Ubuntu, though popular, isn't that great anymore and excels at nothing. Therefore it didn't make this list.</p>
                     <p>Generally this list is either an easy and good Arch distro like CachyOS, Linux Mint, Fedora, and distros with more bespoke DEs. Window Managers should usually be used on an Arch based system.</p>
                 </notes>

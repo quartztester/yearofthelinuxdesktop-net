@@ -198,6 +198,10 @@ details {
     transition: all 200ms ease-in-out;
     
 }
+details.terminal {
+    border: 1px solid rgb(var(--terminal));
+    background: rgba(var(--terminal),0.02);
+}
 
 details summary {
     display: flex;
@@ -208,7 +212,8 @@ details summary {
     transition: all 200ms ease-in-out;
     font-weight: 600;
 }
-summary:hover {background: rgba(var(--nebula),0.1);}
+details summary:hover {background: rgba(var(--nebula),0.1);}
+details.terminal summary:hover {background: rgba(var(--terminal),0.1);}
 
 details summary::after {
     content: "Click to Expand";
@@ -216,7 +221,7 @@ details summary::after {
     transition: all 200ms ease-in-out;
     color: rgba(var(--neutron), 0.7);
 }
-summary:hover::after {color: rgba(var(--loonix), 1)}
+details summary:hover::after {color: rgba(var(--loonix), 1)}
 
 details[open] > summary::after {content: "Click to Close";}
 
@@ -231,6 +236,7 @@ details content {
     display: flex;
     flex-flow: column;
 }
+details.terminal content {border-top: 1px solid rgb(var(--terminal));}
 
 button, .button {
     padding: 15px;
