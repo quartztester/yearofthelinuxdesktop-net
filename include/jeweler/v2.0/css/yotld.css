@@ -642,6 +642,17 @@ box-section items item pre-x {
     align-items: center;
     text-transform: uppercase;
 }
+
+box-section items item pre-status {
+    flex: 0 0 50px;
+    font-weight: 600;
+    font-size: 28px;
+    color: rgb(var(--terminal));
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+}
+
 box-section.nebula items item pre-x {color: rgb(var(--nebula));}
 
 box-section items item item-meta {

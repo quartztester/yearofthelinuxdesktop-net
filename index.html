@@ -56,7 +56,7 @@
     <main class="home">
         <featured>
             <featured-content>
-                <updated>Updated: <date>May 14th, 2025</date></updated>
+                <updated>Updated: <date>May 15th, 2025</date></updated>
                 <h1>Is <span class="color winblows">2025</span> the year of the <span class="color loonix">Linux</span> Desktop?</h1>
                 <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal underline"><strong>YES</strong></span>?</span></answer>
             </featured-content>
@@ -185,6 +185,135 @@
             </notice>
         </notices>
 
+
+        <div class="divider" id="features"></div>
+
+
+        <a href="#features"><h3 class="color terminal"><i class='bx bx-stats color neutron'></i> Status of modern features on Linux</h3></a>
+        
+        <p>List of features and technologies and their status on Linux</p>
+
+
+        <tags class="flex row align-baseline space-around space-top">
+            <tag><i class='bx bxs-check-circle color terminal'></i> Fully Works</tag>
+            <tag><i class='bx bxs-check-circle color winblows'></i> Works but needs more development</tag>
+            <tag><i class='bx bxs-minus-circle color loonix'></i> Under Active Development</tag>
+            <tag><i class='bx bxs-x-circle color halt'></i> Doesn't Work</tag>
+        </tags>
+        
+
+        <box-section>
+            <box-meta>
+                <name>State of Linux Desktop Features</name>
+            </box-meta>
+
+            <items>
+
+                <item>
+                    <pre-status><i class='bx bxs-check-circle color terminal'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">HDR</name>
+                        <detail>HDR Display Support</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-check-circle color winblows'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">Variable Refresh Rate</name>
+                        <detail>VRR, Freesync, GSYNC Display Support</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-check-circle color winblows'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">Raytracing - AMD</name>
+                        <detail>Vulkan Raytracing in Games</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-check-circle color terminal'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">Raytracing - NVIDIA</name>
+                        <detail>Vulkan Raytracing in Games</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-check-circle color winblows'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">Raytracing - Intel</name>
+                        <detail>Vulkan Raytracing in Games</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-check-circle color terminal'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">AMD FSR</name>
+                        <detail>AMD Game Upscaling</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-minus-circle color loonix'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">NVIDIA DLSS</name>
+                        <detail>NVIDIA Game Upscaling</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-check-circle color terminal'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">Wayland - Screen Capture</name>
+                        <detail>Stream and Capture on Wayland</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+
+                <item>
+                    <pre-status><i class='bx bxs-minus-circle color loonix'></i></pre-status>
+                    <item-meta>
+                        <name class="color neutron">Wayland - Global Hotkeys</name>
+                        <detail>Use global hotkeys for apps</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                </item>
+                
+            </items>
+            <box-notes>
+                <notes>
+
+                    <notices>
+                        <notice class="warn">
+                            <heading><i class='bx bxs-error' ></i> Section Needs More Work</heading>
+                            <content>Information is incomplete at the moment and figuring out what matters for this list is going to take time.</content>
+                        </notice>
+                    </notices>
+
+                </notes>
+            </box-notes>
+        </box-section>
+
     
 
         <div class="divider" id="guide"></div>
@@ -198,7 +327,32 @@
         <div class="divider" id="why"></div>
         <a href="#why"><h2 class="color terminal"><i class='bx bx-comment-dots color neutron'></i> Why should I switch to Linux?</h2></a>
 
-        <p>To-Do</p>
+        <p>Honestly, if I have to convince you, you're probably not ready for the switch yet. Many reasons may be subjective things you may not care about. <br>But if you're curious and open to it:</p>
+
+        <ol>
+            <li><strong class="color terminal">Free from Microsoft influence</strong> - Full Unadulterated Privacy. No pre-installed sponsored bloatware apps or games. No Copilot. No Bing search in the Start Menu. No Edge asking to be the default browser. No AI screen recording your activity. No "Let's setup your computer" after every major update.</li>
+            <li><strong class="color terminal">No Forced Updates</strong> - You decide when your system and apps update. Updates are not automatically installed unless you enable that. You aren't forced to restart your computer when updates are installed.</li>
+            <li><strong class="color terminal">Better Performance</strong> - Linux is lean and mean. Boot times are fast and it runs fast. There isn't a ton of stuff running by default and the community works to optimize things when possible.</li>
+            <li><strong class="color terminal">Better Gaming Performance</strong> - Believe or not, <strong>games made for Windows run faster on Linux</strong>. Linux is so much faster, it can run a game faster than Windows while running it through a translation layer like Proton and Wine.</li>
+            <li><strong class="color terminal">Stop worrying about Driver updates</strong> - On Windows, you install your GPU vendor drivers but then every month or every new game release, you have to update them to run the new game or fix issues. On Linux it's different. Your GPU drivers are setup at install or setup and are updated with the system updates. Games need GPU driver updates to work better becuase of how DirectX works. But we're using Vulkan API exclusively, while on Windows only some games run on Vulkan, which doesn't need that treatment. Game Developers or Engine Devs are responsible for making Vulkan access great.</li>
+            <li><strong class="color terminal">Choose your Desktop UI</strong> - There's multiple options for how your desktop looks and works. One of the main options have their own to customize it however you want. YOu are not tied to whatever Microsoft thinks your desktop should look like for each major update or version.</li>
+            <li><strong class="color terminal">No limitations on Hardware</strong> - With Windows 11, Microsoft blocked any computer made before 2021 without a TPM 2.0 device from installing and using Windows 11. There is no such limitations on Linux. The Linux Kernel only dropped support for the Intel i386, from 1985, in 2025. Most distros require a 64-bit system, which is any PC made since 2003 basically.</li>
+            <li><strong class="color terminal">Re-install without deleting your personal data</strong> - On Linux, your personal data resides in your <code>/home/USER</code> directory. This can be set as a different partition on your drive. If you wanted to re-install or change Distros, you can keep the previous home directory and continue where you left off.</li>
+            <li><strong class="color terminal">Have complete control over your computer</strong> - With the "administrator" role on your Linux install, you can do anything you please. You install, remove, modify, swap out anything you'd like. You are the master of your domain (PC). Note, this doesn't fully apply to immutable or atomic distros which are designed to be unchanged and reliable.</li>
+            <li><strong class="color terminal">Secure. No Malware risk</strong> - Alright this one has more to do with Linux marketshare making it a non-target. Nothing is fool-proof. But also has to do with how Linux works fundamentally. You have to give runtime permission to malware or a virus to do stuff to you system (as long as it's not exploiting a security hole).</li>
+            <li><strong class="color terminal">It's FREE & It's <span style="font-style: italic;">FREE</span></strong> - Linux is Free to use as in free beer. And it's Free to use as in liberty. Pay nothing for it. No cracks or cheap activations required. It's developed openly by communities and companies.</li>
+            <li><strong class="color terminal">Big Companies are betting on it</strong> - Linux isn't just some community hobby project, big companies are invested into developing it and making it better. Companies like: Valve Software, Google, IBM and Red Hat, Canonical, Meta, Samsung, Cisco, Intel, AMD, NVIDIA, SUSE, Qualcomm, Oracle, Citi, Airbnb, and A LOT more. Even Microsoft...</li>
+        </ol>
+
+        <notices>
+            <notice class="warn">
+                <heading><i class='bx bxs-error' ></i> Do not run Linux on your Apple Silicon M-Series Mac or Macbook</heading>
+                <content>While yes, a Linux Distro (Asahi Linux) exists for M-Series (M1/M2/M3/M4) Macs, that doesn't mean it's a good experience. <strong>USE macOS</strong>. You bought a Mac or Macbook for a reason and half that reason is macOS itself. It may not be open and free-ing like Linux, but it's still a UNIX based Operating System and it works for the custom hardware.</content>
+            </notice>
+        </notices>
+
+
+        <iframe class="space-top" width="100%" height="680"  src="https://www.youtube.com/embed/pVI_smLgTY0?si=5iyud_h_rNXaUr86" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
         <div class="divider" id="how"></div>
@@ -265,12 +419,31 @@
         <details>
             <summary><span><i class='bx bxs-folder-open'></i> Filesystems and File Structure</span></summary>
             <content>
+                <p>Linux is what we call a UNIX-like system. macOS for Macbooks is a UNIX-like system so the structure of Linux and macOS are very similar. Windows and UNIX are very different though. You will see me say dir or directories. These are what many refer to as "folders" but they're more referred to as dir or directories on UNIX systems.</p>
+                <p>The filesystem structure of Linux starts with the ROOT or <code>/</code></p>
+                <p>Everything, no matter what drive it is, will be under <code>/</code>. This contrasts to Windows where you'll have <code>C:\</code> <code>D:\</code> etc. When you mount a USB Drive in Linux from your File Manager, it's typical for it to end up being located in: <code>/media/[my_username]/[drive_name]</code> or something similar. Notice that the file path starts with <code>/</code> and at the top, it's in <code>/media</code> which is a special Linux system dir for runtime stuff.</p>
+                <p>Common major directory areas include:</p>
+                <ul>
+                    <li><code>/etc</code> - System level configuration files</li>
+                    <li><code>/home</code> - User home directories</li>
+                    <li><code>/bin</code> - Executable Binaries / Programs</li>
+                    <li><code>/media</code> - Mounted Drives</li>
+                    <li><code>/var</code> - The Variable directory. Used for stuff that gradually grows in size like system and app log files, backups, or database files for apps</li>
+                    <li><code>/tmp</code> - A folder of temporary files that usually get cleared at boot</li>
+                    <li><code>/opt</code> - Optional dir used by manually installed apps</li>
+                    <li><code>/run</code> - Temporary RAM filesystem where at boot/runtime stuff is temporarily stored. Sometimes mounted drives show up here</li>
+                    <li><code>/dev</code> - Device dir where hardware shows up as "files" or sockets. Everything in and connected to your computer shows up here. For example <code>/dev/nvme0n1</code> is there and is your NVMe SSD. Or <code>/dev/dri/card0</code> is your GPU</li>
+                    <li><code>/proc</code> - Meta/Pseudo Files that contains information about the system, processes, and hardware. These files can be probed or read like a hardware API but with plain text output.</li>
+                </ul>
+
+                <iframe class="space-top" width="100%" height="680" src="https://www.youtube.com/embed/HbgzrKJvDRw?si=K8zuZL1wDsNk4KH4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </content>
         </details>
 
         <details>
             <summary><span><i class='bx bxs-dashboard'></i> Modularity of Systems</span></summary>
             <content>
+                <p>To-Do</p>
             </content>
         </details>
 
@@ -1991,10 +2164,14 @@
         <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
 
 
-        <div class="spacer large"></div>
+
 
         <div class="divider" id="gaming"></div>
-        <a href="#gaming"><h2 class="color terminal"><i class='bx bxs-joystick color neutron'></i> Gaming on Linux</h2></a>
+
+        <div style="margin: 80px 0px;">
+        <a href="#guide"><h2 class="text-center"><i class='bx bxs-joystick color nebula' ></i> Gaming on <span class="color loonix">Linux</span></h2></a>
+        <p class="color winblows text-center strong bold">Resources and Recommendations for Gaming on Linux.</p>
+        </div>
 
 
         <div class="divider" id="gaming-resources"></div>
@@ -2649,7 +2826,13 @@
         <div class="divider" id="apps"></div>
         <a href="#apps"><h2 class="color terminal"><i class='bx bxs-rocket color neutron'></i> Apps for Linux</h2></a>
 
-        <details>
+        <p>This section is a curated list of apps of various categories of tasks. Some categories are further split between different types. Generally higher an app is on the list the more recommended it is. Just because an app isn't labeled as <strong class="color winblows">Recommended</strong> doesn't mean it isn't good. For some categories I am inexperienced in or the choice of app is more personal, I not opted to label a recommendation.</p>
+
+        <p>Each app has a website associated with the listing. If a <strong class="color terminal">Flatpak</strong> version of it exists, you can either click <strong class="color winblows">Install</strong> or copy the terminal command to install the Flatpak. If a Flatpak doesn't exist, the Install button may take you to the app's download/install page.</p>
+
+        <p>To install a <strong class="color terminal">Flatpak</strong> of the app, your Linux Distro must either have Flatpak installed and/or an App Store program like App Center or Discover. The Install button for Flatpaks calls the App Store app. Most Distros have Flatpak and an App Store installed by default (Fedora, Bazzite, Linux Mint, elementaryOS). But for some like CachyOS (Arch) and Ubuntu, you have to <a href="https://flathub.org/setup" class="strong bold" target="_blank">install Flatpak</a></p>
+
+        <details class="space-top">
             <summary><span><i class='bx bx-list-ul' ></i> Table of Contents: App Categories</span></summary>
             <content>
                 <ul class="table-contents">
@@ -7688,7 +7871,20 @@
         <div class="divider"></div>
 
         <h2 id="about" class="color loonix">About & FAQ</h2>
-        
+
+        <h4>About Mike</h4>
+        <p>I'm a UNIX DevOps Engineer at <a href="https://en.wikipedia.org/wiki/Akamai_Technologies" target="_blank">Akamai</a>. My opinions are financially backed by my employer, but not endorsed. I've been using Linux for servers and desktop since Ubuntu 8.04 (2008). I have a lot of experience with a lot of different Linux setups and also experience and learned lessons from putting Linux Desktops in the hands of the average person. Sometimes, as a kid, without their permission (sorry to my aunts and uncles). Also have experience doing small business IT for people who don't understand computers as much, so I'm used to making things simple, writing up guides and documentation, and trying to help out others with complicated computer stuff.</p>
+        <p>I have no vested interest in you using Linux, but I'd love Linux to become more used and support. Linux can be as simple or complicated as you want it to be. And it doesn't have to be complicated to use, and I'm trying to help prove that.</p>
+        <p>This site follows a similar guide style to my <a href="https://pctiers.com" target="_blank">PCTiers</a> site that provides information on what to pick for building your own PC.</p>
+        <p>If you find an issue, typo, wrong info, or want to suggest something, <a href="mailto:mike@mikesulsenti.com"><i class='bx bx-envelope'></i> Email Me</a> or make an issue on the <a href="https://gitgud.io/mike/yearofthelinuxdesktop.net"><i class='bx bxl-gitlab'></i> GitGud Repo</a></p>
+
+        <notices>
+            <notice class="info">
+                <heading><i class='bx bxs-info-square' ></i>Possible disclaimer</heading>
+                <content>My employer, Akamai, hires and pays some youtubers to teach Linux guides on the Linode brand (Akamai Cloud). I have used those youtubers or videos in this page. This has nothing to do with them being affiliated with Linode / Akamai Cloud. They simply are well known for making good Linux tutorial videos and I follow them.</content>
+            </notice>
+        </notices>
+ 
         <h4>FAQ</h4>
         <faq>
             <item>
@@ -7768,8 +7964,17 @@
                 </answer>
             </item>
             <item>
+                <question>Are you making money on this site?</question>
+                <answer>Absolutely not. There's no ads, no affiliate links, no sponsorships, no products or courses or books to shill. Just pure passion. And passion costs me a bit of money. But this site is pure HTML + CSS I wrote myself and that costs almost nothing to host. I already have my own servers.</answer>
+            </item>
+            <item>
+                <question>I'm a Linux user and I don't like these desktop / distro recommendations</question>
+                <answer>First off, that's not a question. Second, too bad. They're not for you.
+                    <br>These are recommendations for new Linux users switching from Windows, not for you. From experience and research, these setups would provide an ideal experience for newcomers to intermediate users. We should not be recommending distros with outdated package versions when Gaming is the biggest obstacle. While I don't use Fedora, Fedora and Fedora based Atomic Distros like Bazzite offer the best experiences out-of-the-box for modern hardware and gaming. The immutability of Bazzite also means a new user's experience is tailored for them and on rails where they can't crash it accidently.</answer>
+            </item>
+            <item>
                 <question>How long did it take you to make this site?</question>
-                <answer>Over a week. Around 70 hours.</answer>
+                <answer>Over 2 weeks. Maybe around 120 hours.</answer>
             </item>
             <item>
                 <question>Are you an Arch shill?</question>
@@ -7809,9 +8014,9 @@
             <column>
                 <heading class="color terminal">Connect</heading>
                 <ul>
-                    <li><a href="https://discord.gg/khR6QKN"><i class='bx bxl-discord'></i> Sapphire Discord</a></li>
-                    <li><a href="https://twitter.com/mikesulsenti"><i class='bx bxl-twitter'></i> Mike's Twitter</a></li>
-                    <li><a href="https://www.linkedin.com/in/michaelsulsenti/"><i class='bx bxl-linkedin-square' ></i> Mike's LinkedIn</a></li>
+                    <li><a href="https://discord.gg/khR6QKN" target="_blank"><i class='bx bxl-discord'></i> Sapphire Discord</a></li>
+                    <li><a href="https://twitter.com/mikesulsenti" target="_blank"><i class='bx bxl-twitter'></i> Mike's Twitter</a></li>
+                    <li><a href="https://www.linkedin.com/in/michaelsulsenti/" target="_blank"><i class='bx bxl-linkedin-square' ></i> Mike's LinkedIn</a></li>
                     <li><a href="mailto:mike@mikesulsenti.com"><i class='bx bx-envelope'></i> Email Me</a></li>
                     
                 </ul>
@@ -7819,17 +8024,17 @@
             <column>
                 <heading class="color terminal">More of Mike's Stuff</heading>
                 <ul>
-                    <li><a href="https://blog.mikesulsenti.com"><i class='bx bx-edit'></i> Mike's Blog</a></li>
-                    <li><a href="https://pctiers.com"><i class='bx bxs-bar-chart-alt-2' ></i> PCTiers.com</a></li>
-                    <li><a href="https://gitgud.io"><i class='bx bxl-gitlab'></i> GitGud.io</a></li>
-                    <li><a href="https://vidya.fm"><i class='bx bxs-radio' ></i> Vidya.FM</a></li>
+                    <li><a href="https://blog.mikesulsenti.com" target="_blank"><i class='bx bx-edit'></i> Mike's Blog</a></li>
+                    <li><a href="https://pctiers.com" target="_blank"><i class='bx bxs-bar-chart-alt-2' ></i> PCTiers.com</a></li>
+                    <li><a href="https://gitgud.io" target="_blank"><i class='bx bxl-gitlab'></i> GitGud.io</a></li>
+                    <li><a href="https://vidya.fm" target="_blank"><i class='bx bxs-radio' ></i> Vidya.FM</a></li>
                 </ul>
             </column>
             <column>
                 <heading class="color terminal">Information</heading>
                 <ul>
                     <li><a href="#about"><i class='bx bx-info-circle'></i> About & FAQ</a></li>
-                    <li><a href="https://gitgud.io/mike/yearofthelinuxdesktop.net"><i class='bx bxl-gitlab'></i> GitGud Repo</a></li>
+                    <li><a href="https://gitgud.io/mike/yearofthelinuxdesktop.net" target="_blank"><i class='bx bxl-gitlab'></i> GitGud Repo</a></li>
                 </ul>
             </column>
             
