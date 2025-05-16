@@ -233,7 +233,7 @@ details[open] > summary::after {content: "Click to Close";}
 details summary::marker {display: none;}
 details summary:first-of-type {list-style: none;cursor: pointer;} 
 details summary span {display: flex;align-items: center;}
-details summary span i {padding-right: 10px;}
+details summary span i {margin-right: 10px;}
 
 details content {
     border-top: 1px solid rgb(var(--nebula));
@@ -1043,11 +1043,11 @@ notices notice.good heading > i {color: rgba(var(--terminal), 1);}
 
 notices notice heading .button {margin-left: auto;}
 
-notices notice content {padding: 15px;border-top: 1px solid rgba(var(--loonix), 0.4);}
-notices notice.halt content {border-top: 1px solid rgba(var(--halt), 0.4);}
-notices notice.info content {border-top: 1px solid rgba(var(--winblows), 0.4);}
-notices notice.warn content {border-top: 1px solid rgba(var(--loonix), 0.4);}
-notices notice.good content {border-top: 1px solid rgba(var(--terminal), 0.4);}
+notices notice > content {padding: 15px;border-top: 1px solid rgba(var(--loonix), 0.4);}
+notices notice.halt > content {border-top: 1px solid rgba(var(--halt), 0.4);}
+notices notice.info > content {border-top: 1px solid rgba(var(--winblows), 0.4);}
+notices notice.warn > content {border-top: 1px solid rgba(var(--loonix), 0.4);}
+notices notice.good > content {border-top: 1px solid rgba(var(--terminal), 0.4);}
 
 faq {
     display: flex;
