@@ -32,28 +32,30 @@
 
     <main_menu style="margin-top: 50px">
         <nav>
-            <a href="#state"><i class='bx bx-stats' ></i> State</a>
-            <a href="#guide"><i class='bx bx-toggle-right' ></i> Switch Guide</a>
-            <a href="#env"><i class='bx bxs-window-alt' ></i> Desktops</a>
-            <a href="#os"><i class='bx bx-git-merge' ></i> Distros</a>
-            <a href="#gaming"><i class='bx bxs-joystick' ></i> Gaming</a>
-            <a href="#apps"><i class='bx bxs-rocket' ></i> Apps</a>
-            <a href="#resources"><i class='bx bxs-book-bookmark' ></i></i> Resources</a>
-            <a href="#about"><i class='bx bx-info-circle' ></i> FAQ</a>
+            <a href="#state"><i class='bx bx-stats color winblows'></i> State</a>
+            <a href="#why"><i class='bx bx-comment-dots color loonix'></i> Why Linux</a>
+            <a href="#guide"><i class='bx bx-toggle-right color terminal'></i> Switch Guide</a>
+            <a href="#env"><i class='bx bxs-window-alt color winblows'></i> Desktops</a>
+            <a href="#os"><i class='bx bx-git-merge color terminal'></i> Distros</a>
+            <a href="#gaming"><i class='bx bxs-joystick color nebula'></i> Gaming</a>
+            <a href="#apps"><i class='bx bxs-rocket color halt'></i> Apps</a>
+            <a href="#resources"><i class='bx bxs-book-bookmark color firefox'></i></i> Resources</a>
+            <a href="#about"><i class='bx bx-help-circle color loonix'></i> FAQ</a>
         </nav>
     </main_menu>
 
     <sidebar class="mainmenu">
         <nav_scroll>
             <nav>
-                <a href="#state" onclick="sidebarmenu()"><item><i class='bx bx-stats' ></i> State</item></a>
-                <a href="#guide" onclick="sidebarmenu()"><item><i class='bx bx-toggle-right' ></i> Switch Guide</item></a>
-                <a href="#env" onclick="sidebarmenu()"><item><i class='bx bxs-window-alt' ></i> Desktops</item></a>
-                <a href="#os" onclick="sidebarmenu()"><item><i class='bx bx-git-merge' ></i> Distros</item></a>
-                <a href="#gaming" onclick="sidebarmenu()"><item><i class='bx bxs-joystick' ></i> Gaming</item></a>
-                <a href="#apps" onclick="sidebarmenu()"><item><i class='bx bxs-rocket' ></i> Apps</item></a>
-                <a href="#resources" onclick="sidebarmenu()"><item><i class='bx bxs-book-bookmark' ></i></i> Resources</item></a>
-                <a href="#about" onclick="sidebarmenu()"><item><i class='bx bx-info-circle' ></i> FAQ</item></a>
+                <a href="#state" onclick="sidebarmenu()"><item><i class='bx bx-stats color winblows'></i> State</item></a>
+                <a href="#why" onclick="sidebarmenu()"><item><i class='bx bx-comment-dots color loonix'></i> Why Linux</item></a>
+                <a href="#guide" onclick="sidebarmenu()"><item><i class='bx bx-toggle-right color terminal'></i> Switch Guide</item></a>
+                <a href="#env" onclick="sidebarmenu()"><item><i class='bx bxs-window-alt color winblows'></i> Desktops</item></a>
+                <a href="#os" onclick="sidebarmenu()"><item><i class='bx bx-git-merge color terminal'></i> Distros</item></a>
+                <a href="#gaming" onclick="sidebarmenu()"><item><i class='bx bxs-joystick color nebula'></i> Gaming</item></a>
+                <a href="#apps" onclick="sidebarmenu()"><item><i class='bx bxs-rocket color halt'></i> Apps</item></a>
+                <a href="#resources" onclick="sidebarmenu()"><item><i class='bx bxs-book-bookmark color firefox'></i></i> Resources</item></a>
+                <a href="#about" onclick="sidebarmenu()"><item><i class='bx bx-help-circle color loonix'></i> FAQ</item></a>
             </nav>
 
         </nav_scroll>
@@ -87,7 +89,7 @@
         <p class="color winblows text-center strong bold">Going over Apps compatibility and the state of Linux Desktop components.</p>
         </div>
 
-        <div class="divider" id="ease"></div>
+        <div class="spacer" id="ease"></div>
 
 
         <a href="#ease"><h3 class="color terminal"><i class='bx bx-run color neutron'></i> How easy can I do what I need on Linux?</h3></a>
@@ -321,32 +323,55 @@
             </box-notes>
         </box-section>
 
+        <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
+
     
 
-        <div class="divider" id="guide"></div>
+        
+        <div class="divider" id="why"></div>
 
         <div style="margin: 80px 0px;">
-        <a href="#guide"><h2 class="text-center"><i class='bx bx-toggle-right color terminal' ></i> Switching to <span class="color loonix">Linux</span> Guide</h2></a>
+        <a href="#why"><h2 class="text-center"><i class='bx bx-comment-dots color loonix'></i> Why <span class="color loonix">Linux</span></h2></a>
         <p class="color winblows text-center strong bold">A comprehensive guide on how to switch to Linux, what to know, what to use, and what Apps there are for your needs.</p>
         </div>
 
 
-        <div class="divider" id="why"></div>
-        <a href="#why"><h2 class="color terminal"><i class='bx bx-comment-dots color neutron'></i> Why should I switch to Linux?</h2></a>
-
-        <p>Honestly, if I have to convince you, you're probably not ready for the switch yet. Many reasons may be subjective things you may not care about. <br>But if you're curious and open to it:</p>
+        <p>Honestly, if I have to convince you, and you haven't yet been convinced by the current Windows 11 situation, you're probably not ready for the switch yet. Many reasons may be subjective things you may not care about. <br>But if you're curious and open to it:</p>
 
         <ol class="space-top">
-            <li><h4 class="color winblows">Free from Microsoft influence</h4>
-                Full Unadulterated Privacy. No pre-installed sponsored bloatware apps or games. No Copilot. No Bing search in the Start Menu. No Edge asking to be the default browser. No AI screen recording your activity. No "Let's setup your computer" after every major update.</li>
+            <li><h4 class="color winblows">Free from Microsoft's Bullshit</h4>
+                Full Unadulterated Privacy. No online account sign-in to use your computer. No pre-installed sponsored bloatware apps or games. No Copilot. No Bing search in the Start Menu. No Edge asking to be the default browser. No Copilot AI screen recording your activity. No "Let's setup your computer" after every major update.
+                <details class="space-top">
+                    <summary><span><i class='bx bxl-youtube' ></i> Reaction to PewDiePie's Video</span></summary>
+                    <content>
+                        <iframe class="space-top" width="100%" height="680" src="https://www.youtube.com/embed/LuK-uertgr4?si=bEA2CpCtm-AGvRRF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </content>
+                </details>
+            </li>
             <li><h4 class="color terminal">No Forced Updates</h4>
                 You decide when your system and apps update. Updates are not automatically installed unless you enable that. You aren't forced to restart your computer when updates are installed.</li>
             <li><h4 class="color winblows">Better Performance</h4>
                 Linux is lean and mean. Boot times are fast and it runs fast. There isn't a ton of stuff running by default and the community works to optimize things when possible.</li>
-            <li><h4 class="color terminal">Better Gaming Performance</h4>
-                Believe or not, <strong>games made for Windows run faster on Linux</strong>. Linux is so much faster, it can run a game faster than Windows while running it through a translation layer like Proton and Wine.</li>
+            <li><h4 class="color terminal">Same or Faster Gaming Performance</h4>
+                Believe or not, <strong>games made for Windows often run faster on Linux</strong>. Linux is so much faster, it can run a game faster than Windows while running it through a translation layer like Proton and Wine.
+
+                <details class="space-top">
+                    <summary><span><i class='bx bxl-youtube' ></i> Linux vs Windows Gaming Performance</span></summary>
+                    <content>
+                        <iframe class="space-top" width="100%" height="680" src="https://www.youtube.com/embed/D45AknAsIPw?si=qE4ZIPmQkG1EGQTd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </content>
+                </details>
+            </li>
             <li><h4 class="color winblows">Windows 10 End-of-Life is Oct 14th, 2025</h4>
-                This is the date when Windows 10 no longer gets <strong>ANY UPDATES</strong> and support ENDS. This may seem great for update haters, but Windows not only needs <strong class="color halt">Security Updates</strong> to prevent your computer from being owned, but also End-of-Life means that developers and companies <strong class="color halt">STOP SUPPORTING</strong> Windows 10. Eventually GPU Drivers, Games, Game Launchers, Web browsers, and other software and drivers will no longer work or provide a Windows 10 version. You will need to eventually upgrade to Windows 11, or purchase a new computer compatible with Windows 11. Or install Linux.</li>
+                This is the date when Windows 10 no longer gets <strong>ANY UPDATES</strong> and support ENDS. This may seem great for update haters, but Windows not only needs <strong class="color halt">Security Updates</strong> to prevent your computer from being owned, but also End-of-Life means that developers and companies <strong class="color halt">STOP SUPPORTING</strong> Windows 10. Eventually GPU Drivers, Games, Game Launchers, Web browsers, and other software and drivers will no longer work or provide a Windows 10 version. You will need to eventually upgrade to Windows 11, or purchase a new computer compatible with Windows 11. Or install Linux.
+
+                <details class="space-top">
+                    <summary><span><i class='bx bxl-youtube' ></i> Linux vs Windows 11</span></summary>
+                    <content>
+                        <iframe class="space-top" width="100%" height="680" src="https://www.youtube.com/embed/2i3sGc4l1zc?si=jaPRBAm0XO31lIQk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </content>
+                </details>
+            </li>
             <li><h4 class="color terminal">Breathe New Life into an Old PC/Laptop</h4>
                 Remember how Linux is more performant than Windows? It's doesn't need as much to run either. And those old PCs? They don't support Windows 11. Install Linux on them to give them a new life and it will feel like a new computer. You save an investment, you prevent e-waste, and you can reuse that PC or Laptop for something cool!</li>
             <li><h4 class="color winblows">Stop worrying about Graphics Driver updates</h4>
@@ -358,17 +383,56 @@
             <li><h4 class="color terminal">Re-install without deleting your personal data</h4>
                 On Linux, your personal data resides in your <code>/home/USER</code> directory. This can be set as a different partition on your drive. If you wanted to re-install or change Distros, you can keep the previous home directory and continue where you left off.</li>
             <li><h4 class="color winblows">Built-in Time Machine for your data</h4>
-                Using the Btrfs filesystem, a Linux native filesystem, and with an app like TimeShift, you can automatically or manually create snapshots of your PC data that take almost no extra space. Rollback your personal files or your entire system if you accidently deleted or edited an important file!</li>
+                Some Linux Distros have this setup out-of-the-box. But by using the Btrfs filesystem, a Linux native filesystem, and with an app like TimeShift, you can automatically or manually create snapshots of your PC data that take almost no extra space. Rollback your personal files or your entire system if you accidently deleted or edited an important file!
+
+                <details class="space-top">
+                    <summary><span><i class='bx bx-revision'></i> Linux TimeShift</span></summary>
+                    <content>
+                        <img class="center space-top" src="include/img/apps/timeshift-1.avif">
+                        <img class="center space-top" src="include/img/apps/timeshift-2.avif">
+                    </content>
+                </details>
+            </li>
             <li><h4 class="color terminal">Have complete control over your computer</h4>
                 With the "administrator" role on your Linux install, you can do anything you please. You install, remove, modify, swap out anything you'd like. You are the master of your domain (PC). Note, this doesn't fully apply to immutable or atomic distros which are designed to be unchanged and reliable.</li>
-            <li><h4 class="color winblows">More Secure. Malware-free</h4>
+            <li><h4 class="color winblows">More Secure. Less Malware</h4>
                 Alright this one has more to do with Linux marketshare making it a non-target. Nothing is fool-proof. But also has to do with how Linux works fundamentally. You have to give runtime permission to malware or a virus to do stuff to you system (as long as it's not exploiting a security hole). While Windows is the most targeted for malware, almost all servers are Linux and they're usually exposed to the internet directly and handle user data and uploads. Can you say battle tested? Because it and the components of Linux are open source, lots of eyes, audits, and reports happen all the time to fix and secure anything that comes up.</li>
             <li><h4 class="color terminal">Big Companies are betting on it</h4>
                 Linux isn't just some community hobby project, big companies are invested into developing it and making it better. Companies like: Valve Software, Google, IBM and Red Hat, Canonical, Meta, Samsung, Cisco, Intel, AMD, NVIDIA, SUSE, Qualcomm, Oracle, Citi, Airbnb, and A LOT more. Even Microsoft...</li>
-            <li><h4 class="color winblows">It's FREE & It's <span style="font-style: italic;">FREE</span></h4>
+            <li><h4 class="color winblows">First-Class Developer Environment</h4>
+                If you're a developer/programmer, Linux beckons you from the deep. You have native support for any language you wish to develop in. Robust environment for compiling and testing. Any editor or IDE you need, excluding Apple's Xcode. Look around your office for the experienced gray beards. They're running Linux and hacking away in a terminal editor like Neovim or Emacs.
+
+                <details class="space-top">
+                    <summary><span><i class='bx bxl-youtube' ></i> Become a Wizard</span></summary>
+                    <content>
+                        <iframe class="space-top" width="100%" height="680" src="https://www.youtube.com/embed/mLAg5dTF-E4?si=QG6TRBu94AoTFg2i" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </content>
+                </details>
+            </li>
+            <li><h4 class="color terminal">It's FREE & It's <span style="font-style: italic;">FREE</span></h4>
                 Linux is Free to use as in free beer. And it's Free to use as in liberty. Pay nothing for it. No cracks or cheap activations required. It's developed openly by communities and companies.</li>
+            <li><h4 class="color nebula">PewDiePie did it</span></h4>
+                Not only did he switch to Linux, he has an Advanced setup. And are you really gonna let PewDiePie show you up?</li>
             
         </ol>
+
+
+        <iframe class="space-top" width="100%" height="680"  src="https://www.youtube.com/embed/pVI_smLgTY0?si=5iyud_h_rNXaUr86" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
+
+
+        <div class="divider" id="guide"></div>
+
+        <div style="margin: 80px 0px;">
+        <a href="#guide"><h2 class="text-center"><i class='bx bx-toggle-right color terminal' ></i> Switching to <span class="color loonix">Linux</span> Guide</h2></a>
+        <p class="color winblows text-center strong bold">A comprehensive guide on how to switch to Linux, what to know, what to use, and what Apps there are for your needs.</p>
+        </div>
+
+
+        <a href="#step-0"><h3 id="step-0"><i class='bx bxs-hand-right' ></i> <span class="color halt">Step 0</span> - Understand what you're getting into</h3></a>
+
+        <p>First, it's important to understand that using another Operating System than what you already know and use will <strong class="color loonix">ALWAYS</strong> have a learning curve and change of habits in how you do things. If you switched from Windows to macOS or vice-versa, you can't do things the exact same way, whether better or for worse. The same goes for Android and iPhone/iOS. If you switch to Linux you will have to change your habits a bit.</p>
 
         <notices>
             <notice class="warn">
@@ -376,18 +440,6 @@
                 <content>While yes, a Linux Distro (Asahi Linux) exists for M-Series (M1/M2/M3/M4) Macs, that doesn't mean it's a good experience. <strong>USE macOS</strong>. You bought a Mac or Macbook for a reason and half that reason is macOS itself. It may not be open and free-ing like Linux, but it's still a UNIX based Operating System and it works for the custom hardware.</content>
             </notice>
         </notices>
-
-
-        <iframe class="space-top" width="100%" height="680"  src="https://www.youtube.com/embed/pVI_smLgTY0?si=5iyud_h_rNXaUr86" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-        <div class="divider" id="how"></div>
-
-        <a href="#how"><h2 class="color terminal"><i class='bx bx-book color neutron'></i> How do I switch to Linux?</h2></a>
-
-        <a href="#step-0"><h3 id="step-0"><i class='bx bxs-hand-right' ></i> <span class="color halt">Step 0</span> - Understand what you're getting into</h3></a>
-
-        <p>First, it's important to understand that using another Operating System than what you already know and use will <strong class="color loonix">ALWAYS</strong> have a learning curve and change of habits in how you do things. If you switched from Windows to macOS or vice-versa, you can't do things the exact same way, whether better or for worse. The same goes for Android and iPhone/iOS. If you switch to Linux you will have to change your habits a bit.</p>
 
         <h4>Differences and things to know</h4>
 
@@ -2761,7 +2813,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://github.com/libratbag/piper/wiki/Installation" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://github.com/libratbag/piper/wiki/Installation" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://github.com/libratbag/piper/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3127,6 +3179,25 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
+                        <name class="color winblows">OnlyOffice</name>
+                        <detail>Open Source</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-onlyoffice')">
+                        <input type="text" readonly id="flatpak-onlyoffice" value="flatpak install flathub org.onlyoffice.desktopeditors" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.onlyoffice.desktopeditors" class="install button small hollow winblows">Install</a>
+                    <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
                         <name class="color loonix">Google Docs</name>
                         <detail>Web</detail>
                     </item-meta>
@@ -3146,20 +3217,19 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color terminal">OnlyOffice</name>
+                        <name class="color terminal">LibreOffice</name>
                         <detail>Open Source</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-onlyoffice')">
-                        <input type="text" readonly id="flatpak-onlyoffice" value="flatpak install flathub org.onlyoffice.desktopeditors" />
+                    <div class="copy-box" onclick="copy('flatpak-libreoffice')">
+                        <input type="text" readonly id="flatpak-libreoffice" value="flatpak install flathub org.libreoffice.LibreOffice" />
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.onlyoffice.desktopeditors" class="install button small hollow winblows">Install</a>
-                    <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="appstream://org.libreoffice.LibreOffice" class="install button small hollow winblows">Install</a>
+                    <a href="https://www.libreoffice.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -3199,18 +3269,18 @@
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color terminal">LibreOffice</name>
-                        <detail>Open Source</detail>
+                        <name class="color firefox">Zoho Workplace</name>
+                        <detail>Web - Paid</detail>
                     </item-meta>
                     <tags>
+                        <tag>Web based</tag>
                     </tags>
-                    <div class="copy-box" onclick="copy('flatpak-libreoffice')">
-                        <input type="text" readonly id="flatpak-libreoffice" value="flatpak install flathub org.libreoffice.LibreOffice" />
-                        <button><i class='bx bx-copy' ></i></button>
-                        <span>Copy Command</span>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="appstream://org.libreoffice.LibreOffice" class="install button small hollow winblows">Install</a>
-                    <a href="https://www.libreoffice.org" class="button small hollow terminal" target="_blank">Website</a>
+                    <a href="https://www.zoho.com/workplace/" class="install button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.zoho.com/workplace/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
                 <item>
@@ -3225,25 +3295,8 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.zoho.com/workplace/" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.zoho.com/workplace/" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.freeoffice.com/en/" class="button small hollow terminal" target="_blank">Website</a>
-                </item>
-
-                <item>
-                    <pre-x>ICON</pre-x>
-                    <item-meta>
-                        <name class="color firefox">Zoho Workplace</name>
-                        <detail>Web - Paid</detail>
-                    </item-meta>
-                    <tags>
-                        <tag>Web based</tag>
-                    </tags>
-                    <div class="copy-box unavailable">
-                        <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
-                        <button class="unavailable"><i class='bx bx-copy' ></i></button>
-                    </div>
-                    <a href="https://www.zoho.com/workplace/" class="button small hollow winblows" target="_blank">Install</a>
-                    <a href="https://www.zoho.com/workplace/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                                 
             </items>
@@ -3737,7 +3790,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="https://teams.microsoft.com/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://teams.microsoft.com/" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://teams.microsoft.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3753,7 +3806,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.webex.com/downloads.html" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.webex.com/downloads.html" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.webex.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3788,7 +3841,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://meet.google.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://meet.google.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://meet.google.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4297,7 +4350,7 @@
                         <input type="text" readonly id="flatpak-simplenote" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://app.simplenote.com/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://app.simplenote.com/" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://simplenote.com/"" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4567,7 +4620,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.waveapps.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.waveapps.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.waveapps.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4587,7 +4640,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.freshbooks.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.freshbooks.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.freshbooks.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4607,7 +4660,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://books.zoho.com/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://books.zoho.com/" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.zoho.com/us/books/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4627,7 +4680,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://quickbooks.intuit.com/login/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://quickbooks.intuit.com/login/" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://quickbooks.intuit.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4928,7 +4981,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://music.apple.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://music.apple.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://music.apple.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4973,7 +5026,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://feishin.vercel.app" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://feishin.vercel.app" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://github.com/jeffvli/feishin" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5134,7 +5187,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.photopea.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.photopea.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.photopea.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5269,7 +5322,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.photopea.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.photopea.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.photopea.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5385,7 +5438,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://app.corelvector.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://app.corelvector.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.coreldraw.com/en/product/vector/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5403,7 +5456,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://vectr.com/design/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://vectr.com/design/" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://vectr.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5439,7 +5492,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.figma.com/design/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.figma.com/design/" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.figma.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5458,7 +5511,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.canva.com/design/" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://www.canva.com/design/" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.canva.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5789,7 +5842,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.tracktion.com" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.tracktion.com" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.tracktion.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5808,7 +5861,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://store.harrisonaudio.com/all-products/mixbus-11-daw?tab=downloads" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://store.harrisonaudio.com/all-products/mixbus-11-daw?tab=downloads" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://store.harrisonaudio.com/all-products/mixbus-11-daw" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5885,7 +5938,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.renoise.com/download" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.renoise.com/download" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.renoise.com/"" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6009,7 +6062,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.blackmagicdesign.com/products/davinciresolve" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.blackmagicdesign.com/products/davinciresolve" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.blackmagicdesign.com/products/davinciresolve" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6031,7 +6084,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://lwks.com/pricing" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://lwks.com/pricing" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://lwks.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6578,7 +6631,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://jangafx.com" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://jangafx.com" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://jangafx.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6599,7 +6652,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.sidefx.com/products/houdini/" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.sidefx.com/products/houdini/" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.sidefx.com/products/houdini/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6619,7 +6672,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.foundry.com/products/mari" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.foundry.com/products/mari" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.foundry.com/products/mari" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6638,7 +6691,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.autodesk.com/products/maya/overview" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.autodesk.com/products/maya/overview" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.autodesk.com/products/maya/overview" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6680,7 +6733,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://app.vectary.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://app.vectary.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.vectary.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6749,7 +6802,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.bricsys.com/en-us/bricscad-download" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.bricsys.com/en-us/bricscad-download" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.bricsys.com/en-us/bricscad" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6805,7 +6858,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://cad.onshape.com" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://cad.onshape.com" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://www.onshape.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6826,7 +6879,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.varicad.com" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.varicad.com" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.varicad.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6888,7 +6941,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.unrealengine.com/en-US/linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.unrealengine.com/en-US/linux" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.unrealengine.com/en-US/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6916,7 +6969,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://docs.unity3d.com/hub/manual/InstallHub.html#install-hub-linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://docs.unity3d.com/hub/manual/InstallHub.html#install-hub-linux" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://unity.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6936,7 +6989,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://unigine.com/get-unigine/" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://unigine.com/get-unigine/" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://unigine.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6994,7 +7047,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://blazium.app/download" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://blazium.app/download" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://blazium.app" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7019,7 +7072,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://o3debinaries.org/download/linux.html" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://o3debinaries.org/download/linux.html" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://o3de.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7044,7 +7097,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://github.com/ValveSoftware/source-sdk-2013" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://github.com/ValveSoftware/source-sdk-2013" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://developer.valvesoftware.com/wiki/Source" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7114,7 +7167,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://flaxengine.com/download/" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://flaxengine.com/download/" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://flaxengine.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7140,7 +7193,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="https://fyrox.rs/download.html" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://fyrox.rs/download.html" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://fyrox.rs" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7260,7 +7313,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="https://phcode.dev" class="button small hollow winblows" target="_blank">Launch</a>
+                    <a href="https://phcode.dev" class="launch button small hollow winblows" target="_blank">Launch</a>
                     <a href="https://phcode.io/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7297,7 +7350,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.sublimetext.com/docs/linux_repositories.html" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.sublimetext.com/docs/linux_repositories.html" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.sublimetext.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7376,7 +7429,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Download AppImage" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.cursor.com" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.cursor.com" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.cursor.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7394,7 +7447,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Download AppImage" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.trae.ai/download" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.trae.ai/download" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.trae.ai/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7412,7 +7465,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Download AppImage" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://windsurf.com/editor/download-linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://windsurf.com/editor/download-linux" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://windsurf.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -7745,7 +7798,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://github.com/neovim/neovim/blob/master/INSTALL.md#arch-linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://github.com/neovim/neovim/blob/master/INSTALL.md#arch-linux" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://neovim.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7764,7 +7817,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://www.gnu.org/software/emacs/download.html#gnu-linux" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://www.gnu.org/software/emacs/download.html#gnu-linux" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://www.gnu.org/software/emacs/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7803,7 +7856,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://github.com/mawww/kakoune?tab=readme-ov-file#installing" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://github.com/mawww/kakoune?tab=readme-ov-file#installing" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://kakoune.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7950,7 +8003,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://github.com/libratbag/piper/wiki/Installation" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://github.com/libratbag/piper/wiki/Installation" class="install button small hollow winblows" target="_blank">Install</a>
                     <a href="https://github.com/libratbag/piper/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -8131,7 +8184,7 @@
         <div class="divider" id="resources"></div>
 
         <div style="margin: 80px 0px;">
-        <a href="#resources"><h2 class="text-center"><i class='bx bxs-help-circle color terminal' ></i> Tips and Resource for <span class="color loonix">Linux</span></h2></a>
+        <a href="#resources"><h2 class="text-center"><i class='bx bxs-book-bookmark color firefox' ></i> Tips and Resources for <span class="color loonix">Linux</span></h2></a>
         <p class="color winblows text-center strong bold">Tips, Tricks, Wikis, Videos, and other resources for using Linux.</p>
         </div>
 
@@ -8206,7 +8259,7 @@
         <div class="divider" id="about"></div>
 
         <div style="margin: 80px 0px;">
-        <a href="#about"><h2 class="text-center"><i class='bx bxs-help-circle color terminal' ></i> About & FAQ</h2></a>
+        <a href="#about"><h2 class="text-center"><i class='bx bx-help-circle color loonix' ></i> About & FAQ</h2></a>
         <p class="color winblows text-center strong bold">About me and FAQ.</p>
         </div>
 

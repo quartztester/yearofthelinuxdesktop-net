@@ -27,6 +27,11 @@
 
 body {display: flex;flex-flow: column;align-items: center;color: rgb(var(--neutron));}
 body.lcd_void {background-color: #12141e;}
+
+::-webkit-scrollbar {width: 20px;}
+::-webkit-scrollbar-track {border-radius: 3px;padding: 3px;background: rgba(0,0,0,0.2); }
+::-webkit-scrollbar-thumb {border-radius: 2px;min-height: 40px; background: rgba(var(--terminal), 1);}
+
 h2 {font-size: 32px; margin: 10px 0;}
 h3 {font-size: 24px}
 h4 {font-size: 20px;}
@@ -376,14 +381,14 @@ topbar menu_button {display: none;font-size: 44px;padding-top: 3px;padding-right
 
 main_menu {flex: 2 1}
 main_menu nav {
-    font-size: 15px;
+    font-size: 16px;
     text-transform: uppercase;
     display: flex;
     flex-flow: row;
     padding: 0px 12px 10px 7px;
     align-items: center;
     justify-content: flex-end;
-    font-weight: 300;
+    font-weight: 600;
     /* background: rgb(0 0 0 / 35%); */
     /* border-radius: 5px; */
     /*border-bottom: 1px solid rgb(var(--bluenova));*/
@@ -392,10 +397,15 @@ main_menu nav {
 main_menu nav a {
     color: #dedede;
     margin-right: 15px;
-    transition: color 200ms ease-in;
+    transition: all 200ms ease-in;
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    border-bottom: 4px solid transparent;
+    padding: 10px 3px;
 }
-main_menu nav a:hover {color: rgb(var(--loonix));}
-
+main_menu nav a:hover {color: rgb(var(--loonix));border-bottom: 4px solid rgb(var(--loonix));}
+main_menu nav a i {margin-right: 5px;}
 main_menu nav span {flex: 2 2}
 
 /* SIDEBAR AND NAVIGATION */
@@ -410,7 +420,7 @@ sidebar {
     margin-top: 15px;
     margin-bottom: -20px;
     border-right: none;
-    max-height: calc(100vh - 100px);
+    max-height: calc(100vh - 150px);
 }
 
 sidebar nav_scroll {
@@ -435,19 +445,22 @@ sidebar nav {
 
 sidebar nav a {
     display: inherit;
+    border-bottom: 1px solid rgba(var(--nebula), 0.3);
+    padding: 15px 30px;
 }
 
 sidebar nav item,sidebar suite_nav item {
     width: 100%;
-    padding: 10px 30px;
     display: flex;
     align-items: center;
     font-size: 1.2em;
-    font-weight: 300;
+    font-weight: 500;
+    
 }
+sidebar nav:first-child {border-top: 1px solid rgba(var(--nebula), 0.3);}
 
 sidebar nav item i,sidebar suite_nav item i {
-    padding-right: 5px;
+    padding-right: 20px;
 }
 
 sidebar nav item:hover,sidebar suite_nav item:hover {
@@ -1151,18 +1164,21 @@ footer a:hover {text-decoration: underline;}
     footer {width: 95%;}
 }
 
-@media only screen and (max-device-width:1070px),only screen and (max-width:1070px) {
+@media only screen and (max-device-width:1095px),only screen and (max-width:1070px) {
     sidebar {display: none;}
     featured featured-content h1 {font-size: 2.2em;text-align: center;}
     featured featured-content answer {font-size: 1.6em;text-align: center;}
     tags {flex-flow: column !important;}
     tags span {display: flex; flex-flow: row;align-items: center;}
     .copy-box {display: none;}
-    .install {display: none !important;}
+    .install, .launch {display: none !important;}
+    topbar {
+        justify-content: space-between;
+        padding-top: 15px;
+    }
+    topbar logo {padding-left: 15px;font-size: 2em;text-align: center;}
+    footer logo {text-align: center;}
 
-}
-
-@media only screen and (max-device-width:860px),only screen and (max-width:860px) {
     footer {padding-bottom: 30px;height: auto;}
     footer row {
         flex-flow: column;
@@ -1176,17 +1192,8 @@ footer a:hover {text-decoration: underline;}
     }
     body {flex-flow: column;}
     main {padding: 10px 10px;}
-    topbar {
-        justify-content: space-between;
-        padding-top: 15px;
-    }
-    topbar logo {padding-left: 15px;}
-    topbar logo .logo-square {
-        max-height: 45px;
-    }
-    topbar logo .logo-text {
-        max-height: 30px;
-    }
+    
+    
     main_menu {
         display: none;
     }
@@ -1197,25 +1204,15 @@ footer a:hover {text-decoration: underline;}
     sidebar app_info {font-size: 1.1em;}
     sidebar logo {display: none}
 
-    builds build build-notes {flex-flow: column-reverse;}
-    builds build build-notes build-link {
-        flex: 1 1;
-        max-width: 100%;
-        margin-bottom: 15px;
-    }
-    builds build build-notes build-link a.button {justify-content: center;}
-    footer logo {
-    }
-    footer logo img.logo-square {
-        max-height: 48px;
-    }
+}
+
+@media only screen and (max-device-width:860px),only screen and (max-width:860px) {
+
+
+    
+
 }
 
 @media only screen and (max-device-width:450px),only screen and (max-width:450px) {
-    builds build {padding: 7px;}
-    builds build build-meta {flex-flow: column;text-align: center;}
-    builds build build-meta name {flex: 1 1;}
-    builds build build-meta graphics {flex: 1 1;}
-    builds build parts part notes {display: none;}
-    builds build parts part type {flex: 0 0 85px;}
+
 }
