@@ -443,7 +443,26 @@
         <details>
             <summary><span><i class='bx bxs-dashboard'></i> Modularity of Systems</span></summary>
             <content>
-                <p>To-Do</p>
+                <p>Every part of a Linux Operating System is modular. There's different systems and components that can be mixed and matched to created a different and unique setup.</p>
+                <p>Here's a list of common stuff that is different from various distros and distro families.</p>
+                <ul>
+                    <li>Desktop Environments</li>
+                    <li>Init systems</li>
+                    <li>Display Servers</li>
+                    <li>Window Compositors</li>
+                    <li>Audio Servers</li>
+                    <li>Package Managers</li>
+                    <li>Filesystems</li>
+                    <li>Boot Managers</li>
+                    <li>Network Managers</li>
+                </ul>
+
+                <notices>
+                    <notice class="warn">
+                        <heading><i class='bx bxs-error' ></i> Section Needs More Work</heading>
+                        <content>Information is incomplete at the moment and missing visual explanations and why it matters (or doesn't matter?).</content>
+                    </notice>
+                </notices>
             </content>
         </details>
 
@@ -872,12 +891,14 @@
 
 
 
-        <div class="spacer large"></div>
-
         <div class="divider" id="env"></div>
-        <a href="#env"><h2 class="color terminal"><i class='bx bxs-window-alt color neutron'></i> Desktop Environments</h2></a>
 
-        <p></p>
+        <div style="margin: 80px 0px;">
+        <a href="#env"><h2 class="text-center"><i class='bx bxs-window-alt color winblows' ></i> <span class="color loonix">Linux</span> Desktop Environments</h2></a>
+        <p class="color winblows text-center strong bold">Lists of popular and recommended Linux Desktops.</p>
+        </div>
+
+        <p>A Linux Desktop Environment is the main interface for your Linux Desktop. There's multiple options and they work and look differently. Below is the recommendation list and below that are sections that expand to see information and screenshots on each ajor environment.</p>
 
         <div class="spacer"></div>
         <tags class="flex row align-baseline space-around text-center">
@@ -1342,12 +1363,13 @@
 
 
 
-        <div class="spacer large"></div>
 
         <div class="divider" id="os"></div>
 
-
-        <a href="#os"><h2 class="color terminal"><i class='bx bx-git-merge color neutron'></i> Linux Desktop Distros</h2></a>
+        <div style="margin: 80px 0px;">
+        <a href="#os"><h2 class="text-center"><i class='bx bx-git-merge color terminal' ></i> <span class="color loonix">Linux</span> Desktop Distros</h2></a>
+        <p class="color winblows text-center strong bold">Lists of popular and recommended Linux Distros.</p>
+        </div>
 
         <p>This will not be an extensive list because <a href="include/img/distro-family-tree-2016.avif" target="_blank">there are A LOT of Linux Distros</a>. I'll go over the most notable ones and what I recommend. If you want to dive deeper on your own, more power to you.</p>
 
@@ -2821,10 +2843,13 @@
 
 
 
-        <div class="spacer large"></div>
 
         <div class="divider" id="apps"></div>
-        <a href="#apps"><h2 class="color terminal"><i class='bx bxs-rocket color neutron'></i> Apps for Linux</h2></a>
+
+        <div style="margin: 80px 0px;">
+        <a href="#apps"><h2 class="text-center"><i class='bx bxs-rocket color halt' ></i> Apps for <span class="color loonix">Linux</span></h2></a>
+        <p class="color winblows text-center strong bold">Curated list of Linux compatible apps, alternatives, and web apps.</p>
+        </div>
 
         <p>This section is a curated list of apps of various categories of tasks. Some categories are further split between different types. Generally higher an app is on the list the more recommended it is. Just because an app isn't labeled as <strong class="color winblows">Recommended</strong> doesn't mean it isn't good. For some categories I am inexperienced in or the choice of app is more personal, I not opted to label a recommendation.</p>
 
@@ -7801,19 +7826,75 @@
                 <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
             </box-meta>
             <items>
+
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">APPNAME</name>
-                        <detail>Open Source</detail>
+                        <name class="color winblows">Dev Toolbox</name>
+                        <detail>Common Simple Dev Tools and Convertors</detail>
                     </item-meta>
                     <tags>
-                        <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box" onclick="copy('flatpak-dev-toolbox')">
+                        <input type="text" readonly id="flatpak-dev-toolbox" value="flatpak install flathub me.iepure.devtoolbox" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://me.iepure.devtoolbox" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/aleiepure/devtoolbox" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
+                
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">Hashes</name>
+                        <detail>Identify hashing algorithms</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-hashes')">
+                        <input type="text" readonly id="flatpak-hashes" value="flatpak install flathub io.github.zefr0x.hashes" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.github.zefr0x.hashes" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/zefr0x/hashes" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Sequeler</name>
+                        <detail>Connect to SQL Databases</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-sequeler')">
+                        <input type="text" readonly id="flatpak-sequeler" value="flatpak install flathub com.github.alecaddd.sequeler" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.github.alecaddd.sequeler" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/Alecaddd/sequeler" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Restfox</name>
+                        <detail>RESTful API Tester</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-restfox')">
+                        <input type="text" readonly id="flatpak-restfox" value="flatpak install flathub dev.restfox.Restfox" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://dev.restfox.Restfox" class="button small hollow winblows">Install</a>
+                    <a href="https://docs.restfox.dev" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
             </items>
             <box-notes>
                 <notes>
@@ -7829,19 +7910,181 @@
                 <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
             </box-meta>
             <items>
+                
                 <item>
                     <pre-x>ICON</pre-x>
                     <item-meta>
-                        <name class="color winblows">APPNAME</name>
-                        <detail>Open Source</detail>
+                        <name class="color loonix">Piper</name>
+                        <detail>Gaming Mouse Manager</detail>
                     </item-meta>
                     <tags>
                         <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                        <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
-                        <tag>TAG</tag>
                     </tags>
-                    <a href="LINKURL" class="button small hollow terminal">Link</a>
+                    <div class="copy-box unavailable">
+                        <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
+                        <button><i class='bx bx-copy' ></i></button>
+                    </div>
+                    <a href="https://github.com/libratbag/piper/wiki/Installation" class="button small hollow winblows" target="_blank">Install</a>
+                    <a href="https://github.com/libratbag/piper/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color winblows">Mission Center</name>
+                        <detail>Task Manager-like Monitor</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-mission-center')">
+                        <input type="text" readonly id="flatpak-mission-center" value="flatpak install flathub io.missioncenter.MissionCenter" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.missioncenter.MissionCenter" class="button small hollow winblows">Install</a>
+                    <a href="https://missioncenter.io" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">Resources</name>
+                        <detail>Resource Monitor</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-resources')">
+                        <input type="text" readonly id="flatpak-resources" value="flatpak install flathub net.nokyan.Resources" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://net.nokyan.Resources" class="button small hollow winblows">Install</a>
+                    <a href="https://apps.gnome.org/Resources/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">Warehouse</name>
+                        <detail>Flatpak App Manager</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-warehouse')">
+                        <input type="text" readonly id="flatpak-warehouse" value="flatpak install flathub io.github.flattool.Warehouse" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.github.flattool.Warehouse" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/flattool/warehouse" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color neutron">Flatseal</name>
+                        <detail>Flatpak App Permissions Manager</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-flatseal')">
+                        <input type="text" readonly id="flatpak-flatseal" value="flatpak install flathub com.github.tchx84.Flatseal" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.github.tchx84.Flatseal" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/tchx84/flatseal" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color neutron">AntiMicroX</name>
+                        <detail>Gamepad Mapper</detail>
+                    </item-meta>
+                    <tags>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-antimicrox')">
+                        <input type="text" readonly id="flatpak-antimicrox" value="flatpak install flathub io.github.antimicrox.antimicrox" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.github.antimicrox.antimicrox" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/AntiMicroX/antimicrox/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color firefox">Oversteer</name>
+                        <detail>Steering Wheel Manager</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>Driving Simulators</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-oversteer')">
+                        <input type="text" readonly id="flatpak-oversteer" value="flatpak install flathub io.github.berarma.Oversteer" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://io.github.berarma.Oversteer" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/berarma/oversteer" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color terminal">RazerGenie</name>
+                        <detail>Razer Device Manager</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow terminal">Razer</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-razergenie')">
+                        <input type="text" readonly id="flatpak-razergenie" value="flatpak install flathub xyz.z3ntu.razergenie" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://xyz.z3ntu.razergenie" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/z3ntu/RazerGenie" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color loonix">StreamController</name>
+                        <detail>Elgato Stream Deck Controller</detail>
+                    </item-meta>
+                    <tags>
+                        <tag class="bg hollow neutron">Elgato</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-streamcontroller')">
+                        <input type="text" readonly id="flatpak-streamcontroller" value="flatpak install flathub com.core447.StreamController" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://com.core447.StreamController" class="button small hollow winblows">Install</a>
+                    <a href="https://github.com/StreamController/StreamController" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <pre-x>ICON</pre-x>
+                    <item-meta>
+                        <name class="color halt">OpenRGB</name>
+                        <detail>RGB LED Controller</detail>
+                    </item-meta>
+                    <tags>
+                        <tag>RGB Lighting</tag>
+                    </tags>
+                    <div class="copy-box" onclick="copy('flatpak-chromium')">
+                        <input type="text" readonly id="flatpak-chromium" value="flatpak install flathub org.openrgb.OpenRGB" />
+                        <button><i class='bx bx-copy' ></i></button>
+                        <span>Copy Command</span>
+                    </div>
+                    <a href="appstream://org.openrgb.OpenRGB" class="button small hollow winblows">Install</a>
+                    <a href="https://openrgb.org" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
             </items>
             <box-notes>
                 <notes>
@@ -7859,20 +8102,88 @@
 
 
 
+        <div class="divider" id="resources"></div>
+
+        <div style="margin: 80px 0px;">
+        <a href="#resources"><h2 class="text-center"><i class='bx bxs-help-circle color terminal' ></i> Tips and Resource for <span class="color loonix">Linux</span></h2></a>
+        <p class="color winblows text-center strong bold">Tips, Tricks, Wikis, Videos, and other resources for using Linux.</p>
+        </div>
 
 
+        <box-section class="nebula">
+            <box-meta>
+                <name>Linux Information Resources</name>
+            </box-meta>
+            <items>
 
+                <item>
+                    <item-meta>
+                        <name class="color winblows">ProtonDB</name>
+                        <detail>Proton Game Status DB</detail>
+                    </item-meta>
+                    <tags>Check Steam Proton and Steam Deck Game compatibility on Linux. Users report if games work or not and methods to get them to work.</tags>
+                    <a href="https://www.protondb.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+                
+                <item>
+                    <item-meta>
+                        <name class="color halt">Are We Anti-Cheat Yet?</name>
+                        <detail>Linux Game Anti-Cheat Compatibility DB</detail>
+                    </item-meta>
+                    <tags>Detailed list table of what games with Anti-Cheat work and don't work.</tags>
+                    <a href="https://areweanticheatyet.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
 
+                <item>
+                    <item-meta>
+                        <name class="color terminal">Emulation Wiki</name>
+                        <detail>Game Emulation Wiki</detail>
+                    </item-meta>
+                    <tags>Vast and information rich Wiki on how to do Game Emulation and Retro Gaming</tags>
+                    <a href="https://emulation.gametechwiki.com/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
 
+                <item>
+                    <item-meta>
+                        <name class="color nebula">Bazzite Linux Gaming Docs</name>
+                        <detail>Gaming on Linux Guides</detail>
+                    </item-meta>
+                    <tags>Good information on Gaming on Linux, not only for Bazzite</tags>
+                    <a href="https://docs.bazzite.gg/Gaming/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <item-meta>
+                        <name class="color winblows">PC Gaming Wiki</name>
+                        <detail>Game Wiki</detail>
+                    </item-meta>
+                    <tags>Vast and information rich Wiki on every PC Game</tags>
+                    <a href="https://www.pcgamingwiki.com" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+
+                <item>
+                    <item-meta>
+                        <name class="color loonix">Linux Gaming Wiki</name>
+                        <detail>Linux Gaming Wiki</detail>
+                    </item-meta>
+                    <tags>Vast and information rich Wiki on Linux Gaming</tags>
+                    <a href="https://linux-gaming.kwindu.eu/" class="button small hollow terminal" target="_blank">Website</a>
+                </item>
+                
+            </items>
+        </box-section>
+
+        <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
 
       
 
+        <div class="divider" id="about"></div>
 
-        <div class="divider"></div>
+        <div style="margin: 80px 0px;">
+        <a href="#about"><h2 class="text-center"><i class='bx bxs-help-circle color terminal' ></i> About & FAQ</h2></a>
+        <p class="color winblows text-center strong bold">About me and FAQ.</p>
+        </div>
 
-        <h2 id="about" class="color loonix">About & FAQ</h2>
-
-        <h4>About Mike</h4>
         <p>I'm a UNIX DevOps Engineer at <a href="https://en.wikipedia.org/wiki/Akamai_Technologies" target="_blank">Akamai</a>. My opinions are financially backed by my employer, but not endorsed. I've been using Linux for servers and desktop since Ubuntu 8.04 (2008). I have a lot of experience with a lot of different Linux setups and also experience and learned lessons from putting Linux Desktops in the hands of the average person. Sometimes, as a kid, without their permission (sorry to my aunts and uncles). Also have experience doing small business IT for people who don't understand computers as much, so I'm used to making things simple, writing up guides and documentation, and trying to help out others with complicated computer stuff.</p>
         <p>I have no vested interest in you using Linux, but I'd love Linux to become more used and support. Linux can be as simple or complicated as you want it to be. And it doesn't have to be complicated to use, and I'm trying to help prove that.</p>
         <p>This site follows a similar guide style to my <a href="https://pctiers.com" target="_blank">PCTiers</a> site that provides information on what to pick for building your own PC.</p>
