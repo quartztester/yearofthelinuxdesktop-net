@@ -374,8 +374,8 @@ topbar logo .logo-text {max-height: 34px;padding-left: 10px;}
 
 topbar menu_button {display: none;font-size: 44px;padding-top: 3px;padding-right: 3px;cursor: pointer;}
 
-topbar main_menu {flex: 2 1}
-topbar main_menu nav {
+main_menu {flex: 2 1}
+main_menu nav {
     font-size: 15px;
     text-transform: uppercase;
     display: flex;
@@ -389,14 +389,14 @@ topbar main_menu nav {
     /*border-bottom: 1px solid rgb(var(--bluenova));*/
     letter-spacing: 1px;
 }
-topbar main_menu nav a {
+main_menu nav a {
     color: #dedede;
     margin-right: 15px;
     transition: color 200ms ease-in;
 }
-topbar main_menu nav a:hover {color: rgb(var(--loonix));}
+main_menu nav a:hover {color: rgb(var(--loonix));}
 
-topbar main_menu nav span {flex: 2 2}
+main_menu nav span {flex: 2 2}
 
 /* SIDEBAR AND NAVIGATION */
 
@@ -410,6 +410,7 @@ sidebar {
     margin-top: 15px;
     margin-bottom: -20px;
     border-right: none;
+    max-height: calc(100vh - 100px);
 }
 
 sidebar nav_scroll {
@@ -1152,47 +1153,16 @@ footer a:hover {text-decoration: underline;}
 
 @media only screen and (max-device-width:1070px),only screen and (max-width:1070px) {
     sidebar {display: none;}
-    featured {flex-flow: column;}
-    featured featured-content {text-align: center;max-width: 90%;margin-left: auto; margin-right: auto;}
-    featured featured-content h1 {
-        font-size: 38px;
-        font-weight: 300;
-        text-transform: uppercase;
-        margin: 15px 0;
-    }
-    featured featured-content p {max-width: 98%;}
-    launch-updates {justify-content: center;}
-    featured featured-image {
-        display: flex;
-        flex-flow: column;
-        justify-items: center;
-        margin-top: 35px;
-    }
-    featured featured-image .glow {
-        left: 0; 
-        right: 0; 
-        margin-left: auto; 
-        margin-right: auto;
-    }
-    featured featured-image .epyc-cpu {
-        left: 0; 
-        right: 0; 
-        margin-left: auto; 
-        margin-right: auto;
-    }
-    product-lineup h2 {
-        font-size: 27px;
-        font-weight: 400;
-        text-align: center;
-    }
-    products {flex-flow: column;width: 95%;margin: 0 auto;}
-    products card {max-width: 100%};
-    products card image-box {
-        display: flex;
-    }
+    featured featured-content h1 {font-size: 2.2em;text-align: center;}
+    featured featured-content answer {font-size: 1.6em;text-align: center;}
+    tags {flex-flow: column !important;}
+    tags span {display: flex; flex-flow: row;align-items: center;}
+    .copy-box {display: none;}
+    .install {display: none !important;}
+
 }
 
-@media only screen and (max-device-width:800px),only screen and (max-width:800px) {
+@media only screen and (max-device-width:860px),only screen and (max-width:860px) {
     footer {padding-bottom: 30px;height: auto;}
     footer row {
         flex-flow: column;
@@ -1217,11 +1187,11 @@ footer a:hover {text-decoration: underline;}
     topbar logo .logo-text {
         max-height: 30px;
     }
-    topbar main_menu {
+    main_menu {
         display: none;
     }
     topbar menu_button {
-        /*display: flex;*/
+        display: flex;
     }
     sidebar nav item, sidebar suite_nav item {font-size: 1.4em;}
     sidebar app_info {font-size: 1.1em;}

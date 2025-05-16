@@ -20,33 +20,40 @@
 </head>
 <body class="lcd_void preload">
     <topbar class="topmenu" id="top">
-        <logo>
+        <logo class="flex align-center">
             <a href="https://yearofthelinuxdesktop.net">Year of the Linux Desktop</a>
             <span>A Certified Mike Project. I use Arch, btw</span>
         </logo>
         <menu_button onclick="sidebarmenu()">
             <i class='bx bx-menu'></i>
         </menu_button>
-        <main_menu>
-            <nav>
-                <a href="#state"><i class='bx bx-stats' ></i> State</item></a>
-                <a href="#guide"><i class='bx bx-toggle-right' ></i> Switch Guide</item></a>
-                <a href="#env"><i class='bx bxs-window-alt' ></i> Desktops</item></a>
-                <a href="#os"><i class='bx bx-git-merge' ></i> Distros</item></a>
-                <a href="#gaming"><i class='bx bxs-joystick' ></i> Gaming</item></a>
-                <a href="#apps"><i class='bx bxs-rocket' ></i> Apps</item></a>
-                <a href="#about"><i class='bx bx-info-circle' ></i> FAQ</item></a>
-            </nav>
-        </main_menu>
+        
     </topbar>
+
+    <main_menu style="margin-top: 50px">
+        <nav>
+            <a href="#state"><i class='bx bx-stats' ></i> State</a>
+            <a href="#guide"><i class='bx bx-toggle-right' ></i> Switch Guide</a>
+            <a href="#env"><i class='bx bxs-window-alt' ></i> Desktops</a>
+            <a href="#os"><i class='bx bx-git-merge' ></i> Distros</a>
+            <a href="#gaming"><i class='bx bxs-joystick' ></i> Gaming</a>
+            <a href="#apps"><i class='bx bxs-rocket' ></i> Apps</a>
+            <a href="#resources"><i class='bx bxs-book-bookmark' ></i></i> Resources</a>
+            <a href="#about"><i class='bx bx-info-circle' ></i> FAQ</a>
+        </nav>
+    </main_menu>
+
     <sidebar class="mainmenu">
         <nav_scroll>
             <nav>
-                <a href="#env"><item><i class='bx bxs-user-circle color terminal'></i> Environments</item></a>
-                <a href="#choose"><item><i class='bx bxs-user-circle color terminal'></i> Distros</item></a>
-                <a href="#apps"><item><i class='bx bx-support color winblows'></i> Applications</item></a>
-                <a href="#issues"><item><i class='bx bx-news color nebula'></i> Issues</item></a>
-                <a href="#faq"><item><i class='bx bxs-user-badge color loonix'></i> About & FAQ</item></a>
+                <a href="#state" onclick="sidebarmenu()"><item><i class='bx bx-stats' ></i> State</item></a>
+                <a href="#guide" onclick="sidebarmenu()"><item><i class='bx bx-toggle-right' ></i> Switch Guide</item></a>
+                <a href="#env" onclick="sidebarmenu()"><item><i class='bx bxs-window-alt' ></i> Desktops</item></a>
+                <a href="#os" onclick="sidebarmenu()"><item><i class='bx bx-git-merge' ></i> Distros</item></a>
+                <a href="#gaming" onclick="sidebarmenu()"><item><i class='bx bxs-joystick' ></i> Gaming</item></a>
+                <a href="#apps" onclick="sidebarmenu()"><item><i class='bx bxs-rocket' ></i> Apps</item></a>
+                <a href="#resources" onclick="sidebarmenu()"><item><i class='bx bxs-book-bookmark' ></i></i> Resources</item></a>
+                <a href="#about" onclick="sidebarmenu()"><item><i class='bx bx-info-circle' ></i> FAQ</item></a>
             </nav>
 
         </nav_scroll>
@@ -58,7 +65,7 @@
             <featured-content>
                 <updated>Updated: <date>May 15th, 2025</date></updated>
                 <h1>Is <span class="color winblows">2025</span> the year of the <span class="color loonix">Linux</span> Desktop?</h1>
-                <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal underline"><strong>YES</strong></span>?</span></answer>
+                <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal"><strong>YES</strong></span>?</span></answer>
             </featured-content>
         </featured>
 
@@ -329,19 +336,38 @@
 
         <p>Honestly, if I have to convince you, you're probably not ready for the switch yet. Many reasons may be subjective things you may not care about. <br>But if you're curious and open to it:</p>
 
-        <ol>
-            <li><strong class="color terminal">Free from Microsoft influence</strong> - Full Unadulterated Privacy. No pre-installed sponsored bloatware apps or games. No Copilot. No Bing search in the Start Menu. No Edge asking to be the default browser. No AI screen recording your activity. No "Let's setup your computer" after every major update.</li>
-            <li><strong class="color terminal">No Forced Updates</strong> - You decide when your system and apps update. Updates are not automatically installed unless you enable that. You aren't forced to restart your computer when updates are installed.</li>
-            <li><strong class="color terminal">Better Performance</strong> - Linux is lean and mean. Boot times are fast and it runs fast. There isn't a ton of stuff running by default and the community works to optimize things when possible.</li>
-            <li><strong class="color terminal">Better Gaming Performance</strong> - Believe or not, <strong>games made for Windows run faster on Linux</strong>. Linux is so much faster, it can run a game faster than Windows while running it through a translation layer like Proton and Wine.</li>
-            <li><strong class="color terminal">Stop worrying about Driver updates</strong> - On Windows, you install your GPU vendor drivers but then every month or every new game release, you have to update them to run the new game or fix issues. On Linux it's different. Your GPU drivers are setup at install or setup and are updated with the system updates. Games need GPU driver updates to work better becuase of how DirectX works. But we're using Vulkan API exclusively, while on Windows only some games run on Vulkan, which doesn't need that treatment. Game Developers or Engine Devs are responsible for making Vulkan access great.</li>
-            <li><strong class="color terminal">Choose your Desktop UI</strong> - There's multiple options for how your desktop looks and works. One of the main options have their own to customize it however you want. YOu are not tied to whatever Microsoft thinks your desktop should look like for each major update or version.</li>
-            <li><strong class="color terminal">No limitations on Hardware</strong> - With Windows 11, Microsoft blocked any computer made before 2021 without a TPM 2.0 device from installing and using Windows 11. There is no such limitations on Linux. The Linux Kernel only dropped support for the Intel i386, from 1985, in 2025. Most distros require a 64-bit system, which is any PC made since 2003 basically.</li>
-            <li><strong class="color terminal">Re-install without deleting your personal data</strong> - On Linux, your personal data resides in your <code>/home/USER</code> directory. This can be set as a different partition on your drive. If you wanted to re-install or change Distros, you can keep the previous home directory and continue where you left off.</li>
-            <li><strong class="color terminal">Have complete control over your computer</strong> - With the "administrator" role on your Linux install, you can do anything you please. You install, remove, modify, swap out anything you'd like. You are the master of your domain (PC). Note, this doesn't fully apply to immutable or atomic distros which are designed to be unchanged and reliable.</li>
-            <li><strong class="color terminal">Secure. No Malware risk</strong> - Alright this one has more to do with Linux marketshare making it a non-target. Nothing is fool-proof. But also has to do with how Linux works fundamentally. You have to give runtime permission to malware or a virus to do stuff to you system (as long as it's not exploiting a security hole).</li>
-            <li><strong class="color terminal">It's FREE & It's <span style="font-style: italic;">FREE</span></strong> - Linux is Free to use as in free beer. And it's Free to use as in liberty. Pay nothing for it. No cracks or cheap activations required. It's developed openly by communities and companies.</li>
-            <li><strong class="color terminal">Big Companies are betting on it</strong> - Linux isn't just some community hobby project, big companies are invested into developing it and making it better. Companies like: Valve Software, Google, IBM and Red Hat, Canonical, Meta, Samsung, Cisco, Intel, AMD, NVIDIA, SUSE, Qualcomm, Oracle, Citi, Airbnb, and A LOT more. Even Microsoft...</li>
+        <ol class="space-top">
+            <li><h4 class="color winblows">Free from Microsoft influence</h4>
+                Full Unadulterated Privacy. No pre-installed sponsored bloatware apps or games. No Copilot. No Bing search in the Start Menu. No Edge asking to be the default browser. No AI screen recording your activity. No "Let's setup your computer" after every major update.</li>
+            <li><h4 class="color terminal">No Forced Updates</h4>
+                You decide when your system and apps update. Updates are not automatically installed unless you enable that. You aren't forced to restart your computer when updates are installed.</li>
+            <li><h4 class="color winblows">Better Performance</h4>
+                Linux is lean and mean. Boot times are fast and it runs fast. There isn't a ton of stuff running by default and the community works to optimize things when possible.</li>
+            <li><h4 class="color terminal">Better Gaming Performance</h4>
+                Believe or not, <strong>games made for Windows run faster on Linux</strong>. Linux is so much faster, it can run a game faster than Windows while running it through a translation layer like Proton and Wine.</li>
+            <li><h4 class="color winblows">Windows 10 End-of-Life is Oct 14th, 2025</h4>
+                This is the date when Windows 10 no longer gets <strong>ANY UPDATES</strong> and support ENDS. This may seem great for update haters, but Windows not only needs <strong class="color halt">Security Updates</strong> to prevent your computer from being owned, but also End-of-Life means that developers and companies <strong class="color halt">STOP SUPPORTING</strong> Windows 10. Eventually GPU Drivers, Games, Game Launchers, Web browsers, and other software and drivers will no longer work or provide a Windows 10 version. You will need to eventually upgrade to Windows 11, or purchase a new computer compatible with Windows 11. Or install Linux.</li>
+            <li><h4 class="color terminal">Breathe New Life into an Old PC/Laptop</h4>
+                Remember how Linux is more performant than Windows? It's doesn't need as much to run either. And those old PCs? They don't support Windows 11. Install Linux on them to give them a new life and it will feel like a new computer. You save an investment, you prevent e-waste, and you can reuse that PC or Laptop for something cool!</li>
+            <li><h4 class="color winblows">Stop worrying about Graphics Driver updates</h4>
+                On Windows, you install your GPU vendor drivers but then every month or every new game release, you have to update them to run the new game or fix issues. On Linux it's different. Your GPU drivers are setup at install or setup and are updated with the system updates. Games need GPU driver updates to work better becuase of how DirectX works. But we're using Vulkan API exclusively, while on Windows only some games run on Vulkan, which doesn't need that treatment. Game Developers or Engine Devs are responsible for making Vulkan access great.</li>
+            <li><h4 class="color terminal">Choose your Desktop UI</h4>
+                There's multiple options for how your desktop looks and works. One of the main options have their own to customize it however you want. YOu are not tied to whatever Microsoft thinks your desktop should look like for each major update or version.</li>
+            <li><h4 class="color winblows">No limitations on Hardware</h4>
+                With Windows 11, Microsoft blocked any computer made before 2021 without a TPM 2.0 device from installing and using Windows 11. There is no such limitations on Linux. The Linux Kernel only dropped support for the Intel i386, from 1985, in 2025. Most distros require a 64-bit system, which is any PC made since 2003 basically.</li>
+            <li><h4 class="color terminal">Re-install without deleting your personal data</h4>
+                On Linux, your personal data resides in your <code>/home/USER</code> directory. This can be set as a different partition on your drive. If you wanted to re-install or change Distros, you can keep the previous home directory and continue where you left off.</li>
+            <li><h4 class="color winblows">Built-in Time Machine for your data</h4>
+                Using the Btrfs filesystem, a Linux native filesystem, and with an app like TimeShift, you can automatically or manually create snapshots of your PC data that take almost no extra space. Rollback your personal files or your entire system if you accidently deleted or edited an important file!</li>
+            <li><h4 class="color terminal">Have complete control over your computer</h4>
+                With the "administrator" role on your Linux install, you can do anything you please. You install, remove, modify, swap out anything you'd like. You are the master of your domain (PC). Note, this doesn't fully apply to immutable or atomic distros which are designed to be unchanged and reliable.</li>
+            <li><h4 class="color winblows">More Secure. Malware-free</h4>
+                Alright this one has more to do with Linux marketshare making it a non-target. Nothing is fool-proof. But also has to do with how Linux works fundamentally. You have to give runtime permission to malware or a virus to do stuff to you system (as long as it's not exploiting a security hole). While Windows is the most targeted for malware, almost all servers are Linux and they're usually exposed to the internet directly and handle user data and uploads. Can you say battle tested? Because it and the components of Linux are open source, lots of eyes, audits, and reports happen all the time to fix and secure anything that comes up.</li>
+            <li><h4 class="color terminal">Big Companies are betting on it</h4>
+                Linux isn't just some community hobby project, big companies are invested into developing it and making it better. Companies like: Valve Software, Google, IBM and Red Hat, Canonical, Meta, Samsung, Cisco, Intel, AMD, NVIDIA, SUSE, Qualcomm, Oracle, Citi, Airbnb, and A LOT more. Even Microsoft...</li>
+            <li><h4 class="color winblows">It's FREE & It's <span style="font-style: italic;">FREE</span></h4>
+                Linux is Free to use as in free beer. And it's Free to use as in liberty. Pay nothing for it. No cracks or cheap activations required. It's developed openly by communities and companies.</li>
+            
         </ol>
 
         <notices>
@@ -2435,7 +2461,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://store.steampowered.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2456,7 +2482,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.heroicgameslauncher.hgl" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.heroicgameslauncher.hgl" class="install button small hollow winblows">Install</a>
                     <a href="https://heroicgameslauncher.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2475,7 +2501,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.lutris.Lutris" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.lutris.Lutris" class="install button small hollow winblows">Install</a>
                     <a href="https://lutris.net" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2496,7 +2522,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.usebottles.bottles" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.usebottles.bottles" class="install button small hollow winblows">Install</a>
                     <a href="https://usebottles.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2515,7 +2541,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.prismlauncher.PrismLauncher" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.prismlauncher.PrismLauncher" class="install button small hollow winblows">Install</a>
                     <a href="https://prismlauncher.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2533,7 +2559,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://oorg.vinegarhq.Sober" class="button small hollow winblows">Install</a>
+                    <a href="appstream://oorg.vinegarhq.Sober" class="install button small hollow winblows">Install</a>
                     <a href="https://sober.vinegarhq.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2569,7 +2595,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.retrodeck.retrodeck" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.retrodeck.retrodeck" class="install button small hollow winblows">Install</a>
                     <a href="https://retrodeck.net" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2589,7 +2615,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.libretro.RetroArch" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.libretro.RetroArch" class="install button small hollow winblows">Install</a>
                     <a href="https://www.retroarch.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2622,7 +2648,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.valvesoftware.SteamLink" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.valvesoftware.SteamLink" class="install button small hollow winblows">Install</a>
                     <a href="https://store.steampowered.com/app/353380/Steam_Link/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2642,7 +2668,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.wivrn.wivrn" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.wivrn.wivrn" class="install button small hollow winblows">Install</a>
                     <a href="https://wivrn.github.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2661,7 +2687,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.unknownskl.greenlight" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.unknownskl.greenlight" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/unknownskl/greenlight" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2682,7 +2708,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.moonlight_stream.Moonlight" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.moonlight_stream.Moonlight" class="install button small hollow winblows">Install</a>
                     <a href="https://moonlight-stream.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2701,7 +2727,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://dev.lizardbyte.app.Sunshine" class="button small hollow winblows">Install</a>
+                    <a href="appstream://dev.lizardbyte.app.Sunshine" class="install button small hollow winblows">Install</a>
                     <a href="https://app.lizardbyte.dev/Sunshine/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2752,7 +2778,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.antimicrox.antimicrox" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.antimicrox.antimicrox" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/AntiMicroX/antimicrox/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2770,7 +2796,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.berarma.Oversteer" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.berarma.Oversteer" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/berarma/oversteer" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2788,7 +2814,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://xyz.z3ntu.razergenie" class="button small hollow winblows">Install</a>
+                    <a href="appstream://xyz.z3ntu.razergenie" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/z3ntu/RazerGenie" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2806,7 +2832,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.core447.StreamController" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.core447.StreamController" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/StreamController/StreamController" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2824,7 +2850,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.openrgb.OpenRGB" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.openrgb.OpenRGB" class="install button small hollow winblows">Install</a>
                     <a href="https://openrgb.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -2925,7 +2951,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.vivaldi.Vivaldi" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.vivaldi.Vivaldi" class="install button small hollow winblows">Install</a>
                     <a href="https://vivaldi.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2945,7 +2971,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.google.Chrome" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.google.Chrome" class="install button small hollow winblows">Install</a>
                     <a href="https://www.google.com/chrome/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2963,7 +2989,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.mozilla.firefox" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.mozilla.firefox" class="install button small hollow winblows">Install</a>
                     <a href="https://firefox.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -2982,7 +3008,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://app.zen_browser.zen" class="button small hollow winblows">Install</a>
+                    <a href="appstream://app.zen_browser.zen" class="install button small hollow winblows">Install</a>
                     <a href="https://zen-browser.app" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3000,7 +3026,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.brave.Browser" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.brave.Browser" class="install button small hollow winblows">Install</a>
                     <a href="https://brave.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3019,7 +3045,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.microsoft.Edge" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.microsoft.Edge" class="install button small hollow winblows">Install</a>
                     <a href="https://www.microsoft.com/en-us/edge/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3037,7 +3063,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.chromium.Chromium" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.chromium.Chromium" class="install button small hollow winblows">Install</a>
                     <a href="https://www.chromium.org/getting-involved/download-chromium/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3057,7 +3083,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.opera.Opera" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.opera.Opera" class="install button small hollow winblows">Install</a>
                     <a href="https://www.opera.com/opera" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3076,7 +3102,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://ladybird.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -3113,7 +3139,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://drive.google.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3132,7 +3158,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.onlyoffice.desktopeditors" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.onlyoffice.desktopeditors" class="install button small hollow winblows">Install</a>
                     <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3149,7 +3175,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.wps.Office" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.wps.Office" class="install button small hollow winblows">Install</a>
                     <a href="https://www.wps.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3166,7 +3192,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://www.office.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3183,7 +3209,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.libreoffice.LibreOffice" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.libreoffice.LibreOffice" class="install button small hollow winblows">Install</a>
                     <a href="https://www.libreoffice.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3251,7 +3277,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a class="button small hollow terminal unavailable">Website</a>
                 </item>
 
@@ -3270,7 +3296,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.onlyoffice.desktopeditors" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.onlyoffice.desktopeditors" class="install button small hollow winblows">Install</a>
                     <a href="https://www.onlyoffice.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3289,7 +3315,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.okular" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kde.okular" class="install button small hollow winblows">Install</a>
                     <a href="https://okular.kde.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3306,7 +3332,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gnome.Evince" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gnome.Evince" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.gnome.org/en/Evince/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3341,7 +3367,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
                         <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://www.freetaxusa.com" class="button small hollow terminal">Website</a>
                 </item>
 
@@ -3358,7 +3384,7 @@
                         <input type="text" readonly id="flatpak-zohoworkplace" value="flatpak unavailable" />
                         <button class="unavailable"><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://turbotax.intuit.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3395,7 +3421,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.mozilla.Thunderbird" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.mozilla.Thunderbird" class="install button small hollow winblows">Install</a>
                     <a href="https://www.thunderbird.net/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3413,7 +3439,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.getmailspring.Mailspring" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.getmailspring.Mailspring" class="install button small hollow winblows">Install</a>
                     <a href="https://www.getmailspring.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3432,7 +3458,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.blix.BlueMail" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.blix.BlueMail" class="install button small hollow winblows">Install</a>
                     <a href="https://bluemail.me" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3450,7 +3476,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.vivaldi.Vivaldi" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.vivaldi.Vivaldi" class="install button small hollow winblows">Install</a>
                     <a href="https://vivaldi.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3487,7 +3513,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.mozilla.Thunderbird" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.mozilla.Thunderbird" class="install button small hollow winblows">Install</a>
                     <a href="https://www.thunderbird.net/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3506,7 +3532,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.blix.BlueMail" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.blix.BlueMail" class="install button small hollow winblows">Install</a>
                     <a href="https://bluemail.me" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -3526,7 +3552,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.kontact" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kde.kontact" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.kde.org/merkuro/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3545,7 +3571,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.opera.Opera" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.opera.Opera" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.gnome.org/Calendar/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3563,7 +3589,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.vivaldi.Vivaldi" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.vivaldi.Vivaldi" class="install button small hollow winblows">Install</a>
                     <a href="https://vivaldi.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3601,7 +3627,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.discordapp.Discord" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.discordapp.Discord" class="install button small hollow winblows">Install</a>
                     <a href="https://discord.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3619,7 +3645,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.slack.Slack" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.slack.Slack" class="install button small hollow winblows">Install</a>
                     <a href="https://slack.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3638,7 +3664,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://chat.rocket.RocketChat" class="button small hollow winblows">Install</a>
+                    <a href="appstream://chat.rocket.RocketChat" class="install button small hollow winblows">Install</a>
                     <a href="https://www.rocket.chat" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3655,7 +3681,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://us.zoom.Zoom" class="button small hollow winblows">Install</a>
+                    <a href="appstream://us.zoom.Zoom" class="install button small hollow winblows">Install</a>
                     <a href="https://zoom.us/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3674,7 +3700,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.jitsi.jitsi-meet" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.jitsi.jitsi-meet" class="install button small hollow winblows">Install</a>
                     <a href="https://jitsi.org/jitsi-meet/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3693,7 +3719,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.zulip.Zulip" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.zulip.Zulip" class="install button small hollow winblows">Install</a>
                     <a href="https://jitsi.org/jitsi-meet/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3745,7 +3771,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.tencent.wemeet" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.tencent.wemeet" class="install button small hollow winblows">Install</a>
                     <a href="https://meeting.tencent.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3784,7 +3810,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.signal.Signal" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.signal.Signal" class="install button small hollow winblows">Install</a>
                     <a href="https://signal.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3804,7 +3830,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.telegram.desktop" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.telegram.desktop" class="install button small hollow winblows">Install</a>
                     <a href="https://telegram.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3824,7 +3850,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://network.loki.Session" class="button small hollow winblows">Install</a>
+                    <a href="appstream://network.loki.Session" class="install button small hollow winblows">Install</a>
                     <a href="https://getsession.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3843,7 +3869,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://one.mixin.messenger" class="button small hollow winblows">Install</a>
+                    <a href="appstream://one.mixin.messenger" class="install button small hollow winblows">Install</a>
                     <a href="https://messenger.mixin.one" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3863,7 +3889,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.rtosta.zapzap" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.rtosta.zapzap" class="install button small hollow winblows">Install</a>
                     <a href="https://rtosta.com/zapzap-web/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3882,7 +3908,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.ktechpit.whatsie" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.ktechpit.whatsie" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/keshavbhatt/whatsie" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3899,7 +3925,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.tencent.WeChat" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.tencent.WeChat" class="install button small hollow winblows">Install</a>
                     <a href="https://www.wechat.com/en/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3923,7 +3949,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://in.cinny.Cinny" class="button small hollow winblows">Install</a>
+                    <a href="appstream://in.cinny.Cinny" class="install button small hollow winblows">Install</a>
                     <a href="https://cinny.in" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3943,7 +3969,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://im.riot.Riot" class="button small hollow winblows">Install</a>
+                    <a href="appstream://im.riot.Riot" class="install button small hollow winblows">Install</a>
                     <a href="https://element.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3962,7 +3988,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://im.fluffychat.Fluffychat" class="button small hollow winblows">Install</a>
+                    <a href="appstream://im.fluffychat.Fluffychat" class="install button small hollow winblows">Install</a>
                     <a href="https://fluffychat.im" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -3981,7 +4007,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.neochat" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kde.neochat" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.kde.org/neochat/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4000,7 +4026,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://im.nheko.Nheko" class="button small hollow winblows">Install</a>
+                    <a href="appstream://im.nheko.Nheko" class="install button small hollow winblows">Install</a>
                     <a href="https://nheko-reborn.github.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4019,7 +4045,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gnome.Fractal" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gnome.Fractal" class="install button small hollow winblows">Install</a>
                     <a href="https://gitlab.gnome.org/World/fractal" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4040,7 +4066,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://chat.schildi.desktop" class="button small hollow winblows">Install</a>
+                    <a href="appstream://chat.schildi.desktop" class="install button small hollow winblows">Install</a>
                     <a href="https://schildi.chat" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4085,7 +4111,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://md.obsidian.Obsidian" class="button small hollow winblows">Install</a>
+                    <a href="appstream://md.obsidian.Obsidian" class="install button small hollow winblows">Install</a>
                     <a href="https://obsidian.md" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4114,7 +4140,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.appflowy.AppFlowy" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.appflowy.AppFlowy" class="install button small hollow winblows">Install</a>
                     <a href="https://appflowy.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4141,7 +4167,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.brunofin.Cohesion" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.brunofin.Cohesion" class="install button small hollow winblows">Install</a>
                     <a href="https://www.notion.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4165,7 +4191,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.notesnook.Notesnook" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.notesnook.Notesnook" class="install button small hollow winblows">Install</a>
                     <a href="https://notesnook.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4188,7 +4214,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.suchnsuch.Tangent" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.suchnsuch.Tangent" class="install button small hollow winblows">Install</a>
                     <a href="https://www.tangentnotes.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4210,7 +4236,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.standardnotes.standardnotes" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.standardnotes.standardnotes" class="install button small hollow winblows">Install</a>
                     <a href="https://standardnotes.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4232,7 +4258,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.beavernotes.beavernotes" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.beavernotes.beavernotes" class="install button small hollow winblows">Install</a>
                     <a href="https://standardnotes.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4251,7 +4277,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.cozic.joplin_desktop" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.cozic.joplin_desktop" class="install button small hollow winblows">Install</a>
                     <a href="https://joplinapp.orgm" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4320,7 +4346,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.appflowy.AppFlowy" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.appflowy.AppFlowy" class="install button small hollow winblows">Install</a>
                     <a href="https://appflowy.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4347,7 +4373,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.brunofin.Cohesion" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.brunofin.Cohesion" class="install button small hollow winblows">Install</a>
                     <a href="https://www.notion.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4372,7 +4398,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://md.obsidian.Obsidian" class="button small hollow winblows">Install</a>
+                    <a href="appstream://md.obsidian.Obsidian" class="install button small hollow winblows">Install</a>
                     <a href="https://obsidian.md" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4397,7 +4423,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.ticktick.TickTick" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.ticktick.TickTick" class="install button small hollow winblows">Install</a>
                     <a href="https://plane.so" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4419,7 +4445,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.alainm23.planify" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.alainm23.planify" class="install button small hollow winblows">Install</a>
                     <a href="https://useplanify.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4438,7 +4464,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.ticktick.TickTick" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.ticktick.TickTick" class="install button small hollow winblows">Install</a>
                     <a href="https://ticktick.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4457,7 +4483,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.todoist.Todoist" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.todoist.Todoist" class="install button small hollow winblows">Install</a>
                     <a href="https://www.todoist.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4475,7 +4501,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://dev.edfloreshz.Tasks" class="button small hollow winblows">Install</a>
+                    <a href="appstream://dev.edfloreshz.Tasks" class="install button small hollow winblows">Install</a>
                     <a href="https://tasks.edfloreshz.dev" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4520,7 +4546,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.frappe.books" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.frappe.books" class="install button small hollow winblows">Install</a>
                     <a href="https://frappe.io/books" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4624,7 +4650,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.nickvision.money" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.nickvision.money" class="install button small hollow winblows">Install</a>
                     <a href="https://flathub.org/apps/org.nickvision.money" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4645,7 +4671,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://info.portfolio_performance.PortfolioPerformance" class="button small hollow winblows">Install</a>
+                    <a href="appstream://info.portfolio_performance.PortfolioPerformance" class="install button small hollow winblows">Install</a>
                     <a href="https://www.portfolio-performance.info/en/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4686,7 +4712,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.celluloid_player.Celluloid" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.celluloid_player.Celluloid" class="install button small hollow winblows">Install</a>
                     <a href="https://celluloid-player.github.io/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4705,7 +4731,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.mpv.Mpv" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.mpv.Mpv" class="install button small hollow winblows">Install</a>
                     <a href="https://mpv.io/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -4722,7 +4748,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.videolan.VLC" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.videolan.VLC" class="install button small hollow winblows">Install</a>
                     <a href="https://www.videolan.org/vlc/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4740,7 +4766,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gnome.Totem" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gnome.Totem" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.gnome.org/Totem/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4763,7 +4789,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.github.iwalton3.jellyfin-media-player" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.github.iwalton3.jellyfin-media-player" class="install button small hollow winblows">Install</a>
                     <a href="https://jellyfin.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4782,7 +4808,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://tv.plex.PlexDesktop" class="button small hollow winblows">Install</a>
+                    <a href="appstream://tv.plex.PlexDesktop" class="install button small hollow winblows">Install</a>
                     <a href="https://plex.tv/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4801,7 +4827,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://media.emby.EmbyTheater" class="button small hollow winblows">Install</a>
+                    <a href="appstream://media.emby.EmbyTheater" class="install button small hollow winblows">Install</a>
                     <a href="https://emby.media/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4841,7 +4867,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.spotify.Client" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.spotify.Client" class="install button small hollow winblows">Install</a>
                     <a href="https://www.spotify.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4861,7 +4887,7 @@
                         <input type="text" readonly id="flatpak-cider2" value="pay for flatpak file" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://cidercollective.itch.io/cider" class="button small hollow winblows">Install</a>
+                    <a href="https://cidercollective.itch.io/cider" class="install button small hollow winblows">Install</a>
                     <a href="https://cider.sh" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4882,7 +4908,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://sh.cider.Cider" class="button small hollow winblows">Install</a>
+                    <a href="appstream://sh.cider.Cider" class="install button small hollow winblows">Install</a>
                     <a href="https://cider.sh" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4924,7 +4950,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.js.nuclear.Nuclear" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.js.nuclear.Nuclear" class="install button small hollow winblows">Install</a>
                     <a href="https://nuclearplayer.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4967,7 +4993,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.unicornsonlsd.finamp" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.unicornsonlsd.finamp" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/jmshrv/finamp" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -4988,7 +5014,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.github.iwalton3.jellyfin-media-player" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.github.iwalton3.jellyfin-media-player" class="install button small hollow winblows">Install</a>
                     <a href="https://jellyfin.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5008,7 +5034,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://tv.plex.Plexamp" class="button small hollow winblows">Install</a>
+                    <a href="appstream://tv.plex.Plexamp" class="install button small hollow winblows">Install</a>
                     <a href="https://www.plex.tv/plexamp/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5028,7 +5054,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://tv.plex.PlexDesktop" class="button small hollow winblows">Install</a>
+                    <a href="appstream://tv.plex.PlexDesktop" class="install button small hollow winblows">Install</a>
                     <a href="https://plex.tv/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5047,7 +5073,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://media.emby.EmbyTheater" class="button small hollow winblows">Install</a>
+                    <a href="appstream://media.emby.EmbyTheater" class="install button small hollow winblows">Install</a>
                     <a href="https://emby.media/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5070,7 +5096,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gnome.Decibels" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gnome.Decibels" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.gnome.org/Decibels/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5128,7 +5154,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gimp.GIMP" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gimp.GIMP" class="install button small hollow winblows">Install</a>
                     <a href="https://www.gimp.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5147,7 +5173,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.krita" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kde.krita" class="install button small hollow winblows">Install</a>
                     <a href="https://www.krita.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5165,7 +5191,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.github.PintaProject.Pinta" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.github.PintaProject.Pinta" class="install button small hollow winblows">Install</a>
                     <a href="https://www.pinta-project.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5205,7 +5231,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.krita" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kde.krita" class="install button small hollow winblows">Install</a>
                     <a href="https://www.krita.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5225,7 +5251,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.orama_interactive.Pixelorama" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.orama_interactive.Pixelorama" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/Orama-Interactive/Pixelorama/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -5261,7 +5287,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gimp.GIMP" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gimp.GIMP" class="install button small hollow winblows">Install</a>
                     <a href="https://www.gimp.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5279,7 +5305,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.github.PintaProject.Pinta" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.github.PintaProject.Pinta" class="install button small hollow winblows">Install</a>
                     <a href="https://www.pinta-project.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5319,7 +5345,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.inkscape.Inkscape" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.inkscape.Inkscape" class="install button small hollow winblows">Install</a>
                     <a href="https://inkscape.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5341,7 +5367,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.boxy_svg.BoxySVG" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.boxy_svg.BoxySVG" class="install button small hollow winblows">Install</a>
                     <a href="https://boxy-svg.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5453,7 +5479,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.icons8.Lunacy" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.icons8.Lunacy" class="install button small hollow winblows">Install</a>
                     <a href="https://icons8.com/lunacy" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5499,7 +5525,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.obsproject.Studio" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.obsproject.Studio" class="install button small hollow winblows">Install</a>
                     <a href="https://obsproject.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5530,7 +5556,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.dec05eba.gpu_screen_recorder" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.dec05eba.gpu_screen_recorder" class="install button small hollow winblows">Install</a>
                     <a href="https://git.dec05eba.com/gpu-screen-recorder/about/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5554,7 +5580,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.seadve.Kooha" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.seadve.Kooha" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/SeaDve/Kooha" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5587,7 +5613,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.spectacle.desktop" class="button small hollow winblows unavailable">Install</a>
+                    <a href="appstream://org.kde.spectacle.desktop" class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://apps.kde.org/spectacle/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5611,7 +5637,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.flameshot.Flameshot" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.flameshot.Flameshot" class="install button small hollow winblows">Install</a>
                     <a href="https://flameshot.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5663,7 +5689,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.rustdesk.RustDesk" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.rustdesk.RustDesk" class="install button small hollow winblows">Install</a>
                     <a href="https://rustdesk.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5682,7 +5708,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.anydesk.Anydesk" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.anydesk.Anydesk" class="install button small hollow winblows">Install</a>
                     <a href="https://anydesk.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5705,7 +5731,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.remmina.Remmina" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.remmina.Remmina" class="install button small hollow winblows">Install</a>
                     <a href="https://www.remmina.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5727,7 +5753,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.devolutions.RDM" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.devolutions.RDM" class="install button small hollow winblows">Install</a>
                     <a href="https://devolutions.net/remote-desktop-manager/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5802,7 +5828,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.bitwig.BitwigStudio" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.bitwig.BitwigStudio" class="install button small hollow winblows">Install</a>
                     <a href="https://www.bitwig.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5821,7 +5847,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://fm.reaper.Reaper" class="button small hollow winblows">Install</a>
+                    <a href="appstream://fm.reaper.Reaper" class="install button small hollow winblows">Install</a>
                     <a href="https://www.reaper.fm" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5841,7 +5867,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.zrythm.Zrythm" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.zrythm.Zrythm" class="install button small hollow winblows">Install</a>
                     <a href="https://www.zrythm.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5879,7 +5905,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.ardour.Ardour" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.ardour.Ardour" class="install button small hollow winblows">Install</a>
                     <a href="https://ardour.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5898,7 +5924,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.mixxx.Mixxx" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.mixxx.Mixxx" class="install button small hollow winblows">Install</a>
                     <a href="https://mixxx.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5918,7 +5944,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.audacityteam.Audacity" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.audacityteam.Audacity" class="install button small hollow winblows">Install</a>
                     <a href="https://www.audacityteam.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -5937,7 +5963,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.tenacityaudio.Tenacity" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.tenacityaudio.Tenacity" class="install button small hollow winblows">Install</a>
                     <a href="https://tenacityaudio.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6028,7 +6054,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.blender.Blender" class="install button small hollow winblows">Install</a>
                     <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6050,7 +6076,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.kdenlive" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kde.kdenlive" class="install button small hollow winblows">Install</a>
                     <a href="https://kdenlive.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6071,7 +6097,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.jliljebl.Flowblade" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.jliljebl.Flowblade" class="install button small hollow winblows">Install</a>
                     <a href="https://jliljebl.github.io/flowblade/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6091,7 +6117,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.shotcut.Shotcut" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.shotcut.Shotcut" class="install button small hollow winblows">Install</a>
                     <a href="https://www.shotcut.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6114,7 +6140,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.pitivi.Pitivi" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.pitivi.Pitivi" class="install button small hollow winblows">Install</a>
                     <a href="https://www.pitivi.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6136,7 +6162,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.olivevideoeditor.Olive" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.olivevideoeditor.Olive" class="install button small hollow winblows">Install</a>
                     <a href="https://olivevideoeditor.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6158,7 +6184,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.openshot.OpenShot" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.openshot.OpenShot" class="install button small hollow winblows">Install</a>
                     <a href="https://www.openshot.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -6186,7 +6212,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://no.mifi.losslesscut" class="button small hollow winblows">Install</a>
+                    <a href="appstream://no.mifi.losslesscut" class="install button small hollow winblows">Install</a>
                     <a href="https://mifi.no/losslesscut/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6211,7 +6237,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.gitlab.adhami3310.Footage" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.gitlab.adhami3310.Footage" class="install button small hollow winblows">Install</a>
                     <a href="https://gitlab.com/adhami3310/Footage" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6231,7 +6257,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.ozmartians.VidCutter" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.ozmartians.VidCutter" class="install button small hollow winblows">Install</a>
                     <a href="https://vidcutter.ozmartians.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6252,7 +6278,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gnome.gitlab.YaLTeR.VideoTrimmer" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gnome.gitlab.YaLTeR.VideoTrimmer" class="install button small hollow winblows">Install</a>
                     <a href="https://gitlab.gnome.org/YaLTeR/video-trimmer" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6308,7 +6334,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://fr.handbrake.ghb" class="button small hollow winblows">Install</a>
+                    <a href="appstream://fr.handbrake.ghb" class="install button small hollow winblows">Install</a>
                     <a href="https://handbrake.fr/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6334,7 +6360,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.natesales.Aviator" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.natesales.Aviator" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/gianni-rosato/aviator" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6360,7 +6386,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://github.com/rust-av/Av1an" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6387,7 +6413,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://ffmpeg.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6420,7 +6446,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.gitlab.adhami3310.Converter" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.gitlab.adhami3310.Converter" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.gnome.org/Converter/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6438,7 +6464,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gimp.GIMP" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gimp.GIMP" class="install button small hollow winblows">Install</a>
                     <a href="https://www.gimp.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6463,7 +6489,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://eu.codepoems.xl-converter" class="button small hollow winblows">Install</a>
+                    <a href="appstream://eu.codepoems.xl-converter" class="install button small hollow winblows">Install</a>
                     <a href="https://codepoems.eu/xl-converter" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6485,7 +6511,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://imagemagick.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6531,7 +6557,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.blender.Blender" class="install button small hollow winblows">Install</a>
                     <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6635,7 +6661,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://de.bforartists.Bforartists" class="button small hollow winblows">Install</a>
+                    <a href="appstream://de.bforartists.Bforartists" class="install button small hollow winblows">Install</a>
                     <a href="https://www.bforartists.de" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6701,7 +6727,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.blender.Blender" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.blender.Blender" class="install button small hollow winblows">Install</a>
                     <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6742,7 +6768,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.freecad.FreeCAD" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.freecad.FreeCAD" class="install button small hollow winblows">Install</a>
                     <a href="https://www.freecad.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6760,7 +6786,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kicad.KiCad" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kicad.KiCad" class="install button small hollow winblows">Install</a>
                     <a href="https://www.kicad.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -6820,7 +6846,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.librecad.librecad" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.librecad.librecad" class="install button small hollow winblows">Install</a>
                     <a href="https://librecad.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -6939,7 +6965,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.godotengine.Godot" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.godotengine.Godot" class="install button small hollow winblows">Install</a>
                     <a href="https://godotengine.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -7044,7 +7070,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.upbge.UPBGE" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.upbge.UPBGE" class="install button small hollow winblows">Install</a>
                     <a href="https://upbge.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7063,7 +7089,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.wonderlandengine.editor" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.wonderlandengine.editor" class="install button small hollow winblows">Install</a>
                     <a href="https://wonderlandengine.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7153,7 +7179,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.vscodium.codium" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.vscodium.codium" class="install button small hollow winblows">Install</a>
                     <a href="https://vscodium.com" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7173,7 +7199,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.visualstudio.code" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.visualstudio.code" class="install button small hollow winblows">Install</a>
                     <a href="https://code.visualstudio.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7195,7 +7221,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://dev.zed.Zed" class="button small hollow winblows">Install</a>
+                    <a href="appstream://dev.zed.Zed" class="install button small hollow winblows">Install</a>
                     <a href="https://zed.dev/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7215,7 +7241,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://dev.lapce.lapce" class="button small hollow winblows">Install</a>
+                    <a href="appstream://dev.lapce.lapce" class="install button small hollow winblows">Install</a>
                     <a href="https://lap.dev/lapce/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7254,7 +7280,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.GoLand" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.GoLand" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/go/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7291,7 +7317,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.cudatext.CudaText-Qt" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.cudatext.CudaText-Qt" class="install button small hollow winblows">Install</a>
                     <a href="https://cudatext.github.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7311,7 +7337,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.kde.kate" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.kde.kate" class="install button small hollow winblows">Install</a>
                     <a href="https://kate-editor.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7329,7 +7355,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.howl.Editor" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.howl.Editor" class="install button small hollow winblows">Install</a>
                     <a href="https://howl.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7413,7 +7439,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.google.AndroidStudio" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.google.AndroidStudio" class="install button small hollow winblows">Install</a>
                     <a href="https://developer.android.com/studio" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7432,7 +7458,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.GoLand" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.GoLand" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/go/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7451,7 +7477,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.RustRover" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.RustRover" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/rust/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7470,7 +7496,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.PyCharm-Professional" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.PyCharm-Professional" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/pycharm/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7489,7 +7515,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.RubyMine" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.RubyMine" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/ruby/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7509,7 +7535,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.IntelliJ-IDEA-Ultimate" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.IntelliJ-IDEA-Ultimate" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/idea/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7528,7 +7554,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.PhpStorm" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.PhpStorm" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/phpstorm/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7547,7 +7573,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.WebStorm" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.WebStorm" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/webstorm/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7567,7 +7593,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.CLion" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.CLion" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/clion/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7586,7 +7612,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.jetbrains.Rider" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.jetbrains.Rider" class="install button small hollow winblows">Install</a>
                     <a href="https://www.jetbrains.com/rider/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7607,7 +7633,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.one_ware.OneWare" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.one_ware.OneWare" class="install button small hollow winblows">Install</a>
                     <a href="https://one-ware.com/studio" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7626,7 +7652,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.qt.QtCreator" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.qt.QtCreator" class="install button small hollow winblows">Install</a>
                     <a href="https://www.qt.io/product/development-tools" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7645,7 +7671,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.gnome.Builder" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.gnome.Builder" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.gnome.org/Builder/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7670,7 +7696,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.eclipse.Java" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.eclipse.Java" class="install button small hollow winblows">Install</a>
                     <a href="https://eclipseide.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7693,7 +7719,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.apache.netbeans" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.apache.netbeans" class="install button small hollow winblows">Install</a>
                     <a href="https://netbeans.apache.org/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7758,7 +7784,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a href="https://docs.helix-editor.com/package-managers.html" class="button small hollow winblows">Install</a>
+                    <a href="https://docs.helix-editor.com/package-managers.html" class="install button small hollow winblows">Install</a>
                     <a href="https://helix-editor.com/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7796,7 +7822,7 @@
                         <input type="text" readonly id="flatpak-unavailable" value="Use Package Manager" />
                         <button><i class='bx bx-copy' ></i></button>
                     </div>
-                    <a class="button small hollow winblows unavailable">Install</a>
+                    <a class="install button small hollow winblows unavailable">Install</a>
                     <a href="https://www.vim.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7840,7 +7866,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://me.iepure.devtoolbox" class="button small hollow winblows">Install</a>
+                    <a href="appstream://me.iepure.devtoolbox" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/aleiepure/devtoolbox" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
                 
@@ -7857,7 +7883,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.zefr0x.hashes" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.zefr0x.hashes" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/zefr0x/hashes" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7874,7 +7900,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.github.alecaddd.sequeler" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.github.alecaddd.sequeler" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/Alecaddd/sequeler" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7891,7 +7917,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://dev.restfox.Restfox" class="button small hollow winblows">Install</a>
+                    <a href="appstream://dev.restfox.Restfox" class="install button small hollow winblows">Install</a>
                     <a href="https://docs.restfox.dev" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7941,7 +7967,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.missioncenter.MissionCenter" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.missioncenter.MissionCenter" class="install button small hollow winblows">Install</a>
                     <a href="https://missioncenter.io" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7958,7 +7984,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://net.nokyan.Resources" class="button small hollow winblows">Install</a>
+                    <a href="appstream://net.nokyan.Resources" class="install button small hollow winblows">Install</a>
                     <a href="https://apps.gnome.org/Resources/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7975,7 +8001,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.flattool.Warehouse" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.flattool.Warehouse" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/flattool/warehouse" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -7992,7 +8018,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.github.tchx84.Flatseal" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.github.tchx84.Flatseal" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/tchx84/flatseal" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -8009,7 +8035,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.antimicrox.antimicrox" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.antimicrox.antimicrox" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/AntiMicroX/antimicrox/" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -8027,7 +8053,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://io.github.berarma.Oversteer" class="button small hollow winblows">Install</a>
+                    <a href="appstream://io.github.berarma.Oversteer" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/berarma/oversteer" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -8045,7 +8071,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://xyz.z3ntu.razergenie" class="button small hollow winblows">Install</a>
+                    <a href="appstream://xyz.z3ntu.razergenie" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/z3ntu/RazerGenie" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -8063,7 +8089,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://com.core447.StreamController" class="button small hollow winblows">Install</a>
+                    <a href="appstream://com.core447.StreamController" class="install button small hollow winblows">Install</a>
                     <a href="https://github.com/StreamController/StreamController" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -8081,7 +8107,7 @@
                         <button><i class='bx bx-copy' ></i></button>
                         <span>Copy Command</span>
                     </div>
-                    <a href="appstream://org.openrgb.OpenRGB" class="button small hollow winblows">Install</a>
+                    <a href="appstream://org.openrgb.OpenRGB" class="install button small hollow winblows">Install</a>
                     <a href="https://openrgb.org" class="button small hollow terminal" target="_blank">Website</a>
                 </item>
 
@@ -8303,7 +8329,7 @@
         
     </main>
 
-    <footer>
+    <footer class="footer">
         <row>
             <logo>
                 <a href="https://yearofthelinuxdesktop.net">Year of the Linux Desktop</a>
