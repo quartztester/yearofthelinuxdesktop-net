@@ -1003,11 +1003,13 @@ footer a:hover {text-decoration: underline;}
 
 @media only screen and (max-device-width:750px),only screen and (max-width:750px) {
 
+    .main-content {align-items: normal;}
+
     items tags {
         flex: 2 1;
     }
 
-    footer {padding-bottom: 30px;height: auto;}
+    footer {padding-bottom: 30px;height: auto;align-self: center;}
     footer row {
         flex-flow: column;
         justify-content: center;
@@ -1025,7 +1027,7 @@ footer a:hover {text-decoration: underline;}
 @media only screen and (max-device-width:500px),only screen and (max-width:500px) {
 
     ::-webkit-scrollbar {width: 10px;}
-    .main-content { padding: 15px 0px;}
+    .main-content { padding: 15px 0px;overflow-x: hidden;}
 
     item pre-x {display: none !important;}
 
