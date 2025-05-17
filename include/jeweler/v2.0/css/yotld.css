@@ -25,7 +25,7 @@
     --neutron: 222, 222, 222;
   }
 
-body {display: flex;flex-flow: column;align-items: center;color: rgb(var(--neutron));}
+body {display: flex;flex-flow: row;color: rgb(var(--neutron));height: 100vh;width: 100vw; overflow: hidden;}
 body.lcd_void {background-color: #12141e;}
 
 ::-webkit-scrollbar {width: 20px;}
@@ -377,7 +377,7 @@ topbar logo span {
 topbar logo .logo-square {max-height: 48px;}
 topbar logo .logo-text {max-height: 34px;padding-left: 10px;}
 
-topbar menu_button {display: none;font-size: 44px;padding-top: 3px;padding-right: 3px;cursor: pointer;}
+menu_button {display: none;font-size: 44px;padding-top: 3px;padding-right: 3px;cursor: pointer;}
 
 main_menu {flex: 2 1}
 main_menu nav {
@@ -405,22 +405,21 @@ main_menu nav a {
     padding: 10px 3px;
 }
 main_menu nav a:hover {color: rgb(var(--loonix));border-bottom: 4px solid rgb(var(--loonix));}
+main_menu nav a.active {color: rgb(var(--loonix));border-bottom: 4px solid rgb(var(--loonix));}
 main_menu nav a i {margin-right: 5px;}
 main_menu nav span {flex: 2 2}
 
 /* SIDEBAR AND NAVIGATION */
 
 sidebar {
-    display: none;
+    display: flex;
     flex-flow: column;
-    height: 100%;
-    flex: 0 0 100%;
-    width: 100%;
+    height: 100vh;
+    flex: 0 0 300px;
+    width: 300px;
     padding: 15px 0px;
-    margin-top: 15px;
-    margin-bottom: -20px;
     border-right: none;
-    max-height: calc(100vh - 150px);
+    background: rgba(0,0,0,0.3);
 }
 
 sidebar nav_scroll {
@@ -432,9 +431,21 @@ sidebar nav_scroll {
 }
 
 sidebar nav_title {
-    padding: 5px 30px;
-    font-weight: 500;
-    font-size: 0.9em;
+    padding: 5px 30px 15px;
+    font-weight: 600;
+    font-size: 1.4em;
+    color: rgb(var(--loonix));
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: flex;
+    flex-flow: column;
+}
+
+sidebar nav_title a {display: flex;flex-flow: row;align-items: center;}
+sidebar nav_title > span {
+    font-size: 12px;
+    color: #c2c2c2;
+    margin-top: 10px;
 }
 
 sidebar nav {
@@ -445,8 +456,9 @@ sidebar nav {
 
 sidebar nav a {
     display: inherit;
-    border-bottom: 1px solid rgba(var(--nebula), 0.3);
+    border-right: 4px solid transparent;
     padding: 15px 30px;
+    transition: all 200ms ease-in-out;
 }
 
 sidebar nav item,sidebar suite_nav item {
@@ -457,18 +469,19 @@ sidebar nav item,sidebar suite_nav item {
     font-weight: 500;
     
 }
-sidebar nav:first-child {border-top: 1px solid rgba(var(--nebula), 0.3);}
 
 sidebar nav item i,sidebar suite_nav item i {
     padding-right: 20px;
 }
 
-sidebar nav item:hover,sidebar suite_nav item:hover {
-    background-color: rgba(var(--nebula), 0.2);
+sidebar nav a:hover,sidebar suite_nav a:hover {
+    background-color: rgba(var(--nebula), 0.07);
+    border-right-color: rgba(var(--loonix),1);
 }
 
-sidebar nav item.active {
-    background: #212229;
+sidebar nav a.active {
+    background-color: rgba(var(--nebula), 0.1);
+    border-right-color: rgba(var(--terminal),1);
 }
 
 sidebar suite_nav {
@@ -490,12 +503,20 @@ topbar main_menu nav a.portal:hover {
 }
 
 
+.main-content {
+    display: flex;
+    flex-flow: column;
+    flex:auto;
+    height: 100vh;
+    overflow: scroll;
+    align-items: center;
+}
 
 main {
     flex: 2 1;
     display: flex;
     flex-flow: column;
-    width: 1250px;
+    max-width: 1300px;
 }
 
 featured {
@@ -599,7 +620,7 @@ or-line::after {
     top: 6px;
 }
 
-box-section {
+box-table {
     display: flex;
     flex-flow: column;
     padding: 14px;
@@ -609,11 +630,11 @@ box-section {
     background: rgba(var(--terminal),0.02);
     transition: all 300ms ease-in-out;
 }
-box-section.nebula {border: 1px solid rgba(var(--nebula),0.4);background: rgba(var(--nebula),0.02);}
-box-section:hover {box-shadow: 0px 1px 15px -3px rgba(var(--terminal),0.4);}
-box-section.nebula:hover {box-shadow: 0px 1px 15px -3px rgba(var(--nebula),0.4);}
+box-table.nebula {border: 1px solid rgba(var(--nebula),0.4);background: rgba(var(--nebula),0.02);}
+box-table:hover {box-shadow: 0px 1px 15px -3px rgba(var(--terminal),0.4);}
+box-table.nebula:hover {box-shadow: 0px 1px 15px -3px rgba(var(--nebula),0.4);}
 
-box-section box-meta {
+box-table box-meta {
     padding: 7px 7px 15px;
     margin-bottom: 10px;
     display: flex;
@@ -621,17 +642,17 @@ box-section box-meta {
     align-items: center;
     border-bottom: 1px solid rgba(var(--terminal),0.4);
 }
-box-section.nebula box-meta {border-bottom: 1px solid rgba(var(--nebula),0.4);}
-box-section box-meta name {
+box-table.nebula box-meta {border-bottom: 1px solid rgba(var(--nebula),0.4);}
+box-table box-meta name {
     flex: 1 1 260px;
     font-size: 20px;
     color: rgb(var(--terminal));
     text-transform: uppercase;
 }
-box-section.nebula box-meta name {color: rgb(var(--nebula));}
+box-table.nebula box-meta name {color: rgb(var(--nebula));}
 
-box-section items {display: flex; flex-flow: column;}
-box-section items item {
+box-table items {display: flex; flex-flow: column;}
+box-table items item {
     display: flex;
     flex-flow: row;
     justify-content: center;
@@ -641,14 +662,14 @@ box-section items item {
     transition: all 200ms ease-in-out;
     opacity: 1;
 }
-box-section items item > i {
+box-table items item > i {
     font-size: 20px;
     padding-right: 10px;
 }
-box-section items item:hover {background: rgba(var(--terminal), 0.1);opacity: 1;}
-box-section.nebula items item:hover {background: rgba(var(--nebula), 0.1);opacity: 1;}
+box-table items item:hover {background: rgba(var(--terminal), 0.1);opacity: 1;}
+box-table.nebula items item:hover {background: rgba(var(--nebula), 0.1);opacity: 1;}
 
-box-section items item pre-x {
+box-table items item pre-x {
     flex: 1 0;
     font-weight: 600;
     color: rgb(var(--terminal));
@@ -657,7 +678,7 @@ box-section items item pre-x {
     text-transform: uppercase;
 }
 
-box-section items item pre-status {
+box-table items item pre-status {
     flex: 0 0 50px;
     font-weight: 600;
     font-size: 28px;
@@ -667,17 +688,17 @@ box-section items item pre-status {
     text-transform: uppercase;
 }
 
-box-section.nebula items item pre-x {color: rgb(var(--nebula));}
+box-table.nebula items item pre-x {color: rgb(var(--nebula));}
 
-box-section items item item-meta {
+box-table items item item-meta {
     display: flex;
     flex-flow: column;
     flex: 2 1;
     margin-right: 15px;
 }
-box-section items item item-meta name {font-weight: 600;text-transform: uppercase;color: rgb(var(--neutron));}
-box-section items item item-meta detail {font-size: 13px;font-weight: 100;opacity: 0.7;text-transform: uppercase;}
-box-section items item > name {flex: 1 1 100px;font-weight: 600;}
+box-table items item item-meta name {font-weight: 600;text-transform: uppercase;color: rgb(var(--neutron));}
+box-table items item item-meta detail {font-size: 13px;font-weight: 100;opacity: 0.7;text-transform: uppercase;}
+box-table items item > name {flex: 1 1 100px;font-weight: 600;}
 
 
 tags {flex: 5 1;align-content: center;display: flex;flex-flow: wrap;}
@@ -701,9 +722,9 @@ tags tag i {
 }
 
 
-box-section items item bar-wrapper {height: 40px; width: 100%;border-radius: 6px;}
-box-section items item bar-wrapper:hover {background: none !important;}
-box-section items item bar-wrapper bar {
+box-table items item bar-wrapper {height: 40px; width: 100%;border-radius: 6px;}
+box-table items item bar-wrapper:hover {background: none !important;}
+box-table items item bar-wrapper bar {
     height: 100%;
     display: flex;
     flex-flow: row;
@@ -715,16 +736,16 @@ box-section items item bar-wrapper bar {
     text-shadow: 1px 1px 1px rgb(255 255 255 / 40%);
 }
 
-box-section items item bar-wrapper bar name {display: flex;align-items: center;font-weight: 600;color: rgba(var(--void), 1)}
-box-section items item bar-wrapper bar name i {padding-right: 10px;}
-box-section items item bar-wrapper bar per {font-weight: 400;color: rgba(var(--void), 1)}
-box-section items item bar-wrapper bar per::after {content: "%";}
+box-table items item bar-wrapper bar name {display: flex;align-items: center;font-weight: 600;color: rgba(var(--void), 1)}
+box-table items item bar-wrapper bar name i {padding-right: 10px;}
+box-table items item bar-wrapper bar per {font-weight: 400;color: rgba(var(--void), 1)}
+box-table items item bar-wrapper bar per::after {content: "%";}
 
-box-section items item .button.small {margin-left: 15px;flex: 0 0 82px;padding: 4px 15px;}
+box-table items item .button.small {margin-left: 15px;flex: 0 0 82px;padding: 4px 15px;}
 
 
 
-box-section box-notes {
+box-table box-notes {
     display: flex;
     flex-flow: row;
     justify-content: space-between;
@@ -732,269 +753,17 @@ box-section box-notes {
     margin-top: 10px;
     padding: 22px 7px 7px;
 }
-box-section.nebula box-notes {border-top: 1px solid rgba(var(--nebula),0.4);}
-box-section box-notes notes {
+box-table.nebula box-notes {border-top: 1px solid rgba(var(--nebula),0.4);}
+box-table box-notes notes {
     flex: 2 1;
     padding-right: 30px;
 }
 
-box-section box-notes notes h4 {margin: 0; font-size: 16px;color: rgb(var(--terminal))}
-box-section.nebula box-notes notes h4 {margin: 0; font-size: 16px;color: rgb(var(--nebula))}
-box-section box-notes notes p {font-size: 16px;font-weight: 400;}
+box-table box-notes notes h4 {margin: 0; font-size: 16px;color: rgb(var(--terminal))}
+box-table.nebula box-notes notes h4 {margin: 0; font-size: 16px;color: rgb(var(--nebula))}
+box-table box-notes notes p {font-size: 16px;font-weight: 400;}
 
 
-
-
-
-builds {}
-builds build {
-    display: flex;
-    flex-flow: column;
-    padding: 14px;
-    border: 1px solid rgba(var(--terminal),0.4);
-    border-radius: 2px;
-    margin-bottom: 20px;
-    background: rgba(var(--terminal),0.02);
-    transition: all 300ms ease-in-out;
-}
-builds.gaming build {
-    border: 1px solid rgba(var(--terminal),0.4);
-    background: rgba(var(--terminal),0.02);
-}
-builds.workstations build {
-    border: 1px solid rgba(var(--winblows),0.4);
-    background: rgba(var(--winblows),0.02);
-}
-builds build:hover {
-    box-shadow: 0px 1px 15px -3px rgba(var(--terminal),0.4);
-}
-builds.gaming build:hover {
-    box-shadow: 0px 1px 15px -3px rgba(var(--terminal),0.4);
-}
-builds.workstations build:hover {
-    box-shadow: 0px 1px 15px -3px rgba(var(--winblows),0.4);
-}
-builds build build-meta {
-    padding: 7px 7px 15px;
-    margin-bottom: 10px;
-    display: flex;
-    flex-flow: row;
-    align-items: center;
-    border-bottom: 1px solid rgba(var(--terminal),0.4);
-}
-builds.workstations build build-meta {border-bottom: 1px solid rgba(var(--winblows),0.4);}
-builds build build-meta name {
-    flex: 1 1 260px;
-    font-size: 20px;
-    color: rgb(var(--terminal));
-    text-transform: uppercase;
-}
-builds.workstations build build-meta name {color: rgb(var(--winblows));}
-builds build build-meta graphics {
-    flex: 2 1 200px;
-    color: rgb(var(--loonix));
-    text-transform: uppercase;
-}
-builds build build-meta cost {
-    font-size: 20px;
-    color: rgb(var(--halt));
-    text-transform: uppercase;
-}
-
-builds build parts {
-    display: flex;
-    flex-flow: column;
-}
-builds build parts part {
-    padding: 10px;
-    display: flex;
-    flex-flow: row;
-    align-items: center;
-    border-radius: 5px;
-    transition: all 200ms ease-in-out;
-}
-builds build parts part:hover {background: rgba(var(--terminal), 0.08)}
-builds.workstations build parts part:hover {background: rgba(var(--winblows), 0.08)}
-builds build parts part type {
-    flex: 0 0 100px;
-    font-weight: 300;
-    color: rgb(var(--terminal));
-    display: flex;
-    align-items: center;
-}
-builds.workstations build parts part type {color: rgb(var(--winblows));}
-builds build parts part type i {padding-right: 10px;}
-builds build parts part part-detail {
-    display: flex;
-    flex-flow: column;
-    flex: 1 1 100px;
-}
-builds build parts part part-detail name {font-weight: 600;text-transform: uppercase;color: rgb(var(--loonix));}
-builds build parts part part-detail model {font-size: 13px;font-weight: 100;opacity: 0.7;text-transform: uppercase;}
-builds build parts part > name {flex: 1 1 100px;font-weight: 600;}
-builds build parts part notes {flex: 2 1 100px;}
-builds build parts part notes span {
-    padding: 2px 8px;
-    border-radius: 15px;
-    border: 1px solid rgba(255,255,255,0.15);
-    background: rgba(255,255,255,0.05);
-    font-size: 12px;
-}
-builds build parts part cost {
-    justify-self: flex-end;
-    font-weight: 400;
-    color: rgb(var(--loonix));
-}
-
-builds build build-notes {
-    display: flex;
-    flex-flow: row;
-    justify-content: space-between;
-    border-top: 1px solid rgba(var(--terminal),0.4);
-    margin-top: 10px;
-    padding: 22px 7px 7px;
-}
-builds.workstations build build-notes {border-top: 1px solid rgba(var(--winblows),0.4);}
-builds build build-notes notes {
-    flex: 2 1;
-    padding-right: 30px;
-}
-
-builds build build-notes notes h4 {margin: 0; font-size: 16px;color: rgb(var(--terminal))}
-builds.workstations build build-notes notes h4 {margin: 0; font-size: 16px;color: rgb(var(--winblows))}
-builds build build-notes notes p {font-size: 14px;font-weight: 200;}
-builds build build-notes build-link {
-    flex: 1 1 160px;
-    max-width: 170px;
-    max-height: 50px;
-    margin-left: 15px;
-}
-
-systems {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-}
-systems system {
-    display: flex;
-    flex: 1 1 400px;
-    margin: 0 8px;
-    flex-flow: column;
-    padding: 14px;
-    border: 1px solid rgba(var(--nebula),0.4);
-    border-radius: 2px;
-    margin-bottom: 20px;
-    background: rgba(var(--nebula),0.02);
-    transition: all 300ms ease-in-out;
-}
-systems system:hover {
-    box-shadow: 0px 1px 15px -3px rgba(var(--nebula),0.4);
-}
-systems system heading {
-    padding: 7px 7px 15px;
-    margin-bottom: 10px;
-    display: flex;
-    flex-flow: row;
-    align-items: center;
-    border-bottom: 1px solid rgba(var(--nebula),0.4);
-}
-systems system heading name {
-    flex: 0 1 150px;
-    font-size: 20px;
-    color: rgb(var(--nebula));
-    text-transform: uppercase;
-}
-systems system heading size {
-    flex: 2 1 200px;
-    color: rgb(var(--terminal));
-    text-transform: uppercase;
-}
-systems system heading cost {
-    font-size: 20px;
-    color: rgb(var(--halt));
-    text-transform: uppercase;
-}
-
-systems system specs {
-    display: flex;
-    flex-flow: column;
-}
-systems system specs spec {
-    padding: 10px;
-    display: flex;
-    flex-flow: row;
-    align-items: center;
-    border-radius: 5px;
-    transition: all 200ms ease-in-out;
-}
-systems system specs spec.recommended {
-    /*border: 2px solid rgba(var(--loonix),0.2);*/
-    background: rgba(var(--loonix),0.08);
-}
-
-systems system specs spec.discontinued {
-    opacity: 0.5;
-}
-systems system specs spec:hover {background: rgba(var(--nebula), 0.08)}
-systems system specs spec type {
-    flex: 0 0 150px;
-    font-weight: 300;
-    color: rgb(var(--nebula));
-    display: flex;
-    align-items: center;
-}
-systems system specs spec.recommended type {color: rgb(var(--loonix));}
-systems system specs spec type i {padding-right: 10px;}
-systems system specs spec spec-detail {
-    display: flex;
-    flex-flow: column;
-    flex: 1 1 50px;
-}
-systems system specs spec spec-detail name {font-weight: 600;color: rgb(var(--loonix));}
-systems system specs spec spec-detail detail {font-size: 13px;font-weight: 100;opacity: 0.7;}
-systems system specs spec.discontinued spec-detail detail::after {
-    content: " - Discontinued";
-    color: rgb(var(--nebula));
-    text-transform: uppercase;
-    font-weight: 900;
-}
-systems system specs spec > name {flex: 1 1 100px;font-weight: 600;}
-systems system specs spec notes {flex: 2 1 200px;justify-self: flex-end;}
-systems system specs spec notes span {
-    padding: 2px 8px;
-    border-radius: 15px;
-    border: 1px solid rgba(255,255,255,0.15);
-    background: rgba(255,255,255,0.05);
-    font-size: 12px;
-}
-systems system specs spec cost {
-    flex: 0 0 100px;
-    font-weight: 400;
-    color: rgb(var(--loonix));
-}
-
-systems system specs spec.discontinued cost {color: rgb(var(--neutron));}
-
-systems system system-notes {
-    display: flex;
-    flex-flow: row;
-    justify-content: space-between;
-    border-top: 1px solid rgba(var(--nebula),0.4);
-    margin-top: 10px;
-    padding: 22px 7px 7px;
-}
-systems system system-notes notes {
-    flex: 2 1;
-    padding-right: 50px;
-}
-
-systems system system-notes notes h4 {margin: 0; font-size: 16px;color: rgb(var(--terminal))}
-systems system system-notes notes p {font-size: 14px;font-weight: 200;}
-systems system system-notes view-link {
-    flex: 1 1 190px;
-    max-width: 190px;
-    max-height: 50px;
-}
 
 notices {
     display: flex;
@@ -1091,11 +860,11 @@ faq item answer:before {
 footer {
     display: flex;
     flex-flow: column;
-    width: 1250px;
+    flex: 1 1;
+    width: 85%;
     height: 300px;
     padding: 30px 0px;
-    margin-top: 50px;
-    border-top: 1px solid rgba(var(--nebula),0.3);
+    margin: 100px 0px;
 }
 footer row {
     display: flex;
@@ -1165,7 +934,36 @@ footer a:hover {text-decoration: underline;}
 }
 
 @media only screen and (max-device-width:1095px),only screen and (max-width:1070px) {
-    sidebar {display: none;}
+    sidebar {
+        display: none;
+        flex-flow: column;
+        height: 100%;
+        flex: 0 0 100%;
+        width: 100%;
+        padding: 15px 0px;
+        margin-top: 15px;
+        margin-bottom: -20px;
+        border-right: none;
+        max-height: calc(100vh - 150px);
+    }
+    sidebar nav a {
+        display: inherit;
+        border-bottom: 1px solid rgba(var(--nebula), 0.3);
+        padding: 15px 30px;
+    }
+
+    sidebar nav item,sidebar suite_nav item {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        font-size: 1.2em;
+        font-weight: 500;
+        
+    }
+    sidebar nav:first-child {border-top: 1px solid rgba(var(--nebula), 0.3);}
+    sidebar nav item, sidebar suite_nav item {font-size: 1.4em;}
+    sidebar app_info {font-size: 1.1em;}
+    sidebar logo {display: none}
     featured featured-content h1 {font-size: 2.2em;text-align: center;}
     featured featured-content answer {font-size: 1.6em;text-align: center;}
     tags {flex-flow: column !important;}
@@ -1200,9 +998,7 @@ footer a:hover {text-decoration: underline;}
     topbar menu_button {
         display: flex;
     }
-    sidebar nav item, sidebar suite_nav item {font-size: 1.4em;}
-    sidebar app_info {font-size: 1.1em;}
-    sidebar logo {display: none}
+    
 
 }
 

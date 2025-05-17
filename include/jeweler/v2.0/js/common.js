@@ -25,3 +25,38 @@ let playVid = (vidId) => {
   const vid = document.getElementById(vidId);
   vid.play();
 };
+
+document.addEventListener("DOMContentLoaded", function () {
+  // Assume this is your scroll container (the main content area)
+  const mainContent = document.querySelector('.main-content');
+  const sections = mainContent.querySelectorAll("section");
+  const navLinks = document.querySelectorAll("nav a");
+
+  const observerOptions = {
+    root: mainContent, // set the scroll container as the root
+    rootMargin: '0px 0px -70% 0px', // adjust as needed
+    threshold: 0
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    // Filter out entries that are not intersecting
+    const visibleEntries = entries.filter(entry => entry.isIntersecting);
+
+    if (visibleEntries.length) {
+      // Determine the most visible section by comparing intersection ratios.
+      const mostVisible = visibleEntries.reduce((prev, curr) =>
+        (curr.intersectionRatio > prev.intersectionRatio ? curr : prev)
+      );
+      const activeId = mostVisible.target.getAttribute("id");
+
+      navLinks.forEach(link => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
+      });
+    }
+  }, observerOptions);
+
+  // Start observing each section within the main content
+  sections.forEach(section => {
+    observer.observe(section);
+  });
+});
