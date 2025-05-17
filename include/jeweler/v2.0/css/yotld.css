@@ -264,6 +264,7 @@ button.small, .button.small {
     cursor: pointer;
     display: flex;
     align-items: center;
+    justify-self: end;
 }
 
 button i, .button i {
