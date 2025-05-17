@@ -1027,7 +1027,7 @@ footer a:hover {text-decoration: underline;}
     ::-webkit-scrollbar {width: 10px;}
     .main-content { padding: 15px 0px;}
 
-    item pre-x {display: none;}
+    item pre-x {display: none !important;}
 
     menu_button {
         right: 15px;
