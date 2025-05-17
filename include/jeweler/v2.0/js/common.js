@@ -9,8 +9,9 @@ function sidebarmenu() {
 				sidebar.classList.toggle('fadeinfast');
 				document.getElementsByClassName('main-content')[0].classList.toggle('hide');
 		} else {
-				sidebar.classList.toggle('showflex');
+				
 				if (computedMaincontent.display === 'none') {
+					sidebar.classList.toggle('showflex');
 					document.getElementsByClassName('main-content')[0].classList.toggle('hide');
 				}
 		}
