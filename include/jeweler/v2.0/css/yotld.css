@@ -28,7 +28,8 @@
 body {display: flex;flex-flow: row;color: rgb(var(--neutron));height: 100vh;width: 100vw; overflow: hidden;}
 body.lcd_void {background-color: #12141e;}
 
-::-webkit-scrollbar {width: 20px;}
+
+::-webkit-scrollbar {width: 8px;}
 ::-webkit-scrollbar-track {border-radius: 3px;padding: 3px;background: rgba(0,0,0,0.2); }
 ::-webkit-scrollbar-thumb {border-radius: 2px;min-height: 40px; background: rgba(var(--terminal), 1);}
 
@@ -442,14 +443,6 @@ sidebar {
     background: rgba(0,0,0,0.3);
 }
 
-sidebar nav_scroll {
-    display: flex;
-    flex-flow: column;
-    flex: 2 2;
-    overflow-y: auto;
-    overflow-x: hidden;
-}
-
 sidebar nav_title {
     padding: 5px 30px 15px;
     font-weight: 600;
@@ -459,6 +452,7 @@ sidebar nav_title {
     letter-spacing: 2px;
     display: flex;
     flex-flow: column;
+    flex: 0 0;
 }
 
 sidebar nav_title a {display: flex;flex-flow: row;align-items: center;}
@@ -468,17 +462,31 @@ sidebar nav_title > span {
     margin-top: 10px;
 }
 
+sidebar nav_scroll {
+    display: flex;
+    flex-flow: column;
+    flex: 1 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    &::-webkit-scrollbar-thumb {border-radius: 2px;min-height: 40px; background: rgba(var(--starfield), 1);}
+}
+
 sidebar nav {
     display: flex;
     flex-flow: column;
     flex: 2 2;
 }
 
+sidebar nav .nav-spacer {
+    flex: 2 1;
+}
+
 sidebar nav a {
     display: inherit;
-    border-right: 4px solid transparent;
+    border-right: 8px solid transparent;
     padding: 15px 30px;
     transition: all 200ms ease-in-out;
+    flex: 0 0;
 }
 
 sidebar nav item,sidebar suite_nav item {
@@ -501,7 +509,7 @@ sidebar nav a:hover,sidebar suite_nav a:hover {
 
 sidebar nav a.active {
     background-color: rgba(var(--nebula), 0.1);
-    border-right-color: rgba(var(--terminal),1);
+    border-right-color: rgba(var(--winblows),1);
 }
 
 sidebar suite_nav {
@@ -509,6 +517,45 @@ sidebar suite_nav {
     flex-flow: column;
     flex: 0;
 }
+
+sidebar nav .subnav {
+    display: none;
+    flex-flow: column;
+    flex: 1 1 200px;
+    transition: all 200ms ease-in-out;
+    overflow-y: auto;
+    border-bottom: 1px dashed rgba(var(--winblows), 0.4);
+    box-shadow: inset 0px -10px 10px -5px rgba(var(--winblows), 0.2);
+    &::-webkit-scrollbar-thumb {border-radius: 2px;min-height: 40px; background: rgba(var(--starfield), 1);}
+}
+
+sidebar nav a.active + .subnav {display: flex;}
+
+sidebar nav .subnav a {
+    padding: 7px 30px 7px 40px;
+}
+
+sidebar nav .subnav a::before {
+    margin-right: 10px;
+    content: "";
+    font-family: boxicons !important;
+    font-weight: 400;
+    font-style: normal;
+    font-variant: normal;
+    text-rendering: auto;
+    display: flex;
+    align-self: center;
+    text-transform: none;
+    speak: none;
+    -webkit-font-smoothing: antialiased;
+}
+
+sidebar nav .subnav a.active {
+    background-color: rgba(var(--nebula), 0.1);
+    border-right-color: rgba(var(--terminal),1);
+}
+
+sidebar nav .subnav a strong {margin-right: 5px;}
 
 
 topbar main_menu nav a.portal {
@@ -531,6 +578,8 @@ topbar main_menu nav a.portal:hover {
     overflow: scroll;
     align-items: center;
     padding: 20px 40px;
+    scrollbar-width: 20px;
+    &::-webkit-scrollbar {width: 20px;}
 }
 
 main {

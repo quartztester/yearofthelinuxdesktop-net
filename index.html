@@ -39,12 +39,63 @@
         <nav_scroll>
             <nav>
                 <a href="#state" onclick="sidebarmenu()"><item><i class='bx bx-stats color winblows'></i> State</item></a>
+                <div class="subnav fadein" style="max-height: 69px;">
+                    <a href="#ease">Ease of Switch</a>
+                    <a href="#features">Features Status</a>
+                </div>
                 <a href="#why" onclick="sidebarmenu()"><item><i class='bx bx-comment-dots color loonix'></i> Why Linux</item></a>
                 <a href="#guide" onclick="sidebarmenu()"><item><i class='bx bx-toggle-right color terminal'></i> Switch Guide</item></a>
+                <div class="subnav fadein" style="max-height: 205px;">
+                    <a href="#step-0"><strong>Step 0</strong> - Preface</a>
+                    <a href="#step-1"><strong>Step 1</strong> - Pick Desktop</a>
+                    <a href="#step-2"><strong>Step 2</strong> - Pick Distro</a>
+                    <a href="#step-3"><strong>Step 3</strong> - Create Boot USB</a>
+                    <a href="#step-4"><strong>Step 4</strong> - Boot and Install</a>
+                    <a href="#step-5"><strong>Step 5</strong> - Stir and Enjoy</a>
+                </div>
                 <a href="#env" onclick="sidebarmenu()"><item><i class='bx bxs-window-alt color winblows'></i> Desktops</item></a>
                 <a href="#os" onclick="sidebarmenu()"><item><i class='bx bx-git-merge color terminal'></i> Distros</item></a>
                 <a href="#gaming" onclick="sidebarmenu()"><item><i class='bx bxs-joystick color nebula'></i> Gaming</item></a>
+                <div class="subnav fadein" style="max-height: 239px;">
+                    <a href="#gaming-resources">Gaming Resources</a>
+                    <a href="#gaming-desktops">Gaming Desktops</a>
+                    <a href="#gaming-distros">Gaming Distros</a>
+                    <a href="#apps-game-launchers">Game Launchers</a>
+                    <a href="#apps-game-emulation">Retro Game Emulation</a>
+                    <a href="#apps-game-streaming">Game Streaming</a>
+                    <a href="#apps-gaming-devices">Game Accessories</a>
+                </div>
                 <a href="#apps" onclick="sidebarmenu()"><item><i class='bx bxs-rocket color halt'></i> Apps</item></a>
+                <div class="subnav fadein">
+                    <a href="#gaming-apps">Gaming Apps</a>
+                    <a href="#apps-web-browsers">Web Browsers</a>
+                    <a href="#apps-office">Office Suites</a>
+                    <a href="#apps-pdf">PDFs</a>
+                    <a href="#apps-taxes">Taxes</a>
+                    <a href="#apps-email">Email</a>
+                    <a href="#apps-calendar">Calendar</a>
+                    <a href="#apps-messaging">Messaging</a>
+                    <a href="#apps-notes">Notes</a>
+                    <a href="#apps-tasks">Tasks</a>
+                    <a href="#apps-finance">Finance & Accounting</a>
+                    <a href="#apps-video">Video Players</a>
+                    <a href="#apps-music">Music Players</a>
+                    <a href="#apps-image-editors">Image Editors</a>
+                    <a href="#apps-drawing">Painting & Drawing</a>
+                    <a href="#apps-vector">Vector Graphics</a>
+                    <a href="#apps-design">Design</a>
+                    <a href="#apps-screen-capture">Screen Capture</a>
+                    <a href="#apps-remote-desktop">Remote Desktop</a>
+                    <a href="#apps-audio-editing">Audio Editing </a>
+                    <a href="#apps-video-editing">Video Editing</a>
+                    <a href="#apps-encoding">Media Encoding</a>
+                    <a href="#apps-3d-modeling">3D Modeling</a>
+                    <a href="#apps-cad">CAD</a>
+                    <a href="#apps-game-dev">Game Development</a>
+                    <a href="#apps-coding">Code Editors</a>
+                    <a href="#apps-dev-tools">Development Tools</a>
+                    <a href="#apps-utilities">Utilities & Tools</a>
+                </div>
                 <a href="#resources" onclick="sidebarmenu()"><item><i class='bx bxs-book-bookmark color firefox'></i></i> Resources</item></a>
                 <a href="#faq" onclick="sidebarmenu()"><item><i class='bx bx-help-circle color loonix'></i> FAQ</item></a>
             </nav>
@@ -84,7 +135,8 @@
             <p class="color winblows text-center strong bold">Going over Apps compatibility and the state of Linux Desktop components.</p>
             </div>
 
-            <div class="spacer" id="ease"></div>
+            <div class="spacer"></div>
+            <div class="divider" id="ease"></div>
 
 
             <a href="#ease"><h3 class="color terminal"><i class='bx bx-run color neutron'></i> How easy can I do what I need on Linux?</h3></a>
@@ -93,7 +145,7 @@
 
             
 
-            <box-table>
+            <box-table id="ease">
                 <box-meta>
                     <name>Ease of Switching to Linux by task types</name>
                 </box-meta>
@@ -207,7 +259,7 @@
             </tags>
             
 
-            <box-table>
+            <box-table id="features">
                 <box-meta>
                     <name>State of Linux Desktop Features</name>
                 </box-meta>
@@ -459,7 +511,10 @@
             </div>
 
 
-            <a href="#step-0"><h3 id="step-0"><i class='bx bxs-hand-right' ></i> <span class="color halt">Step 0</span> - Understand what you're getting into</h3></a>
+            <div class="divider" id="step-0"></div>
+
+
+            <a href="#step-0"><h3><i class='bx bxs-hand-right' ></i> <span class="color halt">Step 0</span> - Understand what you're getting into</h3></a>
 
             <p>First, it's important to understand that using another Operating System than what you already know and use will <strong class="color loonix">ALWAYS</strong> have a learning curve and change of habits in how you do things. If you switched from Windows to macOS or vice-versa, you can't do things the exact same way, whether better or for worse. The same goes for Android and iPhone/iOS. If you switch to Linux you will have to change your habits a bit.</p>
 
@@ -892,11 +947,11 @@
                 </notice>
             </notices>
 
-            <h4><i class='bx bxs-right-arrow' ></i> <span class="color winblows">Step 4.1</span> Boot Your Linux USB Drive</h4>
+            <h4 class="space-top"><i class='bx bxs-right-arrow' ></i> <span class="color winblows">Step 4.1</span> Boot Your Linux USB Drive</h4>
 
             <ol>
-                <li><strong class="color loonix">Plug in your USB Drive</strong>. If you're going to install to the PC you made the USB on, leave it in, otherwise, plug your USB Drive into the PC you want to install Linux to.</li>
-                <li><strong class="color loonix">Reboot your computer</strong> and get to your BIOS <strong class="color terminal">Boot Menu</strong>.
+                <li><strong class="color winblows">Plug in your USB Drive</strong>. If you're going to install to the PC you made the USB on, leave it in, otherwise, plug your USB Drive into the PC you want to install Linux to.</li>
+                <li><strong class="color winblows">Reboot your computer</strong> and get to your BIOS <strong class="color terminal">Boot Menu</strong>.
                     <p>This depends on your PC, motherboard, or laptop brand/model. There are keys you <strong class="color halt">Press and Hold</strong> when your PC FIRST powers on. If boot menu keys don't work, try getting into the BIOS/UEFI Setup and see if it has a boot override or change boot order to have USB be first.</p>
                     <p><strong>Option 1 - Press & Hold ONE of these Boot/BIOS Menu keys at Power On:</strong> <key>F8</key> <key>F2</key> <key>DEL</key> <key>ESC</key> <key>F9</key></p>
                     <p><strong>Option 2 - Restart from in Windows:</strong> Press <key>SHIFT</key> while clicking on <code>Restart</code> in the Start Menu. Click Troubleshoot > Advanced Options > Startup Settings</p>
@@ -909,10 +964,10 @@
                         </notice>
                     </notices>
                 </li>
-                <li><strong class="color loonix">Select the USB</strong> with the <key>↑</key> <key>↓</key> Arrow Keys and press <key>↵ Enter</key>
+                <li><strong class="color winblows">Select the USB</strong> with the <key>↑</key> <key>↓</key> Arrow Keys and press <key>↵ Enter</key>
                     <p>The BIOS Menu will list one or any of these options usually: <code>USB Drive Model Name</code>, <code>USB Drive Media</code>, <code>USB Partition [#]</code>, <code>Name of the Linux Distro</code>, <code>UEFI Linux OS</code>. It should at least NOT be one that says: <code>Windows</code>, <code>SSD Drive Model</code>, <code>CD</code>, <code>DVD</code>, <code>Network</code></p>
                 </li>
-                <li><strong class="color winblows">[Ventoy USB Method Step Only]</strong> - Using the <key>↑</key> <key>↓</key> Arrow Keys, select your Linux Distro ISO file and press <key>↵ Enter</key>. If you have a Blue screen saying Verification Failed, that means Secure Boot is enabled on your PC. Follow the Ventoy Secure Boot Enroll Key below or disable Secure Boot in your BIOS/UEFI Setup menu.
+                <li><strong class="color nebula">[Ventoy USB Method Step Only]</strong> - Using the <key>↑</key> <key>↓</key> Arrow Keys, select your Linux Distro ISO file and press <key>↵ Enter</key>. If you have a Blue screen saying Verification Failed, that means Secure Boot is enabled on your PC. Follow the Ventoy Secure Boot Enroll Key below or disable Secure Boot in your BIOS/UEFI Setup menu.
                     <details class="space-top">
                         <summary>Ventoy Secure Boot - Enroll Key</summary>
                         <content>
@@ -963,7 +1018,7 @@
                     </details>
 
                 </li>
-                <li><strong class="color loonix">Boot the Installer</strong>. Now a new boot screen will show up. Select with the <key>↑</key> <key>↓</key> Arrow Keys and press <key>↵ Enter</key> on the option that says <code>Try and Install [LINUX DISTRO NAME]</code> or <code>Install [LINUX DISTRO NAME]</code> or <code>Start [Linux Distro Name]</code>. Your Linux Distro will now boot.
+                <li><strong class="color winblows">Boot the Installer</strong>. Now a new boot screen will show up. Select with the <key>↑</key> <key>↓</key> Arrow Keys and press <key>↵ Enter</key> on the option that says <code>Try and Install [LINUX DISTRO NAME]</code> or <code>Install [LINUX DISTRO NAME]</code> or <code>Start [Linux Distro Name]</code>. Your Linux Distro will now boot.
                 
                     <notices>
                         <notice class="info">
@@ -979,14 +1034,14 @@
 
             </ol>
 
-            <div class="divider"></div>
-            <h4><i class='bx bxs-right-arrow' ></i> <span class="color winblows">Install Linux</span></h4>
+            <div class="divider space-top"></div>
+            <h4 class="space-top"><i class='bx bxs-right-arrow' ></i> <span class="color winblows">Step 4.2</span> Installing Linux</h4>
 
             <p>There's several different Linux Distro Installer UIs. I can't currently guide you what to select since there's so many options, but I will provide this in the future. But these Installers Guide you already. I will just go over the different things you may want to do.</p>
 
             <ol class="space-top">
-                <li><strong class="color loonix">Set Language, Keyboard, Timezone, & Network/WiFi</strong>. First thing an installer asks is locale info like Language, Keyboard Layout, and Timezone. If you use WiFi, sign into your WiFi.</li>
-                <li><strong class="color loonix">Disk Setup, Filesystem, and Disk Encryption</strong> - Select the Disk you want to install to. 
+                <li><strong class="color winblows">Set Language, Keyboard, Timezone, & Network/WiFi</strong>. First thing an installer asks is locale info like Language, Keyboard Layout, and Timezone. If you use WiFi, sign into your WiFi.</li>
+                <li><strong class="color winblows">Disk Setup, Filesystem, and Disk Encryption</strong> - Select the Disk you want to install to. 
                     <br>The Automated or "Choose for me" Option is usually fine. If it asks you for what Filesystem to choose, pick <code>Btrfs</code>. If that's not an option, pick <code>ext4</code>.
                     <br>Decide if you want <code>Disk Encryption</code> or <code>Encrypt my data</code> to have your Disk Encrypted, protecting your Data and your install from anyone who gets physical access to your PC (or your PC is lost or stolen).
                     <br>You will have to <strong class="color halt">set a password and remember it</strong> cause it will need to be put in at every boot. If you forget that password, your data is as good as gone.
@@ -1006,10 +1061,10 @@
                     </details>
 
                 </li>
-                <li><strong class="color loonix">Pick Desktop Environment</strong> - Few Distros have this option, usually only Arch Distros do this, like CachyOS.</li>
-                <li><strong class="color loonix">Enable Third Party Repositories</strong> - Some Distros ask if you want <code>Third Party Repositories</code> and/or <code>Hardware Drivers and Firmware</code> or <code>Proprietary Drivers and Codecs</code>. <strong class="color terminal">ENABLE</strong> those. You want everything. Screw the Libre shit, you want things to work.</li>
-                <li><strong class="color loonix">Setup Your User</strong> - Most Distros ask to setup your user at install. Some ask when you first boot into the new install. Set a password. Decide if you want automatic login. Make sure your user has Administrator rights checked if it asks.</li>
-                <li><strong class="color loonix">Click Install</strong>. And now we wait while the installer does it thing. It will say when it's done and ask to-</li>
+                <li><strong class="color nebula">Pick Desktop Environment</strong> - <strong>If you chose Fedora, Bazzite, Linux Mint, Ubuntu, or Zorin, etc, skip this step</strong>, the Desktop Environment is already chosen by the download option you picked. Only some Distros have this option in the installer, usually only Arch Distros do this like CachyOS. </li>
+                <li><strong class="color winblows">Enable Third Party Repositories</strong> - Some Distros ask if you want <code>Third Party Repositories</code> and/or <code>Hardware Drivers and Firmware</code> or <code>Proprietary Drivers and Codecs</code>. <strong class="color terminal">ENABLE</strong> those. You want everything. Screw the Libre shit, you want things to work.</li>
+                <li><strong class="color winblows">Setup Your User</strong> - Most Distros ask to setup your user at install. Some ask when you first boot into the new install. Set a password. Decide if you want automatic login. Make sure your user has Administrator rights checked if it asks.</li>
+                <li><strong class="color winblows">Click Install</strong>. And now we wait while the installer does it thing. It will say when it's done and ask to-</li>
                 <li><strong class="color terminal">REBOOT</strong></li>
                 <li><strong class="color loonix">Unplug your USB Drive</strong> before your PC starts to Power On again</li>
                 <notices>
@@ -2359,11 +2414,11 @@
             </div>
 
 
-            <div class="divider" id="gaming-resources"></div>
+            <div class="divider"></div>
             <a href="#gaming-resources"><h3 class="color terminal"><i class='bx bxs-joystick color neutron'></i> Gaming on Linux Resources and Wikis</h3></a>
 
 
-            <box-table class="nebula">
+            <box-table class="nebula" id="gaming-resources">
                 <box-meta>
                     <name>Gaming Linux Resources</name>
                 </box-meta>
@@ -2426,7 +2481,7 @@
                 </items>
             </box-table>
 
-            <div class="divider" id="gaming-desktops"></div>
+            <div class="divider"></div>
             <a href="#gaming-desktops"><h3 class="color terminal"><i class='bx bxs-joystick color neutron'></i> Gaming On Linux Desktop</h3></a>
 
             <div class="spacer"></div>
@@ -2440,7 +2495,7 @@
             </tags>
             <div class="spacer"></div>
 
-            <box-table class="nebula">
+            <box-table class="nebula" id="gaming-desktops">
                 <box-meta>
                     <name>Gaming Linux Desktops</name>
                 </box-meta>
@@ -2498,7 +2553,7 @@
                 </box-notes>
             </box-table>
 
-            <box-table class="nebula">
+            <box-table class="nebula" id="gaming-distros">
                 <box-meta>
                     <name>Gaming Linux Distros</name>
                 </box-meta>
@@ -3044,9 +3099,10 @@
                     <ul class="table-contents">
                         <li><i class='bx bxs-chevron-right'></i><a href="#gaming-apps">Gaming on Linux Apps</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-web-browsers">Web Browsers</a></li>
-                        <li><i class='bx bxs-chevron-right'></i><a href="#apps-pdf">PDFs</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-office">Office Suites - Documents, Spreadsheets, Presentations</a></li>
+                        <li><i class='bx bxs-chevron-right'></i><a href="#apps-pdf">PDFs</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-taxes">Taxes (USA)</a></li>
+                        <li><i class='bx bxs-chevron-right'></i><a href="#apps-email">Email</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-calendar">Calendar</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-messaging">Messaging</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-notes">Notes</a></li>
