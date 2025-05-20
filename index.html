@@ -37,15 +37,15 @@
 
 
         <nav_scroll>
-            <nav>
-                <a href="#state" onclick="sidebarmenu()"><item><i class='bx bx-stats color winblows'></i> State</item></a>
-                <div class="subnav fadein" style="max-height: 69px;">
+            <nav onclick="sidebarmenu()">
+                <a href="#state"><item><i class='bx bx-stats color winblows'></i> State</item></a>
+                <div class="subnav fadein" style="max-height: 75px;">
                     <a href="#ease">Ease of Switch</a>
                     <a href="#features">Features Status</a>
                 </div>
-                <a href="#why" onclick="sidebarmenu()"><item><i class='bx bx-comment-dots color loonix'></i> Why Linux</item></a>
-                <a href="#guide" onclick="sidebarmenu()"><item><i class='bx bx-toggle-right color terminal'></i> Switch Guide</item></a>
-                <div class="subnav fadein" style="max-height: 205px;">
+                <a href="#why"><item><i class='bx bx-comment-dots color loonix'></i> Why Linux</item></a>
+                <a href="#guide"><item><i class='bx bx-toggle-right color terminal'></i> Switch Guide</item></a>
+                <div class="subnav fadein" style="max-height: 212px;">
                     <a href="#step-0"><strong>Step 0</strong> - Preface</a>
                     <a href="#step-1"><strong>Step 1</strong> - Pick Desktop</a>
                     <a href="#step-2"><strong>Step 2</strong> - Pick Distro</a>
@@ -53,10 +53,10 @@
                     <a href="#step-4"><strong>Step 4</strong> - Boot and Install</a>
                     <a href="#step-5"><strong>Step 5</strong> - Stir and Enjoy</a>
                 </div>
-                <a href="#env" onclick="sidebarmenu()"><item><i class='bx bxs-window-alt color winblows'></i> Desktops</item></a>
-                <a href="#os" onclick="sidebarmenu()"><item><i class='bx bx-git-merge color terminal'></i> Distros</item></a>
-                <a href="#gaming" onclick="sidebarmenu()"><item><i class='bx bxs-joystick color nebula'></i> Gaming</item></a>
-                <div class="subnav fadein" style="max-height: 239px;">
+                <a href="#env"><item><i class='bx bxs-window-alt color winblows'></i> Desktops</item></a>
+                <a href="#os"><item><i class='bx bx-git-merge color terminal'></i> Distros</item></a>
+                <a href="#gaming"><item><i class='bx bxs-joystick color nebula'></i> Gaming</item></a>
+                <div class="subnav fadein" style="max-height: 248px;">
                     <a href="#gaming-resources">Gaming Resources</a>
                     <a href="#gaming-desktops">Gaming Desktops</a>
                     <a href="#gaming-distros">Gaming Distros</a>
@@ -65,7 +65,7 @@
                     <a href="#apps-game-streaming">Game Streaming</a>
                     <a href="#apps-gaming-devices">Game Accessories</a>
                 </div>
-                <a href="#apps" onclick="sidebarmenu()"><item><i class='bx bxs-rocket color halt'></i> Apps</item></a>
+                <a href="#apps"><item><i class='bx bxs-rocket color halt'></i> Apps</item></a>
                 <div class="subnav fadein">
                     <a href="#gaming-apps">Gaming Apps</a>
                     <a href="#apps-web-browsers">Web Browsers</a>
@@ -77,6 +77,7 @@
                     <a href="#apps-messaging">Messaging</a>
                     <a href="#apps-notes">Notes</a>
                     <a href="#apps-tasks">Tasks</a>
+                    <a href="#apps-password-managers">Password Managers</a>
                     <a href="#apps-finance">Finance & Accounting</a>
                     <a href="#apps-video">Video Players</a>
                     <a href="#apps-music">Music Players</a>
@@ -96,8 +97,8 @@
                     <a href="#apps-dev-tools">Development Tools</a>
                     <a href="#apps-utilities">Utilities & Tools</a>
                 </div>
-                <a href="#resources" onclick="sidebarmenu()"><item><i class='bx bxs-book-bookmark color firefox'></i></i> Resources</item></a>
-                <a href="#faq" onclick="sidebarmenu()"><item><i class='bx bx-help-circle color loonix'></i> FAQ</item></a>
+                <a href="#resources"><item><i class='bx bxs-book-bookmark color firefox'></i></i> Resources</item></a>
+                <a href="#faq"><item><i class='bx bx-help-circle color loonix'></i> FAQ</item></a>
             </nav>
 
         </nav_scroll>
@@ -119,7 +120,7 @@
 
         <featured>
             <featured-content>
-                <updated>Updated: <date>May 17th, 2025</date></updated>
+                <updated>Updated: <date>May 20th, 2025</date></updated>
                 <h1>Is <span class="color winblows">2025</span> the year of the <span class="color loonix">Linux</span> Desktop?</h1>
                 <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal"><strong>YES</strong></span>?</span></answer>
             </featured-content>
@@ -3107,6 +3108,7 @@
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-messaging">Messaging</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-notes">Notes</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-tasks">Tasks</a></li>
+                        <li><i class='bx bxs-chevron-right'></i><a href="#apps-password-managers">Password Managers</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-finance">Finance & Accounting</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-video">Video Players</a></li>
                         <li><i class='bx bxs-chevron-right'></i><a href="#apps-music">Music Players</a></li>
@@ -4752,6 +4754,102 @@
                     </notes>
                 </box-notes>
             </box-table>
+
+            <box-table id="apps-password-managers">
+                <box-meta>
+                    <name>Password Managers</name>
+                    <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
+                </box-meta>
+                <items>
+
+                    <item>
+                        <pre-x>ICON</pre-x>
+                        <item-meta>
+                            <name class="color winblows">Bitwarden</name>
+                            <detail>Freemium & Open-Source Option</detail>
+                        </item-meta>
+                        <tags>
+                            <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                            <tag class="bg hollow terminal"><i class='bx bxs-badge-check' ></i> Mike's Pick</tag>
+                            <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hostable Server</tag>
+                            <tag class="bg hollow nebula"><i class='bx bx-font-color' ></i> VaultWarden free open-source server</tag>
+                            <tag class="bg hollow terminal"><i class='bx bxs-lock' ></i>End-to-End Encrypted</tag>
+                            <tag>2FA</tag>
+                            <tag>Passkeys</tag>
+                            <tag>Organizations</tag>
+                            <tag>Password Generator</tag>
+                            <tag>Desktop App</tag>
+                            <tag>Browser Extension</tag>
+                            <tag>Phone Apps</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-bitwarden')">
+                            <input type="text" readonly id="flatpak-bitwarden" value="flatpak install flathub com.bitwarden.desktop" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://com.bitwarden.desktop" class="install button small hollow winblows">Install</a>
+                        <a href="https://www.bitwarden.com/" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <pre-x>ICON</pre-x>
+                        <item-meta>
+                            <name class="color winblows">1Password</name>
+                            <detail>Paid</detail>
+                        </item-meta>
+                        <tags>
+                            <tag class="bg hollow terminal"><i class='bx bxs-lock' ></i>End-to-End Encrypted</tag>
+                            <tag>Passwords</tag>
+                            <tag>2FA</tag>
+                            <tag>Passkeys</tag>
+                            <tag>Organizations</tag>
+                            <tag>Password Generator</tag>
+                            <tag>Desktop App</tag>
+                            <tag>Browser Extension</tag>
+                            <tag>Phone Apps</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-1password')">
+                            <input type="text" readonly id="flatpak-1password" value="flatpak install https://downloads.1password.com/linux/flatpak/1Password.flatpakref" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="https://support.1password.com/install-linux/#flatpak" class="install button small hollow winblows" target="_blank">Install</a>
+                        <a href="https://1password.com" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <pre-x>ICON</pre-x>
+                        <item-meta>
+                            <name class="color halt">LastPass</name>
+                            <detail>Paid</detail>
+                        </item-meta>
+                        <tags>
+                            <tag class="bg hollow terminal"><i class='bx bxs-lock' ></i>End-to-End Encrypted</tag>
+                            <tag>Passwords</tag>
+                            <tag>2FA</tag>
+                            <tag>Passkeys</tag>
+                            <tag>Organizations</tag>
+                            <tag>Password Generator</tag>
+                            <tag>Browser Extension</tag>
+                            <tag>Phone Apps</tag>
+                        </tags>
+                        <div class="copy-box">
+                            <input type="text" readonly id="flatpak-unavailable" value="flatpak unavailable" />
+                            <button><i class='bx bx-copy' ></i></button>
+                        </div>
+                        <a href="https://lastpass.com/misc_download2.php" class="install button small hollow winblows" target="_blank">Install</a>
+                        <a href="https://www.lastpass.com" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                </items>
+                <box-notes>
+                    <notes>
+                        <h4>Notes</h4>
+                        <p>To-Do, section needs more items</p>
+                    </notes>
+                </box-notes>
+            </box-table>
+
 
             <box-table id="apps-finance">
                 <box-meta>
@@ -8369,7 +8467,7 @@
 
             <box-table id="apps-utilities">
                 <box-meta>
-                    <name>Utilities & Tools</name>
+                    <name>Utilities & Tools - Neat Apps I found</name>
                     <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
                 </box-meta>
                 <items>
@@ -8724,6 +8822,77 @@
                         <a href="https://www.stellarium.org/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
+                    <item>
+                        <pre-x>ICON</pre-x>
+                        <item-meta>
+                            <name class="color winblows">KDiskMark</name>
+                            <detail>Disk Benchmark</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>CrystalDiskMark-like</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-kdiskmark')">
+                            <input type="text" readonly id="flatpak-kdiskmark" value="flatpak install flathub io.github.jonmagon.kdiskmark" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://io.github.jonmagon.kdiskmark" class="install button small hollow winblows">Install</a>
+                        <a href="https://github.com/JonMagon/KDiskMark" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <pre-x>ICON</pre-x>
+                        <item-meta>
+                            <name class="color halt">Turn On</name>
+                            <detail>Turn on PCs with WoL</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>Wake-on-Lan</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-turnon')">
+                            <input type="text" readonly id="flatpak-turnon" value="flatpak install flathub de.swsnr.turnon" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://de.swsnr.turnon" class="install button small hollow winblows">Install</a>
+                        <a href="https://codeberg.org/swsnr/turnon" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <pre-x>ICON</pre-x>
+                        <item-meta>
+                            <name class="color terminal">Frog</name>
+                            <detail>OCR Text Image Extract</detail>
+                        </item-meta>
+                        <tags>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-frog')">
+                            <input type="text" readonly id="flatpak-frog" value="flatpak install flathub com.github.tenderowl.frog" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://com.github.tenderowl.frog" class="install button small hollow winblows">Install</a>
+                        <a href="https://github.com/tenderowl/frog/" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <pre-x>ICON</pre-x>
+                        <item-meta>
+                            <name class="color nebula">Warpinator</name>
+                            <detail>Local Device File Transfer</detail>
+                        </item-meta>
+                        <tags>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-warpinator')">
+                            <input type="text" readonly id="flatpak-warpinator" value="flatpak install flathub org.x.Warpinator" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://org.x.Warpinator" class="install button small hollow winblows">Install</a>
+                        <a href="https://github.com/linuxmint/warpinator" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+
                 </items>
                 <box-notes>
                     <notes>
@@ -8929,6 +9098,17 @@
                         <p>That said, check out <a href="#why">Why section</a> on the <a href="#guide">Switch to Linux Guide</a></p>
                     </answer>
                 </item>
+
+                <item>
+                    <question>Bazzite is immutable? What is an immutable distro and is it better?</question>
+                    <answer>
+                        An immutable distro, aka an Atomic distro is one where the base install, by default, read-only, can not be modified, and updates as images or snapshots. They go by different names too: immutable, atomic, image-based, OSTree. Applications that are installed after installation in packaged bundles like Flatpak. This is how many devices get updates: Macs, iPhones, iPads, Android phones, Steam Decks, video game consoles, etc. They get a whole system update image and apply it entirely, and save the old version. If the new update has an error, it reverts back to the working install. This is called A/B booting.
+                        <p>Immutable or Atomic distro can be great for reliability, making sure things just work and stay working despite what the user does.</p>
+                        <p>A downside of an immutable or atomic distro is that you have to change the Linux conventions a bit and install apps, especially command-line packages, differently. Regular apps are installed with Flatpaks or AppImages. Terminal CLI apps can be installed with Brew, a package manager tool macOS users are familiar with, and tools like DistroBox containers that setup lightweight distros in isolated interactive containers to install apps into.</p>
+                        <p>For an average user of Linux, an immutable/atomic distro would have no downsides as they would usually have no desire to install system level packages, and making it nearly impossible for them to accidently mess up the install, making them an easy recommendation to a new Linux user.</p>
+                    </answer>
+                </item>
+
                 <item>
                     <question>I heard Linux is unstable. I don't want to have to troubleshoot my PC</question>
                     <answer>
@@ -8938,6 +9118,7 @@
                         <p>These things get better over time and as more people use Linux, the more testing and development goes into it.</p>
                     </answer>
                 </item>
+
                 <item>
                     <question>Why isn't my favorite app on Linux?</question>
                     <answer>
@@ -8949,6 +9130,7 @@
                         <p>The more people that use Linux, the more likely your favorite app will get ported to Linux.</p>
                     </answer>
                 </item>
+
                 <item>
                     <question>Should I dual boot?</question>
                     <answer>
@@ -8964,20 +9146,34 @@
                         </notices>
                     </answer>
                 </item>
+
+                <item>
+                    <question>Should I use an AMD, NVIDIA, or Intel Graphics Card on Linux?</question>
+                    <answer>The easiest and best time you will have using Linux, especially for gaming, will be on an AMD Radeon GPU. Intel and AMD have very well integrated open-source GPU drivers that simply just work and get installed easily. Major components of modern Linux setups like Wayland also have full compatibility on AMD and Intel GPUs. There is also proprietary AMD and Intel Drivers, but they layer on top of their open-source drivers making them still integrate well, but they're never installed by default usually.
+                        <p>NVIDIA is different. Even though NVIDIA open-sourced their Linux GPU drivers somewhat recently, they still install in an unusual way and your system install could be hit or miss. NVIDIA also recently started working well on Wayland but I can't say for sure at this moment whether it is fully compatible with Wayland.</p>
+                        <p>Some distros provide an NVIDIA specific install ISO or have an NVIDIA mode at installer boot, making it much easier to handle installing on Linux. Some distros have a driver/firmware manager to install 3rd party driver software like NVIDIA drivers.</p>
+                        <p>If you plan to install a distro with a Valve SteamOS Deck mode like the Steam Deck UI has, that mode ONLY works on AMD Radeon GPUs. It is not compatible with NVIDIA GPUs, at least currently.</p>
+                        <p>NVIDIA GPUs can still use Ray Tracing, but DLSS support may be hit or miss or not working at all. NVIDIA is working on making NVIDIA DLSS work on Linux, since DLSS relies on DirectX 12 API and isn't compatible with Vulkan, like AMD FSR is</p>
+                    </answer>
+                </item>
+
                 <item>
                     <question>Is Linux free for me? Like $0 free?</question>
                     <answer>Almost all Linux Distros are free (as in free beer) to download and use. There are commercial/enterprise or paid Linux distros though. There's nothing stopping a person or company from charging for their Linux OS Distro. Typically they cost money for Commercial Tech Support. Most enterprise Linux Distros have a free edition that comes with no Commercial Tech Support.</answer>
                 </item>
+
                 <item>
                     <question>If there's Linux distros that cost money, aren't those better?</question>
                     <answer>No, not really. All paid Commercial/Enterprise Linux Distros are based from upstream Distros. So they are essentially the same but usually older with a versioned release, meaning they're more stable from testing and lack of update changes. But older and stable versions isn't always usually for newer hardware and gaming.</answer>
                 </item>
+
                 <item>
                     <question>Why is Ubuntu missing so much on these lists? Isn't it the most popular?</question>
                     <answer>Ubuntu is the most popular. It's the most well known. But that doesn't make it good.
                         <p>In my opinion, Ubuntu used to be the best Distro back in the day. It was one of the few that worked and it was as up-to-date as you could get before using Arch. But now-a-days, Ubuntu isn't a great choice for any Deskptop usecase. Canonical, the company behind Ubuntu, has leaned in heavily into Ubuntu Server, which is pretty great and widly used as a server Distro. But the Desktop experience is inferior compared to Fedora and Linux Mint and even an Arch Distro.</p>
                     </answer>
                 </item>
+
                 <item>
                     <question>Why is something marked as ADVANCED?</question>
                     <answer>
@@ -8985,29 +9181,35 @@
                         <p>In regards to tiling Window Managers, while something like Hyprland has good defaults, it still requires configuration from a text file and changing your Desktop usage habits to use keyboard hotkeys to navigate, move around, and launch/close apps.</p>
                     </answer>
                 </item>
+
                 <item>
                     <question>Are these recomendations biased?</question>
                     <answer>
                         Yes, but that bias comes from experience and research. Feel free to experiment and research on your own though.
                     </answer>
                 </item>
+
                 <item>
                     <question>Are you making money on this site?</question>
                     <answer>Absolutely not. There's no ads, no affiliate links, no sponsorships, no products or courses or books to shill. Just pure passion of interest. And passion still costs me a bit of money. But this site is pure HTML + CSS I wrote myself and that costs almost nothing to host. Plus I already have my own servers so it's basically free to host.</answer>
                 </item>
+
                 <item>
                     <question>I'm a Linux user and I don't like these desktop / distro recommendations</question>
                     <answer>First off, that's not a question. Second, too bad. They're not for you.
                         <br>These are recommendations for new Linux users switching from Windows, not for you. From experience and research, these setups would provide an ideal experience for newcomers to intermediate users. We should not be recommending distros with outdated package versions when Gaming is the biggest obstacle. While I don't use Fedora, Fedora and Fedora based Atomic Distros like Bazzite offer the best experiences out-of-the-box for modern hardware and gaming. The immutability of Bazzite also means a new user's experience is tailored for them and on rails where they can't crash it accidently.</answer>
                 </item>
+
                 <item>
                     <question>How long did it take you to make this site?</question>
-                    <answer>Over 2 weeks. Maybe around 120 hours.</answer>
+                    <answer>Over 2.5 weeks. Maybe around 140 hours.</answer>
                 </item>
+
                 <item>
                     <question>Are you an Arch shill?</question>
                     <answer>No. I use Arch, btw</answer>
                 </item>
+
                 <item>
                     <question>Are you a KDE shill?</question>
                     <answer>Maybe. I use KDE, btw</answer>
