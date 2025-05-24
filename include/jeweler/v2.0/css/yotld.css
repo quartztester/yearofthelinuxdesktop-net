@@ -632,6 +632,11 @@ featured featured-image .epyc-cpu {
 
 p.brandingLogo {display: none;}
 
+img.app-icon {
+    max-width: 44px;
+    margin-right: 15px;
+}
+
 launch-updates {
     display: flex;
     flex-flow: row;
