@@ -635,6 +635,7 @@ p.brandingLogo {display: none;}
 img.app-icon {
     max-width: 44px;
     margin-right: 15px;
+    border-radius: 5px;
 }
 
 launch-updates {

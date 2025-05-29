@@ -83,6 +83,7 @@
                     <a href="#apps-video">Video Players</a>
                     <a href="#apps-music">Music Players</a>
                     <a href="#apps-image-editors">Image Editors</a>
+                    <a href="#apps-image-tools">Image Tools</a>
                     <a href="#apps-drawing">Painting & Drawing</a>
                     <a href="#apps-vector">Vector Graphics</a>
                     <a href="#apps-design">Design</a>
@@ -121,7 +122,7 @@
 
         <featured>
             <featured-content>
-                <updated>Updated: <date>May 25th, 2025</date></updated>
+                <updated>Updated: <date>May 29th, 2025</date></updated>
                 <h1>Is <span class="color winblows">2025</span> the year of the <span class="color loonix">Linux</span> Desktop?</h1>
                 <answer class="color amd">NO<span class="color neutron">. But maybe <span class="color terminal"><strong>YES</strong></span>?</span></answer>
             </featured-content>
@@ -3148,7 +3149,7 @@
                     <div class="divider"></div>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/distros/lakka.avif">
                         <item-meta>
                             <name class="color halt">Lakka</name>
                             <detail>Retro Game Console</detail>
@@ -3211,6 +3212,17 @@
                         <a class="install button small hollow winblows unavailable">Install</a>
                         <a href="https://store.steampowered.com" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
+
+                    <notices>
+                        <notice class="warn">
+                            <heading><i class='bx bxs-error'></i> Install Steam from your package manager, NOT from Steam's website</heading>
+                            <content>
+                                Some distros have Steam pre-installed, like Bazzite. Most do not
+                                <p>For Fedora, make sure Third Party Repos are enabled in the App Store or Discover, and search and install Steam. NOT the Flatpak/Flathub version. <a href="https://docs.fedoraproject.org/en-US/gaming/proton/" target="_blank">Read More here</a></p>
+                                <p>For CachyOS, use the CachyOS Hello welcome app, in Apps/Tweaks, click Install Gaming Packages. <a href="https://wiki.cachyos.org/configuration/gaming/" target="_blank">Read More here</a></p>
+                            </content>
+                        </notice>
+                    </notices>
 
                     <item>
                         <img class="app-icon" src="include/img/icons/apps/heroic.avif">
@@ -6242,7 +6254,6 @@
                         <a href="https://www.pinta-project.com" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
-
                 </items>
                 <box-notes>
                     <notes>
@@ -6251,6 +6262,114 @@
                         <p>GIMP is quite good despite it's flaws. It gets the job done and it's perfectly useful for the vast majority of people. If PewDiePie can make his YouTube clickbait thumbnails in it, so can you.</p>
                         <p>Krita is amazing for painting and image editing but it's not as good with text.</p>
                         <p>Pinta is a great choice for simple and fast image editing with a nice and easy UI.</p>
+                    </notes>
+                </box-notes>
+            </box-table>
+
+            <box-table id="apps-image-tools">
+                <box-meta>
+                    <name>Image Processing Tools</name>
+                    <a href="#apps" class="button small hollow terminal"><i class='bx bx-arrow-to-top' ></i> Apps List</a>
+                </box-meta>
+                <items>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/darktable.avif">
+                        <item-meta>
+                            <name class="color loonix">darktable</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>Raw Image Processing</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-darktable')">
+                            <input type="text" readonly id="flatpak-darktable" value="flatpak install flathub org.darktable.Darktable" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://org.darktable.Darktable" class="install button small hollow winblows">Install</a>
+                        <a href="https://www.darktable.org" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/rawtherapee.avif">
+                        <item-meta>
+                            <name class="color firefox">RawTherapee</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>Raw Image Processing</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-rawtherapee')">
+                            <input type="text" readonly id="flatpak-rawtherapee" value="flatpak install flathub com.rawtherapee.RawTherapee" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://com.rawtherapee.RawTherapee" class="install button small hollow winblows">Install</a>
+                        <a href="https://www.rawtherapee.com" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/displaycal.avif">
+                        <item-meta>
+                            <name class="color winblows">DisplayCAL</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                            <tag>Display Color Calibration</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-displaycal')">
+                            <input type="text" readonly id="flatpak-displaycal" value="flatpak install flathub net.displaycal.DisplayCAL" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://net.displaycal.DisplayCAL" class="install button small hollow winblows">Install</a>
+                        <a href="https://displaycal.net" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/luminancehdr.avif">
+                        <item-meta>
+                            <name class="color halt">LuminanceHDR</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>HDR Image creation and tone mapping</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-luminancehdr')">
+                            <input type="text" readonly id="flatpak-luminancehdr" value="flatpak install flathub net.sourceforge.qtpfsgui.LuminanceHDR" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://net.sourceforge.qtpfsgui.LuminanceHDR" class="install button small hollow winblows">Install</a>
+                        <a href="http://qtpfsgui.sourceforge.net/" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/digikam.avif">
+                        <item-meta>
+                            <name class="color winblows">digiKam</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>Photo asset management</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-digiKam')">
+                            <input type="text" readonly id="flatpak-digiKam" value="flatpak install flathub org.kde.digikam" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://org.kde.digikam" class="install button small hollow winblows">Install</a>
+                        <a href="https://www.digikam.org/" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+
+                </items>
+                <box-notes>
+                    <notes>
+                        <h4>Notes</h4>
+                        <p>darktable and RawTherapee are raw image processors and alternatives to Lightroom.</p>
                     </notes>
                 </box-notes>
             </box-table>
@@ -7626,7 +7745,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/jangafx.svg">
                         <item-meta>
                             <name class="color winblows">JangaFX Elemental Suite</name>
                             <detail>Paid</detail>
@@ -7647,7 +7766,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/houdini.avif">
                         <item-meta>
                             <name class="color halt">SideFX Houdini</name>
                             <detail>Paid</detail>
@@ -7668,7 +7787,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/foundrymari.avif">
                         <item-meta>
                             <name class="color loonix">Foundry Suite - Mari</name>
                             <detail>Paid</detail>
@@ -7688,7 +7807,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/maya.avif">
                         <item-meta>
                             <name class="color nebula">AutoDesk Maya</name>
                             <detail>Paid</detail>
@@ -7707,7 +7826,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/bforartists.avif">
                         <item-meta>
                             <name class="color winblows">Bforartists</name>
                             <detail>Open Source</detail>
@@ -7730,7 +7849,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/vectary.avif">
                         <item-meta>
                             <name class="color nebula">Vectary</name>
                             <detail>Web - Freemium</detail>
@@ -7771,9 +7890,9 @@
                 <items>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/cadsketcher.avif">
                         <item-meta>
-                            <name class="color firefox">Blender + CAD Sketcher</name>
+                            <name class="color firefox">CAD Sketcher for Blender</name>
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
@@ -7792,11 +7911,11 @@
                             <span>Copy Command</span>
                         </div>
                         <a href="appstream://org.blender.Blender" class="install button small hollow winblows">Install</a>
-                        <a href="https://www.blender.org/" class="button small hollow terminal" target="_blank">Website</a>
+                        <a href="https://www.cadsketcher.com" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/bricscad.avif">
                         <item-meta>
                             <name class="color winblows">BricsCAD</name>
                             <detail>Paid</detail>
@@ -7818,7 +7937,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/freecad.avif">
                         <item-meta>
                             <name class="color halt">FreeCAD</name>
                             <detail>Open Source</detail>
@@ -7837,7 +7956,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/kicad.avif">
                         <item-meta>
                             <name class="color winblows">KiCad</name>
                             <detail>Open Source</detail>
@@ -7855,7 +7974,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/onshape.avif">
                         <item-meta>
                             <name class="color terminal">Onshape</name>
                             <detail>Freemium - Web App</detail>
@@ -7874,7 +7993,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/vericad.avif">
                         <item-meta>
                             <name class="color winblows">VariCAD</name>
                             <detail>Paid</detail>
@@ -7895,7 +8014,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/librecad.avif">
                         <item-meta>
                             <name class="color terminal">LibreCAD</name>
                             <detail>Open Source</detail>
@@ -7931,7 +8050,7 @@
                 <items>
                     
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/unrealengine.avif">
                         <item-meta>
                             <name class="color neutron">Unreal Engine</name>
                             <detail>Free - Source Available</detail>
@@ -7957,7 +8076,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/unity.avif">
                         <item-meta>
                             <name class="color nebula">Unity engine</name>
                             <detail>Free</detail>
@@ -7985,7 +8104,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/unigine.avif">
                         <item-meta>
                             <name class="color loonix">Unigine</name>
                             <detail>Free</detail>
@@ -8005,7 +8124,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/godot.avif">
                         <item-meta>
                             <name class="color winblows">Godot</name>
                             <detail>Open Source</detail>
@@ -8034,7 +8153,7 @@
                     </item>
                     
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/blazium.avif">
                         <item-meta>
                             <name class="color nebula">Blazium</name>
                             <detail>Open Source</detail>
@@ -8063,7 +8182,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/o3de.avif">
                         <item-meta>
                             <name class="color nebula">o3DE</name>
                             <detail>Open Source</detail>
@@ -8088,7 +8207,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/source.avif">
                         <item-meta>
                             <name class="color loonix">Source Engine</name>
                             <detail>Free non-commercial - Source Available</detail>
@@ -8113,7 +8232,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/upbge.avif">
                         <item-meta>
                             <name class="color firefox">Blender UPBGE</name>
                             <detail>Open Source</detail>
@@ -8139,7 +8258,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/wonderland.avif">
                         <item-meta>
                             <name class="color halt">Wonderland</name>
                             <detail>Free</detail>
@@ -8158,7 +8277,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/flaxengine.avif">
                         <item-meta>
                             <name class="color nebula">Flax Engine</name>
                             <detail>Free - Source Available</detail>
@@ -8183,7 +8302,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/fyrox.avif">
                         <item-meta>
                             <name class="color firefox">Fyrox</name>
                             <detail>Open Source</detail>
@@ -8227,7 +8346,7 @@
                     <h5 class="color winblows" style="padding-left: 10px;">GUI Editors</h5>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/vscodium.avif">
                         <item-meta>
                             <name class="color winblows">VSCodium</name>
                             <detail>Open Source</detail>
@@ -8248,7 +8367,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/vscode.avif">
                         <item-meta>
                             <name class="color winblows">VS Code</name>
                             <detail>Freeware</detail>
@@ -8268,7 +8387,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/zed.avif">
                         <item-meta>
                             <name class="color neutron">Zed</name>
                             <detail>Open Source</detail>
@@ -8290,7 +8409,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/lapce.avif">
                         <item-meta>
                             <name class="color winblows">Lapce</name>
                             <detail>Open Source</detail>
@@ -8310,7 +8429,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/phoenix.svg">
                         <item-meta>
                             <name class="color firefox">Phoenix Code</name>
                             <detail>Open Source</detail>
@@ -8329,7 +8448,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/fleet.avif">
                         <item-meta>
                             <name class="color terminal">JetBrains Fleet</name>
                             <detail>Free in Preview - Paid</detail>
@@ -8339,17 +8458,16 @@
                             <tag class="bg hollow firefox">JetBrains</tag>
                             <tag class="bg hollow firefox"><i class='bx bx-error' ></i> BETA STATUS</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-goland')">
-                            <input type="text" readonly id="flatpak-goland" value="flatpak install flathub com.jetbrains.GoLand" />
+                        <div class="copy-box unavailable">
+                            <input type="text" readonly id="flatpak-goland" value="flatpak unavailable" />
                             <button><i class='bx bx-copy' ></i></button>
-                            <span>Copy Command</span>
                         </div>
-                        <a href="appstream://com.jetbrains.GoLand" class="install button small hollow winblows">Install</a>
-                        <a href="https://www.jetbrains.com/go/" class="button small hollow terminal" target="_blank">Website</a>
+                        <a href="https://www.jetbrains.com/fleet/download/#section=linux" class="install button small hollow winblows" target="_blank">Install</a>
+                        <a href="https://www.jetbrains.com/fleet/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/sublime.avif">
                         <item-meta>
                             <name class="color firefox">Sublime Text</name>
                             <detail>Freemium</detail>
@@ -8366,7 +8484,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/cudatext.avif">
                         <item-meta>
                             <name class="color firefox">CudaText</name>
                             <detail>Open Source</detail>
@@ -8386,7 +8504,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/kate.avif">
                         <item-meta>
                             <name class="color winblows">Kate</name>
                             <detail>Open Source</detail>
@@ -8406,7 +8524,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/howl.avif">
                         <item-meta>
                             <name class="color winblows">Howl</name>
                             <detail>Open Source</detail>
@@ -8427,7 +8545,7 @@
                     <h5 class="color nebula" style="padding-left: 10px;">AI Editors</h5>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/cursorai.avif">
                         <item-meta>
                             <name class="color neutron">Cursor</name>
                             <detail>Freemium</detail>
@@ -8445,7 +8563,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/trae.avif">
                         <item-meta>
                             <name class="color halt">Trae</name>
                             <detail>Freemium</detail>
@@ -8463,7 +8581,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/windsurf.avif">
                         <item-meta>
                             <name class="color terminal">Windsurf</name>
                             <detail>Freemium</detail>
@@ -8485,7 +8603,7 @@
                     <h5 class="color halt" style="padding-left: 10px;">Specific IDEs</h5>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/androidstudio.avif">
                         <item-meta>
                             <name class="color terminal">Android Studio</name>
                             <detail>Freeware</detail>
@@ -8508,7 +8626,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/goland.avif">
                         <item-meta>
                             <name class="color terminal">JetBrains GoLand</name>
                             <detail>Paid</detail>
@@ -8527,7 +8645,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/rustrover.avif">
                         <item-meta>
                             <name class="color firefox">JetBrains RustRover</name>
                             <detail>Free - Paid Commercial</detail>
@@ -8546,7 +8664,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/pycharm.avif">
                         <item-meta>
                             <name class="color loonix">JetBrains PyCharm</name>
                             <detail>Free - Paid Commercial</detail>
@@ -8565,7 +8683,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/rubymine.avif">
                         <item-meta>
                             <name class="color halt">JetBrains RubyMine</name>
                             <detail>Paid</detail>
@@ -8584,7 +8702,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/intellij.avif">
                         <item-meta>
                             <name class="color winblows">JetBrains IntelliJ IDEA</name>
                             <detail>Paid</detail>
@@ -8604,7 +8722,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/phpstorm.avif">
                         <item-meta>
                             <name class="color nebula">JetBrains PhpStorm</name>
                             <detail>Paid</detail>
@@ -8623,7 +8741,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/webstorm.avif">
                         <item-meta>
                             <name class="color loonix">JetBrains WebStorm</name>
                             <detail>Free - Paid Commercial</detail>
@@ -8642,7 +8760,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/clion.avif">
                         <item-meta>
                             <name class="color terminal">JetBrains CLion</name>
                             <detail>Free - Paid Commercial</detail>
@@ -8662,7 +8780,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/rider.avif">
                         <item-meta>
                             <name class="color winblows">JetBrains Rider</name>
                             <detail>Free - Paid Commercial</detail>
@@ -8681,7 +8799,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/oneware.avif">
                         <item-meta>
                             <name class="color neutron">OneWare Studio</name>
                             <detail>Open Source</detail>
@@ -8702,7 +8820,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/qtcreator.avif">
                         <item-meta>
                             <name class="color terminal">Qt Creator</name>
                             <detail>Free - Paid Commercial</detail>
@@ -8721,7 +8839,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/gnomebuilder.avif">
                         <item-meta>
                             <name class="color loonix">GNOME Builder</name>
                             <detail>Open Source</detail>
@@ -8740,7 +8858,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/eclipse.avif">
                         <item-meta>
                             <name class="color nebula">Eclipse</name>
                             <detail>Open Source</detail>
@@ -8765,7 +8883,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/netbeans.avif">
                         <item-meta>
                             <name class="color winblows">Apache NetBeans</name>
                             <detail>Open Source</detail>
@@ -8793,7 +8911,7 @@
                     <h5 class="color loonix" style="padding-left: 10px;">Terminal CLI Editors</h5>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/neovim.avif">
                         <item-meta>
                             <name class="color terminal">NeoVim</name>
                             <detail>Open Source</detail>
@@ -8814,7 +8932,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/emacs.avif">
                         <item-meta>
                             <name class="color nebula">Emacs</name>
                             <detail>Open Source</detail>
@@ -8833,7 +8951,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/helix.avif">
                         <item-meta>
                             <name class="color nebula">Helix</name>
                             <detail>Open Source</detail>
@@ -8853,7 +8971,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/kakoune.avif">
                         <item-meta>
                             <name class="color firefox">Kakoune</name>
                             <detail>Open Source</detail>
@@ -8872,7 +8990,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/vim.avif">
                         <item-meta>
                             <name class="color terminal">Vim</name>
                             <detail>Open Source</detail>
@@ -8918,7 +9036,7 @@
                 <items>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/devtoolbox.avif">
                         <item-meta>
                             <name class="color winblows">Dev Toolbox</name>
                             <detail>Common Simple Dev Tools and Convertors</detail>
@@ -8935,7 +9053,7 @@
                     </item>
                     
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/hashes.avif">
                         <item-meta>
                             <name class="color loonix">Hashes</name>
                             <detail>Identify hashing algorithms</detail>
@@ -8952,7 +9070,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/cipher.avif">
                         <item-meta>
                             <name class="color loonix">Cipher</name>
                             <detail>Text Encode and Decode</detail>
@@ -8969,7 +9087,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/sequeler.avif">
                         <item-meta>
                             <name class="color halt">Sequeler</name>
                             <detail>Connect to SQL Databases</detail>
@@ -8986,7 +9104,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/restfox.avif">
                         <item-meta>
                             <name class="color winblows">Restfox</name>
                             <detail>RESTful API Tester</detail>
@@ -9003,7 +9121,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/sharepreview.avif">
                         <item-meta>
                             <name class="color nebula">Share Preview</name>
                             <detail>Test social media cards</detail>
@@ -9020,7 +9138,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/whaler.avif">
                         <item-meta>
                             <name class="color winblows">Whaler</name>
                             <detail>Docker Manager</detail>
@@ -9037,7 +9155,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/seabird.avif">
                         <item-meta>
                             <name class="color winblows">Seabird</name>
                             <detail>Kubernetes Manager</detail>
@@ -9054,7 +9172,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/podman.avif">
                         <item-meta>
                             <name class="color nebula">Podman Desktop</name>
                             <detail>Podman Manager</detail>
@@ -9087,7 +9205,7 @@
                 <items>
                     
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/piper.avif">
                         <item-meta>
                             <name class="color loonix">Piper</name>
                             <detail>Gaming Mouse Manager</detail>
@@ -9104,7 +9222,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/missioncenter.avif">
                         <item-meta>
                             <name class="color winblows">Mission Center</name>
                             <detail>Task Manager-like Monitor</detail>
@@ -9121,7 +9239,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/resources.avif">
                         <item-meta>
                             <name class="color halt">Resources</name>
                             <detail>Resource Monitor</detail>
@@ -9138,7 +9256,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/warehouse.avif">
                         <item-meta>
                             <name class="color firefox">Warehouse</name>
                             <detail>Flatpak App Manager</detail>
@@ -9155,7 +9273,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/flatseal.avif">
                         <item-meta>
                             <name class="color neutron">Flatseal</name>
                             <detail>Flatpak App Permissions Manager</detail>
@@ -9172,7 +9290,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/spider.avif">
                         <item-meta>
                             <name class="color halt">Spider</name>
                             <detail>Install Websites as Apps</detail>
@@ -9190,7 +9308,7 @@
 
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/junction.avif">
                         <item-meta>
                             <name class="color loonix">Junction</name>
                             <detail>App Open Chooser</detail>
@@ -9207,7 +9325,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/antimicrox.avif">
                         <item-meta>
                             <name class="color neutron">AntiMicroX</name>
                             <detail>Gamepad Mapper</detail>
@@ -9224,7 +9342,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/oversteer.avif">
                         <item-meta>
                             <name class="color firefox">Oversteer</name>
                             <detail>Steering Wheel Manager</detail>
@@ -9242,7 +9360,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/razergenie.avif">
                         <item-meta>
                             <name class="color terminal">RazerGenie</name>
                             <detail>Razer Device Manager</detail>
@@ -9260,7 +9378,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/streamcontroller.avif">
                         <item-meta>
                             <name class="color loonix">StreamController</name>
                             <detail>Elgato Stream Deck Controller</detail>
@@ -9278,7 +9396,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/openrgb.avif">
                         <item-meta>
                             <name class="color halt">OpenRGB</name>
                             <detail>RGB LED Controller</detail>
@@ -9296,7 +9414,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/playtimer.avif">
                         <item-meta>
                             <name class="color winblows">Play Timer</name>
                             <detail>Native Timers</detail>
@@ -9314,7 +9432,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/timetracker.avif">
                         <item-meta>
                             <name class="color nebula">Time Tracker</name>
                             <detail>Track and sync time</detail>
@@ -9331,7 +9449,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/textcompare.avif">
                         <item-meta>
                             <name class="color neutron">Text Compare</name>
                             <detail>Compare Text Changes</detail>
@@ -9348,7 +9466,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/ignition.avif">
                         <item-meta>
                             <name class="color halt">Ignition</name>
                             <detail>Startup App Manager</detail>
@@ -9367,7 +9485,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/mousai.avif">
                         <item-meta>
                             <name class="color nebula">Mousai</name>
                             <detail>Music Identifier</detail>
@@ -9386,7 +9504,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/impression.avif">
                         <item-meta>
                             <name class="color firefox">Impression</name>
                             <detail>Bootable USB Maker</detail>
@@ -9403,7 +9521,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/railway.avif">
                         <item-meta>
                             <name class="color halt">Railway</name>
                             <detail>Train Trip Planner</detail>
@@ -9420,7 +9538,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/stellarium.avif">
                         <item-meta>
                             <name class="color nebula">Stellarium</name>
                             <detail>Desktop Planetarium</detail>
@@ -9437,7 +9555,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/kdiskmark.avif">
                         <item-meta>
                             <name class="color winblows">KDiskMark</name>
                             <detail>Disk Benchmark</detail>
@@ -9455,7 +9573,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/turnon.avif">
                         <item-meta>
                             <name class="color halt">Turn On</name>
                             <detail>Turn on PCs with WoL</detail>
@@ -9473,7 +9591,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/frog.avif">
                         <item-meta>
                             <name class="color terminal">Frog</name>
                             <detail>OCR Text Image Extract</detail>
@@ -9490,7 +9608,7 @@
                     </item>
 
                     <item>
-                        <pre-x>ICON</pre-x>
+                        <img class="app-icon" src="include/img/icons/apps/warpinator.avif">
                         <item-meta>
                             <name class="color nebula">Warpinator</name>
                             <detail>Local Device File Transfer</detail>
@@ -9504,6 +9622,23 @@
                         </div>
                         <a href="appstream://org.x.Warpinator" class="install button small hollow winblows">Install</a>
                         <a href="https://github.com/linuxmint/warpinator" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/mousam.avif">
+                        <item-meta>
+                            <name class="color loonix">Mousam</name>
+                            <detail>Weather</detail>
+                        </item-meta>
+                        <tags>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-mousam')">
+                            <input type="text" readonly id="flatpak-mousam" value="flatpak install flathub io.github.amit9838.mousam" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://io.github.amit9838.mousam" class="install button small hollow winblows">Install</a>
+                        <a href="https://amit9838.github.io/mousam/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
 
