@@ -1,4 +1,4 @@
-/* NODENOVA SPECIFIC CSS */
+/* YEAROFTHELINUXDESKTOP.NET SPECIFIC CSS */
 
 /*.preload * {
     -webkit-transition: none !important;
@@ -557,6 +557,14 @@ sidebar nav .subnav a.active {
 
 sidebar nav .subnav a strong {margin-right: 5px;}
 
+sidebar nav .nav-spacer {flex: 2 2;}
+
+sidebar nav .nav-title {
+    padding: 0px 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
 
 topbar main_menu nav a.portal {
     color: #dedede;
@@ -798,7 +806,7 @@ tags tag i {
 }
 
 
-box-table items item bar-wrapper {height: 40px; width: 100%;border-radius: 6px;}
+box-table items item bar-wrapper {height: 40px; width: 100%;border-radius: 2px;}
 box-table items item bar-wrapper:hover {background: none !important;}
 box-table items item bar-wrapper bar {
     height: 100%;
@@ -807,9 +815,9 @@ box-table items item bar-wrapper bar {
     align-items: center;
     justify-content: space-between;
     padding: 10px 15px;
-    border-radius: 4px;
-    /*border: 1px solid rgb(255 255 255 / 35%);*/
-    text-shadow: 1px 1px 1px rgb(255 255 255 / 40%);
+    border-radius: 1px;
+    /*border: 1px solid rgb(255 255 255 / 35%);
+    text-shadow: 1px 1px 1px rgb(255 255 255 / 40%);*/
 }
 
 box-table items item bar-wrapper bar name {display: flex;align-items: center;font-weight: 600;color: rgba(var(--void), 1)}
@@ -1045,11 +1053,7 @@ footer a:hover {text-decoration: underline;}
     tags span {display: flex; flex-flow: row;align-items: center;}
     .copy-box {display: none;}
     .install, .launch {display: none !important;}
-    topbar {
-        justify-content: space-between;
-        padding-top: 15px;
-    }
-    topbar logo {padding-left: 15px;font-size: 2em;text-align: center;}
+
     footer logo {text-align: center;}
 
 
