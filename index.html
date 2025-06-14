@@ -3762,26 +3762,6 @@
                     </item>
 
                     <item>
-                        <img class="app-icon" src="include/img/icons/apps/chrome.avif">
-                        <item-meta>
-                            <name class="color loonix">Chrome</name>
-                            <detail>Freeware</detail>
-                        </item-meta>
-                        <tags>
-                            <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
-                            <tag>Chromium</tag>
-                            <tag class="bg hollow halt">Google Services</tag>
-                        </tags>
-                        <div class="copy-box" onclick="copy('flatpak-chrome')">
-                            <input type="text" readonly id="flatpak-chrome" value="flatpak install flathub com.google.Chrome" />
-                            <button><i class='bx bx-copy' ></i></button>
-                            <span>Copy Command</span>
-                        </div>
-                        <a href="appstream://com.google.Chrome" class="install button small hollow winblows">Install</a>
-                        <a href="https://www.google.com/chrome/" class="button small hollow terminal" target="_blank">Website</a>
-                    </item>
-
-                    <item>
                         <img class="app-icon" src="include/img/icons/apps/brave.avif">
                         <item-meta>
                             <name class="color firefox">Brave</name>
@@ -3798,6 +3778,44 @@
                         </div>
                         <a href="appstream://com.brave.Browser" class="install button small hollow winblows">Install</a>
                         <a href="https://brave.com" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/firefox.avif">
+                        <item-meta>
+                            <name class="color firefox">Firefox</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag class="bg hollow winblows"><i class='bx bxs-star' ></i> RECOMMENDED</tag>
+                            <tag>Firefox</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-firefox')">
+                            <input type="text" readonly id="flatpak-firefox" value="flatpak install flathub org.mozilla.firefox" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://org.mozilla.firefox" class="install button small hollow winblows">Install</a>
+                        <a href="https://firefox.com" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/chrome.avif">
+                        <item-meta>
+                            <name class="color loonix">Chrome</name>
+                            <detail>Freeware</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>Chromium</tag>
+                            <tag class="bg hollow halt">Google Services</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-chrome')">
+                            <input type="text" readonly id="flatpak-chrome" value="flatpak install flathub com.google.Chrome" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://com.google.Chrome" class="install button small hollow winblows">Install</a>
+                        <a href="https://www.google.com/chrome/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
@@ -3821,21 +3839,21 @@
                     </item>
 
                     <item>
-                        <img class="app-icon" src="include/img/icons/apps/firefox.avif">
+                        <img class="app-icon" src="include/img/icons/apps/floorp.avif">
                         <item-meta>
-                            <name class="color firefox">Firefox</name>
+                            <name class="color nebula">Floorp</name>
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
                             <tag>Firefox</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-firefox')">
-                            <input type="text" readonly id="flatpak-firefox" value="flatpak install flathub org.mozilla.firefox" />
+                        <div class="copy-box" onclick="copy('flatpak-floorp')">
+                            <input type="text" readonly id="flatpak-floorp" value="flatpak install flathub one.ablaze.floorp" />
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
-                        <a href="appstream://org.mozilla.firefox" class="install button small hollow winblows">Install</a>
-                        <a href="https://firefox.com" class="button small hollow terminal" target="_blank">Website</a>
+                        <a href="appstream://one.ablaze.floorp" class="install button small hollow winblows">Install</a>
+                        <a href="https://floorp.app/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
@@ -3858,6 +3876,24 @@
                     </item>
 
                     <item>
+                        <img class="app-icon" src="include/img/icons/apps/ungoogled-chromium.avif">
+                        <item-meta>
+                            <name class="color halt">Ungoogled Chromium</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>Chromium</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-ungoogled-chromium')">
+                            <input type="text" readonly id="flatpak-ungoogled-chromium" value="flatpak install flathub io.github.ungoogled_software.ungoogled_chromium" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://io.github.ungoogled_software.ungoogled_chromium" class="install button small hollow winblows">Install</a>
+                        <a href="https://github.com/ungoogled-software/ungoogled-chromium" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
                         <img class="app-icon" src="include/img/icons/apps/chromium.avif">
                         <item-meta>
                             <name class="color winblows">Chromium</name>
@@ -3873,6 +3909,24 @@
                         </div>
                         <a href="appstream://org.chromium.Chromium" class="install button small hollow winblows">Install</a>
                         <a href="https://www.chromium.org/getting-involved/download-chromium/" class="button small hollow terminal" target="_blank">Website</a>
+                    </item>
+
+                    <item>
+                        <img class="app-icon" src="include/img/icons/apps/librewolf.avif">
+                        <item-meta>
+                            <name class="color winblows">LibreWolf</name>
+                            <detail>Open Source</detail>
+                        </item-meta>
+                        <tags>
+                            <tag>Firefox</tag>
+                        </tags>
+                        <div class="copy-box" onclick="copy('flatpak-librewolf')">
+                            <input type="text" readonly id="flatpak-librewolf" value="flatpak install flathub io.gitlab.librewolf-community" />
+                            <button><i class='bx bx-copy' ></i></button>
+                            <span>Copy Command</span>
+                        </div>
+                        <a href="appstream://io.gitlab.librewolf-community" class="install button small hollow winblows">Install</a>
+                        <a href="https://librewolf.net" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
