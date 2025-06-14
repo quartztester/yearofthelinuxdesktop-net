@@ -9,20 +9,20 @@
     <link rel="shortcut icon" href="include/img/favicon.png">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="twitter:site" content="@mikesulsenti" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://yearofthelinuxdesktop.net/include/img/yotld-social-v2025.1.png" />
-    <meta property="og:image" content="https://yearofthelinuxdesktop.net/include/img/yotld-social-v2025.1.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="600" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://yearofthelinuxdesktop.net" />
-    <meta property="og:title" content="Year of the Linux Desktop" />
-    <meta property="og:site_name" content="Year of the Linux Desktop" />
-    <meta property="og:description" content="Is Linux Desktop Prime Time ready?" />
-    <meta name="description" content="Is Linux Desktop Prime Time ready?" />
+    <meta name="twitter:site" content="@mikesulsenti">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://yearofthelinuxdesktop.net/include/img/yotld-social-v2025.1.png">
+    <meta property="og:image" content="https://yearofthelinuxdesktop.net/include/img/yotld-social-v2025.1.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yearofthelinuxdesktop.net">
+    <meta property="og:title" content="Year of the Linux Desktop">
+    <meta property="og:site_name" content="Year of the Linux Desktop">
+    <meta property="og:description" content="Is Linux Desktop Prime Time ready?">
+    <meta name="description" content="Is Linux Desktop Prime Time ready?">
     
-    <meta property="og:locale" content="en-US" />
+    <meta property="og:locale" content="en-US">
     <link rel="icon" href="include/img/favicon.png" type="image/png">
     <title>Year of the Linux Desktop</title>
 </head>
@@ -100,7 +100,7 @@
                     <a href="#apps-dev-tools">Development Tools</a>
                     <a href="#apps-utilities">Utilities & Tools</a>
                 </div>
-                <a href="#resources"><item><i class='bx bxs-book-bookmark color firefox'></i></i> Resources</item></a>
+                <a href="#resources"><item><i class='bx bxs-book-bookmark color firefox'></i> Resources</item></a>
                 <a href="#faq"><item><i class='bx bx-help-circle color loonix'></i> FAQ</item></a>
 
                 <div class="nav-spacer"></div>
@@ -268,7 +268,7 @@
             </tags>
             
 
-            <box-table id="features">
+            <box-table>
                 <box-meta>
                     <name>State of Linux Desktop Features</name>
                 </box-meta>
@@ -405,7 +405,7 @@
                     <details class="space-top">
                         <summary><span><i class='bx bxl-youtube' ></i> Reaction to PewDiePie's Video</span></summary>
                         <content>
-                            <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/LuK-uertgr4?si=bEA2CpCtm-AGvRRF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="youtube-player" data-id="LuK-uertgr4"></div>
                         </content>
                     </details>
                 </li>
@@ -434,19 +434,45 @@
                     <details class="space-top">
                         <summary><span><i class='bx bxl-youtube' ></i> Linux vs Windows Gaming Performance</span></summary>
                         <content>
-                            <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/CJXp3UYj50Q?si=KNjGh2U93FzS9Qu8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="youtube-player" data-id="CJXp3UYj50Q"></div>
 
-                            <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/D45AknAsIPw?si=qE4ZIPmQkG1EGQTd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="youtube-player" data-id="D45AknAsIPw"></div>
                         </content>
                     </details>
                 </li>
                 <li><h4 class="color winblows">Windows 10 End-of-Life is Oct 14th, 2025</h4>
                     This is the date when Windows 10 no longer gets <strong>ANY UPDATES</strong> and support ENDS. This may seem great for update haters, but Windows not only needs <strong class="color halt">Security Updates</strong> to prevent your computer from being owned, but also End-of-Life means that developers and companies <strong class="color halt">STOP SUPPORTING</strong> Windows 10. Eventually GPU Drivers, Games, Game Launchers, Web browsers, and other software and drivers will no longer work or provide a Windows 10 version. You will need to eventually upgrade to Windows 11, or purchase a new computer compatible with Windows 11. Or install Linux.
 
+                    <div class="countdown-container">
+                        <div id="clock" class="clock hollow loonix"></div>
+                        
+                    </div>
+                    <script>
+                        var countDownDate = new Date("October 14, 2025 00:00:00").getTime();
+
+                        var countdownFunction = setInterval(function() {
+                        var now = new Date().getTime();
+
+                        var distance = countDownDate - now;
+
+                        var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                        var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                        var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                        var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                        document.getElementById("clock").innerHTML = "<div class='flex column'>" + days + "<span>Days</span></div> " + "<div class='flex column'>" + hours + "<span>Hrs</span></div>  " + "<div class='flex column'>" + minutes + "<span>Mins</span></div>  " + "<div class='flex column'>" + seconds + "<span>Secs</span></div>";
+
+                        if (distance < 0) {
+                            clearInterval(countdownFunction);
+                            document.getElementById("clock").innerHTML = "End of Life";
+                        }
+                        }, 1000);
+                    </script>
+
                     <details class="space-top">
                         <summary><span><i class='bx bxl-youtube' ></i> Linux vs Windows 11</span></summary>
                         <content>
-                            <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/2i3sGc4l1zc?si=jaPRBAm0XO31lIQk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="youtube-player" data-id="2i3sGc4l1zc"></div>
                         </content>
                     </details>
                 </li>
@@ -456,7 +482,7 @@
                     <details class="space-top">
                         <summary><span><i class='bx bxl-youtube' ></i> Linux for an Old Laptop</span></summary>
                         <content>
-                            <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/aJcWcQ8ew6Q?si=DvR9he4iwPe_Xvjv"" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="youtube-player" data-id="aJcWcQ8ew6Q"></div>
                         </content>
                     </details>
                 
@@ -492,7 +518,7 @@
                     <details class="space-top">
                         <summary><span><i class='bx bxl-youtube' ></i> Become a Wizard</span></summary>
                         <content>
-                            <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/mLAg5dTF-E4?si=QG6TRBu94AoTFg2i" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="youtube-player" data-id="mLAg5dTF-E4"></div>
                         </content>
                     </details>
                 </li>
@@ -504,7 +530,7 @@
             </ol>
 
 
-            <iframe class="iframe-video space-top"   src="https://www.youtube.com/embed/pVI_smLgTY0?si=5iyud_h_rNXaUr86" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="youtube-player" data-id="pVI_smLgTY0"></div>
 
             <a href="#top" class="button small hollow winblows space-top flex end"><i class='bx bx-arrow-to-top' ></i> Back to top</a>
 
@@ -544,7 +570,7 @@
                         <details class="space-top">
                             <summary><span><i class='bx bxl-youtube' ></i> Run and install Linux in a Virtual Machine on Windows</span></summary>
                             <content>
-                                <iframe class="iframe-video"  src="https://www.youtube.com/embed/Yz0vRKeQdtk?si=qZQ4yQMvt6VFkThM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <div class="youtube-player" data-id="Yz0vRKeQdtk"></div>
                             </content>
                         </details>
                     
@@ -564,7 +590,7 @@
             <details class="space-top">
                 <summary><span><i class='bx bxl-youtube' ></i> Things To Know Before Switching To Linux</span></summary>
                 <content>
-                    <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/PSkFUemQ8Uw?si=axudCDu2cS4fZ1Ke" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="youtube-player" data-id="PSkFUemQ8Uw"></div>
                 </content>
             </details>
 
@@ -595,7 +621,7 @@
 
                     <p><strong class="color nebula">Executable File</strong> - You can think of this as similar to a Windows <code>.EXE</code>. Executable binaries don't usually have a file extension, but many are set with a <code>.run</code> extension. These are compiled applications and you can just run them. Sometimes they're the actually application itself. Sometimes, in the case of NVIDIA proprietary drivers, are the installer.</p>
 
-                    <iframe class="iframe-video"  src="https://www.youtube.com/embed/1lLZ-59xH3Y?si=M-FWkYCrf0nLKm-u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="youtube-player" data-id="1lLZ-59xH3Y"></div>
 
                     <div class="divider"></div>
 
@@ -639,7 +665,7 @@
                         <li><code>/proc</code> - Meta/Pseudo Files that contains information about the system, processes, and hardware. These files can be probed or read like a hardware API but with plain text output.</li>
                     </ul>
 
-                    <iframe class="iframe-video space-top"  src="https://www.youtube.com/embed/HbgzrKJvDRw?si=K8zuZL1wDsNk4KH4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="youtube-player" data-id="HbgzrKJvDRw"></div>
                 </content>
             </details>
 
@@ -809,7 +835,8 @@
                     
 
                     <h5 class="space-top">Video guide on using Ventoy</h5>
-                    <iframe class="iframe-video"  src="https://www.youtube.com/embed/10L8aCY3VBs?si=9mbIqawjcAscgUxG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                    <div class="youtube-player" data-id="10L8aCY3VBs"></div>
                 </content>
             </details>
 
@@ -843,7 +870,7 @@
 
                     <h5 class="space-top">Video guide on using Fedora Media Writer</h5>
 
-                    <iframe class="iframe-video"  src="https://www.youtube.com/embed/uPFsPeMHP9w?si=s7xVBtZsQS3bYAOz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="youtube-player" data-id="uPFsPeMHP9w"></div>
                 </content>
             </details>
 
@@ -881,7 +908,7 @@
 
                     <h5 class="space-top">Video guide on using Rufus</h5>
 
-                    <iframe class="iframe-video"  src="https://www.youtube.com/embed/RBC72byLDAA?si=1aTauwhHCTjkNU3p&amp;start=123" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="youtube-player" data-id="RBC72byLDAA"></div>
                 </content>
             </details>
 
@@ -917,7 +944,7 @@
 
                     <h5 class="space-top">Video guide on using balenaEtcher</h5>
 
-                    <iframe class="iframe-video"  src="https://www.youtube.com/embed/c0TK0ynXLOo?si=S2bqPiMwuh2OUUBi&amp;start=123" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="youtube-player" data-id="c0TK0ynXLOo"></div>
                 </content>
             </details>
 
@@ -962,8 +989,8 @@
                 <li><strong class="color winblows">Plug in your USB Drive</strong>. If you're going to install to the PC you made the USB on, leave it in, otherwise, plug your USB Drive into the PC you want to install Linux to.</li>
                 <li><strong class="color winblows">Reboot your computer</strong> and get to your BIOS <strong class="color terminal">Boot Menu</strong>.
                     <p>This depends on your PC, motherboard, or laptop brand/model. There are keys you <strong class="color halt">Press and Hold</strong> when your PC FIRST powers on. If boot menu keys don't work, try getting into the BIOS/UEFI Setup and see if it has a boot override or change boot order to have USB be first.</p>
-                    <p><strong>Option 1 - Press & Hold ONE of these Boot/BIOS Menu keys at Power On:</strong> <key>F8</key> <key>F2</key> <key>DEL</key> <key>ESC</key> <key>F9</key></p>
-                    <p><strong>Option 2 - Restart from in Windows:</strong> Press <key>SHIFT</key> while clicking on <code>Restart</code> in the Start Menu. Click Troubleshoot > Advanced Options > Startup Settings</p>
+                    <p><strong>Option 1 - Press & Hold ONE of these Boot/BIOS Menu keys at Power On:</strong> <kbd>F8</kbd> <kbd>F2</kbd> <kbd>DEL</kbd> <kbd>ESC</kbd> <kbd>F9</kbd></p>
+                    <p><strong>Option 2 - Restart from in Windows:</strong> Press <kbd>SHIFT</kbd> while clicking on <code>Restart</code> in the Start Menu. Click Troubleshoot > Advanced Options > Startup Settings</p>
                     <notices>
                         <notice class="info">
                             <heading><i class='bx bxs-info-square' ></i> Disable Secure Boot and CSM Support in BIOS Settings</heading>
@@ -973,10 +1000,10 @@
                         </notice>
                     </notices>
                 </li>
-                <li><strong class="color winblows">Select the USB</strong> with the <key>↑</key> <key>↓</key> Arrow Keys and press <key>↵ Enter</key>
+                <li><strong class="color winblows">Select the USB</strong> with the <kbd>↑</kbd> <kbd>↓</kbd> Arrow Keys and press <kbd>↵ Enter</kbd>
                     <p>The BIOS Menu will list one or any of these options usually: <code>USB Drive Model Name</code>, <code>USB Drive Media</code>, <code>USB Partition [#]</code>, <code>Name of the Linux Distro</code>, <code>UEFI Linux OS</code>. It should at least NOT be one that says: <code>Windows</code>, <code>SSD Drive Model</code>, <code>CD</code>, <code>DVD</code>, <code>Network</code></p>
                 </li>
-                <li><strong class="color nebula">[Ventoy USB Method Step Only]</strong> - Using the <key>↑</key> <key>↓</key> Arrow Keys, select your Linux Distro ISO file and press <key>↵ Enter</key>. If you have a Blue screen saying Verification Failed, that means Secure Boot is enabled on your PC. Follow the Ventoy Secure Boot Enroll Key below or disable Secure Boot in your BIOS/UEFI Setup menu.
+                <li><strong class="color nebula">[Ventoy USB Method Step Only]</strong> - Using the <kbd>↑</kbd> <kbd>↓</kbd> Arrow Keys, select your Linux Distro ISO file and press <kbd>↵ Enter</kbd>. If you have a Blue screen saying Verification Failed, that means Secure Boot is enabled on your PC. Follow the Ventoy Secure Boot Enroll Key below or disable Secure Boot in your BIOS/UEFI Setup menu.
                     <details class="space-top">
                         <summary>Ventoy Secure Boot - Enroll Key</summary>
                         <content>
@@ -989,12 +1016,12 @@
                                 </notice>
                             </notices>
                             <ol>
-                                <li>Press <key>↵ Enter</key> on <code>OK</code></li>
+                                <li>Press <kbd>↵ Enter</kbd> on <code>OK</code></li>
                                 <li>Press Any Key to Continue</li>
-                                <li>Select and press <key>↵ Enter</key> on "Enroll Key from Disk"</li>
-                                <li>Select and <key>↵ Enter</key> on <code>VENTOYEFI</code></li>
-                                <li>Select and <key>↵ Enter</key> on <code>ENROLL_THIS_KEY_IN_MOKMANAGER.Ccer</code></li>
-                                <li><key>↵ Enter</key> on <code>REBOOT</code></li>
+                                <li>Select and press <kbd>↵ Enter</kbd> on "Enroll Key from Disk"</li>
+                                <li>Select and <kbd>↵ Enter</kbd> on <code>VENTOYEFI</code></li>
+                                <li>Select and <kbd>↵ Enter</kbd> on <code>ENROLL_THIS_KEY_IN_MOKMANAGER.Ccer</code></li>
+                                <li><kbd>↵ Enter</kbd> on <code>REBOOT</code></li>
                                 <li>Press and Hold your Boot Menu or BIOS Key again and boot the USB again like in Step 2 and 3</li>
                             </ol>
                             <img src="include/img/ventoy_secure_key.gif">
@@ -1016,18 +1043,18 @@
                             <p><a href="https://docs.bazzite.gg/General/Installation_Guide/secure_boot/" class="bg hollow nebula button" target="_blank">Read More about Bazzite Secure Boot Instructions</a></p>
 
                             <ol class="space-top">
-                                <li>Press <key>↵ Enter</key> on <code>OK</code></li>
+                                <li>Press <kbd>↵ Enter</kbd> on <code>OK</code></li>
                                 <li>Press Any Key to Continue</li>
-                                <li>Select and press <key>↵ Enter</key> on "Enroll MOK"</li>
+                                <li>Select and press <kbd>↵ Enter</kbd> on "Enroll MOK"</li>
                                 <li>Enter the password <code>universalblue</code> (The letters will be invisible for security reasons)</li>
-                                <li><key>↵ Enter</key> and <code>REBOOT</code></li>
+                                <li><kbd>↵ Enter</kbd> and <code>REBOOT</code></li>
                                 <li>Press and Hold your Boot Menu or BIOS Key again and boot the USB again like in Step 2 and 3</li>
                             </ol>
                         </content>
                     </details>
 
                 </li>
-                <li><strong class="color winblows">Boot the Installer</strong>. Now a new boot screen will show up. Select with the <key>↑</key> <key>↓</key> Arrow Keys and press <key>↵ Enter</key> on the option that says <code>Try and Install [LINUX DISTRO NAME]</code> or <code>Install [LINUX DISTRO NAME]</code> or <code>Start [Linux Distro Name]</code>. Your Linux Distro will now boot.
+                <li><strong class="color winblows">Boot the Installer</strong>. Now a new boot screen will show up. Select with the <kbd>↑</kbd> <kbd>↓</kbd> Arrow Keys and press <kbd>↵ Enter</kbd> on the option that says <code>Try and Install [LINUX DISTRO NAME]</code> or <code>Install [LINUX DISTRO NAME]</code> or <code>Start [Linux Distro Name]</code>. Your Linux Distro will now boot.
                 
                     <notices>
                         <notice class="info">

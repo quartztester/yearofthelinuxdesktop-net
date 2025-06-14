@@ -163,7 +163,7 @@ code {
     border: 1px solid darkslategray;
 }
 
-key {
+kbd {
     padding: 3px 5px;
     margin: 0px 4px;
     background: rgba(var(--starfield), 1);
@@ -176,6 +176,61 @@ key {
     font-size: 13px;
     position: relative;
     top: -3px;
+}
+
+.youtube-player {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    margin: 5px;
+}
+
+.youtube-player iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+    background: transparent;
+}
+
+.youtube-player img {
+    object-fit: cover;
+    display: block;
+    left: 0;
+    bottom: 0;
+    margin: auto;
+    max-width: 100%;
+    width: 100%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    border: none;
+    height: auto;
+    cursor: pointer;
+    -webkit-transition: 0.4s all;
+    -moz-transition: 0.4s all;
+    transition: 0.4s all;
+}
+
+.youtube-player img:hover {
+    -webkit-filter: brightness(75%);
+}
+
+.youtube-player .play {
+    height: 48px;
+    width: 68px;
+    left: 50%;
+    top: 50%;
+    margin-left: -34px;
+    margin-top: -24px;
+    position: absolute;
+    background: url('https://i.ibb.co/j3jcJKv/yt.png') no-repeat;
+    cursor: pointer;
 }
 
 quote {
@@ -996,6 +1051,39 @@ footer heading {
 footer li {font-size: 14px;padding: 3px 0px;}
 
 footer a:hover {text-decoration: underline;}
+
+
+.countdown-container {
+    padding: 30px 0px 40px 0px;
+    text-align: center;
+    display: flex;
+    flex-flow: column;
+}
+
+.clock {
+    font-size: 2.2em;
+    font-weight: 600;
+    font-family: 'Oxygem Mono', monospace;
+    color: rgb(var(--loonix),1);
+    padding: 12px 20px;
+    border-radius: 7px;
+    background: rgba(0,0,0, .35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    gap: 14px;
+}
+
+.clock span {
+    font-size: 16px;
+    margin-top: 3px;
+    color: rgb(var(--neutron),0.8);
+    text-transform: uppercase;
+    transition: all 200ms ease-in-out;
+}
+
+.clock:hover > .flex span {color: rgba(var(--void),1)}
 
 
 .float-animate {
