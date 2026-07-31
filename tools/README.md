@@ -19,7 +19,9 @@ tools/extract.go              # ONE-TIME migration extractor (positioned HTML pa
 tools/validate.go             # data-schema + rendered/whole-document HTML checks
 tools/build.go                # render + splice + round-trip gate
 tools/data.go                 # JSON data model + loading
+tools/links.go                # external-link checker (validate --external-links)
 tools/main_test.go            # unit tests (splice, validator, golden round-trips)
+tools/links_test.go           # unit tests (link extraction, classifier, probing)
 ```
 
 **Never hand-edit between the GENERATED markers** — the next build overwrites
@@ -129,6 +131,7 @@ go run ./tools build --round-trip [-v]  # byte-diff all tables + regions vs inde
 go run ./tools validate                 # validate data dirs + whole index.html
 go run ./tools validate --data          # data files only
 go run ./tools validate index.html      # one HTML file only
+go run ./tools validate --external-links [--workers n] [--timeout 20s]   # probe all external links
 go run ./tools extract --list           # list table ids in index.html
 go run ./tools extract --regions        # (migration) re-extract the 5 body regions
 go run ./tools extract apps-office      # (migration) re-extract one apps table
@@ -153,3 +156,22 @@ categories (icon-spacing, blank-lines, line-wrap, copy-box-id-fix,
 copy-command-fix, href-fix, stray-</items>-dropped). After a clean build it
 must report everything byte-identical; anything else means data and generated
 HTML have drifted.
+
+## External link check
+
+`go run ./tools validate --external-links` collects every unique http(s)
+href from the data files (website/install/tag URLs plus hrefs embedded in
+`notes_html`, notice `content_html` and raw blocks) and from the hand-written
+parts of `index.html` (GENERATED marker regions are stripped first, so
+generated links aren't double-reported), then probes them all concurrently:
+`--workers` (default 16), HEAD first with a GET retry on any HEAD failure
+(transport error, redirect loop) or HEAD-refusal status (400/403/405/501) —
+GET is ground truth; redirects followed, `--timeout` (default 12s),
+browser-like User-Agent. Nothing is cached.
+
+Results are grouped into OK (2xx/3xx), UNCERTAIN (suspected bot-shielding —
+403/406/429 from Cloudflare/Akamai/Fastly/Sucuri/Incapsula fronts, the
+non-standard 999, any 403/429 from linkedin.com, or an HTTP/2 stream reset
+with INTERNAL_ERROR before any response (Akamai bot-manager); verify by
+hand), and BROKEN (other 4xx/5xx, DNS/connect/timeout failures). Exit code:
+0 when nothing is BROKEN (UNCERTAIN only warns), 1 when BROKEN > 0.

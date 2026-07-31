@@ -4,7 +4,7 @@ package main
 //
 //	go run ./tools build [--check] [--only slug] [--stdout] [--round-trip]
 //	go run ./tools extract <table-id>... | --all | --list [--dir out]
-//	go run ./tools validate [--data] [index.html]
+//	go run ./tools validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
 //
 // python3-free port of the original Python toolchain (tools/*.py, removed).
 
@@ -15,6 +15,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"time"
 )
 
 const usage = `yotld build tools — Apps-section generator for index.html
@@ -22,13 +23,14 @@ const usage = `yotld build tools — Apps-section generator for index.html
 Usage:
   go run ./tools build [--check] [--only slug] [--stdout] [--round-trip]
   go run ./tools extract <table-id>... | --all | --list [--dir out]
-  go run ./tools validate [--data] [index.html]
+  go run ./tools validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
 
 Commands:
   build     render data/apps/*.json, validate, and splice into index.html
             (splice runs only once the GENERATED:APPS markers exist)
   extract   ONE-TIME migration: parse box-table HTML from index.html to JSON
   validate  data-schema + rendered-HTML + whole-document checks
+            (--external-links: probe all external http(s) links instead)
 `
 
 // flagSet wraps flag.FlagSet with silent error handling (we print our own).
@@ -177,11 +179,14 @@ func cmdExtract(args []string) int {
 	return 0
 }
 
-// cmdValidate implements: validate [--data] [index.html]
+// cmdValidate implements: validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
 func cmdValidate(args []string) int {
 	fs := flag.NewFlagSet("validate", flag.ContinueOnError)
 	fs.SetOutput(io.Discard)
 	dataOnly := fs.Bool("data", false, "validate data files only")
+	external := fs.Bool("external-links", false, "probe every external http(s) link (network) instead of the static checks")
+	timeout := fs.Duration("timeout", 12*time.Second, "per-request timeout (with --external-links)")
+	workers := fs.Int("workers", 16, "concurrent probes (with --external-links)")
 	if err := fs.Parse(args); err != nil {
 		fmt.Fprintf(os.Stderr, "error: %s\n", err)
 		return 2
@@ -190,6 +195,9 @@ func cmdValidate(args []string) int {
 	root, err := findRoot()
 	if err != nil {
 		return fatal(err)
+	}
+	if *external {
+		return cmdExternalLinks(root, *workers, *timeout)
 	}
 	failed := false
 	report := func(title string, problems []string) {
