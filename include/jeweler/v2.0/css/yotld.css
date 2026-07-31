@@ -1392,6 +1392,11 @@ footer a:hover {
 		scroll-padding-top: 80px;
 	}
 
+	/* keep right-aligned "Back to top" chips clear of the fixed menu button */
+	.flex.end {
+		margin-right: 85px;
+	}
+
 	menu_button {
 		display: flex;
 	}
