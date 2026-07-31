@@ -72,12 +72,13 @@ func main() {
 	os.Exit(code)
 }
 
-// cmdExtract implements: extract <table-id>... | --all | --list [--dir out]
+// cmdExtract implements: extract <table-id>... | --all | --list | --regions [--dir out]
 func cmdExtract(args []string) int {
 	fs := flag.NewFlagSet("extract", flag.ContinueOnError)
 	fs.SetOutput(io.Discard)
 	all := fs.Bool("all", false, "extract every apps-* table")
 	list := fs.Bool("list", false, "list extractable table ids")
+	regions := fs.Bool("regions", false, "extract the 5 body regions (state/gaming/desktops/distros/resources)")
 	dir := fs.String("dir", "", "output directory (default <root>/data/apps)")
 	if err := fs.Parse(args); err != nil {
 		fmt.Fprintf(os.Stderr, "error: %s\n", err)
@@ -96,6 +97,36 @@ func cmdExtract(args []string) int {
 	outDir := *dir
 	if outDir == "" {
 		outDir = filepath.Join(root, "data", "apps")
+	}
+
+	if *regions {
+		for _, def := range regionDefs {
+			blocks, err := extractRegion(src, def)
+			if err != nil {
+				return fatal(err)
+			}
+			dirPath := filepath.Join(root, "data", def.name)
+			var order []string
+			for i, b := range blocks {
+				slug := bodyBlockSlug(b, i)
+				if err := writeJSON(filepath.Join(dirPath, slug+".json"), b); err != nil {
+					return fatal(err)
+				}
+				order = append(order, slug)
+				fmt.Printf("extracted %-12s %-36s (%s)\n", def.name, slug, b.Type)
+			}
+			sec := Section{SectionID: def.name, Order: order}
+			if err := writeJSON(filepath.Join(dirPath, "_section.json"), sec); err != nil {
+				return fatal(err)
+			}
+		}
+		for _, note := range normalizations {
+			fmt.Fprintln(os.Stderr, "NORMALIZE:", note)
+		}
+		for _, dev := range deviations {
+			fmt.Fprintln(os.Stderr, "DEVIATION:", dev)
+		}
+		return 0
 	}
 
 	if *list {
@@ -204,6 +235,18 @@ func cmdValidate(args []string) int {
 			report("data/gaming-apps (rendered HTML)", validateRenderedTables(tables, root))
 			allTables = append(allTables, tables...)
 		}
+	}
+	for _, def := range regionDefs {
+		dir := filepath.Join(root, "data", def.name)
+		if _, err := os.Stat(filepath.Join(dir, "_section.json")); err != nil {
+			continue
+		}
+		_, blocks, err := loadBody(dir)
+		if err != nil {
+			return fatal(err)
+		}
+		report("data/"+def.name+" (body)", validateBody(blocks, root))
+		allTables = append(allTables, bodyTables(blocks)...)
 	}
 	if len(allTables) > 1 {
 		report("cross-section (slug uniqueness)", validateSection(allTables, root, false))

@@ -1,0 +1,119 @@
+{
+  "name": "Linux Information Resources",
+  "class": "nebula",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "ProtonDB",
+      "name_color": "winblows",
+      "detail": "Proton Game Status DB",
+      "description": "Check Steam Proton and Steam Deck Game compatibility on Linux. Users report if games work or not and methods to get them to work.",
+      "website": "https://www.protondb.com"
+    },
+    {
+      "type": "app",
+      "name": "Are We Anti-Cheat Yet?",
+      "name_color": "halt",
+      "detail": "Linux Game Anti-Cheat Compatibility DB",
+      "description": "Detailed list table of what games with Anti-Cheat work and don't work.",
+      "website": "https://areweanticheatyet.com"
+    },
+    {
+      "type": "app",
+      "name": "Emulation Wiki",
+      "name_color": "terminal",
+      "detail": "Game Emulation Wiki",
+      "description": "Vast and information rich Wiki on how to do Game Emulation and Retro Gaming",
+      "website": "https://emulation.gametechwiki.com/"
+    },
+    {
+      "type": "app",
+      "name": "Bazzite Linux Gaming Docs",
+      "name_color": "nebula",
+      "detail": "Gaming on Linux Guides",
+      "description": "Good information on Gaming on Linux, not only for Bazzite",
+      "website": "https://docs.bazzite.gg/Gaming/"
+    },
+    {
+      "type": "app",
+      "name": "PC Gaming Wiki",
+      "name_color": "winblows",
+      "detail": "Game Wiki",
+      "description": "Vast and information rich Wiki on every PC Game",
+      "website": "https://www.pcgamingwiki.com"
+    },
+    {
+      "type": "app",
+      "name": "Linux Gaming Wiki",
+      "name_color": "loonix",
+      "detail": "Linux Gaming Wiki",
+      "description": "Vast and information rich Wiki on Linux Gaming",
+      "website": "https://linux-gaming.kwindu.eu/"
+    },
+    {
+      "type": "app",
+      "name": "Arch Linux Wiki",
+      "name_color": "winblows",
+      "detail": "THE Linux Wiki",
+      "description": "Despite being the Arch Linux Wiki, the information here can be used to configure, troubleshoot, or learn about anything Linux related and apply it to other distros. Invaluable information trove.",
+      "website": "https://wiki.archlinux.org"
+    },
+    {
+      "type": "app",
+      "name": "Arch Wiki - HW Accel",
+      "name_color": "halt",
+      "detail": "Wiki for Hardware Acceleration",
+      "description": "There's a very good chance you'll need to read this page one day to setup or test video Hardware Acceleration.",
+      "website": "https://wiki.archlinux.org/title/Hardware_video_acceleration"
+    },
+    {
+      "type": "app",
+      "name": "Learn Linux TV",
+      "name_color": "terminal",
+      "detail": "YouTube Channel",
+      "description": "A youtube channel dedicated to teaching every aspect about Linux and various Linux related things.",
+      "website": "https://www.youtube.com/@LearnLinuxTV"
+    },
+    {
+      "type": "app",
+      "name": "Linux man pages",
+      "name_color": "loonix",
+      "detail": "Terminal commands",
+      "description": "A library of linux command line tools man pages that describe what the command does, the options, and what the options do too.",
+      "website": "https://www.kernel.org/doc/man-pages/"
+    },
+    {
+      "type": "app",
+      "name": "Chmod Calculator",
+      "name_color": "terminal",
+      "detail": "Linux Permissions Calc",
+      "description": "Chmod calculator allows you to quickly generate permissions in numerical and symbolic formats. All extra options are included (recursive, sticky, etc). You’ll be ready to copy paste your chmod command into your terminal in seconds.",
+      "website": "https://chmodcommand.com"
+    },
+    {
+      "type": "app",
+      "name": "Cron Generator",
+      "name_color": "winblows",
+      "detail": "Crontab",
+      "description": "A simple tool for generating crontab cron entries with many options.",
+      "website": "https://crontab-generator.org"
+    },
+    {
+      "type": "app",
+      "name": "Cron Decoder",
+      "name_color": "neutron",
+      "detail": "Crontab",
+      "description": "Describes Cron expressions as human readable text.",
+      "website": "https://bradymholt.github.io/cron-expression-descriptor/"
+    },
+    {
+      "type": "app",
+      "name": "9to5Linux",
+      "name_color": "halt",
+      "detail": "Linux News",
+      "description": "General Linux news.",
+      "website": "https://9to5linux.com"
+    }
+  ]
+}

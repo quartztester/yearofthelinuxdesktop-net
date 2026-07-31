@@ -1,0 +1,86 @@
+{
+  "id": "ease",
+  "name": "Ease of Switching to Linux by task types",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "bar",
+      "label": "General Office Work",
+      "icon": "bx bx-briefcase",
+      "color": "winblows",
+      "percent": 100
+    },
+    {
+      "type": "bar",
+      "label": "Office Accounting",
+      "icon": "bxf bx-bank",
+      "color": "winblows",
+      "percent": 75
+    },
+    {
+      "type": "bar",
+      "label": "Gaming",
+      "icon": "bx bx-joystick",
+      "color": "winblows",
+      "percent": 90
+    },
+    {
+      "type": "bar",
+      "label": "Programming",
+      "icon": "bxf bx-terminal",
+      "color": "terminal",
+      "percent": 100
+    },
+    {
+      "type": "bar",
+      "label": "Graphic \u0026 Vector Design",
+      "icon": "bx bx-image",
+      "color": "loonix",
+      "percent": 90
+    },
+    {
+      "type": "bar",
+      "label": "2D Drawing/Painting",
+      "icon": "bx bx-palette",
+      "color": "winblows",
+      "percent": 100
+    },
+    {
+      "type": "bar",
+      "label": "3D Modeling",
+      "icon": "bxf bx-pyramid",
+      "color": "winblows",
+      "percent": 100
+    },
+    {
+      "type": "bar",
+      "label": "CAD",
+      "icon": "bx bx-cylinder",
+      "color": "loonix",
+      "percent": 90
+    },
+    {
+      "type": "bar",
+      "label": "Game Development",
+      "icon": "bx bx-code",
+      "color": "terminal",
+      "percent": 100
+    },
+    {
+      "type": "bar",
+      "label": "Video Editing",
+      "icon": "bx bx-movie-play",
+      "color": "winblows",
+      "percent": 100
+    },
+    {
+      "type": "bar",
+      "label": "Audio/Music Editing and DJing",
+      "icon": "bxl bx-deezer",
+      "color": "winblows",
+      "percent": 100
+    }
+  ],
+  "notes_title": "Legend",
+  "notes_html": "                        \u003cdiv class=\"spacer\"\u003e\u003c/div\u003e\n                        \u003ctags class=\"flex row align-baseline space-around\"\u003e\n                            \u003ctag class=\"bg terminal\"\u003eSame Apps Exist\u003c/tag\u003e\n                            \u003ctag class=\"bg winblows\"\u003eVery high quality Apps exist\u003c/tag\u003e\n                            \u003ctag class=\"bg loonix\"\u003eMight need alt Apps that aren't the best\u003c/tag\u003e\n                            \u003ctag class=\"bg halt\"\u003ePoor or Undesired Experience\u003c/tag\u003e\n                        \u003c/tags\u003e\n                        \u003cdiv class=\"spacer\"\u003e\u003c/div\u003e\n                        \u003ctags class=\"flex row align-baseline space-around\"\u003e\n                            \u003ctag\u003e100% - Fully usable or same experience\u003c/tag\u003e\n                            \u003ctag\u003e75% - Usable with caveats\u003c/tag\u003e\n                            \u003ctag\u003e50% - Limited Mediocre Options\u003c/tag\u003e\n                            \u003ctag\u003e25% - Don't bother\u003c/tag\u003e\n                            \u003ctag\u003e0% - Impossible\u003c/tag\u003e\n                        \u003c/tags\u003e"
+}

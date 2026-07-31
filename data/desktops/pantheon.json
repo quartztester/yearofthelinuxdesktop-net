@@ -1,0 +1,75 @@
+{
+  "type": "gallery",
+  "summary": "Pantheon",
+  "table": {
+    "name": "Debian/Ubuntu Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "elementary OS",
+        "name_color": "neutron",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/Pantheon/elementary.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://elementary.io"
+      },
+      {
+        "type": "app",
+        "name": "CachyOS",
+        "name_color": "terminal",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/cachyos.svg",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://cachyos.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  },
+  "shots": [
+    {
+      "src": "include/img/Pantheon/Screenshot_Pantheon_2025-05-10_17:50:23.avif",
+      "alt": "Pantheon screenshot",
+      "class": "full"
+    },
+    {
+      "src": "include/img/Pantheon/Screenshot_Pantheon_2025-05-10_17:50:46.avif",
+      "alt": "Pantheon screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/Pantheon/Screenshot_Pantheon_2025-05-10_17:48:31.avif",
+      "alt": "Pantheon screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/Pantheon/Screenshot_20250510_175230.avif",
+      "alt": "Pantheon screenshot",
+      "class": "center space-top"
+    },
+    {
+      "src": "include/img/Pantheon/Screenshot_20250510_175207.avif",
+      "alt": "Pantheon screenshot",
+      "class": "center space-top"
+    },
+    {
+      "src": "include/img/Pantheon/Screenshot_20250510_175213.avif",
+      "alt": "Pantheon screenshot",
+      "class": "center space-top"
+    }
+  ]
+}

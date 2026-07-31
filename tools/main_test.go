@@ -169,3 +169,115 @@ func anyContains(list []string, sub string) bool {
 	}
 	return false
 }
+
+// ---------- new variants (state bars/status, galleries, regions) ----------
+
+func TestBarRender(t *testing.T) {
+	lines, err := renderBlock(Block{Type: "bar", Bar: &BarBlock{
+		Type: "bar", Label: "Gaming", Icon: "bx bx-joystick", Color: "winblows", Percent: 90,
+	}}, 5, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []string{
+		"                    <item>",
+		`                        <bar-wrapper class="bg hollow winblows">`,
+		`                            <bar class="bg winblows" style="width: 90%;"><name><i class='bx bx-joystick' ></i> Gaming</name><per>90</per></bar>`,
+		"                        </bar-wrapper>",
+		"                    </item>",
+	}
+	if strings.Join(lines, "\n") != strings.Join(want, "\n") {
+		t.Fatalf("bar render mismatch:\n%s", strings.Join(lines, "\n"))
+	}
+}
+
+func TestStatusRender(t *testing.T) {
+	lines, err := renderBlock(Block{Type: "status", Status: &StatusBlock{
+		Type: "status", Icon: "bxf bx-check-circle color terminal",
+		Name: "HDR", NameColor: "neutron", Detail: "HDR Display Support",
+	}}, 5, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []string{
+		"                    <item>",
+		`                        <pre-status><i class='bxf bx-check-circle color terminal'></i></pre-status>`,
+		"                        <item-meta>",
+		`                            <name class="color neutron">HDR</name>`,
+		"                            <detail>HDR Display Support</detail>",
+		"                        </item-meta>",
+		"                        <tags>",
+		"                        </tags>",
+		"                    </item>",
+	}
+	if strings.Join(lines, "\n") != strings.Join(want, "\n") {
+		t.Fatalf("status render mismatch:\n%s", strings.Join(lines, "\n"))
+	}
+}
+
+// TestRegionsRoundTrip is the post-cutover golden gate: every body region in
+// index.html must be byte-identical to the rendering of its data files.
+func TestRegionsRoundTrip(t *testing.T) {
+	indexBytes, err := os.ReadFile("../index.html")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, def := range regionDefs {
+		_, blocks, err := loadBody("../data/" + def.name)
+		if err != nil {
+			t.Fatalf("%s: %s", def.name, err)
+		}
+		oc := roundTripRegion(def, blocks, string(indexBytes))
+		if !oc.ident || len(oc.failures) > 0 {
+			t.Errorf("%s: not byte-identical: %v", def.name, oc.failures)
+		}
+	}
+}
+
+func TestGalleryHyprlandVideo(t *testing.T) {
+	_, blocks, err := loadBody("../data/desktops")
+	if err != nil {
+		t.Fatal(err)
+	}
+	var g *GalleryBlock
+	for _, b := range blocks {
+		if b.Type == "gallery" && b.Gallery.Summary == "Hyprland" {
+			g = b.Gallery
+		}
+	}
+	if g == nil {
+		t.Fatal("hyprland gallery not found")
+	}
+	if g.Video == nil || g.Video.ID != "hyprland-video" || g.Video.Poster == "" || g.Video.Src == "" {
+		t.Fatalf("hyprland video not extracted: %+v", g.Video)
+	}
+	if len(g.Shots) != 3 {
+		t.Fatalf("expected 3 hyprland shots, got %d", len(g.Shots))
+	}
+	for _, f := range []string{g.Video.Poster, g.Video.Src} {
+		if _, err := os.Stat("../" + f); err != nil {
+			t.Errorf("video file missing: %s", f)
+		}
+	}
+}
+
+func TestValidateBodyNegatives(t *testing.T) {
+	blocks := []BodyBlock{
+		{Type: "gallery", Gallery: &GalleryBlock{
+			Type: "gallery", Summary: "X",
+			Table: Table{Name: "T", Items: []Block{{Type: "app", App: &AppItem{
+				Type: "app", Name: "A", Detail: "d", Icon: "include/img/icons/apps/vivaldi.avif",
+				Website: strp("https://x"), WebsiteSet: true}}}},
+			Shots: []Shot{{Src: "missing-shot.avif", Alt: "a", Class: "full"}},
+			Video: &Video{ID: "v", Poster: "missing-poster.avif", Src: "missing.webm", Type: "video/webm", Fallback: "f"},
+		}},
+		{Type: "notice", Notice: &NoticeBlock{Type: "notice", Style: "bogus", HeadingHTML: "h", ContentHTML: "c"}},
+		{Type: "raw", Raw: &RawBlock{Type: "raw"}},
+	}
+	problems := validateBody(blocks, "..")
+	for _, want := range []string{"screenshot file not found", "video file not found", "not info|warn", "raw block missing html"} {
+		if !anyContains(problems, want) {
+			t.Errorf("expected violation %q, got %v", want, problems)
+		}
+	}
+}

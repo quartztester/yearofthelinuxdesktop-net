@@ -1,0 +1,278 @@
+{
+  "type": "gallery",
+  "summary": "KDE Plasma",
+  "table": {
+    "name": "KDE Plasma Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "Fedora KDE",
+        "name_color": "winblows",
+        "detail": "Fedora Family",
+        "icon": "include/img/icons/distros/fedora.avif",
+        "tags": [
+          {
+            "text": "Fast Updates"
+          }
+        ],
+        "website": "https://fedoraproject.org/kde/"
+      },
+      {
+        "type": "app",
+        "name": "Bazzite",
+        "name_color": "nebula",
+        "detail": "Fedora Based",
+        "icon": "include/img/icons/distros/bazzite.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Fast Updates"
+          },
+          {
+            "text": "Immutable"
+          }
+        ],
+        "website": "https://bazzite.gg"
+      },
+      {
+        "type": "app",
+        "name": "CachyOS",
+        "name_color": "terminal",
+        "detail": "Arch Family",
+        "icon": "include/img/icons/distros/cachyos.svg",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://cachyos.org"
+      },
+      {
+        "type": "app",
+        "name": "Endeavour OS",
+        "name_color": "nebula",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/endeavor.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://endeavouros.com"
+      },
+      {
+        "type": "app",
+        "name": "Garuda Linux",
+        "name_color": "firefox",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/garuda.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://garudalinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Manjaro",
+        "name_color": "terminal",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/manjaro.svg",
+        "tags": [
+          {
+            "text": "Versioned Updates"
+          }
+        ],
+        "website": "https://manjaro.org"
+      },
+      {
+        "type": "app",
+        "name": "Kubuntu",
+        "name_color": "winblows",
+        "detail": "Ubuntu Family",
+        "icon": "include/img/icons/distros/kubuntu.avif",
+        "tags": [
+          {
+            "text": "Canonical"
+          },
+          {
+            "text": "Regular Updates"
+          }
+        ],
+        "website": "https://ubuntu.com/desktop/flavors"
+      },
+      {
+        "type": "app",
+        "name": "Ubuntu Studio",
+        "name_color": "winblows",
+        "detail": "Ubuntu Family",
+        "icon": "include/img/icons/distros/ubuntustudio.avif",
+        "tags": [
+          {
+            "text": "Canonical"
+          },
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "Media Creation Optimized",
+            "class": "bg hollow nebula"
+          }
+        ],
+        "website": "https://ubuntustudio.org"
+      },
+      {
+        "type": "app",
+        "name": "KDE Neon",
+        "name_color": "winblows",
+        "detail": "Ubuntu Based",
+        "icon": "include/img/icons/distros/kdeneon.avif",
+        "tags": [
+          {
+            "text": "KDE Foundation"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://neon.kde.org"
+      },
+      {
+        "type": "app",
+        "name": "openSUSE Tumbleweed",
+        "name_color": "terminal",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/opensuse.avif",
+        "tags": [
+          {
+            "text": "SUSE"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://get.opensuse.org/tumbleweed/"
+      },
+      {
+        "type": "app",
+        "name": "openSUSE Leap",
+        "name_color": "terminal",
+        "detail": "openSUSE Based",
+        "icon": "include/img/icons/distros/opensuse.avif",
+        "tags": [
+          {
+            "text": "SUSE"
+          },
+          {
+            "text": "Regular Updates"
+          }
+        ],
+        "website": "https://get.opensuse.org/leap/"
+      },
+      {
+        "type": "app",
+        "name": "SUSE Linux Enterprise",
+        "name_color": "terminal",
+        "detail": "openSUSE Leap Based",
+        "icon": "include/img/icons/distros/suse.avif",
+        "tags": [
+          {
+            "text": "SUSE"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.suse.com/products/desktop/"
+      },
+      {
+        "type": "app",
+        "name": "Asahi Linux",
+        "name_color": "halt",
+        "detail": "Fedora Based",
+        "icon": "include/img/icons/distros/asahi.svg",
+        "tags": [
+          {
+            "text": "Apple Silicon",
+            "class": "bg hollow neutron"
+          }
+        ],
+        "website": "https://asahilinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Arch Linux",
+        "name_color": "winblows",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/arch.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://archlinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Artix Linux",
+        "name_color": "winblows",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/artix.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          },
+          {
+            "text": "systemd-free"
+          }
+        ],
+        "website": "https://artixlinux.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  },
+  "shots": [
+    {
+      "src": "include/img/KDE/Screenshot_KDE_2025-05-10_17:14:10.avif",
+      "alt": "KDE screenshot",
+      "class": "full"
+    },
+    {
+      "src": "include/img/KDE/Screenshot_KDE_2025-05-10_19:48:20.avif",
+      "alt": "KDE screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/KDE/Screenshot_KDE_2025-05-10_17:15:23.avif",
+      "alt": "KDE screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/KDE/Screenshot_20250510_172102.avif",
+      "alt": "KDE screenshot",
+      "class": "center space-top"
+    },
+    {
+      "src": "include/img/KDE/Screenshot_20250510_171722-1.avif",
+      "alt": "KDE screenshot",
+      "class": "center space-top"
+    }
+  ]
+}

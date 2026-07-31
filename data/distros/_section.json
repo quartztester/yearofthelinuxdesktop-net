@@ -1,0 +1,11 @@
+{
+  "section_id": "distros",
+  "order": [
+    "main",
+    "debian-family",
+    "fedora-family",
+    "arch-family",
+    "suse-family",
+    "independent-distros"
+  ]
+}

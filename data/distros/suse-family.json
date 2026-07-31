@@ -1,0 +1,60 @@
+{
+  "type": "gallery",
+  "summary": "SUSE Family",
+  "table": {
+    "name": "SUSE Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "openSUSE Tumbleweed",
+        "name_color": "terminal",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/opensuse.avif",
+        "tags": [
+          {
+            "text": "SUSE"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://get.opensuse.org/tumbleweed/"
+      },
+      {
+        "type": "app",
+        "name": "openSUSE Leap",
+        "name_color": "terminal",
+        "detail": "openSUSE Based",
+        "icon": "include/img/icons/distros/opensuse.avif",
+        "tags": [
+          {
+            "text": "SUSE"
+          },
+          {
+            "text": "Regular Updates"
+          }
+        ],
+        "website": "https://get.opensuse.org/leap/"
+      },
+      {
+        "type": "app",
+        "name": "SUSE Linux Enterprise",
+        "name_color": "terminal",
+        "detail": "openSUSE Leap Based",
+        "icon": "include/img/icons/distros/suse.avif",
+        "tags": [
+          {
+            "text": "SUSE"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.suse.com/products/desktop/"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  }
+}

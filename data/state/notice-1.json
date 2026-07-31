@@ -1,0 +1,6 @@
+{
+  "type": "notice",
+  "style": "info",
+  "heading_html": "\u003ci class='bxf bx-info-square' \u003e\u003c/i\u003eThings preventing 100% rating",
+  "content_html": "                        \u003cul\u003e\n                            \u003cli\u003e- Popular apps not supported and requiring switching to alternatives that may not be as good (or necessary)\u003c/li\u003e\n                            \u003cli\u003e- Games that can not run due to developer restrictions blocking Linux. For example most Steam games run on Linux but some developers have chosen to disable Linux support for their Anti-Cheat software that already supports Linux\u003c/li\u003e\n                        \u003c/ul\u003e"
+}

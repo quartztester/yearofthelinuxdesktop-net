@@ -1,0 +1,267 @@
+{
+  "type": "gallery",
+  "summary": "GNOME",
+  "table": {
+    "name": "GNOME Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "Fedora",
+        "name_color": "winblows",
+        "detail": "Fedora Family",
+        "icon": "include/img/icons/distros/fedora.avif",
+        "tags": [
+          {
+            "text": "Fast Updates"
+          }
+        ],
+        "website": "https://fedoraproject.org/"
+      },
+      {
+        "type": "app",
+        "name": "Ubuntu",
+        "name_color": "firefox",
+        "detail": "Debian Based",
+        "icon": "include/img/icons/distros/ubuntu.avif",
+        "tags": [
+          {
+            "text": "Canonical"
+          },
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "LTS - Long Term Support Versions"
+          }
+        ],
+        "website": "https://ubuntu.com"
+      },
+      {
+        "type": "app",
+        "name": "Zorin OS",
+        "name_color": "winblows",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/icons/distros/zorin.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          },
+          {
+            "text": "Paid Pro Option"
+          }
+        ],
+        "website": "https://zorin.com/os/"
+      },
+      {
+        "type": "app",
+        "name": "Pop!_OS",
+        "name_color": "firefox",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/icons/distros/popos.avif",
+        "tags": [
+          {
+            "text": "System_76"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://system76.com/pop/"
+      },
+      {
+        "type": "app",
+        "name": "CachyOS",
+        "name_color": "terminal",
+        "detail": "Arch Family",
+        "icon": "include/img/icons/distros/cachyos.svg",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://cachyos.org"
+      },
+      {
+        "type": "app",
+        "name": "Endeavour OS",
+        "name_color": "nebula",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/endeavor.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://endeavouros.com"
+      },
+      {
+        "type": "app",
+        "name": "Garuda Linux",
+        "name_color": "firefox",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/garuda.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://garudalinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Manjaro",
+        "name_color": "terminal",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/manjaro.svg",
+        "tags": [
+          {
+            "text": "Versioned Updates"
+          }
+        ],
+        "website": "https://manjaro.org"
+      },
+      {
+        "type": "app",
+        "name": "CentOS Stream",
+        "name_color": "nebula",
+        "detail": "Fedora Based",
+        "icon": "include/img/icons/distros/centos.svg",
+        "tags": [
+          {
+            "text": "Red hat"
+          },
+          {
+            "text": "Fast Updates"
+          }
+        ],
+        "website": "https://www.centos.org"
+      },
+      {
+        "type": "app",
+        "name": "Red Hat Enterprise Linux",
+        "name_color": "halt",
+        "detail": "CentOS Based",
+        "icon": "include/img/icons/distros/redhat.avif",
+        "tags": [
+          {
+            "text": "Red Hat"
+          },
+          {
+            "text": "Paid Only"
+          },
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
+      },
+      {
+        "type": "app",
+        "name": "AlmaLinux",
+        "name_color": "loonix",
+        "detail": "Red Hat Based",
+        "icon": "include/img/icons/distros/almalinux.avif",
+        "tags": [
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://almalinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Rocky Linux",
+        "name_color": "terminal",
+        "detail": "Red Hat Based",
+        "icon": "include/img/icons/distros/rocky.avif",
+        "tags": [
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://rockylinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Oracle Linux",
+        "name_color": "halt",
+        "detail": "Red Hat Based",
+        "icon": "include/img/icons/distros/oracle.avif",
+        "tags": [
+          {
+            "text": "Oracle"
+          },
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.oracle.com/linux/"
+      },
+      {
+        "type": "app",
+        "name": "Arch Linux",
+        "name_color": "winblows",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/arch.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://archlinux.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  },
+  "shots": [
+    {
+      "src": "include/img/GNOME/Screenshot_GNOME_2025-05-10_17:36:43.avif",
+      "alt": "Gnome screenshot",
+      "class": "full"
+    },
+    {
+      "src": "include/img/GNOME/Screenshot_GNOME_2025-05-10_17:36:08.avif",
+      "alt": "Gnome screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/GNOME/Screenshot_GNOME_2025-05-10_17:36:30.avif",
+      "alt": "Gnome screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/GNOME/Screenshot_20250510_173851.avif",
+      "alt": "Gnome screenshot",
+      "class": "center space-top"
+    },
+    {
+      "src": "include/img/GNOME/Screenshot_20250510_173920.avif",
+      "alt": "Gnome screenshot",
+      "class": "center space-top"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "type": "gallery",
+  "summary": "Fedora Family",
+  "table": {
+    "name": "Fedora Based Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "Fedora",
+        "name_color": "winblows",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/fedora.avif",
+        "tags": [
+          {
+            "text": "Fast Updates"
+          }
+        ],
+        "website": "https://fedoraproject.org/"
+      },
+      {
+        "type": "app",
+        "name": "Bazzite",
+        "name_color": "nebula",
+        "detail": "Fedora Based",
+        "icon": "include/img/icons/distros/bazzite.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Immutable"
+          }
+        ],
+        "website": "https://bazzite.gg"
+      },
+      {
+        "type": "app",
+        "name": "Asahi Linux",
+        "name_color": "halt",
+        "detail": "Fedora Based",
+        "icon": "include/img/icons/distros/asahi.svg",
+        "tags": [
+          {
+            "text": "Apple Silicon",
+            "class": "bg hollow neutron"
+          }
+        ],
+        "website": "https://bazzite.gg"
+      },
+      {
+        "type": "app",
+        "name": "CentOS Stream",
+        "name_color": "nebula",
+        "detail": "Fedora Based",
+        "icon": "include/img/icons/distros/centos.svg",
+        "tags": [
+          {
+            "text": "Red hat"
+          },
+          {
+            "text": "Fast Updates"
+          }
+        ],
+        "website": "https://www.centos.org"
+      },
+      {
+        "type": "app",
+        "name": "Red Hat Enterprise Linux",
+        "name_color": "halt",
+        "detail": "CentOS Based",
+        "icon": "include/img/icons/distros/redhat.avif",
+        "tags": [
+          {
+            "text": "Red Hat"
+          },
+          {
+            "text": "Paid Only"
+          },
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
+      },
+      {
+        "type": "app",
+        "name": "AlmaLinux",
+        "name_color": "loonix",
+        "detail": "Red Hat Based",
+        "icon": "include/img/icons/distros/almalinux.avif",
+        "tags": [
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://almalinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Rocky Linux",
+        "name_color": "terminal",
+        "detail": "Red Hat Based",
+        "icon": "include/img/icons/distros/rocky.avif",
+        "tags": [
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://rockylinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Oracle Linux",
+        "name_color": "halt",
+        "detail": "Red Hat Based",
+        "icon": "include/img/icons/distros/oracle.avif",
+        "tags": [
+          {
+            "text": "Oracle"
+          },
+          {
+            "text": "Long Term Support"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.oracle.com/linux/"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  }
+}

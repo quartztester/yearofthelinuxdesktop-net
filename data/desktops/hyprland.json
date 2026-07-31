@@ -1,0 +1,85 @@
+{
+  "type": "gallery",
+  "summary": "Hyprland",
+  "table": {
+    "name": "Debian/Ubuntu Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "CachyOS",
+        "name_color": "terminal",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/cachyos.svg",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://cachyos.org"
+      },
+      {
+        "type": "app",
+        "name": "Garuda Linux",
+        "name_color": "firefox",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/garuda.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://garudalinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Arch Linux",
+        "name_color": "winblows",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/arch.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://archlinux.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  },
+  "shots": [
+    {
+      "src": "include/img/Hyprland/Screenshot_Hyprland_2025-05-10_18:54:13.avif",
+      "alt": "Hyprland screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/Hyprland/aylur.webp",
+      "alt": "Hyprland screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/Hyprland/day-night.webp",
+      "alt": "Hyprland screenshot",
+      "class": "full space-top"
+    }
+  ],
+  "video": {
+    "id": "hyprland-video",
+    "poster": "include/img/Hyprland/hyprland.webm.avif",
+    "src": "include/img/Hyprland/hyprland.webm",
+    "type": "video/webm",
+    "fallback": "Your browser doesn't support playing back this AV1 Webm video."
+  }
+}

@@ -100,6 +100,25 @@ type RawBlock struct {
 	HTML string `json:"html"`
 }
 
+// BarBlock is a horizontal ease-rating bar (State #ease table):
+// <bar-wrapper><bar style="width: N%"><name><i/> label</name><per>N</per></bar></bar-wrapper>
+type BarBlock struct {
+	Type    string `json:"type"` // "bar"
+	Label   string `json:"label"`
+	Icon    string `json:"icon"`  // full boxicon class
+	Color   string `json:"color"` // palette color for wrapper+bar
+	Percent int    `json:"percent"`
+}
+
+// StatusBlock is a pre-status icon row (State features table).
+type StatusBlock struct {
+	Type      string `json:"type"` // "status"
+	Icon      string `json:"icon"` // full boxicon class incl. color, e.g. "bxf bx-check-circle color terminal"
+	Name      string `json:"name"`
+	NameColor string `json:"name_color,omitempty"`
+	Detail    string `json:"detail"`
+}
+
 // Block is a discriminated union over the items[] element kinds.
 type Block struct {
 	Type    string
@@ -108,6 +127,8 @@ type Block struct {
 	Notice  *NoticeBlock
 	Details *DetailsBlock
 	Raw     *RawBlock
+	Bar     *BarBlock
+	Status  *StatusBlock
 }
 
 func (b Block) MarshalJSON() ([]byte, error) {
@@ -124,6 +145,10 @@ func (b Block) MarshalJSON() ([]byte, error) {
 		return json.Marshal(b.Details)
 	case "raw":
 		return json.Marshal(b.Raw)
+	case "bar":
+		return json.Marshal(b.Bar)
+	case "status":
+		return json.Marshal(b.Status)
 	}
 	return nil, fmt.Errorf("unknown block type %q", b.Type)
 }
@@ -160,6 +185,14 @@ func (b *Block) UnmarshalJSON(data []byte) error {
 		var v RawBlock
 		err = json.Unmarshal(data, &v)
 		b.Raw = &v
+	case "bar":
+		var v BarBlock
+		err = json.Unmarshal(data, &v)
+		b.Bar = &v
+	case "status":
+		var v StatusBlock
+		err = json.Unmarshal(data, &v)
+		b.Status = &v
 	default:
 		err = fmt.Errorf("unknown block type %q", t.Type)
 	}
@@ -169,13 +202,16 @@ func (b *Block) UnmarshalJSON(data []byte) error {
 // ---------- table + section ----------
 
 type Table struct {
-	ID         string  `json:"id"`
+	ID         string  `json:"id,omitempty"`
 	Name       string  `json:"name"`
 	Class      string  `json:"class,omitempty"`
 	ClassFirst bool    `json:"class_first,omitempty"`
 	BackToTop  *bool   `json:"back_to_top,omitempty"` // omitted => true
 	TocLabel   string  `json:"toc_label,omitempty"`
 	Items      []Block `json:"items"`
+	// NotesTitle: omitted => "Notes"; "" => no <h4> line at all (features table);
+	// any other string is used verbatim (e.g. "Legend" for the ease table).
+	NotesTitle *string `json:"notes_title,omitempty"`
 	NotesHTML  *string `json:"notes_html,omitempty"`
 }
 
@@ -284,4 +320,139 @@ func findRoot() (string, error) {
 		dir = parent
 	}
 	return "", fmt.Errorf("index.html not found in current directory or parents")
+}
+
+// ---------- section-body model (state / gaming / desktops / distros / resources) ----------
+
+// Shot is one screenshot img in a gallery block.
+type Shot struct {
+	Src   string `json:"src"`
+	Alt   string `json:"alt"`
+	Class string `json:"class"` // full | full space-top | center space-top
+}
+
+// Video is the gallery video block (Hyprland webm).
+type Video struct {
+	ID       string `json:"id"`
+	Poster   string `json:"poster"`
+	Src      string `json:"src"`
+	Type     string `json:"type"`     // e.g. "video/webm"
+	Fallback string `json:"fallback"` // no-JS/browser fallback text
+}
+
+// GalleryBlock is a per-DE / per-distro-family expandable <details> section:
+// summary + nested box-table + optional Screenshots divider/h4/imgs/video.
+type GalleryBlock struct {
+	Type    string `json:"type"` // "gallery"
+	Summary string `json:"summary"`
+	Table   Table  `json:"table"`
+	Shots   []Shot `json:"shots,omitempty"`
+	Video   *Video `json:"video,omitempty"`
+}
+
+// BodyBlock is one element of a generated section body: a box-table, a
+// gallery <details> block, a section-level notice, or a raw passthrough.
+type BodyBlock struct {
+	Type    string
+	Table   *Table
+	Gallery *GalleryBlock
+	Notice  *NoticeBlock
+	Raw     *RawBlock
+}
+
+func (b BodyBlock) MarshalJSON() ([]byte, error) {
+	switch b.Type {
+	case "table":
+		return json.Marshal(b.Table)
+	case "gallery":
+		return json.Marshal(b.Gallery)
+	case "notice":
+		return json.Marshal(b.Notice)
+	case "raw":
+		return json.Marshal(b.Raw)
+	}
+	return nil, fmt.Errorf("unknown body block type %q", b.Type)
+}
+
+func (b *BodyBlock) UnmarshalJSON(data []byte) error {
+	var probe map[string]json.RawMessage
+	if err := json.Unmarshal(data, &probe); err != nil {
+		return err
+	}
+	typeField := ""
+	if raw, ok := probe["type"]; ok {
+		_ = json.Unmarshal(raw, &typeField)
+	}
+	var err error
+	switch typeField {
+	case "": // no type key => a plain box-table file (apps/gaming-apps convention)
+		var t Table
+		err = json.Unmarshal(data, &t)
+		b.Type, b.Table = "table", &t
+	case "gallery":
+		var g GalleryBlock
+		err = json.Unmarshal(data, &g)
+		b.Type, b.Gallery = "gallery", &g
+	case "notice":
+		var n NoticeBlock
+		err = json.Unmarshal(data, &n)
+		b.Type, b.Notice = "notice", &n
+	case "raw":
+		var r RawBlock
+		err = json.Unmarshal(data, &r)
+		b.Type, b.Raw = "raw", &r
+	default:
+		err = fmt.Errorf("unknown body block type %q", typeField)
+	}
+	return err
+}
+
+// loadBody reads _section.json (optional; only "order" is required) then each
+// body-block file in order. A file without a "type" key is a plain table.
+func loadBody(dataDir string) (*Section, []BodyBlock, error) {
+	section := &Section{}
+	secPath := filepath.Join(dataDir, "_section.json")
+	if _, err := os.Stat(secPath); err == nil {
+		if err := readJSON(secPath, section); err != nil {
+			return nil, nil, err
+		}
+	}
+	order := section.Order
+	if len(order) == 0 {
+		entries, err := os.ReadDir(dataDir)
+		if err != nil {
+			return nil, nil, err
+		}
+		for _, e := range entries {
+			name := e.Name()
+			if strings.HasSuffix(name, ".json") && !strings.HasPrefix(name, "_") {
+				order = append(order, strings.TrimSuffix(name, ".json"))
+			}
+		}
+		sort.Strings(order)
+	}
+	blocks := make([]BodyBlock, 0, len(order))
+	for _, slug := range order {
+		path := filepath.Join(dataDir, slug+".json")
+		var b BodyBlock
+		if err := readJSON(path, &b); err != nil {
+			return nil, nil, err
+		}
+		blocks = append(blocks, b)
+	}
+	return section, blocks, nil
+}
+
+// bodyTables flattens every table in a body (top-level + nested in galleries).
+func bodyTables(blocks []BodyBlock) []Table {
+	var out []Table
+	for _, b := range blocks {
+		switch b.Type {
+		case "table":
+			out = append(out, *b.Table)
+		case "gallery":
+			out = append(out, b.Gallery.Table)
+		}
+	}
+	return out
 }

@@ -1,0 +1,71 @@
+{
+  "name": "State of Linux Desktop Features",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color terminal",
+      "name": "HDR",
+      "name_color": "neutron",
+      "detail": "HDR Display Support"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "Variable Refresh Rate",
+      "name_color": "neutron",
+      "detail": "VRR, Freesync, GSYNC Display Support"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "Raytracing - AMD",
+      "name_color": "neutron",
+      "detail": "Vulkan Raytracing in Games"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color terminal",
+      "name": "Raytracing - NVIDIA",
+      "name_color": "neutron",
+      "detail": "Vulkan Raytracing in Games"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "Raytracing - Intel",
+      "name_color": "neutron",
+      "detail": "Vulkan Raytracing in Games"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color terminal",
+      "name": "AMD FSR",
+      "name_color": "neutron",
+      "detail": "AMD Game Upscaling"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-minus-circle color loonix",
+      "name": "NVIDIA DLSS",
+      "name_color": "neutron",
+      "detail": "NVIDIA Game Upscaling"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color terminal",
+      "name": "Wayland - Screen Capture",
+      "name_color": "neutron",
+      "detail": "Stream and Capture on Wayland"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color terminal",
+      "name": "Wayland - Global Hotkeys",
+      "name_color": "neutron",
+      "detail": "Use global hotkeys for apps"
+    }
+  ],
+  "notes_title": "",
+  "notes_html": "                        \u003cnotices\u003e\n                            \u003cnotice class=\"warn\"\u003e\n                                \u003cheading\u003e\u003ci class='bxf bx-alert-triangle' \u003e\u003c/i\u003e Section Needs More Work\u003c/heading\u003e\n                                \u003ccontent\u003eInformation is incomplete at the moment and figuring out what matters for this list is going to take time.\u003c/content\u003e\n                            \u003c/notice\u003e\n                        \u003c/notices\u003e"
+}

@@ -1,0 +1,124 @@
+{
+  "type": "gallery",
+  "summary": "Arch Family",
+  "table": {
+    "name": "Arch Based Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "Arch Linux",
+        "name_color": "winblows",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/arch.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://archlinux.org"
+      },
+      {
+        "type": "app",
+        "name": "CachyOS",
+        "name_color": "terminal",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/cachyos.svg",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://cachyos.org"
+      },
+      {
+        "type": "app",
+        "name": "SteamOS",
+        "name_color": "halt",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/steamos.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Valve Software"
+          },
+          {
+            "text": "Immutable"
+          }
+        ],
+        "website": "https://www.steamdeck.com/en/software"
+      },
+      {
+        "type": "app",
+        "name": "Endeavour OS",
+        "name_color": "nebula",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/endeavor.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://endeavouros.com"
+      },
+      {
+        "type": "app",
+        "name": "Garuda Linux",
+        "name_color": "firefox",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/garuda.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://garudalinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Manjaro",
+        "name_color": "terminal",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/manjaro.svg",
+        "tags": [
+          {
+            "text": "Versioned Updates"
+          }
+        ],
+        "website": "https://manjaro.org"
+      },
+      {
+        "type": "app",
+        "name": "Artix Linux",
+        "name_color": "winblows",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/artix.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          },
+          {
+            "text": "systemd-free"
+          }
+        ],
+        "website": "https://artixlinux.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  }
+}

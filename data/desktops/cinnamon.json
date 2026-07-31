@@ -1,0 +1,138 @@
+{
+  "type": "gallery",
+  "summary": "Cinnamon",
+  "table": {
+    "name": "Cinnamon Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "Linux Mint",
+        "name_color": "terminal",
+        "detail": "Ubuntu Based",
+        "icon": "include/img/icons/distros/mint.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.linuxmint.com"
+      },
+      {
+        "type": "app",
+        "name": "CachyOS",
+        "name_color": "terminal",
+        "detail": "Arch Family",
+        "icon": "include/img/icons/distros/cachyos.svg",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://cachyos.org"
+      },
+      {
+        "type": "app",
+        "name": "Endeavour OS",
+        "name_color": "nebula",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/endeavor.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://endeavouros.com"
+      },
+      {
+        "type": "app",
+        "name": "Garuda Linux",
+        "name_color": "firefox",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/garuda.avif",
+        "tags": [
+          {
+            "text": "Gaming Optimized",
+            "class": "bg hollow nebula",
+            "icon": "bxf bx-joystick"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://garudalinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Manjaro",
+        "name_color": "terminal",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/manjaro.svg",
+        "tags": [
+          {
+            "text": "Versioned Updates"
+          }
+        ],
+        "website": "https://manjaro.org"
+      },
+      {
+        "type": "app",
+        "name": "Arch Linux",
+        "name_color": "winblows",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/arch.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://archlinux.org"
+      },
+      {
+        "type": "app",
+        "name": "Artix Linux",
+        "name_color": "winblows",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/artix.avif",
+        "tags": [
+          {
+            "text": "Latest Updates"
+          },
+          {
+            "text": "systemd-free"
+          }
+        ],
+        "website": "https://artixlinux.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  },
+  "shots": [
+    {
+      "src": "include/img/Cinnamon/Screenshot_Cinnamon_2025-05-10_17:28:05.avif",
+      "alt": "Cinnamon screenshot",
+      "class": "full"
+    },
+    {
+      "src": "include/img/Cinnamon/Screenshot_Cinnamon_2025-05-10_17:26:26.avif",
+      "alt": "Cinnamon screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/Cinnamon/Screenshot_Cinnamon_2025-05-10_17:28:45.avif",
+      "alt": "Cinnamon screenshot",
+      "class": "full space-top"
+    },
+    {
+      "src": "include/img/Cinnamon/Screenshot_20250510_173010.avif",
+      "alt": "Cinnamon screenshot",
+      "class": "center space-top"
+    }
+  ]
+}

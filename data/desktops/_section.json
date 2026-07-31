@@ -1,0 +1,12 @@
+{
+  "section_id": "desktops",
+  "order": [
+    "main",
+    "kde-plasma",
+    "cinnamon",
+    "gnome",
+    "pantheon",
+    "cosmic",
+    "hyprland"
+  ]
+}

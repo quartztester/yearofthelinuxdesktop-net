@@ -1,0 +1,194 @@
+{
+  "type": "gallery",
+  "summary": "Debian Family",
+  "table": {
+    "name": "Debian/Ubuntu Based Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "Debian",
+        "name_color": "halt",
+        "detail": "Upstream",
+        "icon": "include/img/icons/distros/debian.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.debian.org"
+      },
+      {
+        "type": "app",
+        "name": "Deepin",
+        "name_color": "winblows",
+        "detail": "Debian Based",
+        "icon": "include/img/icons/desktops/deepin.avif",
+        "tags": [
+          {
+            "text": "Regular Updates"
+          }
+        ],
+        "website": "https://www.deepin.org/index/en"
+      },
+      {
+        "type": "app",
+        "name": "Ubuntu",
+        "name_color": "firefox",
+        "detail": "Debian Based",
+        "icon": "include/img/icons/distros/ubuntu.avif",
+        "tags": [
+          {
+            "text": "Canonical"
+          },
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "LTS - Long Term Support Versions"
+          }
+        ],
+        "website": "https://ubuntu.com"
+      },
+      {
+        "type": "app",
+        "name": "Ubuntu Studio",
+        "name_color": "winblows",
+        "detail": "Ubuntu Based",
+        "icon": "include/img/icons/distros/ubuntustudio.avif",
+        "tags": [
+          {
+            "text": "Canonical"
+          },
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "Media Creation Optimized",
+            "class": "bg hollow nebula"
+          }
+        ],
+        "website": "https://ubuntustudio.org"
+      },
+      {
+        "type": "app",
+        "name": "Ubuntu Flavors",
+        "name_color": "neutron",
+        "detail": "Ubuntu Based",
+        "icon": "include/img/icons/distros/kubuntu.avif",
+        "tags": [
+          {
+            "text": "Canonical"
+          },
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "Kubuntu - KDE"
+          },
+          {
+            "text": "Lubuntu - LXQt"
+          },
+          {
+            "text": "Xubuntu - XFCE"
+          },
+          {
+            "text": "Edubuntu"
+          },
+          {
+            "text": "Ubuntu Budgie"
+          },
+          {
+            "text": "Ubuntu Cinnamon"
+          },
+          {
+            "text": "Ubuntu Kylin"
+          },
+          {
+            "text": "Ubuntu Mate"
+          },
+          {
+            "text": "Ubuntu Unity"
+          }
+        ],
+        "website": "https://ubuntu.com/desktop/flavors"
+      },
+      {
+        "type": "app",
+        "name": "Linux Mint",
+        "name_color": "terminal",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/icons/distros/mint.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://www.linuxmint.com"
+      },
+      {
+        "type": "app",
+        "name": "Pop!_OS",
+        "name_color": "firefox",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/icons/distros/popos.avif",
+        "tags": [
+          {
+            "text": "System_76"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://system76.com/pop/"
+      },
+      {
+        "type": "app",
+        "name": "elementary OS",
+        "name_color": "neutron",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/Pantheon/elementary.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://elementary.io"
+      },
+      {
+        "type": "app",
+        "name": "Zorin OS",
+        "name_color": "winblows",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/icons/distros/zorin.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          },
+          {
+            "text": "Paid Pro Option"
+          }
+        ],
+        "website": "https://zorin.com/os/"
+      },
+      {
+        "type": "app",
+        "name": "KDE Neon",
+        "name_color": "winblows",
+        "detail": "Ubuntu LTS Based",
+        "icon": "include/img/icons/distros/kdeneon.avif",
+        "tags": [
+          {
+            "text": "KDE Foundation"
+          },
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "https://neon.kde.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  }
+}

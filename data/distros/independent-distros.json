@@ -1,0 +1,124 @@
+{
+  "type": "gallery",
+  "summary": "Independent Distros",
+  "table": {
+    "name": "Independent or Bespoke Distros",
+    "class": "nebula",
+    "back_to_top": false,
+    "items": [
+      {
+        "type": "app",
+        "name": "Gentoo",
+        "name_color": "nebula",
+        "detail": "Gentoo",
+        "icon": "include/img/icons/distros/gentoo.avif",
+        "tags": [
+          {
+            "text": "Compile Updates"
+          }
+        ],
+        "website": "https://www.gentoo.org/"
+      },
+      {
+        "type": "app",
+        "name": "Slackware",
+        "name_color": "neutron",
+        "detail": "Slackware",
+        "icon": "include/img/icons/distros/slackware.avif",
+        "tags": [
+          {
+            "text": "Slow Updates"
+          }
+        ],
+        "website": "http://www.slackware.com/"
+      },
+      {
+        "type": "app",
+        "name": "Android",
+        "name_color": "terminal",
+        "detail": "Android",
+        "icon": "include/img/icons/distros/android.avif",
+        "tags": [
+          {
+            "text": "Google"
+          },
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "ARM Devices Focused"
+          }
+        ],
+        "website": "https://www.android.com/"
+      },
+      {
+        "type": "app",
+        "name": "Alpine Linux",
+        "name_color": "winblows",
+        "detail": "Alpine Linux",
+        "icon": "include/img/icons/distros/alpine.avif",
+        "tags": [
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "Container Focused"
+          }
+        ],
+        "website": "https://alpinelinux.org/"
+      },
+      {
+        "type": "app",
+        "name": "NixOS",
+        "name_color": "winblows",
+        "detail": "NixOS",
+        "icon": "include/img/icons/distros/nixos.avif",
+        "tags": [
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "Immutable and Atomic"
+          },
+          {
+            "text": "Configuration File"
+          }
+        ],
+        "website": "https://nixos.org/"
+      },
+      {
+        "type": "app",
+        "name": "Void Linux",
+        "name_color": "terminal",
+        "detail": "Void",
+        "icon": "include/img/icons/distros/void.avif",
+        "tags": [
+          {
+            "text": "Regular Updates"
+          },
+          {
+            "text": "runit init system"
+          }
+        ],
+        "website": "https://voidlinux.org/"
+      },
+      {
+        "type": "app",
+        "name": "GoboLinux",
+        "name_color": "loonix",
+        "detail": "GoboLinux",
+        "icon": "include/img/icons/distros/gobolinux.avif",
+        "tags": [
+          {
+            "text": "Unique Filesystem Structure"
+          },
+          {
+            "text": "Unique App System"
+          }
+        ],
+        "website": "https://gobolinux.org"
+      }
+    ],
+    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+  }
+}

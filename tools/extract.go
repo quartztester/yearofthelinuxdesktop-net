@@ -409,6 +409,12 @@ func convertNotice(notices *node, src string) *NoticeBlock {
 func convertBlock(n *node, src string, pendingDivider bool) (Block, error) {
 	switch n.tag {
 	case "item":
+		if bw := n.elements("bar-wrapper"); len(bw) > 0 {
+			return convertBar(n, src)
+		}
+		if ps := n.elements("pre-status"); len(ps) > 0 {
+			return convertStatus(n, src)
+		}
 		item, err := convertItem(n, src)
 		if err != nil {
 			return Block{}, err
@@ -453,6 +459,60 @@ func convertBlock(n *node, src string, pendingDivider bool) (Block, error) {
 
 var h5NextRe = regexp.MustCompile(`^\s*<h5`)
 
+var barColorRe = regexp.MustCompile(`\bbg hollow (\w+)`)
+var barWidthRe = regexp.MustCompile(`width: (\d+)%`)
+
+// convertBar converts a bar-wrapper <item> (State #ease table).
+func convertBar(n *node, src string) (Block, error) {
+	bw := n.elements("bar-wrapper")[0]
+	bar := bw.elements("bar")[0]
+	color := ""
+	if m := barColorRe.FindStringSubmatch(bw.attrOr("class", "")); m != nil {
+		color = m[1]
+	}
+	percent := 0
+	if m := barWidthRe.FindStringSubmatch(bar.attrOr("style", "")); m != nil {
+		fmt.Sscanf(m[1], "%d", &percent)
+	}
+	icon := ""
+	nameEl := bar.elements("name")[0]
+	if is := nameEl.elements("i"); len(is) > 0 {
+		icon = is[0].attrOr("class", "")
+	}
+	label := nameEl.plainText(src)
+	// normalize icon spacing inside the bar name (same canonical form as tags)
+	if icon != "" {
+		raw := nameEl.text(src)
+		if raw != fmt.Sprintf("<i class='%s' ></i> %s", icon, label) {
+			normalizations = append(normalizations, "icon-spacing: "+strings.TrimSpace(raw))
+		}
+	}
+	return Block{Type: "bar", Bar: &BarBlock{
+		Type: "bar", Label: label, Icon: icon, Color: color, Percent: percent,
+	}}, nil
+}
+
+// convertStatus converts a pre-status <item> (State features table).
+func convertStatus(n *node, src string) (Block, error) {
+	ps := n.elements("pre-status")[0]
+	icon := ""
+	if is := ps.elements("i"); len(is) > 0 {
+		icon = is[0].attrOr("class", "")
+	}
+	s := &StatusBlock{Type: "status", Icon: icon}
+	if meta := n.elements("item-meta"); len(meta) > 0 {
+		nameEl := meta[0].elements("name")[0]
+		s.Name = nameEl.plainText(src)
+		if m := colorClassRe.FindStringSubmatch(nameEl.attrOr("class", "")); m != nil {
+			s.NameColor = m[1]
+		}
+		if d := meta[0].elements("detail"); len(d) > 0 {
+			s.Detail = d[0].plainText(src)
+		}
+	}
+	return Block{Type: "status", Status: s}, nil
+}
+
 // extractTable extracts one box-table from the full index.html source.
 func extractTable(src, tableID string) (*Table, error) {
 	root := parseHTML(src)
@@ -466,7 +526,12 @@ func extractTable(src, tableID string) (*Table, error) {
 	if target == nil {
 		return nil, fmt.Errorf("no <box-table> with id %q", tableID)
 	}
+	return convertBoxTable(target, src)
+}
 
+// convertBoxTable converts one parsed <box-table> element into a Table.
+func convertBoxTable(target *node, src string) (*Table, error) {
+	tableID := target.attrOr("id", "")
 	table := &Table{ID: tableID}
 	meta := target.elements("box-meta")[0]
 	table.Name = meta.elements("name")[0].plainText(src)
@@ -526,9 +591,20 @@ func extractTable(src, tableID string) (*Table, error) {
 
 	if notes := target.elements("box-notes"); len(notes) > 0 {
 		notesEl := notes[0].elements("notes")[0]
-		h4 := notesEl.elements("h4")[0]
-		nh := stripTrailingBlank(src[h4.end:notesEl.closeStart])
-		table.NotesHTML = &nh
+		if h4s := notesEl.elements("h4"); len(h4s) > 0 {
+			h4 := h4s[0]
+			if title := h4.plainText(src); title != "Notes" {
+				table.NotesTitle = &title
+			}
+			nh := stripTrailingBlank(src[h4.end:notesEl.closeStart])
+			table.NotesHTML = &nh
+		} else {
+			// notes without an <h4> heading (e.g. the features table)
+			noTitle := ""
+			table.NotesTitle = &noTitle
+			nh := stripTrailingBlank(notesEl.text(src))
+			table.NotesHTML = &nh
+		}
 	}
 	return table, nil
 }
@@ -547,4 +623,180 @@ func listTables(src string) []string {
 		}
 	}
 	return ids
+}
+
+// ---------- region extraction (state/gaming/desktops/distros/resources) ----------
+
+// regionDef describes one generated body region of index.html.
+type regionDef struct {
+	name    string // data dir name under data/
+	markers [2]string
+}
+
+var regionDefs = []regionDef{
+	{"state", [2]string{"<!-- GENERATED:STATE:BEGIN -->", "<!-- GENERATED:STATE:END -->"}},
+	{"gaming", [2]string{"<!-- GENERATED:GAMING:BEGIN -->", "<!-- GENERATED:GAMING:END -->"}},
+	{"desktops", [2]string{"<!-- GENERATED:DESKTOPS:BEGIN -->", "<!-- GENERATED:DESKTOPS:END -->"}},
+	{"distros", [2]string{"<!-- GENERATED:DISTROS:BEGIN -->", "<!-- GENERATED:DISTROS:END -->"}},
+	{"resources", [2]string{"<!-- GENERATED:RESOURCES:BEGIN -->", "<!-- GENERATED:RESOURCES:END -->"}},
+}
+
+// markerRegion returns the content span (start, end offsets) between a marker
+// pair: start = first byte after the BEGIN line, end = offset of the END
+// marker's line start. The content includes its trailing newline.
+func markerRegion(src, begin, end string) (int, int, error) {
+	bi := strings.Index(src, begin)
+	if bi < 0 {
+		return 0, 0, fmt.Errorf("marker %q not found", begin)
+	}
+	nl := strings.IndexByte(src[bi:], '\n')
+	if nl < 0 {
+		return 0, 0, fmt.Errorf("marker %q not followed by newline", begin)
+	}
+	start := bi + nl + 1
+	ei := strings.Index(src[start:], end)
+	if ei < 0 {
+		return 0, 0, fmt.Errorf("marker %q not found", end)
+	}
+	endOff := start + ei
+	// back off to the start of the line containing the END marker, so the
+	// span excludes the marker line's own indentation
+	for endOff > start && src[endOff-1] != '\n' {
+		endOff--
+	}
+	return start, endOff, nil
+}
+
+// collectTopLevel gathers elements fully inside [lo, hi) whose parent is not.
+func collectTopLevel(n *node, lo, hi int, out *[]*node) {
+	for _, c := range n.children {
+		e, ok := c.(*node)
+		if !ok {
+			continue
+		}
+		if e.start >= lo && e.end <= hi {
+			*out = append(*out, e)
+		} else if e.start < hi && e.end > lo {
+			collectTopLevel(e, lo, hi, out)
+		}
+	}
+}
+
+// convertGallery converts a per-DE / per-distro-family <details> block.
+func convertGallery(d *node, src string) (*GalleryBlock, error) {
+	g := &GalleryBlock{Type: "gallery"}
+	if s := d.elements("summary"); len(s) > 0 {
+		g.Summary = s[0].plainText(src)
+	}
+	content := d.elements("content")
+	if len(content) == 0 {
+		return nil, fmt.Errorf("gallery %q: no <content>", g.Summary)
+	}
+	bts := content[0].elements("box-table")
+	if len(bts) != 1 {
+		return nil, fmt.Errorf("gallery %q: expected 1 nested box-table, got %d", g.Summary, len(bts))
+	}
+	t, err := convertBoxTable(bts[0], src)
+	if err != nil {
+		return nil, err
+	}
+	g.Table = *t
+	for _, c := range content[0].children {
+		el, ok := c.(*node)
+		if !ok {
+			continue
+		}
+		switch el.tag {
+		case "img":
+			if el.attrOr("class", "") == "app-icon" {
+				continue
+			}
+			g.Shots = append(g.Shots, Shot{
+				Src:   el.attrOr("src", ""),
+				Alt:   el.attrOr("alt", ""),
+				Class: el.attrOr("class", ""),
+			})
+		case "video":
+			v := &Video{ID: el.attrOr("id", ""), Poster: el.attrOr("poster", "")}
+			for _, vc := range el.children {
+				switch x := vc.(type) {
+				case *node:
+					if x.tag == "source" {
+						v.Src = x.attrOr("src", "")
+						v.Type = x.attrOr("type", "")
+					}
+				case string:
+					v.Fallback += x
+				}
+			}
+			v.Fallback = strings.TrimSpace(v.Fallback)
+			g.Video = v
+		}
+	}
+	return g, nil
+}
+
+// extractRegion parses the content between a marker pair into body blocks.
+func extractRegion(src string, def regionDef) ([]BodyBlock, error) {
+	lo, hi, err := markerRegion(src, def.markers[0], def.markers[1])
+	if err != nil {
+		return nil, err
+	}
+	root := parseHTML(src)
+	var tops []*node
+	collectTopLevel(root, lo, hi, &tops)
+	var blocks []BodyBlock
+	var rawGroup []*node
+	flush := func() {
+		if len(rawGroup) == 0 {
+			return
+		}
+		raw := stripTrailingBlank(src[rawGroup[0].start:rawGroup[len(rawGroup)-1].end])
+		if strings.TrimSpace(raw) != "" {
+			blocks = append(blocks, BodyBlock{Type: "raw", Raw: &RawBlock{Type: "raw", HTML: raw}})
+		}
+		rawGroup = nil
+	}
+	for _, e := range tops {
+		switch e.tag {
+		case "box-table":
+			flush()
+			t, err := convertBoxTable(e, src)
+			if err != nil {
+				return nil, fmt.Errorf("%s: %w", def.name, err)
+			}
+			blocks = append(blocks, BodyBlock{Type: "table", Table: t})
+		case "notices":
+			flush()
+			blocks = append(blocks, BodyBlock{Type: "notice", Notice: convertNotice(e, src)})
+		case "details":
+			flush()
+			g, err := convertGallery(e, src)
+			if err != nil {
+				return nil, fmt.Errorf("%s: %w", def.name, err)
+			}
+			blocks = append(blocks, BodyBlock{Type: "gallery", Gallery: g})
+		default:
+			rawGroup = append(rawGroup, e)
+		}
+	}
+	flush()
+	return blocks, nil
+}
+
+// bodyBlockSlug derives a file slug for an extracted body block.
+func bodyBlockSlug(b BodyBlock, seq int) string {
+	switch b.Type {
+	case "table":
+		if b.Table.ID != "" {
+			return tableSlug(b.Table.ID)
+		}
+		return slugify(b.Table.Name)
+	case "gallery":
+		return slugify(b.Gallery.Summary)
+	case "notice":
+		return fmt.Sprintf("notice-%d", seq)
+	default:
+		return fmt.Sprintf("raw-%d", seq)
+	}
 }

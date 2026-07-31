@@ -275,6 +275,26 @@ type devHunk struct {
 	minus, plus []string
 }
 
+// classifyDiff compares source vs rendered text; returns deviation hunks and
+// unexplained failures (empty both = byte-identical).
+func classifyDiff(source, rendered string) (ident bool, devs map[string]int, devHunks []devHunk, failures []string) {
+	devs = map[string]int{}
+	if rendered == source {
+		return true, devs, nil, nil
+	}
+	for _, h := range hunks(lcsDiff(strings.Split(source, "\n"), strings.Split(rendered, "\n"))) {
+		if cat := classifyHunk(h); cat != "" {
+			devs[cat]++
+			devHunks = append(devHunks, devHunk{cat, h.minus, h.plus})
+		} else {
+			failures = append(failures, fmt.Sprintf(
+				"unexplained hunk:\n  - %s\n  + %s",
+				strings.Join(h.minus, "\n  - "), strings.Join(h.plus, "\n  + ")))
+		}
+	}
+	return false, devs, devHunks, failures
+}
+
 // roundTrip compares each rendered table against its source block, classifying
 // every diff hunk into known intentional-deviation categories.
 func roundTrip(tables []Table, indexText string) []rtOutcome {
@@ -294,23 +314,28 @@ func roundTrip(tables []Table, indexText string) []rtOutcome {
 			res.failures = append(res.failures, "render failed: "+err.Error())
 			continue
 		}
-		rendered := strings.Join(lines, "\n")
-		if rendered == source {
-			res.ident = true
-			continue
-		}
-		for _, h := range hunks(lcsDiff(strings.Split(source, "\n"), strings.Split(rendered, "\n"))) {
-			if cat := classifyHunk(h); cat != "" {
-				res.devs[cat]++
-				res.hunks = append(res.hunks, devHunk{cat, h.minus, h.plus})
-			} else {
-				res.failures = append(res.failures, fmt.Sprintf(
-					"unexplained hunk:\n  - %s\n  + %s",
-					strings.Join(h.minus, "\n  - "), strings.Join(h.plus, "\n  + ")))
-			}
-		}
+		res.ident, res.devs, res.hunks, res.failures = classifyDiff(source, strings.Join(lines, "\n"))
 	}
 	return out
+}
+
+// roundTripRegion compares one rendered body region against the current
+// content between its marker pair.
+func roundTripRegion(def regionDef, blocks []BodyBlock, indexText string) rtOutcome {
+	oc := rtOutcome{table: def.name, devs: map[string]int{}}
+	lo, hi, err := markerRegion(indexText, def.markers[0], def.markers[1])
+	if err != nil {
+		oc.failures = append(oc.failures, err.Error())
+		return oc
+	}
+	source := strings.TrimRight(indexText[lo:hi], "\n")
+	rendered, err := renderBody(blocks, 3)
+	if err != nil {
+		oc.failures = append(oc.failures, "render failed: "+err.Error())
+		return oc
+	}
+	oc.ident, oc.devs, oc.hunks, oc.failures = classifyDiff(source, rendered)
+	return oc
 }
 
 // firstDiff describes the first differing line between two texts.
@@ -352,6 +377,28 @@ func cmdBuild(args []string) int {
 	}
 	_, gamingTables, gerr := loadSection(root + "/data/gaming-apps")
 	hasGaming := gerr == nil && len(gamingTables) > 0
+	// body regions (state/gaming/desktops/distros/resources)
+	type loadedRegion struct {
+		def    regionDef
+		blocks []BodyBlock
+		render string
+	}
+	var regions []loadedRegion
+	for _, def := range regionDefs {
+		dir := root + "/data/" + def.name
+		if _, err := os.Stat(dir + "/_section.json"); err != nil {
+			continue
+		}
+		_, blocks, err := loadBody(dir)
+		if err != nil {
+			return fatal(err)
+		}
+		rendered, err := renderBody(blocks, 3)
+		if err != nil {
+			return fatal(err)
+		}
+		regions = append(regions, loadedRegion{def, blocks, rendered})
+	}
 	if *only != "" {
 		var filtered []Table
 		for _, t := range tables {
@@ -367,9 +414,15 @@ func cmdBuild(args []string) int {
 
 	// 1. data validation (schema + cross-table uniqueness)
 	allTables := append(append([]Table{}, tables...), gamingTables...)
+	for _, rg := range regions {
+		allTables = append(allTables, bodyTables(rg.blocks)...)
+	}
 	problems := validateSection(allTables, root, true)
 	// 2. render + validate the generated HTML itself
-	problems = append(problems, validateRenderedTables(allTables, root)...)
+	problems = append(problems, validateRenderedTables(append(append([]Table{}, tables...), gamingTables...), root)...)
+	for _, rg := range regions {
+		problems = append(problems, validateBody(rg.blocks, root)...)
+	}
 	if len(problems) > 0 {
 		fmt.Printf("build: %d validation violation(s)\n", len(problems))
 		for i, p := range problems {
@@ -405,7 +458,20 @@ func cmdBuild(args []string) int {
 		return fatal(err)
 	}
 	tocHTML := strings.Join(renderTocItems(section, tables, 6), "\n")
+	nRegionItems := 0
+	for _, rg := range regions {
+		for _, t := range bodyTables(rg.blocks) {
+			for _, b := range t.Items {
+				if b.Type == "app" || b.Type == "bar" || b.Type == "status" {
+					nRegionItems++
+				}
+			}
+		}
+	}
 	summary := fmt.Sprintf("%d+%d tables, %d items", len(tables), len(gamingTables), nItems+nGamingItems)
+	if len(regions) > 0 {
+		summary += fmt.Sprintf("; %d regions, %d items", len(regions), nRegionItems)
+	}
 
 	if *stdout {
 		fmt.Println(sectionHTML)
@@ -420,7 +486,10 @@ func cmdBuild(args []string) int {
 	indexText := string(indexBytes)
 
 	if *rt {
-		outcomes := roundTrip(allTables, indexText)
+		outcomes := roundTrip(append(append([]Table{}, tables...), gamingTables...), indexText)
+		for _, rg := range regions {
+			outcomes = append(outcomes, roundTripRegion(rg.def, rg.blocks, indexText))
+		}
 		nIdent, nDeviated, failed := 0, 0, false
 		for _, oc := range outcomes {
 			switch {
@@ -479,6 +548,15 @@ func cmdBuild(args []string) int {
 	}
 	if hasGaming && strings.Contains(newText, markerGaming[0]) {
 		newText, err = spliceRegion(newText, markerGaming[0], markerGaming[1], gamingHTML)
+		if err != nil {
+			return fatal(err)
+		}
+	}
+	for _, rg := range regions {
+		if !strings.Contains(newText, rg.def.markers[0]) {
+			continue
+		}
+		newText, err = spliceRegion(newText, rg.def.markers[0], rg.def.markers[1], rg.render)
 		if err != nil {
 			return fatal(err)
 		}

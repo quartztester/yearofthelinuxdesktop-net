@@ -1,51 +1,58 @@
-# Apps-section build tools
+# Site build tools (box-table generator)
 
-The Apps section of `index.html` (29 box-tables + its table-of-contents) and
-the Gaming-apps block (4 box-tables) are **generated from JSON data files**.
-Edit data, not HTML; one command rebuilds and validates. Written in Go,
-stdlib only. `go.mod` sits at the repo root so every command below works
-from the repo root.
+**Every box-table on the site is generated from JSON data files.** Edit data,
+not HTML; one command rebuilds and validates. Written in Go, stdlib only.
+`go.mod` sits at the repo root so every command below works from the repo root.
 
 ```
 go.mod                        # module yotld (whole toolchain = ./tools)
-data/apps/_section.json       # apps section config: file order, TOC, legend
-data/apps/<slug>.json         # one file per box-table (29 tables)
-data/gaming-apps/_section.json
-data/gaming-apps/<slug>.json  # the 4 gaming-apps tables
+data/apps/                    # 29 Apps tables + _section.json (order, TOC, legend)
+data/gaming-apps/             # 4 Gaming-apps tables + _section.json
+data/state/                   # ease (bar table), features (status table), notice, raw
+data/gaming/                  # gaming-desktops, gaming-distros
+data/desktops/                # main DE table + 6 gallery blocks (kde-plasma…hyprland)
+data/distros/                 # main distro table + 5 family gallery blocks
+data/resources/               # the resources table (main.json)
 tools/main.go                 # CLI: build / extract / validate
 tools/render.go               # JSON -> HTML renderer
 tools/extract.go              # ONE-TIME migration extractor (positioned HTML parser)
 tools/validate.go             # data-schema + rendered/whole-document HTML checks
 tools/build.go                # render + splice + round-trip gate
 tools/data.go                 # JSON data model + loading
-tools/main_test.go            # unit tests (splice, validator, golden round-trip)
+tools/main_test.go            # unit tests (splice, validator, golden round-trips)
 ```
 
 **Never hand-edit between the GENERATED markers** — the next build overwrites
 it (loudly, in git diff). Everything outside the markers is hand-edited as
-before. The generated regions are:
+before. Generated regions:
 
 ```
-<!-- GENERATED:APPS-TOC:BEGIN/END -->        (the <li> lines of the Apps TOC)
-<!-- GENERATED:GAMING-APPS:BEGIN/END -->     (4 box-tables, Gaming section)
-<!-- GENERATED:APPS:BEGIN/END -->            (29 box-tables, Apps section)
+<!-- GENERATED:STATE:BEGIN/END -->          (ease + features tables, notices, legend)
+<!-- GENERATED:DESKTOPS:BEGIN/END -->       (main DE table + 6 expandable galleries)
+<!-- GENERATED:DISTROS:BEGIN/END -->        (main distro table + 5 family galleries)
+<!-- GENERATED:GAMING:BEGIN/END -->         (gaming-desktops + gaming-distros)
+<!-- GENERATED:GAMING-APPS:BEGIN/END -->    (4 gaming-apps tables)
+<!-- GENERATED:APPS-TOC:BEGIN/END -->       (the <li> lines of the Apps TOC)
+<!-- GENERATED:APPS:BEGIN/END -->           (29 Apps tables)
+<!-- GENERATED:RESOURCES:BEGIN/END -->      (resources table)
 ```
 
 ## Daily workflow
 
-1. Edit `data/apps/*.json` (or `data/gaming-apps/*.json`) — add an app object,
-   tweak a field, reorder objects in the `items` array.
+1. Edit `data/<section>/*.json` — add an entry object, tweak a field, reorder
+   objects (order in file = order on page).
 2. `go run ./tools build` — regenerates the HTML, splices it into `index.html`
-   between the markers, then validates the whole file. No diff in git = the
-   file was already up to date.
+   between the markers, then validates the whole file. No git diff = already
+   up to date.
 3. Open `index.html`, eyeball, publish as today.
 
-- Add an app: copy an existing entry in the right table file and edit it.
-- Remove an app: delete its JSON object, rebuild.
-- Reorder apps: move the JSON objects, rebuild.
-- Move an app to another table: move its object to the other file, rebuild.
+- Add an app/distro/DE: copy an existing entry in the right file and edit it.
+- Remove: delete its JSON object, rebuild. Reorder: move objects, rebuild.
+- Add a screenshot to a DE gallery: add a `shots` entry in
+  `data/desktops/<de>.json` (class `"full"` for the first, `"full space-top"`
+  after).
 
-## Adding an app
+## App entries (data/apps, data/gaming-apps, data/gaming, nested gallery tables)
 
 ```json
 {
@@ -63,80 +70,86 @@ before. The generated regions are:
 }
 ```
 
-`flatpak_id` is the single source of truth: the copy-box command, its
-`flatpak-<slug>` id, and the `appstream://` Install href all derive from it.
-Copy-box ids must be unique site-wide — on a collision the build fails and
-asks for an explicit `"slug": "firefox-2"` on one entry.
+`flatpak_id` is the single source of truth: copy-box command, `flatpak-<slug>`
+id, and `appstream://` href all derive from it. Ids must be unique site-wide —
+on collision the build fails and asks for an explicit `"slug"`.
 
-Common variations (every variant on the site is representable):
+Common variations: `"copy_box": {"state": "unavailable", "value": "…"}` +
+`"install": {"label": "Install"|"Launch", "href": "…"}` (download/web app) or
+`{"state": "unavailable"}` (no install); omit install keys for no copy-box;
+`"command"` / `"copy_id"` (e.g. `cargo-av1an`) / `"slug"` overrides;
+`"website": null` (unavailable button); tag `"href"`; `"description"` instead
+of tags (resource rows); `"pre_x"`/`"icon2"` (distro rows).
 
-- **No flatpak** (download page instead):
-  `"copy_box": {"state": "unavailable", "value": "flatpak unavailable"},
-   "install": {"label": "Install", "href": "https://…"}`
-- **Web app**: same, with `"label": "Launch"`.
-- **No install at all**: `"install": {"label": "Install", "state": "unavailable"}`.
-- **No copy-box, no install**: omit `flatpak_id`/`copy_box`/`install` entirely.
-- **Copy command override** (e.g. a `.flatpakref` URL): `"command": "flatpak install https://…"`.
-- **Non-flatpak copy-box id** (e.g. cargo): `"copy_id": "cargo-av1an",
-  "command": "cargo install av1an"`.
-- **Copy-box id override**: `"slug": "gimp-2"`.
-- **Unavailable website button**: `"website": null`.
-- **Tag with link**: `{"text": "…", "class": "bg hollow halt", "href": "https://…"}`.
-- **Description row instead of tags** (resource links): `"description": "Sentence…"`
-  and no `icon`.
-- **Subgroup heading** between items: `{"type": "heading", "text": "Screenshots",
-  "color": "winblows", "divider": true}`.
-- **Raw divider**: `{"type": "divider"}`.
-- **Warning/info box**: `{"type": "notice", "style": "warn",
-  "heading_html": "…", "content_html": "…"}`.
-- **Collapsible group**: `{"type": "details", "summary": "More Tools",
-  "items": [ …app objects… ]}`.
-- **Last-resort passthrough**: `{"type": "raw", "html": "…"}`.
+Non-app `items[]` blocks: `{"type": "heading", "text", "color"?, "divider"?}`,
+`{"type": "divider"}`, `{"type": "notice", "style", "heading_html",
+"content_html"}`, `{"type": "details", "summary", "items"}` (collapsible
+group), `{"type": "raw", "html"}`.
 
-Table-level fields: `id`, `name`, `class` + `class_first` (gaming tables),
-`back_to_top` (the "Apps List" button, default true — `false` for gaming-apps
-tables), `toc_label` (when the TOC text differs from `name`), `items`,
-`notes_html` (raw inner HTML of the notes box — the escape hatch for rich
-notes; omit for no notes box).
+**State-section item types** (data/state):
 
-Palette colors for `*_color`/tag classes: `winblows terminal halt firefox
-loonix nebula neutron`. Tag classes are `bg hollow <color>` (chip) or
-`color <color>` (text-only chip). Icon classes are full Boxicons classes,
-e.g. `bxf bx-star` or `bxf bx-star color loonix`.
+```json
+{"type": "bar", "label": "Gaming", "icon": "bx bx-joystick", "color": "winblows", "percent": 90}
+{"type": "status", "icon": "bxf bx-check-circle color terminal", "name": "HDR",
+ "name_color": "neutron", "detail": "HDR Display Support"}
+```
+
+**Gallery blocks** (data/desktops, data/distros — one file per expandable
+section):
+
+```json
+{
+  "type": "gallery",
+  "summary": "Hyprland",
+  "table": { "name": "Debian/Ubuntu Distros", "class": "nebula",
+             "back_to_top": false, "items": [ …app entries… ], "notes_html": "<p></p>" },
+  "video": {"id": "hyprland-video", "poster": "include/img/Hyprland/hyprland.webm.avif",
+            "src": "include/img/Hyprland/hyprland.webm", "type": "video/webm",
+            "fallback": "Your browser doesn't support playing back this AV1 Webm video."},
+  "shots": [{"src": "include/img/Hyprland/aylur.webp", "alt": "Hyprland screenshot",
+             "class": "full space-top"}]
+}
+```
+
+Table fields: `id` (optional), `name`, `class` + `class_first`, `back_to_top`
+(default true — `false` for non-Apps tables), `toc_label`, `items`,
+`notes_title` (default "Notes"; `"Legend"`; `""` = no h4 line), `notes_html`
+(raw inner HTML of the notes box; omit for no notes).
+
+Palette: `winblows terminal halt firefox loonix nebula neutron`. Tag classes:
+`bg hollow <color>` or `color <color>`. Icon classes are full Boxicons classes.
 
 ## Commands (from the repo root)
 
 ```
 go run ./tools build                    # render + splice into index.html + validate
 go run ./tools build --check            # validate only, write nothing (pre-commit)
-go run ./tools build --only web-browsers --stdout   # render one table to stdout
-go run ./tools build --round-trip [-v]  # byte-diff rendered tables vs index.html
-                                        # (-v prints every deviation hunk)
+go run ./tools build --only web-browsers --stdout   # render one apps table
+go run ./tools build --round-trip [-v]  # byte-diff all tables + regions vs index.html
 go run ./tools validate                 # validate data dirs + whole index.html
 go run ./tools validate --data          # data files only
 go run ./tools validate index.html      # one HTML file only
 go run ./tools extract --list           # list table ids in index.html
-go run ./tools extract apps-office      # (re-)extract one table (migration tool)
+go run ./tools extract --regions        # (migration) re-extract the 5 body regions
+go run ./tools extract apps-office      # (migration) re-extract one apps table
 go test ./tools                         # unit tests
 go vet ./tools                          # static checks
 ```
 
-Prefer a binary? `go build -o tools/yotld ./tools` then `tools/yotld build`
-(plain `go build ./tools` can't write its `tools` binary next to the `tools/`
-directory — always pass `-o`).
+Prefer a binary? `go build -o tools/yotld ./tools` then `tools/yotld build`.
 
 ## What the validator catches
 
 Duplicate ids (document-wide), unresolved `href="#…"` anchors, missing local
-`src=`/`poster=` files, `target="_blank"` without `rel="noopener"`,
-`copy('id')` without a matching input id, custom-element tag imbalance,
-schema violations (missing required fields, off-palette colors, malformed
-`flatpak_id`, copy-box/install inconsistencies, missing icon files), and
-copy-box slug collisions across tables.
+files (icons, screenshots, video posters/sources, any `src=`/`poster=`),
+`target="_blank"` without `rel="noopener"`, `copy('id')` without a matching
+input id, custom-element tag imbalance, schema violations (required fields,
+palette colors, `flatpak_id` shape, copy-box/install consistency), copy-box
+slug collisions site-wide, and malformed gallery/shot/video entries.
 
-The `--round-trip` gate compares every rendered table against the live
-`index.html` block and classifies any difference into known intentional
+The `--round-trip` gate compares every rendered table and region against the
+live `index.html` content and classifies differences into known intentional
 categories (icon-spacing, blank-lines, line-wrap, copy-box-id-fix,
 copy-command-fix, href-fix, stray-</items>-dropped). After a clean build it
-must report all tables byte-identical; anything else means the data and the
-generated region have drifted.
+must report everything byte-identical; anything else means data and generated
+HTML have drifted.

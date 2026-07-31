@@ -13,7 +13,7 @@ import (
 )
 
 var (
-	tableIDRe   = regexp.MustCompile(`^(apps|gaming)-[a-z0-9-]+$`)
+	tableIDRe   = regexp.MustCompile(`^[a-z0-9-]+$`)
 	flatpakIDRe = regexp.MustCompile(`^[a-z][a-z0-9_]*(\.[A-Za-z0-9_-]+)+$`)
 	urlRe       = regexp.MustCompile(`^https?://`)
 	tagClassRe  *regexp.Regexp
@@ -30,6 +30,7 @@ var customTags = []string{
 	"box-table", "box-meta", "items", "item", "item-meta", "name",
 	"detail", "tags", "tag", "box-notes", "notes", "notices",
 	"notice", "heading", "content", "pre-x", "summary",
+	"bar-wrapper", "bar", "per", "pre-status", "video", "details",
 }
 
 // violations collects "where: message" strings.
@@ -107,6 +108,30 @@ func validateBlock(item Block, where string, v *violations, root string, checkFi
 		if item.Raw.HTML == "" {
 			v.add(where, "raw block missing html")
 		}
+	case "bar":
+		b := item.Bar
+		if b.Label == "" {
+			v.add(where, "bar missing label")
+		}
+		if b.Icon == "" || !iconClassRe.MatchString(b.Icon) {
+			v.add(where, "bar icon class %q malformed", b.Icon)
+		}
+		checkColor(v, where, "bar color", b.Color)
+		if b.Percent < 0 || b.Percent > 100 {
+			v.add(where, "bar percent %d out of range", b.Percent)
+		}
+	case "status":
+		s := item.Status
+		if s.Name == "" {
+			v.add(where, "status missing name")
+		}
+		if s.Detail == "" {
+			v.add(where, "status missing detail")
+		}
+		if s.Icon == "" || !iconClassRe.MatchString(s.Icon) {
+			v.add(where, "status icon class %q malformed", s.Icon)
+		}
+		checkColor(v, where, "status name_color", s.NameColor)
 	case "app":
 		validateApp(item.App, where, v, root, checkFiles)
 	default:
@@ -203,7 +228,7 @@ func validateTable(table *Table, root string, checkFiles bool) []string {
 	v := &violations{}
 	tid := table.ID
 	if tid == "" {
-		v.add("", "table missing id")
+		tid = table.Name // id-less tables (state features, DE main, resources…)
 	} else if !tableIDRe.MatchString(tid) {
 		v.add(tid, "table id %q should match %s", tid, tableIDRe.String())
 	}
@@ -218,6 +243,70 @@ func validateTable(table *Table, root string, checkFiles bool) []string {
 	}
 	if table.NotesHTML != nil && strings.TrimSpace(*table.NotesHTML) == "" {
 		v.add(tid, "notes_html present but empty — use null for no box-notes")
+	}
+	return v.list
+}
+
+// validateBody validates body-level blocks (galleries incl. shots/video,
+// section notices, raw blocks) and the rendered body HTML. Schema checks for
+// the nested tables are done separately via validateSection(bodyTables(...)).
+func validateBody(blocks []BodyBlock, root string) []string {
+	v := &violations{}
+	for _, b := range blocks {
+		switch b.Type {
+		case "table":
+			// covered by validateSection
+		case "gallery":
+			g := b.Gallery
+			where := "gallery " + g.Summary
+			if g.Summary == "" {
+				v.add(where, "gallery missing summary")
+			}
+			for _, s := range g.Shots {
+				if s.Src == "" || s.Alt == "" || s.Class == "" {
+					v.add(where, "shot needs src, alt and class")
+				}
+				if s.Src != "" {
+					if _, err := os.Stat(filepath.Join(root, s.Src)); err != nil {
+						v.add(where, "screenshot file not found: %s", s.Src)
+					}
+				}
+			}
+			if g.Video != nil {
+				if g.Video.ID == "" || g.Video.Poster == "" || g.Video.Src == "" || g.Video.Type == "" {
+					v.add(where, "video needs id, poster, src and type")
+				}
+				for _, f := range []string{g.Video.Poster, g.Video.Src} {
+					if f != "" {
+						if _, err := os.Stat(filepath.Join(root, f)); err != nil {
+							v.add(where, "video file not found: %s", f)
+						}
+					}
+				}
+			}
+		case "notice":
+			if b.Notice.Style != "info" && b.Notice.Style != "warn" {
+				v.add("notice", "style %q not info|warn", b.Notice.Style)
+			}
+			if b.Notice.HeadingHTML == "" || b.Notice.ContentHTML == "" {
+				v.add("notice", "notice needs heading_html and content_html")
+			}
+		case "raw":
+			if b.Raw.HTML == "" {
+				v.add("raw", "raw block missing html")
+			}
+		default:
+			v.add("", "unknown body block type %q", b.Type)
+		}
+	}
+	// rendered-body HTML sanity (tag balance, anchors, local files, ids)
+	rendered, err := renderBody(blocks, 3)
+	if err != nil {
+		v.add("", "render failed: %s", err)
+		return v.list
+	}
+	for _, p := range validateHTML(rendered, root, false) {
+		v.add("", "%s", p)
 	}
 	return v.list
 }
@@ -243,10 +332,12 @@ func validateSection(tables []Table, root string, checkFiles bool) []string {
 		t := &tables[i]
 		v.list = append(v.list, validateTable(t, root, checkFiles)...)
 		tid := t.ID
-		if seenTables[tid] {
-			v.add(tid, "duplicate table id")
+		if tid != "" {
+			if seenTables[tid] {
+				v.add(tid, "duplicate table id")
+			}
+			seenTables[tid] = true
 		}
-		seenTables[tid] = true
 		walkApps(t.Items, func(item *AppItem) {
 			var cid string
 			switch {

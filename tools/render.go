@@ -245,6 +245,33 @@ func renderBlock(block Block, n int, used map[string]string) ([]string, error) {
 		return lines, nil
 	case "raw":
 		return []string{block.Raw.HTML}, nil
+	case "bar":
+		b := block.Bar
+		return []string{
+			ind(n) + "<item>",
+			fmt.Sprintf(`%s<bar-wrapper class="bg hollow %s">`, ind(n+1), b.Color),
+			fmt.Sprintf(`%s<bar class="bg %s" style="width: %d%%;"><name><i class='%s' ></i> %s</name><per>%d</per></bar>`,
+				ind(n+2), b.Color, b.Percent, b.Icon, b.Label, b.Percent),
+			ind(n+1) + "</bar-wrapper>",
+			ind(n) + "</item>",
+		}, nil
+	case "status":
+		s := block.Status
+		nameCls := ""
+		if s.NameColor != "" {
+			nameCls = fmt.Sprintf(` class="color %s"`, s.NameColor)
+		}
+		return []string{
+			ind(n) + "<item>",
+			fmt.Sprintf(`%s<pre-status><i class='%s'></i></pre-status>`, ind(n+1), s.Icon),
+			ind(n+1) + "<item-meta>",
+			fmt.Sprintf("%s<name%s>%s</name>", ind(n+2), nameCls, s.Name),
+			fmt.Sprintf("%s<detail>%s</detail>", ind(n+2), s.Detail),
+			ind(n+1) + "</item-meta>",
+			ind(n+1) + "<tags>",
+			ind(n+1) + "</tags>",
+			ind(n) + "</item>",
+		}, nil
 	}
 	return nil, fmt.Errorf("unknown block type %q", block.Type)
 }
@@ -253,10 +280,12 @@ func renderBlock(block Block, n int, used map[string]string) ([]string, error) {
 func renderBoxTable(table *Table, n int, used map[string]string) ([]string, error) {
 	var attrs string
 	switch {
-	case table.Class != "" && table.ClassFirst:
+	case table.Class != "" && table.ID != "" && table.ClassFirst:
 		attrs = fmt.Sprintf(` class="%s" id="%s"`, table.Class, table.ID)
-	case table.Class != "":
+	case table.Class != "" && table.ID != "":
 		attrs = fmt.Sprintf(` id="%s" class="%s"`, table.ID, table.Class)
+	case table.Class != "":
+		attrs = fmt.Sprintf(` class="%s"`, table.Class)
 	case table.ID != "":
 		attrs = fmt.Sprintf(` id="%s"`, table.ID)
 	}
@@ -283,10 +312,17 @@ func renderBoxTable(table *Table, n int, used map[string]string) ([]string, erro
 
 	lines = append(lines, "", ind(n+1)+"</items>")
 	if table.NotesHTML != nil {
+		title := "Notes"
+		if table.NotesTitle != nil {
+			title = *table.NotesTitle
+		}
 		lines = append(lines,
 			ind(n+1)+"<box-notes>",
-			ind(n+2)+"<notes>",
-			ind(n+3)+"<h4>Notes</h4>",
+			ind(n+2)+"<notes>")
+		if title != "" {
+			lines = append(lines, fmt.Sprintf("%s<h4>%s</h4>", ind(n+3), title))
+		}
+		lines = append(lines,
 			*table.NotesHTML,
 			ind(n+2)+"</notes>",
 			ind(n+1)+"</box-notes>")
@@ -324,4 +360,69 @@ func renderTocItems(section *Section, tables []Table, n int) []string {
 		lines = append(lines, fmt.Sprintf("%s<li><i class='bxf bx-chevron-right'></i><a href=\"#%s\">%s</a></li>", ind(n), t.ID, label))
 	}
 	return lines
+}
+
+// renderGallery renders a per-DE / per-distro-family expandable <details>
+// block (summary + nested box-table + optional Screenshots section).
+func renderGallery(g *GalleryBlock, n int, used map[string]string) ([]string, error) {
+	lines := []string{
+		ind(n) + "<details>",
+		fmt.Sprintf("%s<summary><span><i class='bx bx-list-ul' ></i> %s</span></summary>", ind(n+1), g.Summary),
+		ind(n+1) + "<content>",
+	}
+	tableLines, err := renderBoxTable(&g.Table, n+2, used)
+	if err != nil {
+		return nil, err
+	}
+	lines = append(lines, strings.Join(tableLines, "\n"))
+	if len(g.Shots) > 0 || g.Video != nil {
+		lines = append(lines, "",
+			ind(n+2)+`<div class="divider"></div>`, "",
+			fmt.Sprintf(`%s<h4 class="color neutron" style="padding-left: 10px;">Screenshots</h4>`, ind(n+2)), "")
+		if g.Video != nil {
+			v := g.Video
+			lines = append(lines,
+				fmt.Sprintf(`%s<video id="%s" controls preload="none" poster="%s" onclick="playVid('%s')">`, ind(n+2), v.ID, v.Poster, v.ID),
+				fmt.Sprintf(`%s<source src="%s" type="%s">`, ind(n+3), v.Src, v.Type),
+				ind(n+3)+v.Fallback,
+				ind(n+2)+"</video>")
+		}
+		for _, s := range g.Shots {
+			lines = append(lines, fmt.Sprintf(`%s<img loading="lazy" decoding="async" class="%s" src="%s" alt="%s">`, ind(n+2), s.Class, s.Src, s.Alt))
+		}
+		lines = append(lines, "")
+		lines = append(lines, ind(n+1)+"</content>")
+	} else {
+		lines = append(lines, ind(n+1)+"</content>")
+	}
+	lines = append(lines, ind(n)+"</details>")
+	return lines, nil
+}
+
+// renderBody renders a whole generated section body (tables, galleries,
+// notices, raw blocks) at indent level n, blocks joined by one blank line.
+func renderBody(blocks []BodyBlock, n int) (string, error) {
+	used := map[string]string{}
+	var rendered []string
+	for _, b := range blocks {
+		var lines []string
+		var err error
+		switch b.Type {
+		case "table":
+			lines, err = renderBoxTable(b.Table, n, used)
+		case "gallery":
+			lines, err = renderGallery(b.Gallery, n, used)
+		case "notice":
+			lines, err = renderBlock(Block{Type: "notice", Notice: b.Notice}, n, used)
+		case "raw":
+			lines = []string{b.Raw.HTML}
+		default:
+			err = fmt.Errorf("unknown body block type %q", b.Type)
+		}
+		if err != nil {
+			return "", err
+		}
+		rendered = append(rendered, strings.Join(lines, "\n"))
+	}
+	return strings.Join(rendered, "\n\n"), nil
 }

@@ -1,0 +1,89 @@
+{
+  "id": "gaming-distros",
+  "name": "Gaming Linux Distros",
+  "class": "nebula",
+  "class_first": true,
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "Bazzite",
+      "name_color": "nebula",
+      "detail": "Fedora Based",
+      "icon": "include/img/icons/distros/bazzite.avif",
+      "tags": [
+        {
+          "text": "HIGHLY RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star color loonix"
+        },
+        {
+          "text": "Gaming Optimized",
+          "class": "bg hollow nebula",
+          "icon": "bxf bx-joystick"
+        },
+        {
+          "text": "Optional SteamDeck Console UI"
+        },
+        {
+          "text": "Regular Updates"
+        },
+        {
+          "text": "Immutable"
+        }
+      ],
+      "website": "https://bazzite.gg"
+    },
+    {
+      "type": "app",
+      "name": "CachyOS",
+      "name_color": "terminal",
+      "detail": "Arch Based",
+      "icon": "include/img/icons/distros/cachyos.svg",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Gaming Optimized",
+          "class": "bg hollow nebula",
+          "icon": "bxf bx-joystick"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Latest Updates"
+        }
+      ],
+      "website": "https://cachyos.org"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "app",
+      "name": "Lakka",
+      "name_color": "halt",
+      "detail": "Retro Game Console",
+      "icon": "include/img/icons/distros/lakka.avif",
+      "tags": [
+        {
+          "text": "RetroArch"
+        },
+        {
+          "text": "Retro Game Emulation"
+        },
+        {
+          "text": "Console UI"
+        }
+      ],
+      "website": "https://www.lakka.tv"
+    }
+  ],
+  "notes_html": "                        \u003cp\u003eBazzite is the defacto gaming Linux distro IMO. It is fully setup out-of-the-box for gaming, performance optimized already, and it's immutable, meaning it is very hard to accidentally mess it up. With that tailored ease of use comes some limitations for advanced users.\u003c/p\u003e\n                        \u003cp\u003eBazzite also has a SteamDeck UI version so you can boot straight into a SteamDeck SteamOS setup and optionally exit it to a real desktop. Just like the SteamDeck.\u003c/p\u003e\n                        \u003cp\u003eCachyOS is probably the best gaming Linux distro overall with the best performance, comes with special Steam and Proton optimized packages, and is Arch based and flexible for intermediate and advanced users who want full control.\u003c/p\u003e\n                        \u003cp\u003eLakka is a distro for making your own Retro Console PC. It only displays a console like UI for playing games\u003c/p\u003e"
+}
