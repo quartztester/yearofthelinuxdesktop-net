@@ -804,6 +804,7 @@ sidebar nav .nav-title {
 	overflow: scroll;
 	align-items: center;
 	padding: 20px 40px;
+	scroll-behavior: smooth;
 	&::-webkit-scrollbar {
 		width: 20px;
 	}
