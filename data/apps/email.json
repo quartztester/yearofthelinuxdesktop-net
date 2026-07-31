@@ -1,0 +1,82 @@
+{
+  "id": "apps-email",
+  "name": "Email",
+  "items": [
+    {
+      "type": "app",
+      "name": "Thunderbird",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/thunderbird.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "CalDAV / CardDAV / WebDAV"
+        },
+        {
+          "text": "Exchange"
+        }
+      ],
+      "flatpak_id": "org.mozilla.Thunderbird",
+      "website": "https://www.thunderbird.net/"
+    },
+    {
+      "type": "app",
+      "name": "Mailspring",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/mailspring.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        }
+      ],
+      "flatpak_id": "com.getmailspring.Mailspring",
+      "website": "https://www.getmailspring.com"
+    },
+    {
+      "type": "app",
+      "name": "BlueMail",
+      "name_color": "winblows",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/bluemail.avif",
+      "tags": [
+        {
+          "text": "CalDAV / CardDAV / WebDAV"
+        },
+        {
+          "text": "Exchange"
+        }
+      ],
+      "flatpak_id": "net.blix.BlueMail",
+      "website": "https://bluemail.me"
+    },
+    {
+      "type": "app",
+      "name": "Vivaldi",
+      "name_color": "halt",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/vivaldi.avif",
+      "tags": [
+        {
+          "text": "Web Browser"
+        }
+      ],
+      "flatpak_id": "com.vivaldi.Vivaldi",
+      "slug": "vivaldi-2",
+      "website": "https://vivaldi.com"
+    }
+  ],
+  "notes_html": "                        <p>Apparently Thunderbird is so back.</p>"
+}

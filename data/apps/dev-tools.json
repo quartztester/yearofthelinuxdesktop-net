@@ -1,0 +1,89 @@
+{
+  "id": "apps-dev-tools",
+  "name": "Development Tools",
+  "items": [
+    {
+      "type": "app",
+      "name": "Dev Toolbox",
+      "name_color": "winblows",
+      "detail": "Common Simple Dev Tools and Convertors",
+      "icon": "include/img/icons/apps/devtoolbox.avif",
+      "flatpak_id": "me.iepure.devtoolbox",
+      "website": "https://github.com/aleiepure/devtoolbox"
+    },
+    {
+      "type": "app",
+      "name": "Hashes",
+      "name_color": "loonix",
+      "detail": "Identify hashing algorithms",
+      "icon": "include/img/icons/apps/hashes.avif",
+      "flatpak_id": "io.github.zefr0x.hashes",
+      "website": "https://github.com/zefr0x/hashes"
+    },
+    {
+      "type": "app",
+      "name": "Cipher",
+      "name_color": "loonix",
+      "detail": "Text Encode and Decode",
+      "icon": "include/img/icons/apps/cipher.avif",
+      "flatpak_id": "com.github.arshubham.cipher",
+      "website": "https://github.com/arshubham/cipher"
+    },
+    {
+      "type": "app",
+      "name": "Sequeler",
+      "name_color": "halt",
+      "detail": "Connect to SQL Databases",
+      "icon": "include/img/icons/apps/sequeler.avif",
+      "flatpak_id": "com.github.alecaddd.sequeler",
+      "website": "https://github.com/Alecaddd/sequeler"
+    },
+    {
+      "type": "app",
+      "name": "Restfox",
+      "name_color": "winblows",
+      "detail": "RESTful API Tester",
+      "icon": "include/img/icons/apps/restfox.avif",
+      "flatpak_id": "dev.restfox.Restfox",
+      "website": "https://docs.restfox.dev"
+    },
+    {
+      "type": "app",
+      "name": "Share Preview",
+      "name_color": "nebula",
+      "detail": "Test social media cards",
+      "icon": "include/img/icons/apps/sharepreview.avif",
+      "flatpak_id": "com.rafaelmardojai.SharePreview",
+      "website": "https://apps.gnome.org/SharePreview/"
+    },
+    {
+      "type": "app",
+      "name": "Whaler",
+      "name_color": "winblows",
+      "detail": "Docker Manager",
+      "icon": "include/img/icons/apps/whaler.avif",
+      "flatpak_id": "com.github.sdv43.whaler",
+      "website": "https://github.com/sdv43/whaler"
+    },
+    {
+      "type": "app",
+      "name": "Seabird",
+      "name_color": "winblows",
+      "detail": "Kubernetes Manager",
+      "icon": "include/img/icons/apps/seabird.avif",
+      "flatpak_id": "dev.skynomads.Seabird",
+      "website": "https://getseabird.github.io/"
+    },
+    {
+      "type": "app",
+      "name": "Podman Desktop",
+      "name_color": "nebula",
+      "detail": "Podman Manager",
+      "icon": "include/img/icons/apps/podman.avif",
+      "flatpak_id": "io.podman_desktop.PodmanDesktop",
+      "slug": "podman",
+      "website": "https://podman-desktop.io/"
+    }
+  ],
+  "notes_html": "                        <p>Notes To-Do</p>"
+}

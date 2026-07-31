@@ -123,8 +123,8 @@ func validateApp(item *AppItem, where string, v *violations, root string, checkF
 	if item.Detail == "" {
 		v.add(where, "app missing detail")
 	}
-	if item.Icon == "" && item.PreX == "" && item.Description == nil {
-		v.add(where, "app has neither icon, pre_x nor description")
+	if item.Icon == "" && item.PreX == "" && item.Description == nil && len(item.Tags) == 0 {
+		v.add(where, "app has neither icon, pre_x, description nor tags")
 	}
 	for _, f := range []string{item.Icon, item.Icon2} {
 		if f != "" && checkFiles {

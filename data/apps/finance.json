@@ -1,0 +1,233 @@
+{
+  "id": "apps-finance",
+  "name": "Finance & Accounting",
+  "items": [
+    {
+      "type": "heading",
+      "text": "Business Accounting",
+      "color": "halt"
+    },
+    {
+      "type": "app",
+      "name": "Frappe Books",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/frappebooks.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Business Accounting",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "Invoicing"
+        },
+        {
+          "text": "Local"
+        }
+      ],
+      "flatpak_id": "io.frappe.books",
+      "slug": "fbooks",
+      "website": "https://frappe.io/books"
+    },
+    {
+      "type": "app",
+      "name": "Wave",
+      "name_color": "winblows",
+      "detail": "Freemium - Web App",
+      "icon": "include/img/icons/apps/wave.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Business Accounting",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "Payroll"
+        },
+        {
+          "text": "Invoicing"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.waveapps.com"
+      },
+      "website": "https://www.waveapps.com"
+    },
+    {
+      "type": "app",
+      "name": "Freshbooks",
+      "name_color": "loonix",
+      "detail": "Paid - Web App",
+      "icon": "include/img/icons/apps/freshbooks.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Business Accounting",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "Payroll"
+        },
+        {
+          "text": "Invoicing"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.freshbooks.com"
+      },
+      "website": "https://www.freshbooks.com"
+    },
+    {
+      "type": "app",
+      "name": "Zoho Books",
+      "name_color": "halt",
+      "detail": "Freemium - Web App",
+      "icon": "include/img/icons/apps/zohobooks.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Business Accounting",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "Payroll"
+        },
+        {
+          "text": "Invoicing"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.zoho.com/us/books/"
+      },
+      "website": "https://www.zoho.com/us/books/"
+    },
+    {
+      "type": "app",
+      "name": "Quickbooks Online",
+      "name_color": "terminal",
+      "detail": "Paid - Web App",
+      "icon": "include/img/icons/apps/quickbooks.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Business Accounting",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "Payroll"
+        },
+        {
+          "text": "Invoicing"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://quickbooks.intuit.com/login/"
+      },
+      "website": "https://quickbooks.intuit.com"
+    },
+    {
+      "type": "heading",
+      "text": "Personal Finance",
+      "color": "winblows"
+    },
+    {
+      "type": "app",
+      "name": "Denaro",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/denaro.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Personal Finances",
+          "class": "bg hollow firefox"
+        },
+        {
+          "text": "Local"
+        }
+      ],
+      "flatpak_id": "org.nickvision.money",
+      "website": "https://flathub.org/apps/org.nickvision.money"
+    },
+    {
+      "type": "app",
+      "name": "Portfolio Performance",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/portfolioperf.avif",
+      "tags": [
+        {
+          "text": "Personal Finances",
+          "class": "bg hollow firefox"
+        },
+        {
+          "text": "Portfolio Tracking"
+        },
+        {
+          "text": "Local"
+        }
+      ],
+      "flatpak_id": "info.portfolio_performance.PortfolioPerformance",
+      "website": "https://www.portfolio-performance.info/en/"
+    }
+  ],
+  "notes_html": "                        <p>Frappe offers open source business finance stuff and their Business Accounting software has a local Linux app. The rest of their suite for stuff like HR & payroll and loan management are web apps.</p>\n                        <p>Wave seems like a good small business option. Freshbooks and Zoho may be as good though.</p>\n                        <p>Personally, as someone who has dealt with Quickbooks and Quickbooks Enterprise servers, avoid Quickbooks. But sometimes we don't make those decisions.</p>\n                        <p>Denaro looks like a really nicely designed personal finance app.</p>"
+}

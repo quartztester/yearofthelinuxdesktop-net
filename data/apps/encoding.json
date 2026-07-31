@@ -1,0 +1,376 @@
+{
+  "id": "apps-encoding",
+  "name": "Media Encoding",
+  "items": [
+    {
+      "type": "heading",
+      "text": "Video + Audio Encoding",
+      "color": "halt"
+    },
+    {
+      "type": "app",
+      "name": "Handbrake",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/handbrake.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Simple",
+          "class": "color nebula"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Audio"
+        },
+        {
+          "text": "Multi-Codec",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "Filters"
+        },
+        {
+          "text": "Cross-Platform"
+        }
+      ],
+      "flatpak_id": "fr.handbrake.ghb",
+      "website": "https://handbrake.fr/"
+    },
+    {
+      "type": "app",
+      "name": "Aviator",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/aviator.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "SUPER Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Audio"
+        },
+        {
+          "text": "AV1",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "Opus",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "SVT-AV1-PSY"
+        },
+        {
+          "text": "FFmpeg"
+        }
+      ],
+      "flatpak_id": "net.natesales.Aviator",
+      "website": "https://github.com/gianni-rosato/aviator"
+    },
+    {
+      "type": "app",
+      "name": "Av1an",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/av1an.avif",
+      "tags": [
+        {
+          "text": "ADVANCED",
+          "class": "bg hollow halt",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Terminal CLI Tool",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-terminal"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Parallel Encoding"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Audio"
+        },
+        {
+          "text": "Multi-Codec",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "AV1",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "FFmpeg"
+        }
+      ],
+      "command": "cargo install av1an",
+      "copy_id": "cargo-av1an",
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://github.com/rust-av/Av1an"
+    },
+    {
+      "type": "app",
+      "name": "FFmpeg",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/ffmpeg.avif",
+      "tags": [
+        {
+          "text": "ADVANCED",
+          "class": "bg hollow halt",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Terminal CLI Tool",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-terminal"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Multi-Threaded Encoding"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Audio"
+        },
+        {
+          "text": "Image"
+        },
+        {
+          "text": "Containers"
+        },
+        {
+          "text": "Multi-Codec",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "Multi-Format",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "FFmpeg"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "Use Package Manager"
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://ffmpeg.org/"
+    },
+    {
+      "type": "heading",
+      "text": "Image Encoding",
+      "color": "winblows",
+      "divider": true
+    },
+    {
+      "type": "app",
+      "name": "Switcheroo",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/switcheroo.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "SUPER Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Image"
+        },
+        {
+          "text": "Batch"
+        },
+        {
+          "text": "Multi-Codec",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "AVIF",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "JPEG XL",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "WEBP",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "HEIF",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "PNG",
+          "class": "bg hollow firefox"
+        },
+        {
+          "text": "JPEG",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "ImageMagick"
+        }
+      ],
+      "flatpak_id": "io.gitlab.adhami3310.Converter",
+      "slug": "switcharoo",
+      "website": "https://apps.gnome.org/Converter/"
+    },
+    {
+      "type": "app",
+      "name": "GIMP",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/gimp.avif",
+      "tags": [
+        {
+          "text": "Filters"
+        }
+      ],
+      "flatpak_id": "org.gimp.GIMP",
+      "slug": "gimp-3",
+      "website": "https://www.gimp.org"
+    },
+    {
+      "type": "app",
+      "name": "XL Converter",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/xlconverter.avif",
+      "tags": [
+        {
+          "text": "Simple",
+          "class": "color nebula"
+        },
+        {
+          "text": "Image"
+        },
+        {
+          "text": "Batch"
+        },
+        {
+          "text": "AVIF",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "JPEG XL",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "WEBP",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "PNG",
+          "class": "bg hollow firefox"
+        },
+        {
+          "text": "JPEG",
+          "class": "bg hollow neutron"
+        }
+      ],
+      "flatpak_id": "eu.codepoems.xl-converter",
+      "website": "https://codepoems.eu/xl-converter"
+    },
+    {
+      "type": "app",
+      "name": "ImageMagick",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/imagemagick.avif",
+      "tags": [
+        {
+          "text": "ADVANCED",
+          "class": "bg hollow halt",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Terminal CLI Tool",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-terminal"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Image"
+        },
+        {
+          "text": "Multi-Codec",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "ImageMagick"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "Use Package Manager"
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://imagemagick.org"
+    }
+  ],
+  "notes_html": "                        <h5 class=\"color halt\">Video Encoding</h5>\n                        <p>Handbrake is Ubiquitous, easy, and supports just about any codec and fomat you want.</p>\n                        <p>Av1ator provides a super simple AV1 and Opus (modern codecs) encoding option.</p>\n                        <h5 class=\"color winblows\">Image Encoding</h5>\n                        <p>Switcheroo offers the easiest and fastest image conversion. GIMP may offer more encoding options for each format but it's a little more cumbersome.</p>"
+}

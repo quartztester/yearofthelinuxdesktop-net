@@ -1,0 +1,155 @@
+{
+  "id": "apps-video",
+  "name": "Video Players",
+  "items": [
+    {
+      "type": "heading",
+      "text": "Local Video Files",
+      "color": "loonix"
+    },
+    {
+      "type": "app",
+      "name": "Celluloid",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/celluloid.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Easy",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "MPV based"
+        }
+      ],
+      "flatpak_id": "io.github.celluloid_player.Celluloid",
+      "website": "https://celluloid-player.github.io/"
+    },
+    {
+      "type": "app",
+      "name": "MPV",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/mpv.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        }
+      ],
+      "flatpak_id": "io.mpv.Mpv",
+      "website": "https://mpv.io/"
+    },
+    {
+      "type": "app",
+      "name": "VLC",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/vlc.avif",
+      "flatpak_id": "org.videolan.VLC",
+      "website": "https://www.videolan.org/vlc/"
+    },
+    {
+      "type": "app",
+      "name": "GNOME Videos",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/gnomevideos.avif",
+      "tags": [
+        {
+          "text": "NOT RECOMMENDED",
+          "class": "bg hollow loonix",
+          "icon": "bxf bx-alert-triangle"
+        }
+      ],
+      "flatpak_id": "org.gnome.Totem",
+      "website": "https://apps.gnome.org/Totem/"
+    },
+    {
+      "type": "heading",
+      "text": "Media Server Streaming",
+      "color": "winblows",
+      "divider": true
+    },
+    {
+      "type": "app",
+      "name": "Jellyfin",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/jellyfin.avif",
+      "tags": [
+        {
+          "text": "STREAMING",
+          "class": "bg hollow winblows",
+          "icon": "bx bx-broadcast"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Self-Hosted",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        }
+      ],
+      "flatpak_id": "com.github.iwalton3.jellyfin-media-player",
+      "website": "https://jellyfin.org"
+    },
+    {
+      "type": "app",
+      "name": "Plex",
+      "name_color": "loonix",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/plex.avif",
+      "tags": [
+        {
+          "text": "STREAMING",
+          "class": "bg hollow winblows",
+          "icon": "bx bx-broadcast"
+        },
+        {
+          "text": "Self-Hosted",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        }
+      ],
+      "flatpak_id": "tv.plex.PlexDesktop",
+      "website": "https://plex.tv/"
+    },
+    {
+      "type": "app",
+      "name": "Emby",
+      "name_color": "terminal",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/emby.avif",
+      "tags": [
+        {
+          "text": "STREAMING",
+          "class": "bg hollow winblows",
+          "icon": "bx bx-broadcast"
+        },
+        {
+          "text": "Self-Hosted",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        }
+      ],
+      "flatpak_id": "media.emby.EmbyTheater",
+      "website": "https://emby.media/"
+    }
+  ],
+  "notes_html": "                        <p>MPV is the best video player and plays video and audio properly unlike VLC and GNOME Videos. Celluloid is MPV with a user friendly UI.</p>\n                        <p>If you have a media library of movies and TV shows, you can use a media server like Jellyfin, Plex, or Emby to organize and stream your media files.</p>"
+}

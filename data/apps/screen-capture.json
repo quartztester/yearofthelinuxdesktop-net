@@ -1,0 +1,271 @@
+{
+  "id": "apps-screen-capture",
+  "name": "Screen Capture & Screen Recording",
+  "items": [
+    {
+      "type": "heading",
+      "text": "Video Capture",
+      "color": "halt"
+    },
+    {
+      "type": "app",
+      "name": "OBS Studio",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/obs.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "HDR Support",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Streaming"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Desktop Audio"
+        },
+        {
+          "text": "Mic"
+        },
+        {
+          "text": "AV1",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "HEVC",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "VP9",
+          "class": "bg hollow terminal"
+        }
+      ],
+      "flatpak_id": "com.obsproject.Studio",
+      "slug": "obs",
+      "website": "https://obsproject.com"
+    },
+    {
+      "type": "app",
+      "name": "GPU Screen Recorder",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/gpuscreenrec.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "NVIDIA Shadowplay-like",
+          "class": "color terminal"
+        },
+        {
+          "text": "AMD ReLive-like",
+          "class": "color halt"
+        },
+        {
+          "text": "HDR Support",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Game Capture"
+        },
+        {
+          "text": "Streaming"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Desktop Audio"
+        },
+        {
+          "text": "App Audio"
+        },
+        {
+          "text": "Mic"
+        },
+        {
+          "text": "AV1",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "HEVC",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "VP9",
+          "class": "bg hollow terminal"
+        }
+      ],
+      "flatpak_id": "com.dec05eba.gpu_screen_recorder",
+      "slug": "gpu-recoder",
+      "website": "https://git.dec05eba.com/gpu-screen-recorder/about/"
+    },
+    {
+      "type": "app",
+      "name": "Kooha",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/kooha.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Super Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Audio"
+        },
+        {
+          "text": "Mic"
+        },
+        {
+          "text": "VP8",
+          "class": "color terminal"
+        }
+      ],
+      "flatpak_id": "io.github.seadve.Kooha",
+      "website": "https://github.com/SeaDve/Kooha"
+    },
+    {
+      "type": "heading",
+      "text": "Screenshots",
+      "color": "winblows",
+      "divider": true
+    },
+    {
+      "type": "app",
+      "name": "KDE Spectacle",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/spectacle.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "KDE ONLY",
+          "class": "bg hollow halt"
+        },
+        {
+          "text": "Screenshot"
+        },
+        {
+          "text": "Screenshot Editing"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "AVIF",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "JPEG XL",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "WEBM",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "HEIF",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "WEBP",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "VP9",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "GIF",
+          "class": "bg hollow firefox"
+        }
+      ],
+      "flatpak_id": "org.kde.spectacle",
+      "slug": "spectacle",
+      "website": "https://apps.kde.org/spectacle/"
+    },
+    {
+      "type": "app",
+      "name": "Flameshot",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/flameshot.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Screenshot"
+        },
+        {
+          "text": "Screenshot Editing"
+        },
+        {
+          "text": "AVIF",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "JPEG XL",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "WEBM",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "HEIF",
+          "class": "bg hollow winblows"
+        }
+      ],
+      "flatpak_id": "org.flameshot.Flameshot",
+      "website": "https://flameshot.org"
+    }
+  ],
+  "notes_html": "                        <h5 class=\"color halt\">Video Capture</h5>\n                        <p>OBS Studio is <strong>THE</strong> screen recording and streaming app. Ubiquitous with everyone yet offers a lot of advanced features. Basically everyone on Twitch and YouTube are using OBS Studio to stream.</p>\n                        <p>GPU Screen Recorder is absolutely amazing at what it does. How it captures games and screens is superior to OBS. It directly captures GPU output, supports streaming to YouTube, Twitch, and custom stream sinks. It captures audio but also can directly capture app specific audio similar to how Discord record captures a specific window/app. It's also fast and less resource heavy compared to OBS Studio. Supports HDR capture too.</p>\n                        <p>Kooha is great for fast and easy screen recording. The downside is that it uses older codecs to save like H264/AVC and VP8.</p>\n\n                        <h5 class=\"color winblows\">Screenshots</h5>\n                        <p>KDE Spectacle is the best screenshot tool and as a bonus it can do audio-less video record (or animated WEBP/GIF). It supports saving any image format and has a lot of capture options and post-screenshot editing. But it's ONLY usable on KDE Plasma.</p>\n                        <p>Flameshot is a great screenshot utility with post-screenshot editing, saving to any image format, and a tray icon to one click start a selection capture.</p>"
+}

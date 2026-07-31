@@ -50,6 +50,7 @@ type AppItem struct {
 	FlatpakID   string   `json:"flatpak_id,omitempty"`
 	Command     string   `json:"command,omitempty"`
 	Slug        string   `json:"slug,omitempty"`
+	CopyID      string   `json:"copy_id,omitempty"` // full copy-box id override (e.g. "cargo-av1an")
 	CopyBox     *CopyBox `json:"copy_box,omitempty"`
 	Install     *Install `json:"install,omitempty"`
 	// Website has no omitempty on purpose: the extractor always writes the key

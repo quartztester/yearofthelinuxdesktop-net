@@ -221,6 +221,10 @@ func stripTrailingBlank(raw string) string {
 // normalizations logs whitespace normalizations applied during extraction.
 var normalizations []string
 
+// deviations logs intentional content fixes applied during extraction
+// (e.g. dead copy-box ids re-derived from the item name).
+var deviations []string
+
 var tagInnerRe = regexp.MustCompile(`(?s)^(?:<i class='([^']*)'\s?></i>\s?)?(.*?)$`)
 var colorClassRe = regexp.MustCompile(`\bcolor (\w+)`)
 
@@ -241,7 +245,7 @@ func convertTag(tagNode *node, src string) Tag {
 	return tag
 }
 
-var copyOnclickRe = regexp.MustCompile(`^copy\('flatpak-([^']*)'\)$`)
+var copyOnclickRe = regexp.MustCompile(`^copy\('([^']+)'\)$`)
 var flathubCmdRe = regexp.MustCompile(`^flatpak install flathub (\S+)$`)
 
 func convertCopyBox(div *node, src string, item *AppItem) error {
@@ -258,8 +262,18 @@ func convertCopyBox(div *node, src string, item *AppItem) error {
 
 	if strings.Contains(cls, "unavailable") {
 		box := &CopyBox{State: "unavailable", Value: value}
-		if slug != "" {
-			box.Slug = slug
+		if hasID {
+			// Dead id on a disabled copy-box (no onclick references it):
+			// re-derive from the item name instead of preserving it, so
+			// stale copy-paste ids (e.g. TurboTax's flatpak-zohoworkplace)
+			// are fixed by construction. Logged as an intentional deviation.
+			derived := slugify(item.Name)
+			box.Slug = derived
+			if slug != derived {
+				deviations = append(deviations, fmt.Sprintf(
+					"dead-id-fix: copy-box id flatpak-%s -> flatpak-%s (%s)",
+					slug, derived, item.Name))
+			}
 		}
 		if strings.Contains(btn.attrOr("class", ""), "unavailable") {
 			box.ButtonUnavailable = true
@@ -270,10 +284,17 @@ func convertCopyBox(div *node, src string, item *AppItem) error {
 
 	m := copyOnclickRe.FindStringSubmatch(onclick)
 	if m == nil {
-		return fmt.Errorf("wired copy-box without copy('flatpak-...') onclick: %q", onclick)
+		return fmt.Errorf("wired copy-box without copy('...') onclick: %q", onclick)
 	}
-	if m[1] != slug {
+	fullID := m[1]
+	if fullID != inputID {
 		return fmt.Errorf("onclick/id mismatch: %q vs %q", onclick, inputID)
+	}
+	if !strings.HasPrefix(fullID, "flatpak-") {
+		// non-flatpak wired copy-box (e.g. cargo-av1an): keep id + command verbatim
+		item.CopyID = fullID
+		item.Command = value
+		return nil
 	}
 	if slug != slugify(item.Name) {
 		item.Slug = slug

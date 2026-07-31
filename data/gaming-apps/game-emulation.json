@@ -1,0 +1,53 @@
+{
+  "id": "apps-game-emulation",
+  "name": "Retro Gaming & Emulation",
+  "class": "nebula",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "RetroArch",
+      "name_color": "neutron",
+      "detail": "Retro Game Emulation",
+      "icon": "include/img/icons/apps/retroarch.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "RetroArch"
+        },
+        {
+          "text": "Game Emulation"
+        }
+      ],
+      "flatpak_id": "org.libretro.RetroArch",
+      "website": "https://www.retroarch.com"
+    },
+    {
+      "type": "app",
+      "name": "RetroDeck",
+      "name_color": "nebula",
+      "detail": "Retro Game Emulation",
+      "icon": "include/img/icons/apps/retrodeck.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "EmulationStation"
+        },
+        {
+          "text": "Game Emulation"
+        }
+      ],
+      "flatpak_id": "net.retrodeck.retrodeck",
+      "website": "https://retrodeck.net"
+    }
+  ],
+  "notes_html": "                        <p>RetroArch is an emulation setup. RetroDeck is a complete package that can use RetroArch and Steam to provide a console like UI for playing games.</p>"
+}

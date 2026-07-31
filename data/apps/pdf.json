@@ -1,0 +1,91 @@
+{
+  "id": "apps-pdf",
+  "name": "PDFs",
+  "items": [
+    {
+      "type": "app",
+      "name": "Any Web Browser",
+      "name_color": "neutron",
+      "detail": "Web",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Web Based"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": null
+    },
+    {
+      "type": "app",
+      "name": "OnlyOffice",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/onlyoffice.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        }
+      ],
+      "flatpak_id": "org.onlyoffice.desktopeditors",
+      "slug": "onlyoffice-2",
+      "website": "https://www.onlyoffice.com"
+    },
+    {
+      "type": "app",
+      "name": "Okular",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/okular.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        }
+      ],
+      "flatpak_id": "org.kde.okular",
+      "website": "https://okular.kde.org"
+    },
+    {
+      "type": "app",
+      "name": "GNOME Document Viewer (Evince)",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/evince.avif",
+      "flatpak_id": "org.gnome.Evince",
+      "slug": "evince",
+      "website": "https://apps.gnome.org/en/Evince/"
+    }
+  ],
+  "notes_html": "                        <p>Web browsers have great PDF viewers built in. Okular is fast for viewing PDFs locally. OnlyOffice is good for making interactive PDF forms or fillable PDFs.</p>"
+}

@@ -1,0 +1,487 @@
+{
+  "id": "apps-game-dev",
+  "name": "Game Development",
+  "items": [
+    {
+      "type": "app",
+      "name": "Unreal Engine",
+      "name_color": "neutron",
+      "detail": "Free - Source Available",
+      "icon": "include/img/icons/apps/unrealengine.avif",
+      "tags": [
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "2D games"
+        },
+        {
+          "text": "iOS"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Nintendo Switch"
+        },
+        {
+          "text": "Playstation"
+        },
+        {
+          "text": "Xbox"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.unrealengine.com/en-US/linux"
+      },
+      "website": "https://www.unrealengine.com/en-US/"
+    },
+    {
+      "type": "app",
+      "name": "Unity engine",
+      "name_color": "nebula",
+      "detail": "Free",
+      "icon": "include/img/icons/apps/unity.avif",
+      "tags": [
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "2D games"
+        },
+        {
+          "text": "iOS"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Tizen"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Nintendo Switch"
+        },
+        {
+          "text": "Playstation"
+        },
+        {
+          "text": "Xbox"
+        },
+        {
+          "text": "Web Games"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://docs.unity3d.com/hub/manual/InstallHub.html#install-hub-linux"
+      },
+      "website": "https://unity.com"
+    },
+    {
+      "type": "app",
+      "name": "Unigine",
+      "name_color": "loonix",
+      "detail": "Free",
+      "icon": "include/img/icons/apps/unigine.avif",
+      "tags": [
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "Simulators"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "Linux"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://unigine.com/get-unigine/"
+      },
+      "website": "https://unigine.com"
+    },
+    {
+      "type": "app",
+      "name": "Godot",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/godot.avif",
+      "tags": [
+        {
+          "text": "Royalty Free",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "2D games"
+        },
+        {
+          "text": "iOS"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Nintendo Switch"
+        },
+        {
+          "text": "Playstation"
+        },
+        {
+          "text": "Xbox"
+        },
+        {
+          "text": "Web Games"
+        }
+      ],
+      "flatpak_id": "org.godotengine.Godot",
+      "website": "https://godotengine.org"
+    },
+    {
+      "type": "app",
+      "name": "Blazium",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/blazium.avif",
+      "tags": [
+        {
+          "text": "Royalty Free",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Godot-based",
+          "class": "color winblows"
+        },
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "2D games"
+        },
+        {
+          "text": "iOS"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Nintendo Switch"
+        },
+        {
+          "text": "Playstation"
+        },
+        {
+          "text": "Xbox"
+        },
+        {
+          "text": "Web Games"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://blazium.app/download"
+      },
+      "website": "https://blazium.app"
+    },
+    {
+      "type": "app",
+      "name": "o3DE",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/o3de.avif",
+      "tags": [
+        {
+          "text": "Royalty Free",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Crytek CryEngine-based",
+          "class": "color winblows"
+        },
+        {
+          "text": "Amazon Lumberyard-based",
+          "class": "color loonix"
+        },
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "iOS"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://o3debinaries.org/download/linux.html"
+      },
+      "website": "https://o3de.org"
+    },
+    {
+      "type": "app",
+      "name": "Source Engine",
+      "name_color": "loonix",
+      "detail": "Free non-commercial - Source Available",
+      "icon": "include/img/icons/apps/source.avif",
+      "tags": [
+        {
+          "text": "Steam Release Only",
+          "class": "color winblows"
+        },
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Nintendo Switch"
+        },
+        {
+          "text": "Playstation"
+        },
+        {
+          "text": "Xbox"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/ValveSoftware/source-sdk-2013"
+      },
+      "website": "https://developer.valvesoftware.com/wiki/Source"
+    },
+    {
+      "type": "app",
+      "name": "Blender UPBGE",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/upbge.avif",
+      "tags": [
+        {
+          "text": "Royalty Free",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Blender-based",
+          "class": "color firefox"
+        },
+        {
+          "text": "3D Modeling"
+        },
+        {
+          "text": "Physics VFX Simulations"
+        },
+        {
+          "text": "Animation \u0026 Rigging"
+        },
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        }
+      ],
+      "flatpak_id": "org.upbge.UPBGE",
+      "slug": "upbge",
+      "website": "https://upbge.org/"
+    },
+    {
+      "type": "app",
+      "name": "Wonderland",
+      "name_color": "halt",
+      "detail": "Free",
+      "icon": "include/img/icons/apps/wonderland.avif",
+      "tags": [
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "Web Games"
+        }
+      ],
+      "flatpak_id": "com.wonderlandengine.editor",
+      "website": "https://wonderlandengine.com"
+    },
+    {
+      "type": "app",
+      "name": "Flax Engine",
+      "name_color": "nebula",
+      "detail": "Free - Source Available",
+      "icon": "include/img/icons/apps/flaxengine.avif",
+      "tags": [
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "iOS"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Nintendo Switch"
+        },
+        {
+          "text": "Playstation"
+        },
+        {
+          "text": "Xbox"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://flaxengine.com/download/"
+      },
+      "website": "https://flaxengine.com"
+    },
+    {
+      "type": "app",
+      "name": "Fyrox",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/fyrox.avif",
+      "tags": [
+        {
+          "text": "Royalty Free",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "3D Games"
+        },
+        {
+          "text": "2D games"
+        },
+        {
+          "text": "iOS"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "macOS"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Web Games"
+        }
+      ],
+      "command": "cargo install fyrox-project-manager",
+      "copy_id": "cargo-fyrox",
+      "install": {
+        "label": "Install",
+        "href": "https://fyrox.rs/download.html"
+      },
+      "website": "https://fyrox.rs"
+    }
+  ],
+  "notes_html": "                        <p>Gonna be honest, this is a personal/team decision.</p>"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "apps-drawing",
+  "name": "Painting & Drawing",
+  "items": [
+    {
+      "type": "app",
+      "name": "Krita",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/krita.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Drawing Oriented"
+        }
+      ],
+      "flatpak_id": "org.kde.krita",
+      "slug": "krita-2",
+      "website": "https://www.krita.org/"
+    },
+    {
+      "type": "app",
+      "name": "FireAlpaca",
+      "name_color": "firefox",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/firealpaca.avif",
+      "tags": [
+        {
+          "text": "Drawing Oriented"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://firealpaca.com/download/"
+      },
+      "website": "https://firealpaca.com"
+    },
+    {
+      "type": "app",
+      "name": "Pixelorama",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/pixelrama.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Pixel Art"
+        },
+        {
+          "text": "Animated Sprites"
+        }
+      ],
+      "flatpak_id": "com.orama_interactive.Pixelorama",
+      "website": "https://github.com/Orama-Interactive/Pixelorama/"
+    },
+    {
+      "type": "app",
+      "name": "Photopea",
+      "name_color": "terminal",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/photopea.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Photoshop-like"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.photopea.com"
+      },
+      "website": "https://www.photopea.com"
+    },
+    {
+      "type": "app",
+      "name": "GIMP",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/gimp.avif",
+      "tags": [
+        {
+          "text": "Filters"
+        }
+      ],
+      "flatpak_id": "org.gimp.GIMP",
+      "slug": "gimp-2",
+      "website": "https://www.gimp.org"
+    },
+    {
+      "type": "app",
+      "name": "Pinta",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/pinta.avif",
+      "tags": [
+        {
+          "text": "Simple",
+          "class": "color nebula"
+        }
+      ],
+      "flatpak_id": "com.github.PintaProject.Pinta",
+      "slug": "pinta-2",
+      "website": "https://www.pinta-project.com"
+    }
+  ],
+  "notes_html": "                        <p>Krita is a painting app most artists are already using on Windows and macOS. It's actually fantastic and cross-platform.</p>\n                        <p>Pixelorama is for 2D pixel art and sprites and animating sprites.</p>\n                        <p>GIMP is good for image editing but it's poor for drawing compared to Krita.</p>"
+}

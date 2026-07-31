@@ -1,0 +1,338 @@
+{
+  "id": "apps-notes",
+  "name": "Notes",
+  "items": [
+    {
+      "type": "app",
+      "name": "Obsidian",
+      "name_color": "nebula",
+      "detail": "Free - Paid Sync",
+      "icon": "include/img/icons/apps/obsidian.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "End-to-End Encrypted",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-lock"
+        },
+        {
+          "text": "Team Collaboration"
+        },
+        {
+          "text": "Note Mapping"
+        },
+        {
+          "text": "Tasks"
+        },
+        {
+          "text": "Git-able Local Files"
+        }
+      ],
+      "flatpak_id": "md.obsidian.Obsidian",
+      "website": "https://obsidian.md"
+    },
+    {
+      "type": "app",
+      "name": "AppFlowy",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/appflowy.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Self-Hostable Server",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Notion-like",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Kanban"
+        },
+        {
+          "text": "Tasks"
+        },
+        {
+          "text": "Note Linking"
+        },
+        {
+          "text": "Local Storage"
+        },
+        {
+          "text": "Private Sync"
+        },
+        {
+          "text": "Team Collaboration"
+        }
+      ],
+      "flatpak_id": "io.appflowy.AppFlowy",
+      "website": "https://appflowy.com"
+    },
+    {
+      "type": "app",
+      "name": "Notion + Cohesion",
+      "name_color": "neutron",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/notion.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Notion",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Kanban"
+        },
+        {
+          "text": "Tasks"
+        },
+        {
+          "text": "Note Linking"
+        },
+        {
+          "text": "Local Storage"
+        },
+        {
+          "text": "Private Sync"
+        },
+        {
+          "text": "Team Collaboration"
+        }
+      ],
+      "flatpak_id": "io.github.brunofin.Cohesion",
+      "slug": "cohesion",
+      "website": "https://www.notion.com"
+    },
+    {
+      "type": "app",
+      "name": "Notesnook",
+      "name_color": "neutron",
+      "detail": "Freemium - Open Source",
+      "icon": "include/img/icons/apps/notesnook.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "End-to-End Encrypted",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-lock"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Note Linking"
+        },
+        {
+          "text": "Tasks"
+        }
+      ],
+      "flatpak_id": "com.notesnook.Notesnook",
+      "website": "https://notesnook.com"
+    },
+    {
+      "type": "app",
+      "name": "Tangent",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/tangent.avif",
+      "tags": [
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Note Mapping"
+        },
+        {
+          "text": "Tasks"
+        },
+        {
+          "text": "Git-able Local Files"
+        }
+      ],
+      "flatpak_id": "io.github.suchnsuch.Tangent",
+      "website": "https://www.tangentnotes.com"
+    },
+    {
+      "type": "app",
+      "name": "Standard Notes",
+      "name_color": "winblows",
+      "detail": "Freemium - Open Source",
+      "icon": "include/img/icons/apps/standardnotes.avif",
+      "tags": [
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "End-to-End Encrypted",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-lock"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Note Linking"
+        },
+        {
+          "text": "Tasks"
+        }
+      ],
+      "flatpak_id": "org.standardnotes.standardnotes",
+      "website": "https://standardnotes.com"
+    },
+    {
+      "type": "app",
+      "name": "Beaver Notes",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/beaver.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Note Linking"
+        },
+        {
+          "text": "Local Storage"
+        },
+        {
+          "text": "Private Sync"
+        }
+      ],
+      "flatpak_id": "com.beavernotes.beavernotes",
+      "website": "https://standardnotes.com"
+    },
+    {
+      "type": "app",
+      "name": "Joplin",
+      "name_color": "winblows",
+      "detail": "Free",
+      "icon": "include/img/icons/apps/joplin.avif",
+      "tags": [
+        {
+          "text": "Team Collaboration"
+        },
+        {
+          "text": "Tasks"
+        }
+      ],
+      "flatpak_id": "net.cozic.joplin_desktop",
+      "website": "https://joplinapp.org"
+    },
+    {
+      "type": "app",
+      "name": "Simplenote",
+      "name_color": "winblows",
+      "detail": "Free",
+      "icon": "include/img/icons/apps/simplenote.avif",
+      "tags": [
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Team Collaboration"
+        },
+        {
+          "text": "Tasks"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "slug": "simplenote"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://app.simplenote.com/"
+      },
+      "website": "https://simplenote.com/"
+    }
+  ],
+  "notes_html": "                        <p>Obsidian is a notes monster. Tangent is an open source clone of it.</p>\n                        <p>If you're doing notes with a team, AppFlowy may be what you're looking for more</p>\n                        <p>Notion doesn't have a Linux app but there's a Linux app that gives you a desktop web wrapper for Notion called Cohesion</p>\n                        <p>NotesNook is, in my opinion, a better app than Standard Notes even though Standard Notes has unique features to it. Features I don't know why a notes app has, though.</p>\n                        <p>Beaver Notes is a prime choice if you just need a simple but feature rich note taking app.</p>"
+}

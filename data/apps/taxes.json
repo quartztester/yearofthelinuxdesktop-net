@@ -1,0 +1,62 @@
+{
+  "id": "apps-taxes",
+  "name": "Taxes (USA)",
+  "items": [
+    {
+      "type": "app",
+      "name": "TaxHawk FreeTaxUSA",
+      "name_color": "winblows",
+      "detail": "Free - Web",
+      "icon": "include/img/icons/apps/taxhawk.svg",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Web Based"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://www.freetaxusa.com"
+    },
+    {
+      "type": "app",
+      "name": "Intuit TurboTax",
+      "name_color": "halt",
+      "detail": "Paid - Web",
+      "icon": "include/img/icons/apps/turbotax.avif",
+      "tags": [
+        {
+          "text": "Web Based"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "slug": "intuit-turbotax",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://turbotax.intuit.com/"
+    }
+  ],
+  "notes_html": "                        <p>You can do your Taxes online! My dad doesn't believe it! He still downloads TurboTax for Windows!</p>"
+}

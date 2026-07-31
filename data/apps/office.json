@@ -1,0 +1,147 @@
+{
+  "id": "apps-office",
+  "name": "Office Suites - Documents, Spreadsheets, Presentations",
+  "items": [
+    {
+      "type": "app",
+      "name": "OnlyOffice",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/onlyoffice.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        }
+      ],
+      "flatpak_id": "org.onlyoffice.desktopeditors",
+      "website": "https://www.onlyoffice.com"
+    },
+    {
+      "type": "app",
+      "name": "Google Docs",
+      "name_color": "loonix",
+      "detail": "Web",
+      "icon": "include/img/icons/apps/googledocs.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Web Based"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://drive.google.com"
+    },
+    {
+      "type": "app",
+      "name": "LibreOffice",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/libreoffice.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        }
+      ],
+      "flatpak_id": "org.libreoffice.LibreOffice",
+      "website": "https://www.libreoffice.org"
+    },
+    {
+      "type": "app",
+      "name": "WPS Office",
+      "name_color": "halt",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/wps.avif",
+      "flatpak_id": "com.wps.Office",
+      "slug": "wps",
+      "website": "https://www.wps.com"
+    },
+    {
+      "type": "app",
+      "name": "Microsoft Office 365",
+      "name_color": "winblows",
+      "detail": "Web - Paid",
+      "icon": "include/img/icons/apps/m365.avif",
+      "tags": [
+        {
+          "text": "Web based"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://www.office.com"
+    },
+    {
+      "type": "app",
+      "name": "Zoho Workplace",
+      "name_color": "firefox",
+      "detail": "Web - Paid",
+      "icon": "include/img/icons/apps/zohooffice.avif",
+      "tags": [
+        {
+          "text": "Web based"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.zoho.com/workplace/"
+      },
+      "website": "https://www.zoho.com/workplace/"
+    },
+    {
+      "type": "app",
+      "name": "SoftMaker FreeOffice",
+      "name_color": "halt",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/freeoffice.avif",
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.softmaker.com/en/products/softmaker-office"
+      },
+      "website": "https://www.freeoffice.com/en/"
+    }
+  ],
+  "notes_html": "                        <p>Most people today just use Google Docs. OnlyOffice provides great local document apps. Microsoft Office 365 is web based. WPS Office ans SoftMaker make Microsoft Office like clones and are quite good. LibreOffice is decent but leaves much to be desired, but has a Access/database app.</p>"
+}

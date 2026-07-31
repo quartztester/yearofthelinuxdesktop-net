@@ -1,0 +1,112 @@
+{
+  "id": "apps-game-streaming",
+  "name": "Game Streaming",
+  "class": "nebula",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "Steam Link",
+      "name_color": "winblows",
+      "detail": "Steam Game Streaming",
+      "icon": "include/img/icons/apps/steamlink.avif",
+      "tags": [
+        {
+          "text": "Steam",
+          "class": "bg hollow winblows"
+        }
+      ],
+      "flatpak_id": "com.valvesoftware.SteamLink",
+      "website": "https://store.steampowered.com/app/353380/Steam_Link/"
+    },
+    {
+      "type": "app",
+      "name": "WiVRn Server",
+      "name_color": "winblows",
+      "detail": "VR Headset Game Streaming",
+      "icon": "include/img/icons/apps/wivrn.avif",
+      "tags": [
+        {
+          "text": "VR",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "Meta Quest",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "HTC Vive",
+          "class": "bg hollow terminal"
+        }
+      ],
+      "flatpak_id": "io.github.wivrn.wivrn",
+      "slug": "wivrn",
+      "website": "https://wivrn.github.io"
+    },
+    {
+      "type": "app",
+      "name": "Greenlight",
+      "name_color": "terminal",
+      "detail": "Xbox and xCloud Game Streaming",
+      "icon": "include/img/icons/apps/greenlight.avif",
+      "tags": [
+        {
+          "text": "Xbox",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "xCloud",
+          "class": "bg hollow terminal"
+        }
+      ],
+      "flatpak_id": "io.github.unknownskl.greenlight",
+      "website": "https://github.com/unknownskl/greenlight"
+    },
+    {
+      "type": "app",
+      "name": "Moonlight",
+      "name_color": "neutron",
+      "detail": "PC \u0026 GeForce Experience Game Streaming Client",
+      "icon": "include/img/icons/apps/moonlight.avif",
+      "tags": [
+        {
+          "text": "GeForce Experience",
+          "class": "bg hollow terminal"
+        },
+        {
+          "text": "Sunshine",
+          "class": "bg hollow firefox"
+        },
+        {
+          "text": "Moonlight",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "Any Client Device"
+        }
+      ],
+      "flatpak_id": "com.moonlight_stream.Moonlight",
+      "website": "https://moonlight-stream.org"
+    },
+    {
+      "type": "app",
+      "name": "Sunshine",
+      "name_color": "firefox",
+      "detail": "PC Game Streaming Server",
+      "icon": "include/img/icons/apps/sunshine.avif",
+      "tags": [
+        {
+          "text": "Moonlight",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "Sunshine",
+          "class": "bg hollow firefox"
+        }
+      ],
+      "flatpak_id": "dev.lizardbyte.app.Sunshine",
+      "website": "https://app.lizardbyte.dev/Sunshine/"
+    }
+  ],
+  "notes_html": "                        <p>Steam Link is the client for Streaming your Steam games from another PC</p>\n                        <p>WiVRn is for VR headsets</p>\n                        <p>Greenlight and Moonlight are clients for streaming games from your Xbox, or xCloud, GeForce Experience cloud gaming, or from your PC using the Sunshine server.</p>"
+}

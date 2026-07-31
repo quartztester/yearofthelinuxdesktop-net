@@ -1,0 +1,131 @@
+{
+  "id": "apps-gaming-devices",
+  "name": "Device & Accessories Management and Tools",
+  "class": "nebula",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "ProtonPlus",
+      "name_color": "neutron",
+      "detail": "Compatibility Tools Manager",
+      "icon": "include/img/icons/apps/protonplus.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Steam",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "Epic Games",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "GOG",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Amazon Games",
+          "class": "bg hollow loonix"
+        }
+      ],
+      "flatpak_id": "com.vysp3r.ProtonPlus",
+      "website": "https://github.com/Vysp3r/ProtonPlus"
+    },
+    {
+      "type": "app",
+      "name": "Piper",
+      "name_color": "loonix",
+      "detail": "Gaming Mouse Manager",
+      "icon": "include/img/icons/apps/piper.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "Use Package Manager"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/libratbag/piper/wiki/Installation"
+      },
+      "website": "https://github.com/libratbag/piper/"
+    },
+    {
+      "type": "app",
+      "name": "AntiMicroX",
+      "name_color": "neutron",
+      "detail": "Gamepad Mapper",
+      "icon": "include/img/icons/apps/antimicrox.avif",
+      "flatpak_id": "io.github.antimicrox.antimicrox",
+      "website": "https://github.com/AntiMicroX/antimicrox/"
+    },
+    {
+      "type": "app",
+      "name": "Oversteer",
+      "name_color": "firefox",
+      "detail": "Steering Wheel Manager",
+      "icon": "include/img/icons/apps/oversteer.avif",
+      "tags": [
+        {
+          "text": "Driving Simulators"
+        }
+      ],
+      "flatpak_id": "io.github.berarma.Oversteer",
+      "website": "https://github.com/berarma/oversteer"
+    },
+    {
+      "type": "app",
+      "name": "RazerGenie",
+      "name_color": "terminal",
+      "detail": "Razer Device Manager",
+      "icon": "include/img/icons/apps/razergenie.avif",
+      "tags": [
+        {
+          "text": "Razer",
+          "class": "bg hollow terminal"
+        }
+      ],
+      "flatpak_id": "xyz.z3ntu.razergenie",
+      "website": "https://github.com/z3ntu/RazerGenie"
+    },
+    {
+      "type": "app",
+      "name": "StreamController",
+      "name_color": "loonix",
+      "detail": "Elgato Stream Deck Controller",
+      "icon": "include/img/icons/apps/streamcontroller.avif",
+      "tags": [
+        {
+          "text": "Elgato",
+          "class": "bg hollow neutron"
+        }
+      ],
+      "flatpak_id": "com.core447.StreamController",
+      "website": "https://github.com/StreamController/StreamController"
+    },
+    {
+      "type": "app",
+      "name": "OpenRGB",
+      "name_color": "halt",
+      "detail": "RGB LED Controller",
+      "icon": "include/img/icons/apps/openrgb.avif",
+      "tags": [
+        {
+          "text": "RGB Lighting"
+        }
+      ],
+      "flatpak_id": "org.openrgb.OpenRGB",
+      "website": "https://openrgb.org"
+    }
+  ],
+  "notes_html": "                        <p>There's various device management software for stuff. Piper is great for gaming mice. I use a Logitech G502 and use Piper to change my DPI and button mapping. Install it with your package manager on your distro since it needs a dependency that the Flatpak version doesn't provide.</p>"
+}

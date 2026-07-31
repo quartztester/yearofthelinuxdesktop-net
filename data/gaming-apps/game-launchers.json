@@ -1,0 +1,154 @@
+{
+  "id": "apps-game-launchers",
+  "name": "Game Launchers & Installers",
+  "class": "nebula",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "Steam",
+      "name_color": "winblows",
+      "detail": "Game Store \u0026 Launcher",
+      "icon": "include/img/icons/apps/steam.avif",
+      "tags": [
+        {
+          "text": "HIGHLY RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star color loonix"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Steam",
+          "class": "bg hollow winblows"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "Use Package Manager"
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://store.steampowered.com"
+    },
+    {
+      "type": "notice",
+      "style": "warn",
+      "heading_html": "\u003ci class='bxf bx-alert-triangle'\u003e\u003c/i\u003e Install Steam from your package manager, NOT from Steam's website",
+      "content_html": "                                Some distros have Steam pre-installed, like Bazzite. Most do not\n                                \u003cp\u003eFor Fedora, make sure Third Party Repos are enabled in the App Store or Discover, and search and install Steam. NOT the Flatpak/Flathub version. \u003ca href=\"https://docs.fedoraproject.org/en-US/gaming/proton/\" target=\"_blank\" rel=\"noopener\"\u003eRead More here\u003c/a\u003e\u003c/p\u003e\n                                \u003cp\u003eFor CachyOS, use the CachyOS Hello welcome app, in Apps/Tweaks, click Install Gaming Packages. \u003ca href=\"https://wiki.cachyos.org/configuration/gaming/\" target=\"_blank\" rel=\"noopener\"\u003eRead More here\u003c/a\u003e\u003c/p\u003e"
+    },
+    {
+      "type": "app",
+      "name": "Heroic Games Launcher",
+      "name_color": "terminal",
+      "detail": "Launcher",
+      "icon": "include/img/icons/apps/heroic.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Epic Games",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "GOG",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Amazon Games",
+          "class": "bg hollow loonix"
+        }
+      ],
+      "flatpak_id": "com.heroicgameslauncher.hgl",
+      "slug": "heroic",
+      "website": "https://heroicgameslauncher.com"
+    },
+    {
+      "type": "app",
+      "name": "Lutris",
+      "name_color": "loonix",
+      "detail": "Windows Game Installer",
+      "icon": "include/img/icons/apps/lutris.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Community Game Install Scripts"
+        }
+      ],
+      "flatpak_id": "net.lutris.Lutris",
+      "website": "https://lutris.net"
+    },
+    {
+      "type": "app",
+      "name": "Bottles",
+      "name_color": "halt",
+      "detail": "Windows Game and App Installer",
+      "icon": "include/img/icons/apps/bottles.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Windows Apps"
+        },
+        {
+          "text": "Windows Games"
+        },
+        {
+          "text": "Windows Launchers"
+        }
+      ],
+      "flatpak_id": "com.usebottles.bottles",
+      "website": "https://usebottles.com"
+    },
+    {
+      "type": "app",
+      "name": "Prism Launcher",
+      "name_color": "nebula",
+      "detail": "Multi Minecraft \u0026 Mod Launcher",
+      "icon": "include/img/icons/apps/prism.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Minecraft"
+        }
+      ],
+      "flatpak_id": "org.prismlauncher.PrismLauncher",
+      "slug": "prism",
+      "website": "https://prismlauncher.org"
+    },
+    {
+      "type": "app",
+      "name": "Sober",
+      "name_color": "terminal",
+      "detail": "Roblox Launcher",
+      "icon": "include/img/icons/apps/sober.avif",
+      "tags": [
+        {
+          "text": "Roblox"
+        }
+      ],
+      "flatpak_id": "org.vinegarhq.Sober",
+      "website": "https://sober.vinegarhq.org"
+    }
+  ],
+  "notes_html": "                        <p>Steam with Proton will be one of the best ways to play PC games. Installers and launchers for other games and game platforms also exist but you can even add something like Battle.net launcher in Steam and have Blizzard Games run on Steam Proton.</p>"
+}

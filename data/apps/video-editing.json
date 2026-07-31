@@ -1,0 +1,418 @@
+{
+  "id": "apps-video-editing",
+  "name": "Video Editing",
+  "items": [
+    {
+      "type": "heading",
+      "text": "Video Editors",
+      "color": "nebula"
+    },
+    {
+      "type": "app",
+      "name": "Davinci Resolve",
+      "name_color": "halt",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/davinciresolve.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "Effects"
+        },
+        {
+          "text": "Color Grading"
+        },
+        {
+          "text": "HDR Mastering"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      "website": "https://www.blackmagicdesign.com/products/davinciresolve"
+    },
+    {
+      "type": "app",
+      "name": "Lightworks",
+      "name_color": "loonix",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/lightworks.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "Effects"
+        },
+        {
+          "text": "Color Grading"
+        },
+        {
+          "text": "HDR Mastering"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://lwks.com/pricing"
+      },
+      "website": "https://lwks.com"
+    },
+    {
+      "type": "app",
+      "name": "Blender",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/blender.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "ADVANCED",
+          "class": "bg hollow halt",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "3D Modeling"
+        },
+        {
+          "text": "Composited Effects"
+        }
+      ],
+      "flatpak_id": "org.blender.Blender",
+      "website": "https://www.blender.org/"
+    },
+    {
+      "type": "app",
+      "name": "Kdenlive",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/kdenlive.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "org.kde.kdenlive",
+      "website": "https://kdenlive.org"
+    },
+    {
+      "type": "app",
+      "name": "Flowblade",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/flowblade.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "io.github.jliljebl.Flowblade",
+      "website": "https://jliljebl.github.io/flowblade/"
+    },
+    {
+      "type": "app",
+      "name": "Shotcut",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/shotcut.avif",
+      "tags": [
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "org.shotcut.Shotcut",
+      "website": "https://www.shotcut.org/"
+    },
+    {
+      "type": "app",
+      "name": "Pitivi",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/pitivi.avif",
+      "tags": [
+        {
+          "text": "SUPER Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "iMovie-like"
+        },
+        {
+          "text": "Windows Movie Maker-like"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Clipping"
+        },
+        {
+          "text": "GStreamer Based"
+        }
+      ],
+      "flatpak_id": "org.pitivi.Pitivi",
+      "website": "https://www.pitivi.org"
+    },
+    {
+      "type": "app",
+      "name": "Olive",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/olive.avif",
+      "tags": [
+        {
+          "text": "NOT RECOMMENDED",
+          "class": "bg hollow loonix",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "ALPHA STATUS",
+          "class": "bg hollow firefox",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "org.olivevideoeditor.Olive",
+      "website": "https://olivevideoeditor.org"
+    },
+    {
+      "type": "app",
+      "name": "OpenShot",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/openshot.avif",
+      "tags": [
+        {
+          "text": "NOT RECOMMENDED",
+          "class": "bg hollow loonix",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Simple",
+          "class": "color nebula"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "org.openshot.OpenShot",
+      "website": "https://www.openshot.org/"
+    },
+    {
+      "type": "heading",
+      "text": "Video Trimming",
+      "color": "winblows",
+      "divider": true
+    },
+    {
+      "type": "app",
+      "name": "LosslessCut",
+      "name_color": "neutron",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/losslesscut.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Lossless"
+        },
+        {
+          "text": "Video"
+        },
+        {
+          "text": "Audio"
+        },
+        {
+          "text": "Multi-Cuts"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "no.mifi.losslesscut",
+      "website": "https://mifi.no/losslesscut/"
+    },
+    {
+      "type": "app",
+      "name": "Footage",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/footage.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Very Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Lossless Option"
+        },
+        {
+          "text": "Trim"
+        },
+        {
+          "text": "Resize"
+        },
+        {
+          "text": "Flip"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "io.gitlab.adhami3310.Footage",
+      "website": "https://gitlab.com/adhami3310/Footage"
+    },
+    {
+      "type": "app",
+      "name": "VidCutter",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/vidcutter.avif",
+      "tags": [
+        {
+          "text": "Simple",
+          "class": "color nebula"
+        },
+        {
+          "text": "Clip Cut + Join"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "com.ozmartians.VidCutter",
+      "website": "https://vidcutter.ozmartians.com/"
+    },
+    {
+      "type": "app",
+      "name": "Video Trimmer",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/videotrimmer.avif",
+      "tags": [
+        {
+          "text": "SUPER Simple",
+          "class": "bg hollow nebula"
+        },
+        {
+          "text": "Trim"
+        },
+        {
+          "text": "Lossless Option"
+        },
+        {
+          "text": "FFmpeg Based"
+        }
+      ],
+      "flatpak_id": "org.gnome.gitlab.YaLTeR.VideoTrimmer",
+      "slug": "videotrimmer",
+      "website": "https://gitlab.gnome.org/YaLTeR/video-trimmer"
+    }
+  ],
+  "notes_html": "                        <h5 class=\"color halt\">Video Editing</h5>\n                        <p>Davinci Resolve is an industry leading video editor and supports Linux! They distribute it as an installer file. They officially support Red Hat distros, but it probably installs fine on Ubuntu ones too. If you run Arch, you may want to consider the AUR install, but if you use the official installer you will need <code>fuse2</code> and launch it with <code>LD_PRELOAD=\"/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so\" /opt/resolve/bin/resolve</code>. I did this and it <span class=\"color loonix strong bold\">works on my machine</span>. For the icon, set in Envrionment Variables: <code>LD_PRELOAD=\"/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so\"</code></p>\n                        <p>Lightworks is another industry level video editor with a ton of featurss you'd expect from a paid product. The free version is very limited. It supports Debian/Ubuntu and Fedora/Red Hat for installs. Arch users need the AUR to install it.</p>\n                        <p>Kdenlive is a decent video editor that is easier to install and use. It's not as full featured as Adobe Premiere and not as easy as Final Cut Pro but for the typical video editor for content creators, it gets it done.</p>\n                        <p>Blender is amazing and extremely powerful but it is complex for video editing since it's designed for 3D modeling and 3D animation. But if you can learn it, it's industry leading.</p>\n                        <p>Flowblade looks great, seems like the UI is nice and it seems comparable to Kdenlive.</p>\n                        <p>Pitivi would be for very simple iMovie/Movie Maker like experience.</p>\n\n\n                        <h5 class=\"color winblows\">Video Trimming</h5>\n                        <p>LosslessCut is one of the best tools if you're trimming videos to work with later for editing or encoding. It's very precise and just works.</p>\n                        <p>Footage is is my recommendation. It can transcode or losslessly trim video and it stays simple while providing options and looks good.</p>\n                        <p>Video Trimmer is VERY basic and simple for clipping a video. Like how Twitch Clips work.</p>"
+}

@@ -24,8 +24,13 @@ func slugify(name string) string {
 	return strings.Trim(nonAlnum.ReplaceAllString(strings.ToLower(name), "-"), "-")
 }
 
-// copyBoxID is the copy-box element id for an item ("flatpak-<slug>").
+// copyBoxID is the copy-box element id for an item. An explicit full
+// "copy_id" wins (non-flatpak prefixes like cargo-*); otherwise the id is
+// "flatpak-" + explicit slug, or "flatpak-" + name-derived slug.
 func copyBoxID(item *AppItem) string {
+	if item.CopyID != "" {
+		return item.CopyID
+	}
 	slug := item.Slug
 	if slug == "" {
 		slug = slugify(item.Name)

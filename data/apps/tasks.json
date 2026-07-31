@@ -1,0 +1,297 @@
+{
+  "id": "apps-tasks",
+  "name": "Tasks",
+  "items": [
+    {
+      "type": "app",
+      "name": "AppFlowy",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/appflowy.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Self-Hostable Server",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Notion-like",
+          "class": "color halt"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Kanban"
+        },
+        {
+          "text": "Tasks"
+        },
+        {
+          "text": "Note Linking"
+        },
+        {
+          "text": "Local Storage"
+        },
+        {
+          "text": "Private Sync"
+        },
+        {
+          "text": "Team Collaboration"
+        }
+      ],
+      "flatpak_id": "io.appflowy.AppFlowy",
+      "slug": "appflowy-2",
+      "website": "https://appflowy.com"
+    },
+    {
+      "type": "app",
+      "name": "Notion + Cohesion",
+      "name_color": "neutron",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/notion.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Notion",
+          "class": "bg hollow neutron"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Kanban"
+        },
+        {
+          "text": "Tasks"
+        },
+        {
+          "text": "Note Linking"
+        },
+        {
+          "text": "Local Storage"
+        },
+        {
+          "text": "Private Sync"
+        },
+        {
+          "text": "Team Collaboration"
+        }
+      ],
+      "flatpak_id": "io.github.brunofin.Cohesion",
+      "slug": "cohesion-2",
+      "website": "https://www.notion.com"
+    },
+    {
+      "type": "app",
+      "name": "Obsidian",
+      "name_color": "nebula",
+      "detail": "Free - Paid Sync",
+      "icon": "include/img/icons/apps/obsidian.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "End-to-End Encrypted",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-lock"
+        },
+        {
+          "text": "Team Collaboration"
+        },
+        {
+          "text": "Note Mapping"
+        },
+        {
+          "text": "Tasks"
+        },
+        {
+          "text": "Git-able Local Files"
+        }
+      ],
+      "flatpak_id": "md.obsidian.Obsidian",
+      "slug": "obsidian-2",
+      "website": "https://obsidian.md"
+    },
+    {
+      "type": "app",
+      "name": "Plane",
+      "name_color": "neutron",
+      "detail": "Freemium - Open Source",
+      "icon": "include/img/icons/apps/plane.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Self-Hostable Server",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Project Management"
+        },
+        {
+          "text": "Team Collaboration"
+        },
+        {
+          "text": "Kanban"
+        },
+        {
+          "text": "Tickets"
+        },
+        {
+          "text": "Wiki"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://plane.so/self-hosted"
+      },
+      "website": "https://plane.so"
+    },
+    {
+      "type": "app",
+      "name": "Planify",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/planify.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Nextcloud Sync",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-cloud"
+        },
+        {
+          "text": "Todoist Sync",
+          "class": "bg hollow halt",
+          "icon": "bx bx-check-square"
+        }
+      ],
+      "flatpak_id": "io.github.alainm23.planify",
+      "website": "https://useplanify.com"
+    },
+    {
+      "type": "app",
+      "name": "TickTick",
+      "name_color": "loonix",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/ticktick.avif",
+      "tags": [
+        {
+          "text": "Calendar View"
+        },
+        {
+          "text": "Team Collaboration"
+        }
+      ],
+      "flatpak_id": "com.ticktick.TickTick",
+      "website": "https://ticktick.com"
+    },
+    {
+      "type": "app",
+      "name": "Todoist",
+      "name_color": "halt",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/todoist.avif",
+      "tags": [
+        {
+          "text": "Markdown",
+          "class": "bg hollow nebula",
+          "icon": "bx bx-font-color"
+        },
+        {
+          "text": "Todoist Sync",
+          "class": "bg hollow halt",
+          "icon": "bx bx-check-square"
+        }
+      ],
+      "flatpak_id": "com.todoist.Todoist",
+      "website": "https://www.todoist.com"
+    },
+    {
+      "type": "app",
+      "name": "Tasks",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/tasks.avif",
+      "tags": [
+        {
+          "text": "Super Simple",
+          "class": "bg hollow nebula"
+        }
+      ],
+      "flatpak_id": "dev.edfloreshz.Tasks",
+      "slug": "ed-tasks",
+      "website": "https://tasks.edfloreshz.dev"
+    }
+  ],
+  "notes_html": "                        <p>If you like Notion, AppFlowy is the real open source deal.</p>\n                        <p>Notion doesn't have a Linux app but there's a Linux app that gives you a desktop web wrapper for Notion called Cohesion</p>\n                        <p>Obsidian is very powerful and works good for task and project management.</p>\n                        <p>Plane is a full featured project management setup and can be self-hosted too.</p>\n                        <p>Planify is great for personal use and use with Nextcloud instances and Todist accounts. also has it's own local task saving without those.</p>\n                        <p>Tasks is super simple and nice for simple personal use.</p>"
+}

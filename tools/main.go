@@ -140,6 +140,9 @@ func cmdExtract(args []string) int {
 	for _, note := range normalizations {
 		fmt.Fprintln(os.Stderr, "NORMALIZE:", note)
 	}
+	for _, dev := range deviations {
+		fmt.Fprintln(os.Stderr, "DEVIATION:", dev)
+	}
 	return 0
 }
 
@@ -183,6 +186,7 @@ func cmdValidate(args []string) int {
 	}
 
 	dataDir := filepath.Join(root, "data", "apps")
+	var allTables []Table
 	if _, err := os.Stat(dataDir); err == nil {
 		_, tables, err := loadSection(dataDir)
 		if err != nil {
@@ -190,6 +194,19 @@ func cmdValidate(args []string) int {
 		}
 		report("data/apps (schema)", validateSection(tables, root, true))
 		report("data/apps (rendered HTML)", validateRenderedTables(tables, root))
+		allTables = append(allTables, tables...)
+	}
+	gamingDir := filepath.Join(root, "data", "gaming-apps")
+	if _, err := os.Stat(gamingDir); err == nil {
+		_, tables, err := loadSection(gamingDir)
+		if err == nil && len(tables) > 0 {
+			report("data/gaming-apps (schema)", validateSection(tables, root, true))
+			report("data/gaming-apps (rendered HTML)", validateRenderedTables(tables, root))
+			allTables = append(allTables, tables...)
+		}
+	}
+	if len(allTables) > 1 {
+		report("cross-section (slug uniqueness)", validateSection(allTables, root, false))
 	}
 	if *dataOnly {
 		if failed {

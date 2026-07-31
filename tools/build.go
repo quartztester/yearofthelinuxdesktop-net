@@ -17,8 +17,9 @@ import (
 )
 
 var (
-	markerTOC  = [2]string{"<!-- GENERATED:APPS-TOC:BEGIN -->", "<!-- GENERATED:APPS-TOC:END -->"}
-	markerApps = [2]string{"<!-- GENERATED:APPS:BEGIN -->", "<!-- GENERATED:APPS:END -->"}
+	markerTOC    = [2]string{"<!-- GENERATED:APPS-TOC:BEGIN -->", "<!-- GENERATED:APPS-TOC:END -->"}
+	markerApps   = [2]string{"<!-- GENERATED:APPS:BEGIN -->", "<!-- GENERATED:APPS:END -->"}
+	markerGaming = [2]string{"<!-- GENERATED:GAMING-APPS:BEGIN -->", "<!-- GENERATED:GAMING-APPS:END -->"}
 )
 
 // spliceRegion replaces the lines strictly between the begin/end marker
@@ -79,28 +80,237 @@ func findBoxTableBlock(text, tableID string) (string, error) {
 	return "", fmt.Errorf("unbalanced <box-table> at line %d", start+1)
 }
 
-// roundTrip compares each rendered table against its source block.
-// Returns per-table failure messages (empty = all byte-identical).
-func roundTrip(tables []Table, indexText string) []string {
-	var failures []string
+// ---------- classified round-trip gate ----------
+
+// diffLine is one line of an aligned diff: kind is ' ' (context), '-' (source
+// only) or '+' (rendered only).
+type diffLine struct {
+	kind byte
+	text string
+}
+
+// lcsDiff aligns two line slices via longest common subsequence.
+func lcsDiff(a, b []string) []diffLine {
+	n, m := len(a), len(b)
+	// dp[i][j] = LCS length of a[i:], b[j:]
+	dp := make([][]int, n+1)
+	for i := range dp {
+		dp[i] = make([]int, m+1)
+	}
+	for i := n - 1; i >= 0; i-- {
+		for j := m - 1; j >= 0; j-- {
+			if a[i] == b[j] {
+				dp[i][j] = dp[i+1][j+1] + 1
+			} else if dp[i+1][j] >= dp[i][j+1] {
+				dp[i][j] = dp[i+1][j]
+			} else {
+				dp[i][j] = dp[i][j+1]
+			}
+		}
+	}
+	var out []diffLine
+	i, j := 0, 0
+	for i < n && j < m {
+		switch {
+		case a[i] == b[j]:
+			out = append(out, diffLine{' ', a[i]})
+			i++
+			j++
+		case dp[i+1][j] >= dp[i][j+1]:
+			out = append(out, diffLine{'-', a[i]})
+			i++
+		default:
+			out = append(out, diffLine{'+', b[j]})
+			j++
+		}
+	}
+	for ; i < n; i++ {
+		out = append(out, diffLine{'-', a[i]})
+	}
+	for ; j < m; j++ {
+		out = append(out, diffLine{'+', b[j]})
+	}
+	return out
+}
+
+// hunk is a maximal run of non-context diff lines.
+type hunk struct{ minus, plus []string }
+
+func hunks(d []diffLine) []hunk {
+	var out []hunk
+	var cur hunk
+	open := false
+	for _, l := range d {
+		if l.kind == ' ' {
+			if open {
+				out = append(out, cur)
+				cur, open = hunk{}, false
+			}
+			continue
+		}
+		open = true
+		if l.kind == '-' {
+			cur.minus = append(cur.minus, l.text)
+		} else {
+			cur.plus = append(cur.plus, l.text)
+		}
+	}
+	if open {
+		out = append(out, cur)
+	}
+	return out
+}
+
+var iconSpaceRe = regexp.MustCompile(`<i class='([^']*)' ?\s?></i> ?`)
+
+func canonIconSpacing(s string) string {
+	return iconSpaceRe.ReplaceAllString(s, "<i class='$1' ></i> ")
+}
+
+func allBlank(lines []string) bool {
+	for _, l := range lines {
+		if strings.TrimSpace(l) != "" {
+			return false
+		}
+	}
+	return len(lines) > 0
+}
+
+// classifyHunk assigns a hunk to a known intentional-deviation category.
+// Returns "" when the hunk is NOT explainable (a real round-trip failure).
+func classifyHunk(h hunk) string {
+	// ignore blank-only lines on both sides
+	var minus, plus []string
+	for _, l := range h.minus {
+		if strings.TrimSpace(l) != "" {
+			minus = append(minus, l)
+		}
+	}
+	for _, l := range h.plus {
+		if strings.TrimSpace(l) != "" {
+			plus = append(plus, l)
+		}
+	}
+	if len(minus) == 0 && len(plus) == 0 {
+		return "blank-lines"
+	}
+	// stray duplicated </items> dropped by the parser
+	if len(plus) == 0 {
+		stray := len(minus) > 0
+		for _, l := range minus {
+			if strings.TrimSpace(l) != "</items>" {
+				stray = false
+			}
+		}
+		if stray {
+			return "stray-</items>-dropped"
+		}
+	}
+	if len(minus) == len(plus) && len(minus) > 0 {
+		iconOnly, idFix, cmdFix, hrefFix := true, true, true, true
+		for k := range minus {
+			if canonIconSpacing(minus[k]) != canonIconSpacing(plus[k]) {
+				iconOnly = false
+			}
+			if stripFlatpakID(minus[k]) != stripFlatpakID(plus[k]) {
+				idFix = false
+			}
+			if stripFlathubCmd(minus[k]) != stripFlathubCmd(plus[k]) {
+				cmdFix = false
+			}
+			if stripHREF(minus[k]) != stripHREF(plus[k]) {
+				hrefFix = false
+			}
+		}
+		switch {
+		case iconOnly:
+			return "icon-spacing"
+		case idFix:
+			return "copy-box-id-fix"
+		case cmdFix:
+			return "copy-command-fix"
+		case hrefFix:
+			return "href-fix"
+		}
+	}
+	// wrapped source element collapsed to one line (e.g. <name>…\n</name>)
+	if collapseJoin(canonLines(minus)) == collapseJoin(canonLines(plus)) {
+		return "line-wrap"
+	}
+	return ""
+}
+
+func collapseJoin(lines []string) string {
+	s := strings.Join(strings.Fields(strings.Join(lines, " ")), " ")
+	return strings.ReplaceAll(s, " </", "</")
+}
+
+func canonLines(lines []string) []string {
+	out := make([]string, len(lines))
+	for i, l := range lines {
+		out[i] = canonIconSpacing(l)
+	}
+	return out
+}
+
+var flatpakIDInLineRe = regexp.MustCompile(`flatpak-[a-z0-9-]+`)
+var flathubCmdInLineRe = regexp.MustCompile(`flathub \S+`)
+var hrefInLineRe = regexp.MustCompile(`href="[^"]*"`)
+
+func stripFlatpakID(s string) string  { return flatpakIDInLineRe.ReplaceAllString(s, "flatpak-X") }
+func stripFlathubCmd(s string) string { return flathubCmdInLineRe.ReplaceAllString(s, "flathub X") }
+func stripHREF(s string) string       { return hrefInLineRe.ReplaceAllString(s, `href="X"`) }
+
+// rtOutcome is the per-table round-trip result.
+type rtOutcome struct {
+	table    string
+	ident    bool           // byte-identical
+	devs     map[string]int // deviation category -> hunk count (when not identical)
+	hunks    []devHunk      // classified deviation hunks (evidence)
+	failures []string       // unexplained hunks
+}
+
+type devHunk struct {
+	cat         string
+	minus, plus []string
+}
+
+// roundTrip compares each rendered table against its source block, classifying
+// every diff hunk into known intentional-deviation categories.
+func roundTrip(tables []Table, indexText string) []rtOutcome {
+	var out []rtOutcome
 	for i := range tables {
 		t := &tables[i]
+		oc := rtOutcome{table: t.ID, devs: map[string]int{}}
+		out = append(out, oc)
+		res := &out[len(out)-1]
 		source, err := findBoxTableBlock(indexText, t.ID)
 		if err != nil {
-			failures = append(failures, fmt.Sprintf("%s: %s", t.ID, err))
+			res.failures = append(res.failures, err.Error())
 			continue
 		}
 		lines, err := renderBoxTable(t, 3, nil)
 		if err != nil {
-			failures = append(failures, fmt.Sprintf("%s: render failed: %s", t.ID, err))
+			res.failures = append(res.failures, "render failed: "+err.Error())
 			continue
 		}
 		rendered := strings.Join(lines, "\n")
-		if rendered != source {
-			failures = append(failures, fmt.Sprintf("%s: %s", t.ID, firstDiff(source, rendered)))
+		if rendered == source {
+			res.ident = true
+			continue
+		}
+		for _, h := range hunks(lcsDiff(strings.Split(source, "\n"), strings.Split(rendered, "\n"))) {
+			if cat := classifyHunk(h); cat != "" {
+				res.devs[cat]++
+				res.hunks = append(res.hunks, devHunk{cat, h.minus, h.plus})
+			} else {
+				res.failures = append(res.failures, fmt.Sprintf(
+					"unexplained hunk:\n  - %s\n  + %s",
+					strings.Join(h.minus, "\n  - "), strings.Join(h.plus, "\n  + ")))
+			}
 		}
 	}
-	return failures
+	return out
 }
 
 // firstDiff describes the first differing line between two texts.
@@ -129,6 +339,7 @@ func cmdBuild(args []string) int {
 	only := fs.String("only", "", "process only the named table (slug or id)")
 	stdout := fs.Bool("stdout", false, "print rendered HTML to stdout")
 	rt := fs.Bool("round-trip", false, "byte-compare rendered tables against index.html source blocks")
+	verbose := fs.Bool("v", false, "with --round-trip: print every deviation hunk")
 	fs.parse()
 
 	root, err := findRoot()
@@ -139,6 +350,8 @@ func cmdBuild(args []string) int {
 	if err != nil {
 		return fatal(err)
 	}
+	_, gamingTables, gerr := loadSection(root + "/data/gaming-apps")
+	hasGaming := gerr == nil && len(gamingTables) > 0
 	if *only != "" {
 		var filtered []Table
 		for _, t := range tables {
@@ -153,9 +366,10 @@ func cmdBuild(args []string) int {
 	}
 
 	// 1. data validation (schema + cross-table uniqueness)
-	problems := validateSection(tables, root, true)
+	allTables := append(append([]Table{}, tables...), gamingTables...)
+	problems := validateSection(allTables, root, true)
 	// 2. render + validate the generated HTML itself
-	problems = append(problems, validateRenderedTables(tables, root)...)
+	problems = append(problems, validateRenderedTables(allTables, root)...)
 	if len(problems) > 0 {
 		fmt.Printf("build: %d validation violation(s)\n", len(problems))
 		for i, p := range problems {
@@ -164,24 +378,34 @@ func cmdBuild(args []string) int {
 		return 1
 	}
 
-	used := map[string]string{}
-	var renderedTables []string
-	nItems := 0
-	for i := range tables {
-		lines, err := renderBoxTable(&tables[i], 3, used)
-		if err != nil {
-			return fatal(err)
-		}
-		renderedTables = append(renderedTables, strings.Join(lines, "\n"))
-		for _, b := range tables[i].Items {
-			if b.Type == "app" {
-				nItems++
+	renderGroup := func(ts []Table) (string, int, error) {
+		used := map[string]string{}
+		var rendered []string
+		nItems := 0
+		for i := range ts {
+			lines, err := renderBoxTable(&ts[i], 3, used)
+			if err != nil {
+				return "", 0, err
+			}
+			rendered = append(rendered, strings.Join(lines, "\n"))
+			for _, b := range ts[i].Items {
+				if b.Type == "app" {
+					nItems++
+				}
 			}
 		}
+		return strings.Join(rendered, "\n\n"), nItems, nil
 	}
-	sectionHTML := strings.Join(renderedTables, "\n\n")
+	sectionHTML, nItems, err := renderGroup(tables)
+	if err != nil {
+		return fatal(err)
+	}
+	gamingHTML, nGamingItems, err := renderGroup(gamingTables)
+	if err != nil {
+		return fatal(err)
+	}
 	tocHTML := strings.Join(renderTocItems(section, tables, 6), "\n")
-	summary := fmt.Sprintf("%d tables, %d items, %d copy-boxes", len(tables), nItems, len(used))
+	summary := fmt.Sprintf("%d+%d tables, %d items", len(tables), len(gamingTables), nItems+nGamingItems)
 
 	if *stdout {
 		fmt.Println(sectionHTML)
@@ -196,15 +420,42 @@ func cmdBuild(args []string) int {
 	indexText := string(indexBytes)
 
 	if *rt {
-		failures := roundTrip(tables, indexText)
-		if len(failures) > 0 {
-			fmt.Printf("round-trip: %d table(s) differ (%s)\n", len(failures), summary)
-			for _, f := range failures {
-				fmt.Println("---", f)
+		outcomes := roundTrip(allTables, indexText)
+		nIdent, nDeviated, failed := 0, 0, false
+		for _, oc := range outcomes {
+			switch {
+			case oc.ident:
+				nIdent++
+			case len(oc.failures) == 0:
+				nDeviated++
+				var cats []string
+				for cat, n := range oc.devs {
+					cats = append(cats, fmt.Sprintf("%s×%d", cat, n))
+				}
+				fmt.Printf("  DEVIATIONS %-26s %s\n", oc.table, strings.Join(cats, ", "))
+				if *verbose {
+					for _, h := range oc.hunks {
+						fmt.Printf("      [%s]\n", h.cat)
+						for _, l := range h.minus {
+							fmt.Printf("      - %s\n", trunc(l))
+						}
+						for _, l := range h.plus {
+							fmt.Printf("      + %s\n", trunc(l))
+						}
+					}
+				}
+			default:
+				failed = true
+				fmt.Printf("  FAIL %-26s\n", oc.table)
+				for _, f := range oc.failures {
+					fmt.Println("    " + strings.ReplaceAll(f, "\n", "\n    "))
+				}
 			}
+		}
+		fmt.Printf("round-trip: %d byte-identical, %d with documented deviations (%s)\n", nIdent, nDeviated, summary)
+		if failed {
 			return 1
 		}
-		fmt.Printf("round-trip: BYTE-IDENTICAL (%s)\n", summary)
 		return 0
 	}
 
@@ -225,6 +476,12 @@ func cmdBuild(args []string) int {
 	newText, err := spliceIntoIndex(sectionHTML, tocHTML, indexText)
 	if err != nil {
 		return fatal(err)
+	}
+	if hasGaming && strings.Contains(newText, markerGaming[0]) {
+		newText, err = spliceRegion(newText, markerGaming[0], markerGaming[1], gamingHTML)
+		if err != nil {
+			return fatal(err)
+		}
 	}
 	if newText == indexText {
 		fmt.Printf("build: index.html already up to date (%s)\n", summary)

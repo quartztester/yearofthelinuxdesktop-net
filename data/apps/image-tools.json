@@ -1,0 +1,84 @@
+{
+  "id": "apps-image-tools",
+  "name": "Image Processing Tools",
+  "toc_label": "Image Processing and Tools",
+  "items": [
+    {
+      "type": "app",
+      "name": "darktable",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/darktable.avif",
+      "tags": [
+        {
+          "text": "Raw Image Processing"
+        }
+      ],
+      "flatpak_id": "org.darktable.Darktable",
+      "website": "https://www.darktable.org"
+    },
+    {
+      "type": "app",
+      "name": "RawTherapee",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/rawtherapee.avif",
+      "tags": [
+        {
+          "text": "Raw Image Processing"
+        }
+      ],
+      "flatpak_id": "com.rawtherapee.RawTherapee",
+      "website": "https://www.rawtherapee.com"
+    },
+    {
+      "type": "app",
+      "name": "DisplayCAL",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/displaycal.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Display Color Calibration"
+        }
+      ],
+      "flatpak_id": "net.displaycal.DisplayCAL",
+      "website": "https://displaycal.net"
+    },
+    {
+      "type": "app",
+      "name": "LuminanceHDR",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/luminancehdr.avif",
+      "tags": [
+        {
+          "text": "HDR Image creation and tone mapping"
+        }
+      ],
+      "flatpak_id": "net.sourceforge.qtpfsgui.LuminanceHDR",
+      "website": "https://luminancehdr.com"
+    },
+    {
+      "type": "app",
+      "name": "digiKam",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/digikam.avif",
+      "tags": [
+        {
+          "text": "Photo asset management"
+        }
+      ],
+      "flatpak_id": "org.kde.digikam",
+      "slug": "digiKam",
+      "website": "https://www.digikam.org/"
+    }
+  ],
+  "notes_html": "                        <p>darktable and RawTherapee are raw image processors and alternatives to Lightroom.</p>"
+}

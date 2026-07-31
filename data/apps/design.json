@@ -1,0 +1,88 @@
+{
+  "id": "apps-design",
+  "name": "Design",
+  "items": [
+    {
+      "type": "app",
+      "name": "Figma",
+      "name_color": "winblows",
+      "detail": "Web - Freemium",
+      "icon": "include/img/icons/apps/figma.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "AI Tools"
+        },
+        {
+          "text": "App UI/UX"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.figma.com/design/"
+      },
+      "website": "https://www.figma.com/"
+    },
+    {
+      "type": "app",
+      "name": "Canva",
+      "name_color": "nebula",
+      "detail": "Web - Freemium",
+      "icon": "include/img/icons/apps/canva.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "AI Tools"
+        },
+        {
+          "text": "Marketing"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.canva.com/design/"
+      },
+      "website": "https://www.canva.com"
+    },
+    {
+      "type": "app",
+      "name": "Lunacy",
+      "name_color": "winblows",
+      "detail": "Free",
+      "icon": "include/img/icons/apps/lunacy.avif",
+      "tags": [
+        {
+          "text": "AI Tools"
+        },
+        {
+          "text": "App UI/UX"
+        },
+        {
+          "text": "Marketing"
+        },
+        {
+          "text": "Local/Offline"
+        }
+      ],
+      "flatpak_id": "com.icons8.Lunacy",
+      "website": "https://icons8.com/lunacy"
+    }
+  ],
+  "notes_html": "                        <p>Figma is the industry standard for app UI design.</p>\n                        <p>Canva is popular for marketing, social media, and planning</p>"
+}

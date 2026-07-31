@@ -1,0 +1,192 @@
+{
+  "id": "apps-cad",
+  "name": "CAD",
+  "items": [
+    {
+      "type": "app",
+      "name": "CAD Sketcher for Blender",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/cadsketcher.avif",
+      "tags": [
+        {
+          "text": "Blender Plugin",
+          "class": "bg hollow firefox"
+        },
+        {
+          "text": "3D Modeling"
+        },
+        {
+          "text": "Physics VFX Simulations"
+        },
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "Animation \u0026 Rigging"
+        },
+        {
+          "text": "Video Editing"
+        },
+        {
+          "text": "Audio Editing"
+        },
+        {
+          "text": "Composited Effects"
+        }
+      ],
+      "flatpak_id": "org.blender.Blender",
+      "slug": "blender-3",
+      "website": "https://www.cadsketcher.com"
+    },
+    {
+      "type": "app",
+      "name": "BricsCAD",
+      "name_color": "winblows",
+      "detail": "Paid",
+      "icon": "include/img/icons/apps/bricscad.avif",
+      "tags": [
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "3D Modeling"
+        },
+        {
+          "text": "2D Drafting"
+        },
+        {
+          "text": "Civil Engineering"
+        },
+        {
+          "text": "Parametric"
+        },
+        {
+          "text": "Mechnical"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.bricsys.com/en-us/bricscad-download"
+      },
+      "website": "https://www.bricsys.com/en-us/bricscad"
+    },
+    {
+      "type": "app",
+      "name": "FreeCAD",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/freecad.avif",
+      "tags": [
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "Parametric 3D Modeler"
+        }
+      ],
+      "flatpak_id": "org.freecad.FreeCAD",
+      "website": "https://www.freecad.org"
+    },
+    {
+      "type": "app",
+      "name": "KiCad",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/kicad.avif",
+      "tags": [
+        {
+          "text": "Electronics and PCB CAD"
+        }
+      ],
+      "flatpak_id": "org.kicad.KiCad",
+      "website": "https://www.kicad.org"
+    },
+    {
+      "type": "app",
+      "name": "Onshape",
+      "name_color": "terminal",
+      "detail": "Freemium - Web App",
+      "icon": "include/img/icons/apps/onshape.avif",
+      "tags": [
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "Electronics and PCB Design"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://cad.onshape.com"
+      },
+      "website": "https://www.onshape.com"
+    },
+    {
+      "type": "app",
+      "name": "VariCAD",
+      "name_color": "winblows",
+      "detail": "Paid",
+      "icon": "include/img/icons/apps/vericad.avif",
+      "tags": [
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "3D Modeling"
+        },
+        {
+          "text": "2D Drafting"
+        },
+        {
+          "text": "Parametric"
+        },
+        {
+          "text": "Mechnical"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.varicad.com"
+      },
+      "website": "https://www.varicad.com"
+    },
+    {
+      "type": "app",
+      "name": "LibreCAD",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/librecad.avif",
+      "tags": [
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "2D Modeler"
+        },
+        {
+          "text": "Floor Planner"
+        }
+      ],
+      "flatpak_id": "org.librecad.librecad",
+      "website": "https://librecad.org"
+    }
+  ],
+  "notes_html": "                        <p>Notes To-Do</p>"
+}

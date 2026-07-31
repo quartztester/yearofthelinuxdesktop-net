@@ -1,0 +1,147 @@
+{
+  "id": "apps-remote-desktop",
+  "name": "Remote Desktop",
+  "items": [
+    {
+      "type": "app",
+      "name": "RustDesk",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/rustdesk.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Self-Hosted",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        },
+        {
+          "text": "TeamViewer-like",
+          "class": "color winblows"
+        },
+        {
+          "text": "P2P"
+        },
+        {
+          "text": "Encrypted"
+        },
+        {
+          "text": "Cross-Platform"
+        },
+        {
+          "text": "Business"
+        },
+        {
+          "text": "Business IT"
+        },
+        {
+          "text": "AV1",
+          "class": "bg hollow loonix"
+        },
+        {
+          "text": "HEVC",
+          "class": "bg hollow winblows"
+        },
+        {
+          "text": "VP9",
+          "class": "bg hollow terminal"
+        }
+      ],
+      "flatpak_id": "com.rustdesk.RustDesk",
+      "slug": "rustdeck",
+      "website": "https://rustdesk.com/"
+    },
+    {
+      "type": "app",
+      "name": "AnyDesk",
+      "name_color": "halt",
+      "detail": "Paid",
+      "icon": "include/img/icons/apps/anydesk.avif",
+      "tags": [
+        {
+          "text": "Business"
+        },
+        {
+          "text": "Business IT"
+        }
+      ],
+      "flatpak_id": "com.anydesk.Anydesk",
+      "website": "https://anydesk.com/"
+    },
+    {
+      "type": "app",
+      "name": "Remmina",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/remmina.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Self-Hosted",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        },
+        {
+          "text": "Windows Remote Desktop-like",
+          "class": "color winblows"
+        },
+        {
+          "text": "RDP"
+        },
+        {
+          "text": "VNC"
+        }
+      ],
+      "flatpak_id": "org.remmina.Remmina",
+      "website": "https://www.remmina.org"
+    },
+    {
+      "type": "app",
+      "name": "Remote Desktop Manager",
+      "name_color": "winblows",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/remotedesktopmanager.avif",
+      "tags": [
+        {
+          "text": "Self-Hosted",
+          "class": "bg hollow firefox",
+          "icon": "bx bx-server"
+        },
+        {
+          "text": "Cross-Platform"
+        },
+        {
+          "text": "Business IT"
+        },
+        {
+          "text": "RDP"
+        },
+        {
+          "text": "VNC"
+        }
+      ],
+      "flatpak_id": "net.devolutions.RDM",
+      "slug": "rd-manager",
+      "website": "https://devolutions.net/remote-desktop-manager/"
+    }
+  ],
+  "notes_html": "                        <p>RustDesk is great. It's an a better and open source version of TeamViewer. Perfect for remoting into a PC, whether yours, a family member's, friend's, or even a business client for support. You can host your own management server for it too, which is needed for business support or team use.</p>\n                        <p>If you use RDP (Windows Remote Desktop) Remmina is great at that and has a lot of advanced optional features and multi-monitor support.</p>"
+}

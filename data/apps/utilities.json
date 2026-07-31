@@ -1,0 +1,309 @@
+{
+  "id": "apps-utilities",
+  "name": "Utilities & Tools - Neat Apps I found",
+  "toc_label": "Utilities & Tools",
+  "items": [
+    {
+      "type": "app",
+      "name": "Piper",
+      "name_color": "loonix",
+      "detail": "Gaming Mouse Manager",
+      "icon": "include/img/icons/apps/piper.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "Use Package Manager"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/libratbag/piper/wiki/Installation"
+      },
+      "website": "https://github.com/libratbag/piper/"
+    },
+    {
+      "type": "app",
+      "name": "Mission Center",
+      "name_color": "winblows",
+      "detail": "Task Manager-like Monitor",
+      "icon": "include/img/icons/apps/missioncenter.avif",
+      "flatpak_id": "io.missioncenter.MissionCenter",
+      "website": "https://missioncenter.io"
+    },
+    {
+      "type": "app",
+      "name": "Resources",
+      "name_color": "halt",
+      "detail": "Resource Monitor",
+      "icon": "include/img/icons/apps/resources.avif",
+      "flatpak_id": "net.nokyan.Resources",
+      "website": "https://apps.gnome.org/Resources/"
+    },
+    {
+      "type": "app",
+      "name": "Warehouse",
+      "name_color": "firefox",
+      "detail": "Flatpak App Manager",
+      "icon": "include/img/icons/apps/warehouse.avif",
+      "flatpak_id": "io.github.flattool.Warehouse",
+      "website": "https://github.com/flattool/warehouse"
+    },
+    {
+      "type": "app",
+      "name": "Flatseal",
+      "name_color": "neutron",
+      "detail": "Flatpak App Permissions Manager",
+      "icon": "include/img/icons/apps/flatseal.avif",
+      "flatpak_id": "com.github.tchx84.Flatseal",
+      "website": "https://github.com/tchx84/flatseal"
+    },
+    {
+      "type": "app",
+      "name": "Spider",
+      "name_color": "halt",
+      "detail": "Install Websites as Apps",
+      "icon": "include/img/icons/apps/spider.avif",
+      "flatpak_id": "io.github.zaedus.spider",
+      "website": "https://github.com/Zaedus/spider"
+    },
+    {
+      "type": "app",
+      "name": "Junction",
+      "name_color": "loonix",
+      "detail": "App Open Chooser",
+      "icon": "include/img/icons/apps/junction.avif",
+      "flatpak_id": "re.sonny.Junction",
+      "website": "https://junction.sonny.re/"
+    },
+    {
+      "type": "app",
+      "name": "AntiMicroX",
+      "name_color": "neutron",
+      "detail": "Gamepad Mapper",
+      "icon": "include/img/icons/apps/antimicrox.avif",
+      "flatpak_id": "io.github.antimicrox.antimicrox",
+      "slug": "antimicrox-2",
+      "website": "https://github.com/AntiMicroX/antimicrox/"
+    },
+    {
+      "type": "app",
+      "name": "Oversteer",
+      "name_color": "firefox",
+      "detail": "Steering Wheel Manager",
+      "icon": "include/img/icons/apps/oversteer.avif",
+      "tags": [
+        {
+          "text": "Driving Simulators"
+        }
+      ],
+      "flatpak_id": "io.github.berarma.Oversteer",
+      "slug": "oversteer-2",
+      "website": "https://github.com/berarma/oversteer"
+    },
+    {
+      "type": "app",
+      "name": "RazerGenie",
+      "name_color": "terminal",
+      "detail": "Razer Device Manager",
+      "icon": "include/img/icons/apps/razergenie.avif",
+      "tags": [
+        {
+          "text": "Razer",
+          "class": "bg hollow terminal"
+        }
+      ],
+      "flatpak_id": "xyz.z3ntu.razergenie",
+      "slug": "razergenie-2",
+      "website": "https://github.com/z3ntu/RazerGenie"
+    },
+    {
+      "type": "app",
+      "name": "StreamController",
+      "name_color": "loonix",
+      "detail": "Elgato Stream Deck Controller",
+      "icon": "include/img/icons/apps/streamcontroller.avif",
+      "tags": [
+        {
+          "text": "Elgato",
+          "class": "bg hollow neutron"
+        }
+      ],
+      "flatpak_id": "com.core447.StreamController",
+      "slug": "streamcontroller-2",
+      "website": "https://github.com/StreamController/StreamController"
+    },
+    {
+      "type": "app",
+      "name": "OpenRGB",
+      "name_color": "halt",
+      "detail": "RGB LED Controller",
+      "icon": "include/img/icons/apps/openrgb.avif",
+      "tags": [
+        {
+          "text": "RGB Lighting"
+        }
+      ],
+      "flatpak_id": "org.openrgb.OpenRGB",
+      "slug": "openrgb-2",
+      "website": "https://openrgb.org"
+    },
+    {
+      "type": "app",
+      "name": "Play Timer",
+      "name_color": "winblows",
+      "detail": "Native Timers",
+      "icon": "include/img/icons/apps/playtimer.avif",
+      "tags": [
+        {
+          "text": "RGB Lighting"
+        }
+      ],
+      "flatpak_id": "io.github.efogdev.mpris-timer",
+      "slug": "playtimer",
+      "website": "https://github.com/efogdev/mpris-timer"
+    },
+    {
+      "type": "app",
+      "name": "Time Tracker",
+      "name_color": "nebula",
+      "detail": "Track and sync time",
+      "icon": "include/img/icons/apps/timetracker.avif",
+      "flatpak_id": "com.lynnmichaelmartin.TimeTracker",
+      "slug": "timetracker",
+      "website": "https://github.com/elvishcraftsman/time-tracker"
+    },
+    {
+      "type": "app",
+      "name": "Text Compare",
+      "name_color": "neutron",
+      "detail": "Compare Text Changes",
+      "icon": "include/img/icons/apps/textcompare.avif",
+      "flatpak_id": "io.github.josephmawa.TextCompare",
+      "slug": "textcompare",
+      "website": "https://github.com/josephmawa/TextCompare"
+    },
+    {
+      "type": "app",
+      "name": "Ignition",
+      "name_color": "halt",
+      "detail": "Startup App Manager",
+      "icon": "include/img/icons/apps/ignition.avif",
+      "tags": [
+        {
+          "text": "Apps"
+        },
+        {
+          "text": "Scripts"
+        }
+      ],
+      "flatpak_id": "io.github.flattool.Ignition",
+      "website": "https://github.com/flattool/ignition/"
+    },
+    {
+      "type": "app",
+      "name": "Mousai",
+      "name_color": "nebula",
+      "detail": "Music Identifier",
+      "icon": "include/img/icons/apps/mousai.avif",
+      "tags": [
+        {
+          "text": "Shazam-like"
+        },
+        {
+          "text": "Audd.io"
+        }
+      ],
+      "flatpak_id": "io.github.seadve.Mousai",
+      "website": "https://github.com/SeaDve/Mousai"
+    },
+    {
+      "type": "app",
+      "name": "Impression",
+      "name_color": "firefox",
+      "detail": "Bootable USB Maker",
+      "icon": "include/img/icons/apps/impression.avif",
+      "flatpak_id": "io.gitlab.adhami3310.Impression",
+      "website": "https://apps.gnome.org/Impression/"
+    },
+    {
+      "type": "app",
+      "name": "Railway",
+      "name_color": "halt",
+      "detail": "Train Trip Planner",
+      "icon": "include/img/icons/apps/railway.avif",
+      "flatpak_id": "de.schmidhuberj.DieBahn",
+      "website": "https://mobile.schmidhuberj.de/railway"
+    },
+    {
+      "type": "app",
+      "name": "Stellarium",
+      "name_color": "nebula",
+      "detail": "Desktop Planetarium",
+      "icon": "include/img/icons/apps/stellarium.avif",
+      "flatpak_id": "org.stellarium.Stellarium",
+      "website": "https://www.stellarium.org/"
+    },
+    {
+      "type": "app",
+      "name": "KDiskMark",
+      "name_color": "winblows",
+      "detail": "Disk Benchmark",
+      "icon": "include/img/icons/apps/kdiskmark.avif",
+      "tags": [
+        {
+          "text": "CrystalDiskMark-like"
+        }
+      ],
+      "flatpak_id": "io.github.jonmagon.kdiskmark",
+      "website": "https://github.com/JonMagon/KDiskMark"
+    },
+    {
+      "type": "app",
+      "name": "Turn On",
+      "name_color": "halt",
+      "detail": "Turn on PCs with WoL",
+      "icon": "include/img/icons/apps/turnon.avif",
+      "tags": [
+        {
+          "text": "Wake-on-Lan"
+        }
+      ],
+      "flatpak_id": "de.swsnr.turnon",
+      "slug": "turnon",
+      "website": "https://codeberg.org/swsnr/turnon"
+    },
+    {
+      "type": "app",
+      "name": "Frog",
+      "name_color": "terminal",
+      "detail": "OCR Text Image Extract",
+      "icon": "include/img/icons/apps/frog.avif",
+      "flatpak_id": "com.github.tenderowl.frog",
+      "website": "https://github.com/tenderowl/frog/"
+    },
+    {
+      "type": "app",
+      "name": "Warpinator",
+      "name_color": "nebula",
+      "detail": "Local Device File Transfer",
+      "icon": "include/img/icons/apps/warpinator.avif",
+      "flatpak_id": "org.x.Warpinator",
+      "website": "https://github.com/linuxmint/warpinator"
+    },
+    {
+      "type": "app",
+      "name": "Mousam",
+      "name_color": "loonix",
+      "detail": "Weather",
+      "icon": "include/img/icons/apps/mousam.avif",
+      "flatpak_id": "io.github.amit9838.mousam",
+      "website": "https://amit9838.github.io/mousam/"
+    }
+  ],
+  "notes_html": "                        <p>Notes To-Do</p>"
+}

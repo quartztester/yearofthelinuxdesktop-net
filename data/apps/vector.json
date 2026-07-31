@@ -1,0 +1,88 @@
+{
+  "id": "apps-vector",
+  "name": "Vector Graphics & Illustration",
+  "items": [
+    {
+      "type": "app",
+      "name": "Inkscape",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/inkscape.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Affinity Designer-like"
+        }
+      ],
+      "flatpak_id": "org.inkscape.Inkscape",
+      "website": "https://inkscape.org/"
+    },
+    {
+      "type": "app",
+      "name": "Boxy SVG",
+      "name_color": "halt",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/boxysvg.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "SVG GUI \u0026 code editor"
+        },
+        {
+          "text": "Simple UI"
+        },
+        {
+          "text": "Free when installed, Paid Sub on Web App"
+        }
+      ],
+      "flatpak_id": "com.boxy_svg.BoxySVG",
+      "slug": "boxysvg",
+      "website": "https://boxy-svg.com"
+    },
+    {
+      "type": "app",
+      "name": "Vectr",
+      "name_color": "terminal",
+      "detail": "Web - Freemium",
+      "icon": "include/img/icons/apps/vectr.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "AI Tool Assisted"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://vectr.com/design/"
+      },
+      "website": "https://vectr.com"
+    }
+  ],
+  "notes_html": "                        <p>Inkscape has changed a lot over the years to be a nice vector illustration editor. But I still think it needs a bit more work to match Affinity Designer. There's a reason I bought the Affinity Suite for my Mac.</p>\n                        <p>Boxy SVG looks to be great for SVG editing work for web designers, icons, and logo creation. It's free to use when you install the Flatpak. The online web app version requires a subscription.</p>"
+}

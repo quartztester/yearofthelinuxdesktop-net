@@ -1,0 +1,104 @@
+{
+  "id": "apps-image-editors",
+  "name": "Image Editors",
+  "items": [
+    {
+      "type": "app",
+      "name": "Photopea",
+      "name_color": "terminal",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/photopea.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "Photoshop-like"
+        },
+        {
+          "text": "Filters"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.photopea.com"
+      },
+      "website": "https://www.photopea.com"
+    },
+    {
+      "type": "app",
+      "name": "GIMP",
+      "name_color": "loonix",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/gimp.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Filters"
+        }
+      ],
+      "flatpak_id": "org.gimp.GIMP",
+      "website": "https://www.gimp.org"
+    },
+    {
+      "type": "app",
+      "name": "Krita",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/krita.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Drawing Oriented"
+        }
+      ],
+      "flatpak_id": "org.kde.krita",
+      "website": "https://www.krita.org/"
+    },
+    {
+      "type": "app",
+      "name": "Pinta",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/pinta.avif",
+      "tags": [
+        {
+          "text": "Super Simple",
+          "class": "bg hollow nebula"
+        }
+      ],
+      "flatpak_id": "com.github.PintaProject.Pinta",
+      "website": "https://www.pinta-project.com"
+    }
+  ],
+  "notes_html": "                        <p>If you're looking for a Photoshop alternative, Photopea is great and just runs in your browser. Free, but has a small subscription to remove ads. I never used Adobe Photoshop in a advanced way so I don't know what may be missing for you.</p>\n                        <p>GIMP is quite good despite it's flaws. It gets the job done and it's perfectly useful for the vast majority of people. If PewDiePie can make his YouTube clickbait thumbnails in it, so can you.</p>\n                        <p>Krita is amazing for painting and image editing but it's not as good with text.</p>\n                        <p>Pinta is a great choice for simple and fast image editing with a nice and easy UI.</p>"
+}
