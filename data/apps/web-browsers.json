@@ -1,0 +1,237 @@
+{
+  "id": "apps-web-browsers",
+  "name": "Web Browsers",
+  "items": [
+    {
+      "type": "app",
+      "name": "Vivaldi",
+      "name_color": "halt",
+      "detail": "Source Available",
+      "icon": "include/img/icons/apps/vivaldi.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Mike's Pick",
+          "class": "bg hollow terminal",
+          "icon": "bxf bx-badge-check"
+        },
+        {
+          "text": "Chromium"
+        }
+      ],
+      "flatpak_id": "com.vivaldi.Vivaldi",
+      "website": "https://vivaldi.com"
+    },
+    {
+      "type": "app",
+      "name": "Brave",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/brave.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Chromium"
+        }
+      ],
+      "flatpak_id": "com.brave.Browser",
+      "website": "https://brave.com"
+    },
+    {
+      "type": "app",
+      "name": "Firefox",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/firefox.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED",
+          "class": "bg hollow winblows",
+          "icon": "bxf bx-star"
+        },
+        {
+          "text": "Firefox"
+        }
+      ],
+      "flatpak_id": "org.mozilla.firefox",
+      "website": "https://firefox.com"
+    },
+    {
+      "type": "app",
+      "name": "Zen",
+      "name_color": "neutron",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/zen.avif",
+      "tags": [
+        {
+          "text": "BETA STATUS",
+          "class": "bg hollow firefox",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Firefox"
+        },
+        {
+          "text": "Minimalist UI"
+        }
+      ],
+      "flatpak_id": "app.zen_browser.zen",
+      "website": "https://zen-browser.app"
+    },
+    {
+      "type": "app",
+      "name": "Floorp",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/floorp.avif",
+      "tags": [
+        {
+          "text": "Firefox"
+        }
+      ],
+      "flatpak_id": "one.ablaze.floorp",
+      "website": "https://floorp.app/"
+    },
+    {
+      "type": "app",
+      "name": "Chrome",
+      "name_color": "loonix",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/chrome.avif",
+      "tags": [
+        {
+          "text": "Chromium"
+        },
+        {
+          "text": "Google Services",
+          "class": "bg hollow halt"
+        }
+      ],
+      "flatpak_id": "com.google.Chrome",
+      "website": "https://www.google.com/chrome/"
+    },
+    {
+      "type": "app",
+      "name": "Edge",
+      "name_color": "winblows",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/edge.avif",
+      "tags": [
+        {
+          "text": "Chromium"
+        },
+        {
+          "text": "Microsoft Services",
+          "class": "bg hollow halt"
+        }
+      ],
+      "flatpak_id": "com.microsoft.Edge",
+      "website": "https://www.microsoft.com/en-us/edge/"
+    },
+    {
+      "type": "app",
+      "name": "LibreWolf",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/librewolf.avif",
+      "tags": [
+        {
+          "text": "Firefox"
+        }
+      ],
+      "flatpak_id": "io.gitlab.librewolf-community",
+      "website": "https://librewolf.net"
+    },
+    {
+      "type": "app",
+      "name": "Ungoogled Chromium",
+      "name_color": "halt",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/ungoogled-chromium.avif",
+      "tags": [
+        {
+          "text": "Chromium"
+        }
+      ],
+      "flatpak_id": "io.github.ungoogled_software.ungoogled_chromium",
+      "website": "https://github.com/ungoogled-software/ungoogled-chromium"
+    },
+    {
+      "type": "app",
+      "name": "Chromium",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/chromium.avif",
+      "tags": [
+        {
+          "text": "Chromium"
+        }
+      ],
+      "flatpak_id": "org.chromium.Chromium",
+      "website": "https://www.chromium.org/getting-involved/download-chromium/"
+    },
+    {
+      "type": "app",
+      "name": "Opera",
+      "name_color": "halt",
+      "detail": "Freeware",
+      "icon": "include/img/icons/apps/opera.avif",
+      "tags": [
+        {
+          "text": "NOT RECOMMENDED",
+          "class": "bg hollow loonix",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Chromium"
+        },
+        {
+          "text": "Otello Ad Services",
+          "class": "bg hollow halt",
+          "href": "https://en.wikipedia.org/wiki/Otello_Corporation"
+        }
+      ],
+      "flatpak_id": "com.opera.Opera",
+      "website": "https://www.opera.com/opera"
+    },
+    {
+      "type": "app",
+      "name": "Ladybird",
+      "name_color": "nebula",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/ladybird.avif",
+      "tags": [
+        {
+          "text": "NOT RECOMMENDED",
+          "class": "bg hollow loonix",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "LibWeb"
+        },
+        {
+          "text": "Compile from Git"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable",
+        "button_unavailable": true
+      },
+      "install": {
+        "label": "Install",
+        "state": "unavailable"
+      },
+      "website": "https://ladybird.org/"
+    }
+  ],
+  "notes_html": "                        <p>I love Vivaldi. It's a power user's dream browser. Zen is a fork of Firefox with a minimalist UI. Base Chromium is fine but it is missing some things included in other Chromium-based browsers.</p>\n                        <p>Ladybird is only here for respect to the game - Not meant for you to consider in it's state.</p>\n                        <p>I highlighted in red the browsers that are company services tied and privacy invasive.</p>"
+}

@@ -1,0 +1,17 @@
+{
+  "section_id": "apps",
+  "order": [
+    "web-browsers"
+  ],
+  "toc_title": "Table of Contents: App Categories",
+  "extra_toc_links": [
+    {"anchor": "#gaming-apps", "label": "Gaming on Linux Apps"}
+  ],
+  "legend": [
+    {"tag": {"text": "RECOMMENDED", "class": "bg hollow winblows", "icon": "bxf bx-star"}, "meaning": "Great Experience"},
+    {"tag": {"text": "Mike's Pick", "class": "bg hollow terminal", "icon": "bxf bx-badge-check"}, "meaning": "What Mike uses"},
+    {"tag": {"text": "ADVANCED", "class": "bg hollow halt", "icon": "bxf bx-alert-triangle"}, "meaning": "Advanced Users Only"},
+    {"tag": {"text": "ALPHA STATUS", "class": "bg hollow firefox", "icon": "bxf bx-alert-triangle"}, "meaning": "Unstable or feature incomplete"},
+    {"tag": {"text": "NOT RECOMMENDED", "class": "bg hollow loonix", "icon": "bxf bx-alert-triangle"}, "meaning": "Poor Experience"}
+  ]
+}
