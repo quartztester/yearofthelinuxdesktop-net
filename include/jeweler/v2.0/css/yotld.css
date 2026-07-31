@@ -1309,40 +1309,6 @@ footer a:hover {
 	text-decoration: underline;
 }
 
-.countdown-container {
-	padding: 30px 0px 40px 0px;
-	text-align: center;
-	display: flex;
-	flex-flow: column;
-}
-
-.clock {
-	font-size: 2.2em;
-	font-weight: 600;
-	font-family: "Oxygem Mono", monospace;
-	color: rgb(var(--loonix), 1);
-	padding: 12px 20px;
-	border-radius: 7px;
-	background: rgba(0, 0, 0, 0.35);
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	align-self: center;
-	gap: 14px;
-}
-
-.clock span {
-	font-size: 16px;
-	margin-top: 3px;
-	color: rgb(var(--neutron), 0.8);
-	text-transform: uppercase;
-	transition: all 200ms ease-in-out;
-}
-
-.clock:hover > .flex span {
-	color: rgba(var(--void), 1);
-}
-
 /* SCREEN SIZE CHANGES */
 
 @media only screen and (max-device-width: 1300px),
