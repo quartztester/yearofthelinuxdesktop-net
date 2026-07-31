@@ -141,7 +141,7 @@
             </div>
 
             <div class="spacer"></div>
-            <div class="divider" id="ease"></div>
+            <div class="divider"></div>
 
 
             <a href="#ease"><h3 class="color terminal"><i class='bx bx-run color neutron'></i> How easy can I do what I need on Linux?</h3></a>
@@ -219,9 +219,9 @@
                         <div class="spacer"></div>
                         <tags class="flex row align-baseline space-around">
                             <tag class="bg terminal">Same Apps Exist</tag>
-                            <tag class="bg winblows">Very high quality Apps exists</tag>
+                            <tag class="bg winblows">Very high quality Apps exist</tag>
                             <tag class="bg loonix">Might need alt Apps that aren't the best</tag>
-                            <tag class="bg halt">Poor or Undisired Experience</tag>
+                            <tag class="bg halt">Poor or Undesired Experience</tag>
                         </tags>
                         <div class="spacer"></div>
                         <tags class="flex row align-baseline space-around">
@@ -436,34 +436,8 @@
                         </content>
                     </details>
                 </li>
-                <li><h4 class="color winblows">Windows 10 End-of-Life is Oct 14th, 2025</h4>
-                    This is the date when Windows 10 Home, Pro, and Enterprise no longer gets <strong>ANY UPDATES</strong> and support ENDS. This may seem great for Windows update haters, but Windows not only needs <strong class="color halt">Security Updates</strong> to prevent your computer from being owned from exploits, but also End-of-Life means that developers and companies <strong class="color halt">STOP SUPPORTING</strong> Windows 10. This means, eventually, GPU Drivers, Games, Game Launchers, Web browsers, and other software and drivers will no longer work or provide a Windows 10 version. You will need to inevitably upgrade to Windows 11, purchase a new computer compatible with Windows 11, or install another Operating System, like Linux.
-
-                    <div class="countdown-container">
-                        <div id="clock" class="clock hollow loonix"></div>
-
-                    </div>
-                    <script>
-                        var countDownDate = new Date("October 14, 2025 00:00:00").getTime();
-
-                        var countdownFunction = setInterval(function() {
-                        var now = new Date().getTime();
-
-                        var distance = countDownDate - now;
-
-                        var days = Math.floor(distance / (1000 * 60 * 60 * 24));
-                        var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                        var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-                        var seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-                        document.getElementById("clock").innerHTML = "<div class='flex column'>" + days + "<span>Days</span></div> " + "<div class='flex column'>" + hours + "<span>Hrs</span></div>  " + "<div class='flex column'>" + minutes + "<span>Mins</span></div>  " + "<div class='flex column'>" + seconds + "<span>Secs</span></div>";
-
-                        if (distance < 0) {
-                            clearInterval(countdownFunction);
-                            document.getElementById("clock").innerHTML = "End of Life";
-                        }
-                        }, 1000);
-                    </script>
+                <li><h4 class="color winblows">Windows 10 End-of-Life was Oct 14th, 2025</h4>
+                    That was the date when Windows 10 Home, Pro, and Enterprise stopped getting <strong>ANY UPDATES</strong> and support ENDED. If you're still running Windows 10, you're now on borrowed time. This may seem great for Windows update haters, but Windows not only needs <strong class="color halt">Security Updates</strong> to prevent your computer from being owned from exploits, but also End-of-Life means that developers and companies <strong class="color halt">STOP SUPPORTING</strong> Windows 10. This means, eventually, GPU Drivers, Games, Game Launchers, Web browsers, and other software and drivers will no longer work or provide a Windows 10 version. You will need to inevitably upgrade to Windows 11, purchase a new computer compatible with Windows 11, or install another Operating System, like Linux.
 
                     <details class="space-top">
                         <summary><span><i class='bxl bx-youtube' ></i> Linux vs Windows 11</span></summary>
@@ -484,7 +458,7 @@
 
                 </li>
                 <li><h4 class="color winblows">Worry less about Graphics Driver updates</h4>
-                    On Windows, you install your GPU vendor drivers but then every month or every new game release, you have to update them to run the new game or fix issues. On Linux it's different. Your GPU drivers are setup at install or initial setup and are updated with the system updates. Games need GPU driver updates to work better becuase of how DirectX works. But we're using Vulkan API exclusively, while on Windows only some games run on Vulkan, which doesn't need that treatment. Game Developers or Engine Devs are responsible for making Vulkan access great. Proton updates will take care of the rest.</li>
+                    On Windows, you install your GPU vendor drivers but then every month or every new game release, you have to update them to run the new game or fix issues. On Linux it's different. Your GPU drivers are setup at install or initial setup and are updated with the system updates. Games need GPU driver updates to work better because of how DirectX works. But we're using Vulkan API exclusively, while on Windows only some games run on Vulkan, which doesn't need that treatment. Game Developers or Engine Devs are responsible for making Vulkan access great. Proton updates will take care of the rest.</li>
                 <li><h4 class="color terminal">Choose your Desktop UI</h4>
                     There's multiple options for how your desktop looks and works. One of the main options have their own to customize it however you want. You are not tied to whatever Microsoft thinks your desktop should look like for each major update or version.</li>
                 <li><h4 class="color winblows">No limitations on Hardware</h4>
@@ -492,7 +466,7 @@
                 <li><h4 class="color terminal">Re-install without deleting your personal data</h4>
                     On Linux, your personal data resides in your <code>/home/USER</code> directory. This can be set as a different partition on your drive. If you wanted to re-install your distro, you can keep your user home directory and continue where you left off.</li>
                 <li><h4 class="color winblows">Built-in Time Machine for your data</h4>
-                    Some Linux Distros have this setup out-of-the-box. But by using the Btrfs filesystem, a Linux native filesystem, and with an app like TimeShift, you can automatically or manually create snapshots of your PC data that take almost no extra space. Rollback your personal files or your entire system if you accidently deleted or edited an important file!
+                    Some Linux Distros have this setup out-of-the-box. But by using the Btrfs filesystem, a Linux native filesystem, and with an app like TimeShift, you can automatically or manually create snapshots of your PC data that take almost no extra space. Rollback your personal files or your entire system if you accidentally deleted or edited an important file!
 
                     <details class="space-top">
                         <summary><span><i class='bxf bx-history'></i> Linux TimeShift</span></summary>
@@ -601,7 +575,7 @@
 
                     <h4>Installing Methods</h4>
 
-                    <p><strong class="color nebula">App Center/Store</strong> - Believe or not, Linux came up with the "app store" concept. Since almost every Linux distro works on the basis of software repositories for software distribution, it was relatively easy to come up with just a GUI (graphical user interface) to display the software available to install, what is installed, and to uninstall. Most distros have an app center on them. They pull from traditional package repositories, flatpak repos, and/or snap repos.</p>
+                    <p><strong class="color nebula">App Center/Store</strong> - Believe it or not, Linux came up with the "app store" concept. Since almost every Linux distro works on the basis of software repositories for software distribution, it was relatively easy to come up with just a GUI (graphical user interface) to display the software available to install, what is installed, and to uninstall. Most distros have an app center on them. They pull from traditional package repositories, flatpak repos, and/or snap repos.</p>
 
                     <p><strong class="color terminal">Package Manager + Repositories</strong> - This is the main way applications and their dependencies are installed. They are provided by a repository or repo that is set, but configurable, by the distro maintainers. It is always accessible by the command line and often by a GUI store app on most distros.</p>
 
@@ -617,7 +591,7 @@
 
                     <p><strong class="color halt">Package File</strong> - These are bundled package manager files for apps. They come in formats like <code>.deb</code> for apt or <code>.rpm</code> for dnf/yum/yast (<code>.tar</code> for Pacman). You can install an application by downloading these and installing them, usually by CLI, but often a GUI option exists if you double click it. Many enterprise and commercial apps are distributed by package manager files downloaded on their website. For example AutoDesk Maya and Slack offer <code>.rpm</code> downloads.</p>
 
-                    <p><strong class="color nebula">Executable File</strong> - You can think of this as similar to a Windows <code>.EXE</code>. Executable binaries don't usually have a file extension, but many are set with a <code>.run</code> extension. These are compiled applications and you can just run them. Sometimes they're the actually application itself. Sometimes, in the case of NVIDIA proprietary drivers, are the installer.</p>
+                    <p><strong class="color nebula">Executable File</strong> - You can think of this as similar to a Windows <code>.EXE</code>. Executable binaries don't usually have a file extension, but many are set with a <code>.run</code> extension. These are compiled applications and you can just run them. Sometimes they're the actual application itself. Sometimes, in the case of NVIDIA proprietary drivers, are the installer.</p>
 
                     <div class="youtube-player" data-id="1lLZ-59xH3Y"></div>
 
@@ -634,7 +608,7 @@
             <details>
                 <summary><span><i class='bxf bx-lock' ></i> Permissions and Escalating to Administrator Access</span></summary>
                 <content>
-                    <p>Running an app or changing something sensitive may prompt for your user password. This is the app requesting permission to escalate to an "Adminstrator" level to perform a task or tasks. This is similar to when you run an app on Windows with the shield icon and it makes you say Allow or Disallow in the security prompt called UAC. Apps can not do actions to your full system without you not only allowing it but also can not without your password. Both a protection from a malicious app or script and protection from someone accessing your unlocked desktop.</p>
+                    <p>Running an app or changing something sensitive may prompt for your user password. This is the app requesting permission to escalate to an "Administrator" level to perform a task or tasks. This is similar to when you run an app on Windows with the shield icon and it makes you say Allow or Disallow in the security prompt called UAC. Apps can not do actions to your full system without you not only allowing it but also can not without your password. Both a protection from a malicious app or script and protection from someone accessing your unlocked desktop.</p>
                     <p>On the terminal command line, to run something as an administrator, you run a command or script prefixed with <code>sudo</code>. For example, if I wanted to install firefox on Fedora, the command is <code>dnf install firefox</code> HOWEVER since I am running as a normal user and not the admin user (root), that won't work. I must type: <code>sudo dnf install firefox</code></p>
                     <p>Additionally files and folders can be set to specific users and groups and specific granular permissions. Depending on the context, I may have to elevate myself with <code>sudo</code> to read or modify someone else's file set to their user.</p>
                     <a href="include/img/Linux_Permissions-20250508.avif" class="space-top large center">
@@ -704,7 +678,7 @@
 
             <p>First, what distro you use doesn't matter as much as the desired <span class="color terminal strong bold">Desktop experience</span>. Distros have differences, but choosing a distro comes later. How you interact with your desktop and your experience is crafted by the Desktop Environment. For the simplicity of this guide, we will also call Window Managers like Hyprland, Sway, etc as Desktop Environments. Different DEs have different designs, philosophies, and values.</p>
 
-            <p>Second, what Desktop Environment (DE) you choose is not always a first-class citzen on most Distros. This is important.</p>
+            <p>Second, what Desktop Environment (DE) you choose is not always a first-class citizen on most Distros. This is important.</p>
 
             <p>Ubuntu, which uses a modified Gnome, has a different experience from Fedora which has a pure Gnome experience. Ubuntu also has different flavors like Kubuntu for KDE, and Lubuntu for LXQt, and Xubuntu for Xfce. But there's also KDE Neon, based on Ubuntu but it is the latest KDE always, unlike Ubuntu itself. Linux Mint is popular for new Linux users cause it is stable and easy with the Cinnamon DE, but also offers MATE and Xfce. Hyprland doesn't work well on Ubuntu or Debian, which is why it's recommended to use it on distros that are more up-to-date like Arch, Fedora, OpenSUSE, Nix, etc</p>
 
@@ -734,7 +708,7 @@
 
             <p>But what makes a Distro a distro? <span class="color terminal strong bold">A Linux distro is simply an opinionated and curated Linux release.</span> There's a team behind it that has decided what the base systems are, the defaults, and set the repository packages update from. Some distros have bespoke setups, for example elementaryOS and PopOS have their own Desktop Environments, Pantheon and Cosmic respectively. Some offer something different such as CachyOS does repository level CPU architecture targeted compiled repositories for speed and hardware optimization.</p>
 
-            <p>Distros generally fall under <a href="include/img/Linux_Distributions_Chart_v24.10.avif" target="_blank">family branches</a>, but indepedent ones exist. These general categories are:</p>
+            <p>Distros generally fall under <a href="include/img/Linux_Distributions_Chart_v24.10.avif" target="_blank">family branches</a>, but independent ones exist. These general categories are:</p>
             <ul>
                 <li>- Debian + Ubuntu</li>
                 <li>- Fedora + Red Hat</li>
@@ -1155,7 +1129,7 @@
                 <span><tag class="bg hollow nebula"><i class='bxf bx-sun'></i> HDR</tag> HDR Display Supported</span>
                 <span><tag class="bg hollow halt"><i class='bxf bx-alert-triangle'></i> ADVANCED</tag> Advanced Users Only</span>
                 <span><tag class="bg hollow firefox"><i class='bxf bx-alert-triangle' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
-                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag> Poor Experience</span>
+                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag> Poor Experience</span>
             </tags>
             <div class="spacer"></div>
 
@@ -1289,7 +1263,7 @@
                                     <detail>Desktop Environment</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Windows-like</tag>
                                 </tags>
                                 <a href="https://xfce.org" class="button small hollow terminal" target="_blank">Website</a>
@@ -1302,7 +1276,7 @@
                                     <detail>Desktop Environment</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Windows-like</tag>
                                 </tags>
                                 <a href="https://buddiesofbudgie.org" class="button small hollow terminal" target="_blank">Website</a>
@@ -1315,7 +1289,7 @@
                                     <detail>Desktop Environment</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Windows-like</tag>
                                 </tags>
                                 <a href="https://mate-desktop.org" class="button small hollow terminal" target="_blank">Website</a>
@@ -1328,7 +1302,7 @@
                                     <detail>Desktop Environment</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Windows-like</tag>
                                 </tags>
                                 <a href="https://lxqt-project.org" class="button small hollow terminal" target="_blank">Website</a>
@@ -1341,7 +1315,7 @@
                                     <detail>Desktop Environment</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Windows-like</tag>
                                 </tags>
                                 <a href="https://www.deepin.org/en/dde/" class="button small hollow terminal" target="_blank">Website</a>
@@ -2152,7 +2126,7 @@
                 <span><tag class="bg hollow nebula"><i class='bxf bx-joystick'></i> Gaming Optimized</tag> Easier Gaming Setup</span>
                 <span><tag class="bg hollow halt"><i class='bxf bx-alert-triangle'></i> ADVANCED</tag> Advanced Users Only</span>
                 <span><tag class="bg hollow firefox"><i class='bxf bx-alert-triangle' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
-                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag> Poor Experience</span>
+                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag> Poor Experience</span>
             </tags>
             <div class="spacer"></div>
 
@@ -2315,7 +2289,7 @@
                                     <detail>Arch Family</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Latest Updates</tag>
                                 </tags>
                                 <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
@@ -2328,7 +2302,7 @@
                                     <detail>Debian/Ubuntu Family</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Long Term Support - Slow Updates</tag>
                                 </tags>
                                 <a href="https://www.linuxmint.com" class="button small hollow terminal" target="_blank">Website</a>
@@ -2341,7 +2315,7 @@
                                     <detail>Debian/Ubuntu Family</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Long Term Support - Slow Updates</tag>
                                 </tags>
                                 <a href="https://www.linuxmint.com" class="button small hollow terminal" target="_blank">Website</a>
@@ -2353,7 +2327,7 @@
                                     <detail>Arch Family</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Latest Updates</tag>
                                 </tags>
                                 <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
@@ -2366,7 +2340,7 @@
                                     <detail>Arch Family</detail>
                                 </item-meta>
                                 <tags>
-                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                                    <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                                     <tag>Latest Updates</tag>
                                 </tags>
                                 <a href="https://cachyos.org" class="button small hollow terminal" target="_blank">Website</a>
@@ -2926,21 +2900,6 @@
                             </item>
 
                             <item>
-                                <img class="app-icon" alt="" src="include/img/icons/distros/clearlinux.avif">
-                                <item-meta>
-                                    <name class="color winblows">Clear Linux</name>
-                                    <detail>Clear Linux</detail>
-                                </item-meta>
-                                <tags>
-                                    <tag>Intel</tag>
-                                    <tag>Latest Updates</tag>
-                                    <tag>Compile Optimized</tag>
-                                    <tag>Server and Container Focused</tag>
-                                </tags>
-                                <a href="https://www.clearlinux.org" class="button small hollow terminal" target="_blank">Website</a>
-                            </item>
-
-                            <item>
                                 <img class="app-icon" alt="" src="include/img/icons/distros/gobolinux.avif">
                                 <item-meta>
                                     <name class="color loonix">GoboLinux</name>
@@ -2978,7 +2937,7 @@
         <section id="gaming">
 
             <div style="margin: 80px 0px;">
-            <a href="#guide"><h2 class="text-center"><i class='bxf bx-joystick color nebula' ></i> Gaming on <span class="color loonix">Linux</span></h2></a>
+            <a href="#gaming"><h2 class="text-center"><i class='bxf bx-joystick color nebula' ></i> Gaming on <span class="color loonix">Linux</span></h2></a>
             <p class="color winblows text-center strong bold">Resources and Recommendations for Gaming on Linux.</p>
             </div>
 
@@ -3060,7 +3019,7 @@
                 <span><tag class="bg hollow nebula"><i class='bxf bx-sun'></i> HDR</tag> HDR Display Supported</span>
                 <span><tag class="bg hollow halt"><i class='bxf bx-refresh-cw-dot'></i> Variable Refresh Rate</tag> FreeSync/GSYNC Supported</span>
                 <span><tag class="bg hollow firefox"><i class='bxf bx-alert-triangle' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
-                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag> Poor Experience</span>
+                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag> Poor Experience</span>
             </tags>
             <div class="spacer"></div>
 
@@ -3182,7 +3141,7 @@
                 <box-notes>
                     <notes>
                         <h4>Notes</h4>
-                        <p>Bazzite is the defacto gaming Linux distro IMO. It is fully setup out-of-the-box for gaming, performance optimized already, and it's immutable, meaning it is very hard to accidently mess it up. With that tailored ease of use comes some limitations for advanced users.</p>
+                        <p>Bazzite is the defacto gaming Linux distro IMO. It is fully setup out-of-the-box for gaming, performance optimized already, and it's immutable, meaning it is very hard to accidentally mess it up. With that tailored ease of use comes some limitations for advanced users.</p>
                         <p>Bazzite also has a SteamDeck UI version so you can boot straight into a SteamDeck SteamOS setup and optionally exit it to a real desktop. Just like the SteamDeck.</p>
                         <p>CachyOS is probably the best gaming Linux distro overall with the best performance, comes with special Steam and Proton optimized packages, and is Arch based and flexible for intermediate and advanced users who want full control.</p>
                         <p>Lakka is a distro for making your own Retro Console PC. It only displays a console like UI for playing games</p>
@@ -3200,7 +3159,7 @@
                 <span><tag class="bg hollow terminal"><i class='bxf bx-badge-check' ></i> Mike's Pick</tag> What Mike uses</span>
                 <span><tag class="bg hollow halt"><i class='bxf bx-alert-triangle'></i> ADVANCED</tag> Advanced Users Only</span>
                 <span><tag class="bg hollow firefox"><i class='bxf bx-alert-triangle' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
-                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag> Poor Experience</span>
+                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag> Poor Experience</span>
             </tags>
             <div class="spacer"></div>
 
@@ -3334,7 +3293,7 @@
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
-                        <a href="appstream://oorg.vinegarhq.Sober" class="install button small hollow winblows">Install</a>
+                        <a href="appstream://org.vinegarhq.Sober" class="install button small hollow winblows">Install</a>
                         <a href="https://sober.vinegarhq.org" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
@@ -3740,7 +3699,7 @@
                 <span><tag class="bg hollow terminal"><i class='bxf bx-badge-check' ></i> Mike's Pick</tag> What Mike uses</span>
                 <span><tag class="bg hollow halt"><i class='bxf bx-alert-triangle'></i> ADVANCED</tag> Advanced Users Only</span>
                 <span><tag class="bg hollow firefox"><i class='bxf bx-alert-triangle' ></i> ALPHA STATUS</tag> Unstable or feature incomplete</span>
-                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag> Poor Experience</span>
+                <span><tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag> Poor Experience</span>
             </tags>
             <div class="spacer"></div>
 
@@ -3946,7 +3905,7 @@
                             <detail>Freeware</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag>Chromium</tag>
                             <tag class="bg hollow halt"><a href="https://en.wikipedia.org/wiki/Otello_Corporation">Otello Ad Services</a></tag>
                         </tags>
@@ -3966,7 +3925,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag>LibWeb</tag>
                             <tag>Compile from Git</tag>
                         </tags>
@@ -4115,7 +4074,7 @@
                             <input type="text" readonly value="flatpak unavailable">
                             <button class="unavailable"><i class='bx bx-copy' ></i></button>
                         </div>
-                        <a href="https://www.zoho.com/workplace/" class="install button small hollow winblows" target="_blank">Install</a>
+                        <a href="https://www.softmaker.com/en/products/softmaker-office" class="install button small hollow winblows" target="_blank">Install</a>
                         <a href="https://www.freeoffice.com/en/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
@@ -4163,8 +4122,8 @@
                             <tag class="bg hollow winblows"><i class='bxf bx-star' ></i> RECOMMENDED</tag>
                             <tag class="bg hollow terminal"><i class='bxf bx-badge-check' ></i> Mike's Pick</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-onlyoffice')">
-                            <input type="text" readonly id="flatpak-onlyoffice" value="flatpak install flathub org.onlyoffice.desktopeditors">
+                        <div class="copy-box" onclick="copy('flatpak-onlyoffice-2')">
+                            <input type="text" readonly id="flatpak-onlyoffice-2" value="flatpak install flathub org.onlyoffice.desktopeditors">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -4240,7 +4199,7 @@
                             <button class="unavailable"><i class='bx bx-copy' ></i></button>
                         </div>
                         <a class="install button small hollow winblows unavailable">Install</a>
-                        <a href="https://www.freetaxusa.com" class="button small hollow terminal">Website</a>
+                        <a href="https://www.freetaxusa.com" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
@@ -4343,8 +4302,8 @@
                         <tags>
                             <tag>Web Browser</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-vivaldi')">
-                            <input type="text" readonly id="flatpak-vivaldi" value="flatpak install flathub com.vivaldi.Vivaldi">
+                        <div class="copy-box" onclick="copy('flatpak-vivaldi-2')">
+                            <input type="text" readonly id="flatpak-vivaldi-2" value="flatpak install flathub com.vivaldi.Vivaldi">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -4380,8 +4339,8 @@
                             <tag>CalDAV / CardDAV / WebDAV</tag>
                             <tag>Exchange</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-thunderbird')">
-                            <input type="text" readonly id="flatpak-thunderbird" value="flatpak install flathub org.mozilla.Thunderbird">
+                        <div class="copy-box" onclick="copy('flatpak-thunderbird-2')">
+                            <input type="text" readonly id="flatpak-thunderbird-2" value="flatpak install flathub org.mozilla.Thunderbird">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -4399,8 +4358,8 @@
                             <tag>CalDAV / CardDAV / WebDAV</tag>
                             <tag>Exchange</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-bluemail')">
-                            <input type="text" readonly id="flatpak-bluemail" value="flatpak install flathub net.blix.BlueMail">
+                        <div class="copy-box" onclick="copy('flatpak-bluemail-2')">
+                            <input type="text" readonly id="flatpak-bluemail-2" value="flatpak install flathub net.blix.BlueMail">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -4456,8 +4415,8 @@
                         <tags>
                             <tag>Web Browser</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-vivaldi')">
-                            <input type="text" readonly id="flatpak-vivaldi" value="flatpak install flathub com.vivaldi.Vivaldi">
+                        <div class="copy-box" onclick="copy('flatpak-vivaldi-3')">
+                            <input type="text" readonly id="flatpak-vivaldi-3" value="flatpak install flathub com.vivaldi.Vivaldi">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -4782,7 +4741,7 @@
                             <span>Copy Command</span>
                         </div>
                         <a href="appstream://com.rtosta.zapzap" class="install button small hollow winblows">Install</a>
-                        <a href="https://rtosta.com/zapzap-web/" class="button small hollow terminal" target="_blank">Website</a>
+                        <a href="https://rtosta.com/zapzap/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
@@ -4949,7 +4908,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="bg hollow neutron">Matrix</tag>
                             <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hostable Server</tag>
                             <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
@@ -5171,7 +5130,7 @@
                             <span>Copy Command</span>
                         </div>
                         <a href="appstream://net.cozic.joplin_desktop" class="install button small hollow winblows">Install</a>
-                        <a href="https://joplinapp.orgm" class="button small hollow terminal" target="_blank">Website</a>
+                        <a href="https://joplinapp.org" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
@@ -5234,8 +5193,8 @@
                             <tag>Private Sync</tag>
                             <tag>Team Collaboration</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-appflowy')">
-                            <input type="text" readonly id="flatpak-appflowy" value="flatpak install flathub io.appflowy.AppFlowy">
+                        <div class="copy-box" onclick="copy('flatpak-appflowy-2')">
+                            <input type="text" readonly id="flatpak-appflowy-2" value="flatpak install flathub io.appflowy.AppFlowy">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -5261,8 +5220,8 @@
                             <tag>Private Sync</tag>
                             <tag>Team Collaboration</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-cohesion')">
-                            <input type="text" readonly id="flatpak-cohesion" value="flatpak install flathub flahub io.github.brunofin.Cohesion">
+                        <div class="copy-box" onclick="copy('flatpak-cohesion-2')">
+                            <input type="text" readonly id="flatpak-cohesion-2" value="flatpak install flathub io.github.brunofin.Cohesion">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -5286,8 +5245,8 @@
                             <tag>Tasks</tag>
                             <tag>Git-able Local Files</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-obsidian')">
-                            <input type="text" readonly id="flatpak-obsidian" value="flatpak install flathub md.obsidian.Obsidian">
+                        <div class="copy-box" onclick="copy('flatpak-obsidian-2')">
+                            <input type="text" readonly id="flatpak-obsidian-2" value="flatpak install flathub md.obsidian.Obsidian">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -5513,7 +5472,7 @@
                             <tag>Browser Extension</tag>
                         </tags>
                         <div class="copy-box" onclick="copy('flatpak-keepassxc')">
-                            <input type="text" readonly id="flatpak-keepassxc" value="flatpak install flathub com.bitwarden.desktop">
+                            <input type="text" readonly id="flatpak-keepassxc" value="flatpak install flathub org.keepassxc.KeePassXC">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -5619,7 +5578,7 @@
                             <input type="text" readonly value="flatpak unavailable">
                             <button><i class='bx bx-copy' ></i></button>
                         </div>
-                        <a href="https://books.zoho.com/" class="launch button small hollow winblows" target="_blank">Launch</a>
+                        <a href="https://www.zoho.com/us/books/" class="launch button small hollow winblows" target="_blank">Launch</a>
                         <a href="https://www.zoho.com/us/books/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
@@ -5771,7 +5730,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                         </tags>
                         <div class="copy-box" onclick="copy('flatpak-gnome-videos')">
                             <input type="text" readonly id="flatpak-gnome-videos" value="flatpak install flathub org.gnome.Totem">
@@ -5899,7 +5858,7 @@
                             <input type="text" readonly id="flatpak-cider2" value="pay for flatpak file">
                             <button><i class='bx bx-copy' ></i></button>
                         </div>
-                        <a href="https://cidercollective.itch.io/cider" class="install button small hollow winblows">Install</a>
+                        <a href="https://cidercollective.itch.io/cider" class="install button small hollow winblows" target="_blank">Install</a>
                         <a href="https://cider.sh" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
@@ -5913,7 +5872,7 @@
 
                             <tag class="bg hollow winblows"><i class='bx bx-broadcast'></i> STREAMING</tag>
                             <tag class="bg hollow halt">Apple Music</tag>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                         </tags>
                         <div class="copy-box" onclick="copy('flatpak-cider1')">
                             <input type="text" readonly id="flatpak-cider1" value="flatpak install flathub sh.cider.Cider">
@@ -6044,8 +6003,8 @@
                             <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
                             <tag>Phone Apps</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-jellyfin')">
-                            <input type="text" readonly id="flatpak-jellyfin" value="flatpak install flathub com.github.iwalton3.jellyfin-media-player">
+                        <div class="copy-box" onclick="copy('flatpak-jellyfin-2')">
+                            <input type="text" readonly id="flatpak-jellyfin-2" value="flatpak install flathub com.github.iwalton3.jellyfin-media-player">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -6084,8 +6043,8 @@
                             <tag class="bg hollow loonix"> Plex</tag>
                             <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hosted</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-plex')">
-                            <input type="text" readonly id="flatpak-plex" value="flatpak install flathub tv.plex.PlexDesktop">
+                        <div class="copy-box" onclick="copy('flatpak-plex-2')">
+                            <input type="text" readonly id="flatpak-plex-2" value="flatpak install flathub tv.plex.PlexDesktop">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -6103,8 +6062,8 @@
                             <tag class="bg hollow winblows"><i class='bx bx-broadcast'></i> STREAMING</tag>
                             <tag class="bg hollow firefox"><i class='bx bx-server' ></i> Self-Hosted</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-emby')">
-                            <input type="text" readonly id="flatpak-emby" value="flatpak install flathub media.emby.EmbyTheater">
+                        <div class="copy-box" onclick="copy('flatpak-emby-2')">
+                            <input type="text" readonly id="flatpak-emby-2" value="flatpak install flathub media.emby.EmbyTheater">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -6458,7 +6417,7 @@
                             <span>Copy Command</span>
                         </div>
                         <a href="appstream://net.sourceforge.qtpfsgui.LuminanceHDR" class="install button small hollow winblows">Install</a>
-                        <a href="http://qtpfsgui.sourceforge.net/" class="button small hollow terminal" target="_blank">Website</a>
+                        <a href="https://luminancehdr.com" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
@@ -6507,8 +6466,8 @@
                             <tag class="bg hollow terminal"><i class='bxf bx-badge-check' ></i> Mike's Pick</tag>
                             <tag>Drawing Oriented</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-krita')">
-                            <input type="text" readonly id="flatpak-krita" value="flatpak install flathub org.kde.krita">
+                        <div class="copy-box" onclick="copy('flatpak-krita-2')">
+                            <input type="text" readonly id="flatpak-krita-2" value="flatpak install flathub org.kde.krita">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -6580,8 +6539,8 @@
                         <tags>
                             <tag>Filters</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-gimp')">
-                            <input type="text" readonly id="flatpak-gimp" value="flatpak install flathub org.gimp.GIMP">
+                        <div class="copy-box" onclick="copy('flatpak-gimp-2')">
+                            <input type="text" readonly id="flatpak-gimp-2" value="flatpak install flathub org.gimp.GIMP">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -6598,8 +6557,8 @@
                         <tags>
                             <tag class="color nebula">Simple</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-pinta')">
-                            <input type="text" readonly id="flatpak-pinta" value="flatpak install flathub com.github.PintaProject.Pinta">
+                        <div class="copy-box" onclick="copy('flatpak-pinta-2')">
+                            <input type="text" readonly id="flatpak-pinta-2" value="flatpak install flathub com.github.PintaProject.Pinta">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -6667,24 +6626,6 @@
                         </div>
                         <a href="appstream://com.boxy_svg.BoxySVG" class="install button small hollow winblows">Install</a>
                         <a href="https://boxy-svg.com" class="button small hollow terminal" target="_blank">Website</a>
-                    </item>
-
-                    <item>
-                        <img class="app-icon" alt="" src="include/img/icons/apps/corelvector.avif">
-                        <item-meta>
-                            <name class="color loonix">Corel Vector</name>
-                            <detail>Web - Paid</detail>
-                        </item-meta>
-                        <tags>
-                            <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
-                            <tag>Illustrator-like</tag>
-                        </tags>
-                        <div class="copy-box unavailable">
-                            <input type="text" readonly value="flatpak unavailable">
-                            <button><i class='bx bx-copy' ></i></button>
-                        </div>
-                        <a href="https://app.corelvector.com" class="launch button small hollow winblows" target="_blank">Launch</a>
-                        <a href="https://www.coreldraw.com/en/product/vector/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
                     <item>
@@ -6906,12 +6847,12 @@
                             <tag class="bg hollow terminal">VP9</tag>
                             <tag class="bg hollow firefox">GIF</tag>
                         </tags>
-                        <div class="copy-box unavailable" onclick="copy('flatpak-spectacle')">
-                            <input type="text" readonly id="flatpak-spectacle" value="flatpak install flathub org.kde.spectacle.desktop">
+                        <div class="copy-box" onclick="copy('flatpak-spectacle')">
+                            <input type="text" readonly id="flatpak-spectacle" value="flatpak install flathub org.kde.spectacle">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
-                        <a href="appstream://org.kde.spectacle.desktop" class="install button small hollow winblows unavailable">Install</a>
+                        <a href="appstream://org.kde.spectacle" class="install button small hollow winblows">Install</a>
                         <a href="https://apps.kde.org/spectacle/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
@@ -7449,7 +7390,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="bg hollow firefox"><i class='bxf bx-alert-triangle' ></i> ALPHA STATUS</tag>
                             <tag>Video Editing</tag>
                             <tag>Audio Editing</tag>
@@ -7471,7 +7412,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="color nebula">Simple</tag>
                             <tag>Video Editing</tag>
                             <tag>Audio Editing</tag>
@@ -7757,8 +7698,8 @@
                         <tags>
                             <tag>Filters</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-gimp')">
-                            <input type="text" readonly id="flatpak-gimp" value="flatpak install flathub org.gimp.GIMP">
+                        <div class="copy-box" onclick="copy('flatpak-gimp-3')">
+                            <input type="text" readonly id="flatpak-gimp-3" value="flatpak install flathub org.gimp.GIMP">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -7843,15 +7784,15 @@
                             <tag class="bg hollow winblows"><i class='bxf bx-star' ></i> RECOMMENDED</tag>
                             <tag class="bg hollow terminal"><i class='bxf bx-badge-check' ></i> Mike's Pick</tag>
                             <tag>3D Modeling</tag>
-                            <tag>Physics VFX Simmulations</tag>
+                            <tag>Physics VFX Simulations</tag>
                             <tag>CAD</tag>
                             <tag>Animation & Rigging</tag>
                             <tag>Video Editing</tag>
                             <tag>Audio Editing</tag>
                             <tag>Composited Effects</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-blender')">
-                            <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender">
+                        <div class="copy-box" onclick="copy('flatpak-blender-2')">
+                            <input type="text" readonly id="flatpak-blender-2" value="flatpak install flathub org.blender.Blender">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -7867,7 +7808,7 @@
                         </item-meta>
                         <tags>
                             <tag class="bg hollow winblows"><i class='bxf bx-star' ></i> RECOMMENDED</tag>
-                            <tag class="color nebula">Game Industry Physics Simmulation VFX</tag>
+                            <tag class="color nebula">Game Industry Physics Simulation VFX</tag>
                             <tag>Animation & Rigging</tag>
                             <tag>Composited Effects</tag>
                             <tag>GPU Accelerated Physics</tag>
@@ -7888,7 +7829,7 @@
                         </item-meta>
                         <tags>
                             <tag class="bg hollow winblows"><i class='bxf bx-star' ></i> RECOMMENDED</tag>
-                            <tag class="color terminal">Movie Industry Physics VFX Simmulations</tag>
+                            <tag class="color terminal">Movie Industry Physics VFX Simulations</tag>
                             <tag>3D Modeling</tag>
                             <tag>Animation & Rigging</tag>
                             <tag>Composited Effects</tag>
@@ -8013,15 +7954,15 @@
                         <tags>
                             <tag class="bg hollow firefox">Blender Plugin</tag>
                             <tag>3D Modeling</tag>
-                            <tag>Physics VFX Simmulations</tag>
+                            <tag>Physics VFX Simulations</tag>
                             <tag>CAD</tag>
                             <tag>Animation & Rigging</tag>
                             <tag>Video Editing</tag>
                             <tag>Audio Editing</tag>
                             <tag>Composited Effects</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-blender')">
-                            <input type="text" readonly id="flatpak-blender" value="flatpak install flathub org.blender.Blender">
+                        <div class="copy-box" onclick="copy('flatpak-blender-3')">
+                            <input type="text" readonly id="flatpak-blender-3" value="flatpak install flathub org.blender.Blender">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -8356,7 +8297,7 @@
                             <tag class="bg hollow nebula">Royalty Free</tag>
                             <tag class="color firefox">Blender-based</tag>
                             <tag>3D Modeling</tag>
-                            <tag>Physics VFX Simmulations</tag>
+                            <tag>Physics VFX Simulations</tag>
                             <tag>Animation & Rigging</tag>
                             <tag>3D Games</tag>
                             <tag>Windows</tag>
@@ -8551,7 +8492,7 @@
                         </item-meta>
                         <tags>
                             <tag class="bg hollow loonix"><i class='bx bx-globe' ></i> Web App</tag>
-                            <tag class="color winblows">Wev Dev</tag>
+                            <tag class="color winblows">Web Dev</tag>
                         </tags>
                         <div class="copy-box" onclick="copy('install-phoenix-code')">
                             <input type="text" readonly id="install-phoenix-code" value="wget -qO- https://updates.phcode.io/linux/installer.sh | bash">
@@ -8569,7 +8510,7 @@
                             <detail>Free in Preview - Paid</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="bg hollow firefox">JetBrains</tag>
                             <tag class="bg hollow firefox"><i class='bxf bx-alert-triangle' ></i> BETA STATUS</tag>
                         </tags>
@@ -8979,7 +8920,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="color firefox">Java</tag>
                             <tag class="color loonix">JavaScript</tag>
                             <tag class="color winblows">TypeScript</tag>
@@ -9004,7 +8945,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="color firefox">Java</tag>
                             <tag class="color loonix">JavaScript</tag>
                             <tag class="color winblows">TypeScript</tag>
@@ -9081,7 +9022,7 @@
                             <input type="text" readonly value="Use Package Manager">
                             <button><i class='bx bx-copy' ></i></button>
                         </div>
-                        <a href="https://docs.helix-editor.com/package-managers.html" class="install button small hollow winblows">Install</a>
+                        <a href="https://docs.helix-editor.com/package-managers.html" class="install button small hollow winblows" target="_blank">Install</a>
                         <a href="https://helix-editor.com/" class="button small hollow terminal" target="_blank">Website</a>
                     </item>
 
@@ -9092,7 +9033,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="bg hollow halt"><i class='bxf bx-alert-triangle'></i> ADVANCED</tag>
                             <tag class="color terminal">Vim-like</tag>
                         </tags>
@@ -9111,7 +9052,7 @@
                             <detail>Open Source</detail>
                         </item-meta>
                         <tags>
-                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMENDED</tag>
+                            <tag class="bg hollow loonix"><i class='bxf bx-alert-triangle'></i> NOT RECOMMENDED</tag>
                             <tag class="bg hollow halt"><i class='bxf bx-alert-triangle'></i> ADVANCED</tag>
                             <tag class="color terminal">Vim-like</tag>
                         </tags>
@@ -9447,8 +9388,8 @@
                         </item-meta>
                         <tags>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-antimicrox')">
-                            <input type="text" readonly id="flatpak-antimicrox" value="flatpak install flathub io.github.antimicrox.antimicrox">
+                        <div class="copy-box" onclick="copy('flatpak-antimicrox-2')">
+                            <input type="text" readonly id="flatpak-antimicrox-2" value="flatpak install flathub io.github.antimicrox.antimicrox">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -9465,8 +9406,8 @@
                         <tags>
                             <tag>Driving Simulators</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-oversteer')">
-                            <input type="text" readonly id="flatpak-oversteer" value="flatpak install flathub io.github.berarma.Oversteer">
+                        <div class="copy-box" onclick="copy('flatpak-oversteer-2')">
+                            <input type="text" readonly id="flatpak-oversteer-2" value="flatpak install flathub io.github.berarma.Oversteer">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -9483,8 +9424,8 @@
                         <tags>
                             <tag class="bg hollow terminal">Razer</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-razergenie')">
-                            <input type="text" readonly id="flatpak-razergenie" value="flatpak install flathub xyz.z3ntu.razergenie">
+                        <div class="copy-box" onclick="copy('flatpak-razergenie-2')">
+                            <input type="text" readonly id="flatpak-razergenie-2" value="flatpak install flathub xyz.z3ntu.razergenie">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -9501,8 +9442,8 @@
                         <tags>
                             <tag class="bg hollow neutron">Elgato</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-streamcontroller')">
-                            <input type="text" readonly id="flatpak-streamcontroller" value="flatpak install flathub com.core447.StreamController">
+                        <div class="copy-box" onclick="copy('flatpak-streamcontroller-2')">
+                            <input type="text" readonly id="flatpak-streamcontroller-2" value="flatpak install flathub com.core447.StreamController">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -9519,8 +9460,8 @@
                         <tags>
                             <tag>RGB Lighting</tag>
                         </tags>
-                        <div class="copy-box" onclick="copy('flatpak-openrgb')">
-                            <input type="text" readonly id="flatpak-openrgb" value="flatpak install flathub org.openrgb.OpenRGB">
+                        <div class="copy-box" onclick="copy('flatpak-openrgb-2')">
+                            <input type="text" readonly id="flatpak-openrgb-2" value="flatpak install flathub org.openrgb.OpenRGB">
                             <button><i class='bx bx-copy' ></i></button>
                             <span>Copy Command</span>
                         </div>
@@ -9935,16 +9876,9 @@
             </div>
 
             <p>I'm a UNIX DevOps Engineer at a CDN company. My opinions are financially backed by my employer, but not endorsed :). I've been using Linux for servers and desktop since Ubuntu 8.04 (2008). I have a lot of experience with a lot of different Linux setups and also experience and learned lessons from putting Linux Desktops in the hands of the average person. Sometimes, as a kid, without their permission (sorry to my aunts and uncles). Also have experience doing small business IT for people who don't understand computers as much, so I'm used to making things simple, writing up guides and documentation, and trying to help out others with complicated computer stuff.</p>
-            <p>I have no vested interest in you using Linux, but I'd love Linux to become more used and support. Linux can be as simple or complicated as you want it to be. And it doesn't have to be complicated to use, and I'm trying to help prove that.</p>
+            <p>I have no vested interest in you using Linux, but I'd love Linux to become more used and supported. Linux can be as simple or complicated as you want it to be. And it doesn't have to be complicated to use, and I'm trying to help prove that.</p>
             <p>This site follows a similar guide style to my <a href="https://pctiers.com" target="_blank">PCTiers</a> site that provides information on what to pick for building your own PC.</p>
             <p>If you find an issue, typo, wrong info, or want to suggest something, <a href="mailto:mike@mikesulsenti.com"><i class='bx bx-envelope'></i> Email Me</a> or make an issue on the <a href="https://gitgud.io/mike/yearofthelinuxdesktop.net" target="_blank"><i class='bxl bx-gitlab'></i> GitGud Repo</a></p>
-
-            <!--notices>
-                <notice class="info">
-                    <heading><i class='bxf bx-info-square' ></i>Possible disclaimer</heading>
-                    <content>My employer, hires and pays some youtubers to teach Linux guides. I have used those youtubers or videos in this page. This has nothing to do with them being affiliated with them. They simply are well known for making good Linux tutorial videos and I follow them.</content>
-                </notice>
-            </notices-->
 
             <h4>FAQ</h4>
             <faq>
@@ -9969,7 +9903,7 @@
                         An immutable distro, aka an Atomic distro is one where the base install, by default, read-only, can not be modified, and updates as images or snapshots. They go by different names too: immutable, atomic, image-based, OSTree. Applications that are installed after installation in packaged bundles like Flatpak. This is how many devices get updates: Macs, iPhones, iPads, Android phones, Steam Decks, video game consoles, etc. They get a whole system update image and apply it entirely, and save the old version. If the new update has an error, it reverts back to the working install. This is called A/B booting.
                         <p>Immutable or Atomic distro can be great for reliability, making sure things just work and stay working despite what the user does.</p>
                         <p>A downside of an immutable or atomic distro is that you have to change the Linux conventions a bit and install apps, especially command-line packages, differently. Regular apps are installed with Flatpaks or AppImages. Terminal CLI apps can be installed with Brew, a package manager tool macOS users are familiar with, and tools like DistroBox containers that setup lightweight distros in isolated interactive containers to install apps into.</p>
-                        <p>For an average user of Linux, an immutable/atomic distro would have no downsides as they would usually have no desire to install system level packages, and making it nearly impossible for them to accidently mess up the install, making them an easy recommendation to a new Linux user.</p>
+                        <p>For an average user of Linux, an immutable/atomic distro would have no downsides as they would usually have no desire to install system level packages, and making it nearly impossible for them to accidentally mess up the install, making them an easy recommendation to a new Linux user.</p>
                     </answer>
                 </item>
 
@@ -9978,7 +9912,7 @@
                     <answer>
                         Linux isn't unstable, quite the opposite. What can be unstable is certain configurations and how apps integrate into the desktop setup. Additionally niche or device specific hardware can be unsupported, such as media keys or fingerprint scanners on laptops.
                         <p>NVIDIA drivers have also been a pain point, but with NVIDIA drivers going open source and community NVIDIA drivers being rewritten, and NVIDIA finally supporting Wayland APIs, that's mostly gone away.</p>
-                        <p>Some apps, despite batively supporting Linux, may not integrate well into it or install in a non-standard way.</p>
+                        <p>Some apps, despite natively supporting Linux, may not integrate well into it or install in a non-standard way.</p>
                         <p>These things get better over time and as more people use Linux, the more testing and development goes into it.</p>
                     </answer>
                 </item>
@@ -9987,7 +9921,7 @@
                     <question>Why isn't my favorite app on Linux?</question>
                     <answer>
                         The developer of it doesn't build their app for Linux.
-                        <p>Developers have to put in effrort, small or big, to support a different OS with different APIs for rendering, hardware acceleration, sound, window decoration, packaging, and build tooling.</p>
+                        <p>Developers have to put in effort, small or big, to support a different OS with different APIs for rendering, hardware acceleration, sound, window decoration, packaging, and build tooling.</p>
                         <p>Every OS has apps unique to it. macOS is known for a strong app developer community with nice apps exclusive to macOS. Linux has similar. And Windows does too to an extent.</p>
                         <p>Developers, especially commercial app developers, have to have a financial incentive to build their app for Linux. Linux Desktop marketshare is quite low compared even macOS. And with supporting Linux, not only is there cost to rework it for Linux, but cost in supporting the users of Linux. Linux users tend to be people who are very willing to provide feedback and report issues, which is a blessing and a curse (a curse if the issues are Linux only and they represent a fraction of the paying customers).</p>
                         <p>Many major apps surprisingly support Linux since in some industries it is already somewhat common: Media Production Studios, Software Companies, Engineering Companies, Scientific Research</p>
@@ -10004,7 +9938,7 @@
                             <notice class="warn">
                                 <heading><i class='bxf bx-alert-triangle'></i> Do not install Windows with an existing Linux OS Drive in the system</heading>
                                 <content>
-                                    If you install or re-install Windows after Linux is installed, even with different drives, Windows will install it's bootloader automatically to the first EFI boot partition it finds, which will stop your Linux OS from booting. Remove the Linux drive before installing/re-installing Windows and put it back in afterwards.
+                                    If you install or re-install Windows after Linux is installed, even with different drives, Windows will install its bootloader automatically to the first EFI boot partition it finds, which will stop your Linux OS from booting. Remove the Linux drive before installing/re-installing Windows and put it back in afterwards.
                                 </content>
                             </notice>
                         </notices>
@@ -10028,26 +9962,26 @@
 
                 <item>
                     <question>If there's Linux distros that cost money, aren't those better?</question>
-                    <answer>No, not really. All paid Commercial/Enterprise Linux Distros are based from upstream Distros. So they are essentially the same but usually older with a versioned release, meaning they're more stable from testing and lack of update changes. But older and stable versions isn't always usually for newer hardware and gaming.</answer>
+                    <answer>No, not really. All paid Commercial/Enterprise Linux Distros are based from upstream Distros. So they are essentially the same but usually older with a versioned release, meaning they're more stable from testing and lack of update changes. But older stable versions are not always ideal for newer hardware and gaming.</answer>
                 </item>
 
                 <item>
                     <question>Why is Ubuntu missing so much on these lists? Isn't it the most popular?</question>
                     <answer>Ubuntu is the most popular. It's the most well known. But that doesn't make it good.
-                        <p>In my opinion, Ubuntu used to be the best Distro back in the day. It was one of the few that worked and it was as up-to-date as you could get before using Arch. But now-a-days, Ubuntu isn't a great choice for any Deskptop usecase. Canonical, the company behind Ubuntu, has leaned in heavily into Ubuntu Server, which is pretty great and widly used as a server Distro. But the Desktop experience is inferior compared to Fedora and Linux Mint and even an Arch Distro.</p>
+                        <p>In my opinion, Ubuntu used to be the best Distro back in the day. It was one of the few that worked and it was as up-to-date as you could get before using Arch. But now-a-days, Ubuntu isn't a great choice for any Desktop usecase. Canonical, the company behind Ubuntu, has leaned in heavily into Ubuntu Server, which is pretty great and widely used as a server Distro. But the Desktop experience is inferior compared to Fedora and Linux Mint and even an Arch Distro.</p>
                     </answer>
                 </item>
 
                 <item>
                     <question>Why is something marked as ADVANCED?</question>
                     <answer>
-                        It is something that is complex to use and isn't easy for the average user to use or learn. This is usually something like a command line tool (CLI), a terminal CLI app, or a tiliing Window Manager.
+                        It is something that is complex to use and isn't easy for the average user to use or learn. This is usually something like a command line tool (CLI), a terminal CLI app, or a tiling Window Manager.
                         <p>In regards to tiling Window Managers, while something like Hyprland has good defaults, it still requires configuration from a text file and changing your Desktop usage habits to use keyboard hotkeys to navigate, move around, and launch/close apps.</p>
                     </answer>
                 </item>
 
                 <item>
-                    <question>Are these recomendations biased?</question>
+                    <question>Are these recommendations biased?</question>
                     <answer>
                         Yes, but that bias comes from experience and research. Feel free to experiment and research on your own though.
                     </answer>
@@ -10061,7 +9995,7 @@
                 <item>
                     <question>I'm a Linux user and I don't like these desktop / distro recommendations</question>
                     <answer>First off, that's not a question. Second, too bad. They're not for you.
-                        <br>These are recommendations for new Linux users switching from Windows, not for you. From experience and research, these setups would provide an ideal experience for newcomers to intermediate users. We should not be recommending distros with outdated package versions when Gaming is the biggest obstacle. While I don't use Fedora, Fedora and Fedora based Atomic Distros like Bazzite offer the best experiences out-of-the-box for modern hardware and gaming. The immutability of Bazzite also means a new user's experience is tailored for them and on rails where they can't crash it accidently.</answer>
+                        <br>These are recommendations for new Linux users switching from Windows, not for you. From experience and research, these setups would provide an ideal experience for newcomers to intermediate users. We should not be recommending distros with outdated package versions when Gaming is the biggest obstacle. While I don't use Fedora, Fedora and Fedora based Atomic Distros like Bazzite offer the best experiences out-of-the-box for modern hardware and gaming. The immutability of Bazzite also means a new user's experience is tailored for them and on rails where they can't crash it accidentally.</answer>
                 </item>
 
                 <item>
@@ -10134,7 +10068,7 @@
             <column>
                 <heading class="color terminal">Information</heading>
                 <ul>
-                    <li><a href="#about"><i class='bx bx-info-circle color loonix'></i> About & FAQ</a></li>
+                    <li><a href="#faq"><i class='bx bx-info-circle color loonix'></i> About & FAQ</a></li>
                     <li><a href="https://gitgud.io/mike/yearofthelinuxdesktop.net" target="_blank"><i class='bxl bx-gitlab color firefox'></i> GitGud Repo</a></li>
                 </ul>
             </column>
