@@ -1,12 +1,5 @@
 /* YEAROFTHELINUXDESKTOP.NET SPECIFIC CSS */
 
-/*.preload * {
-    -webkit-transition: none !important;
-    -moz-transition: none !important;
-    -ms-transition: none !important;
-    -o-transition: none !important;
-  }*/
-
 :root {
 	--nebula: 125, 118, 193;
 	--terminal: 0, 186, 102;
@@ -641,47 +634,11 @@ button i,
 	flex: 2 1;
 }
 
-topbar {
-	max-width: 1250px;
-	min-width: 1250px;
-	padding-top: 20px;
-	display: flex;
-	flex-flow: row;
-	align-items: center;
-}
-
-topbar logo {
-	flex: 1 1 150px;
-	font-size: 30px;
-	font-weight: 400;
-	color: rgb(var(--loonix));
-	text-transform: uppercase;
-	letter-spacing: 4px;
-	display: flex;
-	flex-flow: column;
-}
-topbar logo a {
-	display: flex;
-	flex-flow: row;
-	align-items: center;
-}
-topbar logo span {
-	font-size: 12px;
-	color: #c2c2c2;
-}
-topbar logo .logo-square {
-	max-height: 48px;
-}
-topbar logo .logo-text {
-	max-height: 34px;
-	padding-left: 10px;
-}
-
 menu_button {
 	display: none;
 	font-size: 44px;
 	cursor: pointer;
-	position: absolute;
+	position: fixed;
 	top: 10px;
 	right: 35px;
 	background: rgba(var(--void), 1);
@@ -691,48 +648,6 @@ menu_button {
 	box-shadow: 0px 0px 7px black;
 	color: rgba(var(--terminal), 1);
 	z-index: 9999;
-}
-
-main_menu {
-	flex: 2 1;
-}
-main_menu nav {
-	font-size: 16px;
-	text-transform: uppercase;
-	display: flex;
-	flex-flow: row;
-	padding: 0px 12px 10px 7px;
-	align-items: center;
-	justify-content: flex-end;
-	font-weight: 600;
-	/* background: rgb(0 0 0 / 35%); */
-	/* border-radius: 5px; */
-	/*border-bottom: 1px solid rgb(var(--bluenova));*/
-	letter-spacing: 1px;
-}
-main_menu nav a {
-	color: #dedede;
-	margin-right: 15px;
-	transition: all 200ms ease-in;
-	display: flex;
-	flex-flow: row;
-	align-items: center;
-	border-bottom: 4px solid transparent;
-	padding: 10px 3px;
-}
-main_menu nav a:hover {
-	color: rgb(var(--loonix));
-	border-bottom: 4px solid rgb(var(--loonix));
-}
-main_menu nav a.active {
-	color: rgb(var(--loonix));
-	border-bottom: 4px solid rgb(var(--loonix));
-}
-main_menu nav a i {
-	margin-right: 5px;
-}
-main_menu nav span {
-	flex: 2 2;
 }
 
 /* SIDEBAR AND NAVIGATION */
@@ -802,8 +717,7 @@ sidebar nav a {
 	flex: 0 0;
 }
 
-sidebar nav item,
-sidebar suite_nav item {
+sidebar nav item {
 	width: 100%;
 	display: flex;
 	align-items: center;
@@ -811,13 +725,11 @@ sidebar suite_nav item {
 	font-weight: 500;
 }
 
-sidebar nav item i,
-sidebar suite_nav item i {
+sidebar nav item i {
 	padding-right: 20px;
 }
 
-sidebar nav a:hover,
-sidebar suite_nav a:hover {
+sidebar nav a:hover {
 	background-color: rgba(var(--nebula), 0.07);
 	border-right-color: rgba(var(--loonix), 1);
 }
@@ -825,12 +737,6 @@ sidebar suite_nav a:hover {
 sidebar nav a.active {
 	background-color: rgba(var(--nebula), 0.1);
 	border-right-color: rgba(var(--winblows), 1);
-}
-
-sidebar suite_nav {
-	display: flex;
-	flex-flow: column;
-	flex: 0;
 }
 
 sidebar nav .subnav {
@@ -890,17 +796,6 @@ sidebar nav .nav-title {
 	text-transform: uppercase;
 }
 
-topbar main_menu nav a.portal {
-	color: #dedede;
-	border: 2px solid rgb(var(--bluenova));
-	background: transparent;
-	transition: background 200ms ease-in;
-}
-
-topbar main_menu nav a.portal:hover {
-	background: rgb(var(--bluenova));
-}
-
 .main-content {
 	display: flex;
 	flex-flow: column;
@@ -909,7 +804,6 @@ topbar main_menu nav a.portal:hover {
 	overflow: scroll;
 	align-items: center;
 	padding: 20px 40px;
-	scrollbar-width: 20px;
 	&::-webkit-scrollbar {
 		width: 20px;
 	}
@@ -971,31 +865,6 @@ featured featured-content p.highlight {
 	color: #58ac81;
 }
 
-featured featured-image {
-	flex: 1 1;
-	position: relative;
-}
-featured featured-image img {
-	max-height: 440px;
-}
-featured featured-image .tube {
-	z-index: 5;
-	position: relative;
-}
-featured featured-image .glow {
-	z-index: 1;
-	position: absolute;
-	left: 0px;
-	top: 0px;
-}
-featured featured-image .epyc-cpu {
-	width: 240px;
-	position: absolute;
-	left: 64px;
-	top: 95px;
-	z-index: 3;
-}
-
 p.brandingLogo {
 	display: none;
 }
@@ -1004,64 +873,6 @@ img.app-icon {
 	max-width: 44px;
 	margin-right: 15px;
 	border-radius: 5px;
-}
-
-launch-updates {
-	display: flex;
-	flex-flow: row;
-}
-
-updates-form input[type="email"] {
-	padding: 10px 15px;
-	border-radius: 2px 0px 0px 2px;
-	border: 1px solid transparent;
-	font-size: 16px;
-	font-weight: 600;
-	width: 300px;
-	background: rgb(var(--neutron));
-}
-
-updates-form input[type="submit"] {
-	background: transparent;
-	border: 1px solid rgb(var(--borgnode));
-	transition: all 200ms ease-in-out;
-	border-radius: 0px 2px 2px 0px;
-	border-left: none;
-	color: #dedede;
-	font-size: 15px;
-}
-
-updates-form input[type="submit"]:hover {
-	background: rgb(var(--borgnode));
-	color: rgba(0, 0, 0, 0.65);
-}
-
-updates-form form-line {
-	display: flex;
-	flex-flow: row;
-}
-
-or-line {
-	padding: 5px 30px;
-}
-
-or-line::before {
-	content: "OR";
-	position: relative;
-	top: 6px;
-	font-weight: 200;
-	color: #6a6a6a;
-	background: #1e1e29;
-	z-index: 99;
-}
-
-or-line::after {
-	content: "";
-	border-left: 1px solid #6a6a6a;
-	padding: 10px 0px;
-	position: relative;
-	right: 11px;
-	top: 6px;
 }
 
 box-table {
@@ -1532,24 +1343,6 @@ footer a:hover {
 	color: rgba(var(--void), 1);
 }
 
-.float-animate {
-	-webkit-animation: float-up-down 5s ease-in-out 0s infinite normal;
-	-moz-animation: float-up-down 5s ease-in-out 0s infinite normal;
-	animation: float-up-down 5s ease-in-out 0s infinite normal;
-}
-
-@keyframes float-up-down {
-	0% {
-		top: 75px;
-	}
-	50% {
-		top: 105px;
-	}
-	100% {
-		top: 75px;
-	}
-}
-
 /* SCREEN SIZE CHANGES */
 
 @media only screen and (max-device-width: 1300px),
@@ -1575,8 +1368,7 @@ footer a:hover {
 		padding: 15px 30px;
 	}
 
-	sidebar nav item,
-	sidebar suite_nav item {
+	sidebar nav item {
 		width: 100%;
 		display: flex;
 		align-items: center;
@@ -1586,8 +1378,7 @@ footer a:hover {
 	sidebar nav:first-child {
 		border-top: 1px solid rgba(var(--nebula), 0.1);
 	}
-	sidebar nav item,
-	sidebar suite_nav item {
+	sidebar nav item {
 		font-size: 1.4em;
 	}
 	sidebar app_info {
@@ -1629,6 +1420,10 @@ footer a:hover {
 	}
 	main {
 		padding: 10px 10px;
+	}
+	.main-content {
+		padding-top: 80px;
+		scroll-padding-top: 80px;
 	}
 
 	menu_button {
@@ -1673,7 +1468,7 @@ footer a:hover {
 		width: 10px;
 	}
 	.main-content {
-		padding: 15px 0px;
+		padding: 80px 0px 15px;
 		overflow-x: hidden;
 	}
 

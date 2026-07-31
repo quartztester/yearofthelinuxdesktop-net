@@ -1,23 +1,31 @@
 @font-face {
 	font-family: 'Oxygen';
-	src: url(../fonts/oxygen/Oxygen-Regular.ttf);
+	src: url(../fonts/oxygen/Oxygen-Regular.woff2) format('woff2'),
+		url(../fonts/oxygen/Oxygen-Regular.ttf) format('truetype');
+	font-display: swap;
 }
 
 @font-face {
 	font-family: 'Oxygen';
-	src: url(../fonts/oxygen/Oxygen-Bold.ttf);
+	src: url(../fonts/oxygen/Oxygen-Bold.woff2) format('woff2'),
+		url(../fonts/oxygen/Oxygen-Bold.ttf) format('truetype');
 	font-weight: 700;
+	font-display: swap;
 }
 
 @font-face {
 	font-family: 'Oxygen';
-	src: url(../fonts/oxygen/Oxygen-Light.ttf);
+	src: url(../fonts/oxygen/Oxygen-Light.woff2) format('woff2'),
+		url(../fonts/oxygen/Oxygen-Light.ttf) format('truetype');
 	font-weight: 300;
+	font-display: swap;
 }
 
 @font-face {
 	font-family: 'Oxygen Mono';
-	src: url(../fonts/oxygen/OxygenMono-Regular.ttf);
+	src: url(../fonts/oxygen/OxygenMono-Regular.woff2) format('woff2'),
+		url(../fonts/oxygen/OxygenMono-Regular.ttf) format('truetype');
+	font-display: swap;
 }
 
 *,:before,:after{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}
@@ -173,48 +181,6 @@ ol {counter-reset: ordered;margin: 0;padding: 0;list-style-position: inside;}
 .list.decimal.zero {list-style-type: decimal-leading-zero;}
 ul li > a,ul li > a:hover {color: inherit;display: block;}
 
-alerts {display: flex;flex-flow: column;}
-
-alerts alert {
-	display: flex;
-	flex-flow: row;
-	align-items: center;
-	width: 100%;
-	flex: 2;
-	padding: 12px 12px;
-	margin: 13px auto;
-	border-radius: 4px;
-	background: rgba(255,255,255,.35);
-	box-shadow: rgba(60, 66, 87, 0.12) 0px 7px 14px 0px, rgba(0, 0, 0, 0.12) 0px 3px 6px 0px;
-}
-
-alerts alert content {flex: 2 2}
-
-alerts alert heading {font-size: 0.9em;font-weight: 500;}
-alerts alert heading ~ span {padding: 0px 5px;}
-alerts alert message {font-size: 0.85em;margin: 0px;flex: 2 2;}
-alerts alert message a {color: rgba(255,255,255,.9);text-decoration: underline;font-weight: 500;}
-alerts alert message a:hover {color: rgba(255,255,255,1);}
-
-alerts alert.green {color: rgba(255,255,255,1);background: rgb(55 166 73);}
-alerts alert.yellow {color: rgba(255,255,255,1);background:rgb(165 152 15);}
-alerts alert.red {color: rgba(255,255,255,1);background: rgb(175 59 59);}
-alerts alertt.blue {color: rgba(255,255,255,1);background: rgb(35, 134, 221);}
-alerts alert.dark {color: rgba(255,255,255,1);background: rgb(24, 31, 39)}
-alerts alert.light {color: rgb(29, 29, 29);background: rgb(218, 218, 218)}
-
-alerts alert dismiss {
-	display: flex;
-	flex: 0 0 25px;
-	justify-content: center;
-	font-size: 1.2em;
-	cursor: pointer;
-	opacity: 0.7;
-	transition: opacity 100ms ease-in-out;
-}
-
-alerts alert dismiss:hover {opacity: 1;}
-
 .section {padding: 13px 0px 15px 5px;width: 100%;clear: both;}
 .section.border {border-bottom:1px solid rgba(0, 0, 0, 0.3);margin-bottom: 10px}
 .section.border.light {border-bottom:1px solid rgba(255, 255, 255, 0.15);}
@@ -264,61 +230,9 @@ button.medium,.button.medium {
 	padding: 10px;
 }
 
-button.blue,.button.blue {color: #f8f8f8;background: #0085D3;}
-button.blue:hover,.button.blue:hover {background: #0392e6;}
-button.blue:active,.button.blue:active {background: #0076bb;}
-
-button.green,.button.green {color: #f8f8f8;background: #77A74B;}
-button.green:hover,.button.green:hover {background: #87bd55;}
-button.green:active,.button.green:active {background: #719e47;}
-
-button.red,.button.red {color: #f8f8f8;background: #A93D2F;}
-button.red:hover,.button.red:hover {background: #bf4434;}
-button.red:active,.button.red:active {background: #98372a;}
-
-button.orange,.button.orange {color: #f8f8f8;background: #F2711C;}
-button.orange:hover,.button.orange:hover {background: #f97f2e;}
-button.orange:active,.button.orange:active {background: #de6819;}
-
-button.yellow,.button.yellow {color: #f8f8f8;background: #dcc620;}
-button.yellow:hover,.button.yellow:hover {background: #ecd524;}
-button.yellow:active,.button.yellow:active {background: #d4bf1e;}
-
-button.beer,.button.beer {color: #333;background: #e3bf1b;}
-button.beer:hover,.button.beer:hover {background: #b19515;}
-button.beer:active,.button.beer:active {background: #b19515;}
-
-button.brown,.button.brown {color: #f8f8f8;background: #503515;}
-button.brown:hover,.button.brown:hover {background: #633e12;}
-button.brown:active,.button.brown:active {background: #724a1b;}
-
 button.darkwood,.button.darkwood {color: #f8f8f8; background: #383131}
 button.darkwood:hover,.button.darkwood:hover {background: #3f362e;}
 button.darkwood:active,.button.darkwood:active {background: #2f2b2b}
-
-button.purple,.button.purple {color: #f8f8f8;background: #436;}
-button.purple:hover,.button.purple:hover {background: #584384;}
-button.purple:active,.button.purple:active {background: #382b54;}
-
-button.purple.atomic,.button.purple.atomic {color: #f8f8f8; background: #333544}
-button.purple.atomic:hover,.button.purple.atomic:hover {background: #4e4562;}
-button.purple.atomic:active,.button.purple.atomic:active {background: #436;}
-
-button.gray,.button.gray {color: #f8f8f8;background: #767676;}
-button.gray:hover,.button.gray:hover {background: #909090;}
-button.gray:active,.button.gray:active {background: #585858;}
-
-button.grey,.button.grey {color: #717171;background: #d0d0d0;}
-button.grey:hover,.button.grey:hover {background: #bbbbbb;}
-button.grey:active,.button.grey:active {background: #e2e2e2;}
-
-button.black,.button.black {color: #f8f8f8;background: #222;}
-button.black:hover,.button.black:hover {background: #464646;}
-button.black:active,.button.black:active {background: #111;}
-
-button.white,.button.white {color: #333;background: #ffffff;}
-button.white:hover,.button.white:hover {background: #eaeaea;}
-button.white:active,.button.white:active {background: #ffffff;}
 
 button.disabled,.button.disabled {color: #949494;background: #d0d0d0;cursor: not-allowed;}
 button.disabled:hover,.button.disabled:hover {color: #949494 !important;background: #d0d0d0 !important;}
@@ -326,32 +240,6 @@ button.disabled:hover,.button.disabled:hover {color: #949494 !important;backgrou
 button.no-action,.button.no-action {cursor: default !important;}
 button.no-action:hover,.button.no-action:hover {background: inherit !important}
 button.no-action:active,.button.no-action:active {background: inherit !important}
-
-button.outline.thick,.button.outline.thick {border-width: 2px;}
-
-button.outline.blue,.button.outline.blue {color: #f8f8f8;background: none;border: 1px solid #0085D3;}
-button.outline.blue:hover,.button.outline.blue:hover {background: #0085D3;}
-button.outline.blue:active,.button.outline.blue:active {background: #0076bb;}
-
-button.outline.green,.button.outline.green {color: #f8f8f8;background: none;border: 1px solid #77A74B;}
-button.outline.green:hover,.button.outline.green:hover {background: #77A74B;}
-button.outline.green:active,.button.outline.green:active {background: #719e47;}
-
-button.outline.red,.button.outline.red {color: #f8f8f8;background: none;border: 1px solid #A93D2F}
-button.outline.red:hover,.button.outline.red:hover {background: #A93D2F;}
-button.outline.red:active,.button.outline.red:active {background: #98372a;}
-
-button.outline.purple,.button.outline.purple {color: #f8f8f8;background: none;border: 1px solid #436}
-button.outline.purple:hover,.button.outline.purple:hover {background: #436;}
-button.outline.purple:active,.button.outline.purple:active {background: #584384;}
-
-button.outline.purple.atomic,.button.outline.purple.atomic {color: #f8f8f8; background: none;border: 1px solid #333544}
-button.outline.purple.atomic:hover,.button.outline.purple.atomic:hover {background: #333544;}
-button.outline.purple.atomic:active,.button.outline.purple.atomic:active {background: #4e4562;}
-
-button.outline.gray,.button.outline.gray {color: #f8f8f8;background: none;border: 1px solid #767676}
-button.outline.gray:hover,.button.outline.gray:hover {background: #767676;}
-button.outline.gray:active,.button.outline.gray:active {background: #585858;}
 
 button.loading:before,.button.loading:before {
 	position: absolute;
@@ -427,152 +315,6 @@ button.icon[class*="icon-right"].button.icon i,.button.icon[class*="icon-right"]
 	box-shadow: 1px 0 0 0 transparent inset;
 }
 
-.progress-bar {
-	width: 100%;
-	height: 24.5px;
-	border: none;
-	background: #DCDCDC;
-	margin: 5px 0px 5px 0px;
-}
-.progress-bar.dark {background: rgba(0, 0, 0, 0.15);}
-
-.progress-bar.dark {background: rgb(35, 39, 42) !important;}
-.progress-bar.purple {background: rgb(35, 39, 42) !important;}
-
-.container[class*="dark"] > .progress-bar {background: rgb(35, 39, 42) !important;}
-.content[class*="dark"] > .progress-bar {background: rgb(35, 39, 42) !important;}
-.container[class*="purple"] > .progress-bar {background: rgb(35, 39, 42) !important;}
-.content[class*="purple"] > .progress-bar {background: rgb(35, 39, 42) !important;}
-
-.progress-bar.tiny {
-	height: 6px;
-}
-
-.progress-bar.small {
-	height: 13px;
-}
-
-.progress-bar.large {
-	height: 40px;
-}
-
-.progress-bar.huge {
-	height: 63px;
-}
-
-.progress-bar > .bar {
-	width: 0;
-	height: 100%;
-	background: #4c4c4c;
-	-moz-animation-name: expandProgress;
-	-moz-animation-iteration-count: 1;
-	-moz-animation-timing-function: ease-in-out;
-	-moz-animation-duration: 1s;
-	-webkit-animation-name: expandProgress;
-	-webkit-animation-iteration-count: 1;
-	-webkit-animation-timing-function: ease-in-out;
-	-webkit-animation-duration: 1s;
-	animation-name: expandProgress;
-	animation-iteration-count: 1;
-	animation-timing-function: ease-in-out;
-	animation-duration: 1s;
-}
-
-.progress-bar > .bar > .progress {
-	font-size: 13px;
-	color: rgba(255, 255, 255, 0.9);
-	text-shadow: none;
-	font-weight: 500;
-	text-align: right;
-	padding: 0px 8px 0px 8px;
-	position: relative;
-	top: 5px;
-	/*text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.55)*/
-}
-
-.progress-bar.tiny > .bar > .progress {
-	display: none;
-}
-
-.progress-bar.small > .bar > .progress {
-	font-size: 10px;
-	top: 1px;
-	position: relative;
-}
-
-.progress-bar.large > .bar > .progress {
-	font-size: 17px;
-	top: 10px;
-	position: relative;
-}
-
-.progress-bar.huge > .bar > .progress {
-	font-size: 22px;
-	top: 20px;
-	position: relative;
-	padding-right: 15px;
-}
-
-.dropitleft {
-	-moz-animation-name: dropItLikeItsHotLeft;
-	-moz-animation-iteration-count: 1;
-	-moz-animation-timing-function: ease-in-out;
-	-moz-animation-duration: 0.6s;
-
-	-webkit-animation-name: dropItLikeItsHotLeft;
-	-webkit-animation-iteration-count: 1;
-	-webkit-animation-timing-function: ease-in-out;
-	-webkit-animation-duration: 0.6s;
-
-	animation-name: dropItLikeItsHotLeft;
-	animation-iteration-count: 1;
-	animation-timing-function: ease-in-out;
-	animation-duration: 0.6s;
-}
-
-@-moz-keyframes dropItLikeItsHotLeft {
-	0% {-moz-transform: translateX(-30px);opacity: 0;}
-	100% {-moz-transform: translateX(0);opacity: 1;}
-}
-@-webkit-keyframes dropItLikeItsHotLeft {
-	0% {-webkit-transform: translateX(-30px);opacity: 0;}
-	100% {-webkit-transform: translateX(0);opacity: 1;}
-}
-@keyframes dropItLikeItsHotLeft {
-	0% {transform: translateX(-30px);opacity: 0;}
-	100% {transform: translateX(0);opacity: 1;}
-}
-
-.dropitright {
-	-moz-animation-name: dropItLikeItsHotRight;
-	-moz-animation-iteration-count: 1;
-	-moz-animation-timing-function: ease-in-out;
-	-moz-animation-duration: 0.6s;
-
-	-webkit-animation-name: dropItLikeItsHotRight;
-	-webkit-animation-iteration-count: 1;
-	-webkit-animation-timing-function: ease-in-out;
-	-webkit-animation-duration: 0.6s;
-
-	animation-name: dropItLikeItsHotLeft;
-	animation-iteration-count: 1;
-	animation-timing-function: ease-in-out;
-	animation-duration: 0.6s;
-}
-
-@-moz-keyframes dropItLikeItsHotRight {
-	0% {-moz-transform: translateX(30px);opacity: 0;}
-	100% {-moz-transform: translateX(0);opacity: 1;}
-}
-@-webkit-keyframes dropItLikeItsHotRight {
-	0% {-webkit-transform: translateX(30px);opacity: 0;}
-	100% {-webkit-transform: translateX(0);opacity: 1;}
-}
-@keyframes dropItLikeItsHotRight {
-	0% {transform: translateX(30px);opacity: 0;}
-	100% {transform: translateX(0);opacity: 1;}
-}
-
 .dropitdown {
 	-moz-animation-name: dropItLikeItsHotDown;
 	-moz-animation-iteration-count: 1;
@@ -607,23 +349,6 @@ button.icon[class*="icon-right"].button.icon i,.button.icon[class*="icon-right"]
 	animation-duration: 1.5s;
 }
 
-.dropitdownfast {
-	-moz-animation-name: dropItLikeItsHotDown;
-	-moz-animation-iteration-count: 1;
-	-moz-animation-timing-function: ease-in-out;
-	-moz-animation-duration: 0.2s;
-
-	-webkit-animation-name: dropItLikeItsHotDown;
-	-webkit-animation-iteration-count: 1;
-	-webkit-animation-timing-function: ease-in-out;
-	-webkit-animation-duration: 0.2s;
-
-	animation-name: dropItLikeItsHotDown;
-	animation-iteration-count: 1;
-	animation-timing-function: ease-in-out;
-	animation-duration: 0.2s;
-}
-
 @-moz-keyframes dropItLikeItsHotDown {
 	0% {-moz-transform: translateY(-10px);opacity: 0;}
 	100% {-moz-transform: translateY(0);opacity: 1;}
@@ -637,16 +362,6 @@ button.icon[class*="icon-right"].button.icon i,.button.icon[class*="icon-right"]
 	100% {transform: translateY(0);opacity: 1;}
 }
 
-
-@-moz-keyframes expandProgress {
-	0% {width:0;}
-}
-@-webkit-keyframes expandProgress {
-	0% {width:0;}
-}
-@keyframes expandProgress {
-	0% {width:0;}
-}
 
 .fadein {
 	opacity:0;  /* make things invisible upon start */
@@ -721,32 +436,6 @@ button.icon[class*="icon-right"].button.icon i,.button.icon[class*="icon-right"]
 
 
 
-@media only screen and (max-device-width:1595px),only screen and (max-width:1595px) {
-
-}
-
-@media only screen and (max-device-width:1490px),only screen and (max-width:1490px) {
-}
-
-@media only screen and (max-device-width:1280px),only screen and (max-width:1280px) {
-
-}
-
-@media only screen and (max-device-width:1125px),only screen and (max-width:1125px) {
-}
-
-@media only screen and (max-device-width:1015px),only screen and (max-width:1015px) {
-}
-
-@media only screen and (max-device-width:951px),only screen and (max-width:951px) {
-}
-
-@media only screen and (max-device-width:850px),only screen and (max-width:850px) {
-}
-
 @media only screen and (max-device-width:625px),only screen and (max-width:625px) {
 	.button.collapse {width:100%;margin: 10px 0px !important;clear: both;}
-}
-
-@media only screen and (max-device-width:420px),only screen and (max-width:471px) {
 }
