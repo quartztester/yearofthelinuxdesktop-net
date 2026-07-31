@@ -167,10 +167,11 @@
     </script>
 </head>
 <body class="lcd_void">
-    <menu_button onclick="sidebarmenu()">
-        <i class='bx bx-menu'></i>
-    </menu_button>
-    <sidebar class="sidebar">
+    <a href="#top" class="skip-link">Skip to content</a>
+    <button class="menu-button" onclick="sidebarmenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-sidebar">
+        <i class='bx bx-menu' aria-hidden="true"></i>
+    </button>
+    <sidebar class="sidebar" id="site-sidebar" role="navigation" aria-label="Site sections">
         <nav_title>
             <a href="https://yearofthelinuxdesktop.net">Year of the Linux Desktop</a>
             <span>A Certified Mike Project. <br><span class="dropitdown slow color winblows">I use Arch, btw</span></span>

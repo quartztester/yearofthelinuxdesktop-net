@@ -3,16 +3,19 @@ function sidebarmenu() {
 		let computedSidebar = window.getComputedStyle(sidebar);
 		let maincontent = document.getElementsByClassName('main-content')[0];
 		let computedMaincontent = window.getComputedStyle(maincontent);
+		let menuButton = document.querySelector('.menu-button');
 
 		if (computedSidebar.display === 'none') {
 				sidebar.classList.toggle('showflex');
 				sidebar.classList.toggle('fadeinfast');
 				document.getElementsByClassName('main-content')[0].classList.toggle('hide');
+				if (menuButton) menuButton.setAttribute('aria-expanded', 'true');
 		} else {
-				
+
 				if (computedMaincontent.display === 'none') {
 					sidebar.classList.toggle('showflex');
 					document.getElementsByClassName('main-content')[0].classList.toggle('hide');
+					if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
 				}
 		}
 }

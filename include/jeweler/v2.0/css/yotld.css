@@ -634,9 +634,10 @@ button i,
 	flex: 2 1;
 }
 
-menu_button {
+.menu-button {
 	display: none;
 	font-size: 44px;
+	font-family: inherit;
 	cursor: pointer;
 	position: fixed;
 	top: 10px;
@@ -648,6 +649,47 @@ menu_button {
 	box-shadow: 0px 0px 7px black;
 	color: rgba(var(--terminal), 1);
 	z-index: 9999;
+}
+
+.skip-link {
+	position: fixed;
+	top: 10px;
+	left: 10px;
+	z-index: 10000;
+	padding: 8px 16px;
+	background: rgba(var(--void), 1);
+	color: rgba(var(--terminal), 1);
+	border: 1px solid rgba(var(--starfield), 1);
+	border-radius: 4px;
+	box-shadow: 0px 0px 7px black;
+	/* visually hidden until focused */
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+	clip: auto;
+	clip-path: none;
+	width: auto;
+	height: auto;
+	overflow: visible;
+	white-space: normal;
+}
+
+/* visible keyboard focus indicator (base.css strips outlines on text inputs) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible,
+input[type]:focus-visible {
+	outline: 2px solid rgb(var(--terminal));
+	outline-offset: 2px;
 }
 
 /* SIDEBAR AND NAVIGATION */
@@ -1398,7 +1440,7 @@ footer a:hover {
 		margin-right: 85px;
 	}
 
-	menu_button {
+	.menu-button {
 		display: flex;
 	}
 }
@@ -1452,7 +1494,26 @@ footer a:hover {
 		display: none !important;
 	}
 
-	menu_button {
+	.menu-button {
 		right: 15px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.fadein,
+	.fadeinfast,
+	.dropitdown,
+	.dropitdown.slow {
+		animation: none !important;
+	}
+
+	*,
+	*::before,
+	*::after {
+		transition-duration: 0.01ms !important;
+	}
+
+	.main-content {
+		scroll-behavior: auto;
 	}
 }
