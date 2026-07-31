@@ -21,12 +21,150 @@
     <meta property="og:url" content="https://yearofthelinuxdesktop.net">
     <meta property="og:title" content="Year of the Linux Desktop">
     <meta property="og:site_name" content="Year of the Linux Desktop">
-    <meta property="og:description" content="Is Linux Desktop Prime Time ready?">
-    <meta name="description" content="Is Linux Desktop Prime Time ready?">
+    <meta property="og:description" content="A practical guide to switching to Linux: desktop environments, distro picks, gaming, app alternatives, and the current state of the Linux desktop.">
+    <meta name="description" content="A practical guide to switching to Linux: desktop environments, distro picks, gaming, app alternatives, and the current state of the Linux desktop.">
 
     <meta property="og:locale" content="en-US">
+    <link rel="canonical" href="https://yearofthelinuxdesktop.net">
     <link rel="icon" href="include/img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="include/img/apple-touch-icon.png">
     <title>Year of the Linux Desktop</title>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Why would I want to switch to Linux?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Let's get this out of the way first: Use the Operating System and Software you want to use and makes you happy. - Probably Bob Ross - Mike That said, check out Why section on the Switch to Linux Guide"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Bazzite is immutable? What is an immutable distro and is it better?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An immutable distro, aka an Atomic distro is one where the base install, by default, read-only, can not be modified, and updates as images or snapshots. They go by different names too: immutable, atomic, image-based, OSTree."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "I heard Linux is unstable. I don't want to have to troubleshoot my PC",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Linux isn't unstable, quite the opposite. What can be unstable is certain configurations and how apps integrate into the desktop setup. Additionally niche or device specific hardware can be unsupported, such as media keys or fingerprint scanners on laptops."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why isn't my favorite app on Linux?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The developer of it doesn't build their app for Linux. Developers have to put in effort, small or big, to support a different OS with different APIs for rendering, hardware acceleration, sound, window decoration, packaging, and build tooling. Every OS has apps unique to it."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Should I dual boot?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If you have multiple drives and can dedicate Linux and Windows to their own drives, sure! But on the SAME DRIVE? I REALLY do not recommend it. There is a non-zero chance that Windows will mess up your boot partition making Windows the only OS that can boot until fixed."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Should I use an AMD, NVIDIA, or Intel Graphics Card on Linux?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The easiest and best time you will have using Linux, especially for gaming, will be on an AMD Radeon GPU. Intel and AMD have very well integrated open-source GPU drivers that simply just work and get installed easily."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is Linux free for me? Like $0 free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Almost all Linux Distros are free (as in free beer) to download and use. There are commercial/enterprise or paid Linux distros though. There's nothing stopping a person or company from charging for their Linux OS Distro. Typically they cost money for Commercial Tech Support."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "If there's Linux distros that cost money, aren't those better?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, not really. All paid Commercial/Enterprise Linux Distros are based from upstream Distros. So they are essentially the same but usually older with a versioned release, meaning they're more stable from testing and lack of update changes."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why is Ubuntu missing so much on these lists? Isn't it the most popular?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ubuntu is the most popular. It's the most well known. But that doesn't make it good. In my opinion, Ubuntu used to be the best Distro back in the day. It was one of the few that worked and it was as up-to-date as you could get before using Arch."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why is something marked as ADVANCED?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is something that is complex to use and isn't easy for the average user to use or learn. This is usually something like a command line tool (CLI), a terminal CLI app, or a tiling Window Manager."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Are these recommendations biased?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, but that bias comes from experience and research. Feel free to experiment and research on your own though."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Are you making money on this site?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely not. There's no ads, no affiliate links, no sponsorships, no products or courses or books to shill. Just pure passion of interest. And passion still costs me a bit of money. But this site is pure HTML + CSS I wrote myself and that costs almost nothing to host."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "I'm a Linux user and I don't like these desktop / distro recommendations",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "First off, that's not a question. Second, too bad. They're not for you. These are recommendations for new Linux users switching from Windows, not for you. From experience and research, these setups would provide an ideal experience for newcomers to intermediate users."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long did it take you to make this site?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Over 2.5 weeks. Maybe around 140 hours."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Are you an Arch shill?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. I use Arch, btw"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Are you a KDE shill?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maybe. I use KDE, btw"
+            }
+        }
+    ]
+}
+    </script>
 </head>
 <body class="lcd_void">
     <menu_button onclick="sidebarmenu()">
@@ -419,8 +557,13 @@
 
                     <details class="space-top">
                         <summary><span><i class='bxl bx-twitter-x' ></i> DHH with Chrome on Linux</span></summary>
-                        <content class="flex align-center">
-                            <blockquote class="twitter-tweet" data-dnt="true" data-theme="dark"><p lang="en" dir="ltr">How is it impossible that Chrome on Linux is so much faster than Chrome on Windows with the <a href="https://twitter.com/FrameworkPuter?ref_src=twsrc%5Etfw">@FrameworkPuter</a>? Fastest score I could get under Windows was ~340. This is nuts speed. M2 fast. From a Ryzen AMD 7040! <a href="https://t.co/rdsMqnjeal">pic.twitter.com/rdsMqnjeal</a></p>&mdash; DHH (@dhh) <a href="https://twitter.com/dhh/status/1762236855729394140?ref_src=twsrc%5Etfw">February 26, 2024</a></blockquote> <script async src="https://platform.twitter.com/widgets.js"></script>
+                        <content>
+                            <quote>
+                                <message>
+                                    How is it impossible that Chrome on Linux is so much faster than Chrome on Windows with the @FrameworkPuter? Fastest score I could get under Windows was ~340. This is nuts speed. M2 fast. From a Ryzen AMD 7040!
+                                </message>
+                                <by>- <a href="https://twitter.com/dhh/status/1762236855729394140" target="_blank" rel="noopener">DHH (@dhh)</a></by>
+                            </quote>
                         </content>
                     </details>
                 </li>
