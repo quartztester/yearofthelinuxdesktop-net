@@ -17,10 +17,6 @@ function sidebarmenu() {
 		}
 }
 
-function hide() {
-		document.getElementsByClassName('alert')[0].classList.toggle('hide');
-};
-
 let copy = (textId) => {
 	const text = document.getElementById(textId).value;
 	navigator.clipboard.writeText(text)
@@ -50,8 +46,8 @@ function scrollToActive() {
 document.addEventListener("DOMContentLoaded", function () {
 	// Assume this is your scroll container (the main content area)
 	const mainContent = document.querySelector('.main-content');
-	const sections = mainContent.querySelectorAll("section");
 	const navLinks = document.querySelectorAll("nav a");
+	const subNavLinks = document.querySelectorAll("nav .subnav a");
 
 	const observerOptions = {
 		root: mainContent, // set the scroll container as the root
@@ -64,92 +60,34 @@ document.addEventListener("DOMContentLoaded", function () {
 		const visibleEntries = entries.filter(entry => entry.isIntersecting);
 
 		if (visibleEntries.length) {
-			// Determine the most visible section by comparing intersection ratios.
-			const mostVisible = visibleEntries.reduce((prev, curr) =>
-				(curr.intersectionRatio > prev.intersectionRatio ? curr : prev)
-			);
-			const activeId = mostVisible.target.getAttribute("id");
+			// Sections drive the top-level nav links; box-tables and dividers drive the subnav links.
+			const groups = [
+				{ entries: visibleEntries.filter(entry => entry.target.tagName === 'SECTION'), links: navLinks },
+				{ entries: visibleEntries.filter(entry => entry.target.tagName !== 'SECTION'), links: subNavLinks }
+			];
 
-			navLinks.forEach(link => {
-				link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
+			groups.forEach(group => {
+				if (!group.entries.length) {
+					return;
+				}
+				// Determine the most visible target by comparing intersection ratios.
+				const mostVisible = group.entries.reduce((prev, curr) =>
+					(curr.intersectionRatio > prev.intersectionRatio ? curr : prev)
+				);
+				const activeId = mostVisible.target.getAttribute("id");
+
+				group.links.forEach(link => {
+					link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
+				});
+				if (group.links === subNavLinks) {
+					setTimeout(scrollToActive, 50);
+				}
 			});
 		}
 	}, observerOptions);
 
-	// Start observing each section within the main content
-	sections.forEach(section => {
-		observer.observe(section);
-	});
-});
-
-document.addEventListener("DOMContentLoaded", function () {
-	// Assume this is your scroll container (the main content area)
-	const mainContent = document.querySelector('.main-content');
-	const sections = mainContent.querySelectorAll("box-table");
-	const navLinks = document.querySelectorAll("nav .subnav a");
-
-	const observerOptions = {
-		root: mainContent, // set the scroll container as the root
-		rootMargin: '0px 0px -70% 0px', // adjust as needed
-		threshold: 0
-	};
-
-	const observer = new IntersectionObserver((entries) => {
-		// Filter out entries that are not intersecting
-		const visibleEntries = entries.filter(entry => entry.isIntersecting);
-
-		if (visibleEntries.length) {
-			// Determine the most visible section by comparing intersection ratios.
-			const mostVisible = visibleEntries.reduce((prev, curr) =>
-				(curr.intersectionRatio > prev.intersectionRatio ? curr : prev)
-			);
-			const activeId = mostVisible.target.getAttribute("id");
-
-			navLinks.forEach(link => {
-				link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
-			});
-			setTimeout(scrollToActive, 50);
-		}
-	}, observerOptions);
-
-	// Start observing each section within the main content
-	sections.forEach(section => {
-		observer.observe(section);
-	});
-});
-
-document.addEventListener("DOMContentLoaded", function () {
-	// Assume this is your scroll container (the main content area)
-	const mainContent = document.querySelector('.main-content');
-	const sections = mainContent.querySelectorAll(".divider");
-	const navLinks = document.querySelectorAll("nav .subnav a");
-
-	const observerOptions = {
-		root: mainContent, // set the scroll container as the root
-		rootMargin: '0px 0px -70% 0px', // adjust as needed
-		threshold: 0
-	};
-
-	const observer = new IntersectionObserver((entries) => {
-		// Filter out entries that are not intersecting
-		const visibleEntries = entries.filter(entry => entry.isIntersecting);
-
-		if (visibleEntries.length) {
-			// Determine the most visible section by comparing intersection ratios.
-			const mostVisible = visibleEntries.reduce((prev, curr) =>
-				(curr.intersectionRatio > prev.intersectionRatio ? curr : prev)
-			);
-			const activeId = mostVisible.target.getAttribute("id");
-
-			navLinks.forEach(link => {
-				link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
-			});
-			setTimeout(scrollToActive, 50);
-		}
-	}, observerOptions);
-
-	// Start observing each section within the main content
-	sections.forEach(section => {
+	// Start observing each section, box-table, and divider within the main content
+	mainContent.querySelectorAll("section, box-table, .divider").forEach(section => {
 		observer.observe(section);
 	});
 });
@@ -177,7 +115,31 @@ document.addEventListener("DOMContentLoaded", function () {
       var div = document.createElement('div');
       div.setAttribute('data-id', videoId);
       var thumbNode = document.createElement('img');
-      thumbNode.src = 'https://i.ytimg.com/vi_webp/ID/maxresdefault.webp'.replace('ID', videoId);
+      // Poster fallback chain: some videos have no maxres thumbnail, so degrade
+      // to hqdefault.jpg and then mqdefault.jpg. YouTube answers a missing
+      // thumbnail with HTTP 404 *and* a decodable 120x90 placeholder body,
+      // which the browser renders without firing onerror — so the chain also
+      // advances when the loaded image is placeholder-sized.
+      let thumbUrls = [
+        'https://i.ytimg.com/vi_webp/ID/maxresdefault.webp'.replace('ID', videoId),
+        'https://i.ytimg.com/vi/ID/hqdefault.jpg'.replace('ID', videoId),
+        'https://i.ytimg.com/vi/ID/mqdefault.jpg'.replace('ID', videoId)
+      ];
+      thumbNode.onerror = thumbNode.onload = function (event) {
+        // 'this' is the img that fired the event (thumbNode is a shared 'var'
+        // across loop iterations, so the handler must not close over it).
+        if (event.type === 'load' && this.naturalWidth > 120) {
+          // Real poster loaded — keep it and stop the chain.
+          this.onerror = this.onload = null;
+          return;
+        }
+        if (thumbUrls.length) {
+          this.src = thumbUrls.shift();
+        } else {
+          this.onerror = this.onload = null;
+        }
+      };
+      thumbNode.src = thumbUrls.shift();
       div.appendChild(thumbNode);
       var playButton = document.createElement('div');
       playButton.setAttribute('class', 'play');
