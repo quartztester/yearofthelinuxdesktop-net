@@ -143,7 +143,34 @@
       ],
       "flatpak_id": "io.github.OpenToonz",
       "website": "https://opentoonz.github.io/e/"
+    },
+    {
+      "type": "app",
+      "name": "Aseprite",
+      "name_color": "winblows",
+      "detail": "Pixel Art Editor",
+      "icon": "include/img/icons/apps/aseprite.avif",
+      "tags": [
+        {
+          "text": "Paid"
+        },
+        {
+          "text": "Pixel Art"
+        },
+        {
+          "text": "Animated Sprites"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.aseprite.org/"
+      },
+      "website": "https://www.aseprite.org"
     }
   ],
-  "notes_html": "                        <p>Krita is a painting app most artists are already using on Windows and macOS. It's actually fantastic and cross-platform.</p>\n                        <p>Pixelorama is for 2D pixel art and sprites and animating sprites.</p>\n                        <p>GIMP is good for image editing but it's poor for drawing compared to Krita.</p>"
+  "notes_html": "                        <p>Krita is a painting app most artists are already using on Windows and macOS. It's actually fantastic and cross-platform.</p>\n                        <p>Pixelorama is for 2D pixel art and sprites and animating sprites. Aseprite is the paid industry-standard alternative for pixel art.</p>\n                        <p>GIMP is good for image editing but it's poor for drawing compared to Krita.</p>"
 }

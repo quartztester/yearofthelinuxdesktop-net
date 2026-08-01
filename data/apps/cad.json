@@ -186,7 +186,97 @@
       ],
       "flatpak_id": "org.librecad.librecad",
       "website": "https://librecad.org"
+    },
+    {
+      "type": "app",
+      "name": "OpenSCAD",
+      "name_color": "terminal",
+      "detail": "Code-Based CAD",
+      "icon": "include/img/icons/apps/openscad.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "3D Modeling"
+        },
+        {
+          "text": "Programmatic"
+        }
+      ],
+      "flatpak_id": "org.openscad.OpenSCAD",
+      "website": "https://openscad.org"
+    },
+    {
+      "type": "app",
+      "name": "SolveSpace",
+      "name_color": "loonix",
+      "detail": "Lightweight Parametric CAD",
+      "icon": "include/img/icons/apps/solvespace.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "Parametric"
+        },
+        {
+          "text": "3D Modeling"
+        }
+      ],
+      "flatpak_id": "com.solvespace.SolveSpace",
+      "website": "https://solvespace.com"
+    },
+    {
+      "type": "app",
+      "name": "QCAD",
+      "name_color": "halt",
+      "detail": "2D CAD - Community Edition",
+      "icon": "include/img/icons/apps/qcad.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "CAD"
+        },
+        {
+          "text": "2D Drafting"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.qcad.org/en/download"
+      },
+      "website": "https://www.qcad.org"
+    },
+    {
+      "type": "app",
+      "name": "Horizon EDA",
+      "name_color": "neutron",
+      "detail": "PCB Design Suite",
+      "icon": "include/img/icons/apps/horizoneda.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "Electronics and PCB CAD"
+        }
+      ],
+      "flatpak_id": "org.horizon_eda.HorizonEDA",
+      "website": "https://horizon-eda.org"
     }
   ],
-  "notes_html": "                        <p>Notes To-Do</p>"
+  "notes_html": "                        <p>OpenSCAD is CAD for programmers — you write code instead of drawing. QCAD and LibreCAD cover 2D drafting, while Horizon EDA and KiCad handle PCB design.</p>"
 }

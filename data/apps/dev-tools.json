@@ -83,7 +83,109 @@
       "flatpak_id": "io.podman_desktop.PodmanDesktop",
       "slug": "podman",
       "website": "https://podman-desktop.io/"
+    },
+    {
+      "type": "app",
+      "name": "Bruno",
+      "name_color": "halt",
+      "detail": "API Client",
+      "icon": "include/img/icons/apps/bruno.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "Postman Alternative"
+        },
+        {
+          "text": "Offline-First"
+        }
+      ],
+      "flatpak_id": "com.usebruno.Bruno",
+      "website": "https://www.usebruno.com"
+    },
+    {
+      "type": "app",
+      "name": "Gittyup",
+      "name_color": "loonix",
+      "detail": "Git GUI",
+      "icon": "include/img/icons/apps/gittyup.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "com.github.Murmele.Gittyup",
+      "website": "https://murmele.github.io/Gittyup/"
+    },
+    {
+      "type": "app",
+      "name": "Meld",
+      "name_color": "terminal",
+      "detail": "Diff & Merge Tool",
+      "icon": "include/img/icons/apps/meld.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "org.gnome.meld",
+      "website": "https://meldmerge.org"
+    },
+    {
+      "type": "app",
+      "name": "DBeaver Community",
+      "name_color": "winblows",
+      "detail": "Database GUI",
+      "icon": "include/img/icons/apps/dbeaver.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "SQL"
+        },
+        {
+          "text": "Multi-Database"
+        }
+      ],
+      "flatpak_id": "io.dbeaver.DBeaverCommunity",
+      "website": "https://dbeaver.io"
+    },
+    {
+      "type": "app",
+      "name": "Beekeeper Studio",
+      "name_color": "firefox",
+      "detail": "Database GUI",
+      "icon": "include/img/icons/apps/beekeeper.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "SQL"
+        }
+      ],
+      "flatpak_id": "io.beekeeperstudio.Studio",
+      "website": "https://www.beekeeperstudio.io"
+    },
+    {
+      "type": "app",
+      "name": "Wireshark",
+      "name_color": "neutron",
+      "detail": "Packet Analyzer",
+      "icon": "include/img/icons/apps/wireshark.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "Network Analysis"
+        }
+      ],
+      "flatpak_id": "org.wireshark.Wireshark",
+      "website": "https://www.wireshark.org"
     }
   ],
-  "notes_html": "                        <p>Notes To-Do</p>"
+  "notes_html": "                        <p>Bruno is the open-source Postman alternative that stores your API collections as plain files you can commit to git. DBeaver Community and Beekeeper Studio cover most database GUI needs.</p>"
 }

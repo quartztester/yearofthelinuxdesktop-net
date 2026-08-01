@@ -303,7 +303,105 @@
       "icon": "include/img/icons/apps/mousam.avif",
       "flatpak_id": "io.github.amit9838.mousam",
       "website": "https://amit9838.github.io/mousam/"
+    },
+    {
+      "type": "app",
+      "name": "Gear Lever",
+      "name_color": "neutron",
+      "detail": "AppImage Manager",
+      "icon": "include/img/icons/apps/gearlever.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "AppImage Manager"
+        }
+      ],
+      "flatpak_id": "it.mijorus.gearlever",
+      "website": "https://mijorus.it/projects/gearlever/"
+    },
+    {
+      "type": "app",
+      "name": "Pika Backup",
+      "name_color": "winblows",
+      "detail": "Backup Manager",
+      "icon": "include/img/icons/apps/pikabackup.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "BorgBackup"
+        },
+        {
+          "text": "Encrypted Backups"
+        }
+      ],
+      "flatpak_id": "org.gnome.World.PikaBackup",
+      "website": "https://apps.gnome.org/PikaBackup/"
+    },
+    {
+      "type": "app",
+      "name": "CPU-X",
+      "name_color": "halt",
+      "detail": "CPU-Z Alternative",
+      "icon": "include/img/icons/apps/cpux.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "System Info"
+        }
+      ],
+      "flatpak_id": "io.github.thetumultuousunicornofdarkness.cpu-x",
+      "website": "https://thetumultuousunicornofdarkness.github.io/CPU-X/"
+    },
+    {
+      "type": "app",
+      "name": "PeaZip",
+      "name_color": "loonix",
+      "detail": "Archive Manager",
+      "icon": "include/img/icons/apps/peazip.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "7-Zip Alternative"
+        }
+      ],
+      "flatpak_id": "io.github.peazip.PeaZip",
+      "website": "https://peazip.github.io"
+    },
+    {
+      "type": "app",
+      "name": "HardInfo2",
+      "name_color": "firefox",
+      "detail": "System Info & Benchmark",
+      "icon": "include/img/icons/apps/hardinfo2.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "System Info"
+        },
+        {
+          "text": "Benchmarks"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/lpereira/hardinfo2/releases"
+      },
+      "website": "https://github.com/lpereira/hardinfo2"
     }
   ],
-  "notes_html": "                        <p>Notes To-Do</p>"
+  "notes_html": "                        <p>Gear Lever makes AppImages behave like properly installed apps with menu entries and updates. Pika Backup is a simple front-end for BorgBackup with encrypted, deduplicated backups.</p>"
 }
