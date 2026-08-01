@@ -4,7 +4,7 @@
 - **Review date:** 2026-07-30 · **Implementation completed:** 2026-08-01 (branch `dev`, pending merge to `master`)
 - **Scope:** content, structure, code, assets, performance, SEO, external links, editing workflow
 - **Subject:** single-file site — `index.html` (10,146 lines at review time, ~640KB source, ~62KB compressed on the wire behind Cloudflare/HTTP/2), CSS/JS/images under `include/`
-- **Status:** ✅ **All P0/P1/P2 items DONE; Part 2 build system IMPLEMENTED (in Go).** Remaining: merge + deploy, one content decision (COSMIC tag), owner review of app-suggestion placeholders, and recurring freshness cycles. See **Implementation status** below.
+- **Status:** ✅ **All P0/P1/P2 items DONE; Part 2 build system IMPLEMENTED (in Go).** Remaining: merge + deploy, one content decision (COSMIC tag), and recurring freshness cycles. See **Implementation status** below.
 
 **Executive summary (post-implementation update, 2026-08-01).** Every fix and improvement this review called for has landed on the `dev` branch. All P0 breakages are fixed (wrong anchors, 404 YouTube poster, dead outbound links, mobile-CSS overlap; the dead analytics endpoint was repaired server-side by the owner — `u.servers.moe/script.js` returns 200 again, re-verified 2026-08-01). All P1 quick wins are done (typo sweep, duplicate ids, `rel="noopener"`, pinch-zoom restored, ~2.6MB of dead assets removed). All P2 improvement passes are done: images lazy-load, boxicons are self-hosted, Oxygen ships as woff2 with `font-display: swap`, the tweet embed is a native quote, the accessibility pass (real menu button, skip link, focus-visible, reduced motion) and SEO pass (meta, canonical, robots.txt, sitemap.xml, FAQ JSON-LD) landed, and the two "Section Needs More Work" areas are finished (features table expanded to 17 rows, Modularity rewritten, Custom Disk Setup and Partitioning guide written). The Part 2 editing system is fully implemented — **in Go (stdlib only), not the python3 the spec described** — and now generates every box-table section of the site (8 marker pairs, 417 entries) from JSON under `data/`, with build/extract/validate/`--external-links`/export tooling, round-trip byte gates, and passing tests. What remains is deployment and a small list of owner decisions — see Implementation status → Remaining / deferred. The original review text is preserved below with per-item status annotations.
 
@@ -75,7 +75,7 @@ Final state: **8 GENERATED marker pairs** (`STATE`, `DESKTOPS`, `DISTROS`, `GAMI
 1. **Merge `dev` → `master` + deploy** — with the owner for review. Everything above is on `dev` only.
 2. **P3-1 recurring freshness review** — DEFERRED to the owner as a recurring calendar task (first cycle effectively done in `d530b7a`).
 3. **COSMIC status-tag decision (owner)** — the refresh changed ALPHA→BETA (`d530b7a`), but verification found COSMIC actually shipped **1.0 STABLE on 2025-12-11**. Decide: keep the BETA tag or drop the status tag entirely (and update the legend entry if all ALPHA/BETA tags go).
-4. **App-suggestion placeholders (owner review)** — four tables still carry To-Do placeholders awaiting the owner's app-suggestion list: `apps-password-managers` ("To-Do, section needs more items"), `apps-utilities`, `apps-cad`, `apps-dev-tools` ("Notes To-Do") — placeholders now live in `data/apps/*.json` (`notes_html`).
+4. ~~App-suggestion placeholders~~ — ✅ **DONE `03b4c7a`** — 21 apps added across `password-managers` (Secrets, Buttercup, Proton Pass, Enpass, Vaultwarden), `utilities` (Gear Lever, Pika Backup, CPU-X, PeaZip, HardInfo2), `cad` (OpenSCAD, SolveSpace, QCAD, Horizon EDA), `dev-tools` (Bruno, Gittyup, Meld, DBeaver, Beekeeper Studio, Wireshark), `drawing` (Aseprite); all To-Do placeholders replaced with real notes. (Podman Desktop and Pixelorama were already present.) Export: 438 entries.
 5. **Optional: subset the boxicons fonts** — the full 3.0.8 font sets (basic/filled/brands, ttf+woff+woff2) are self-hosted as of `6c1f7b5`; subsetting to the used glyphs would save size but is not required.
 6. **Absorb the hand-written Guide/Why/FAQ prose regions into the generator?** — ❌ **WON'T DO, by design.** Those regions are prose, not box-tables; they stay hand-written. Only the marker-delimited regions are generated.
 
@@ -612,7 +612,7 @@ The original 18-step plan was executed essentially in order. Where the plan text
 
 Post-plan additions (not in the original 18 steps): `validate --external-links` checker (`47aa36b`); content refresh batch with 4 new apps — Graphite, FogPanther, OpenToonz, Helium (`d530b7a`); `export` command + `data/README.md` data contract for the future installer app (`dea08dd`).
 
-**Remaining work** — see **Implementation status → Remaining / deferred** (top of this document): merge `dev`→`master` + deploy, P3-1 calendar, COSMIC tag decision, app-suggestion placeholders, optional boxicons subsetting, and the explicit won't-do (generating the prose regions).
+**Remaining work** — see **Implementation status → Remaining / deferred** (top of this document): merge `dev`→`master` + deploy, P3-1 calendar, COSMIC tag decision, optional boxicons subsetting, and the explicit won't-do (generating the prose regions).
 
 ---
 
