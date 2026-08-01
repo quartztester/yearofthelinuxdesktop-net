@@ -1288,21 +1288,21 @@
                             <p>A partition is just a slice of your disk. Linux installs typically use a few of them: a small <strong>EFI partition</strong> (the boot files your PC needs to start), a <strong>root</strong> partition (<code>/</code>, the OS and all your programs and files), and historically a <strong>home</strong> partition (<code>/home</code>, your user data) and a <strong>swap</strong> partition (overflow space for when your RAM fills up).</p>
 
                             <p><strong class="color winblows">Recommended default for a modern Linux install:</strong></p>
-                            <ul>
+                            <ol>
                                 <li>A modest <strong>EFI partition</strong>: about <code>1GB</code>, formatted <code>FAT32</code>, mounted at <code>/boot/efi</code></li>
                                 <li>One big <strong><code>Btrfs</code> root partition</strong> (<code>/</code>) using the rest of the disk</li>
                                 <li><strong>No swap partition.</strong> If you ever actually need swap (most people won't), a swap file can be added later on the running system without repartitioning anything.</li>
-                            </ul>
+                            </ol>
 
                             <p><strong class="color nebula">The alternative:</strong> a decent-sized root partition plus a separate <code>/home</code> partition, so your user data survives a reinstall of the OS. It's a classic setup, but here's the catch: on modern Linux your apps don't all live in <code>/home</code>. System Flatpaks install to <code>/var/lib/flatpak</code> and Snaps to <code>/var/lib/snapd</code>, and both of those are on the <strong>root</strong> partition. So a big chunk of your disk usage lands on root anyway. If you do split, size root generously, or honestly just use the single-big-root default above.</p>
 
                             <div class="divider"></div>
 
                             <p><strong class="color terminal">In the Calamares installer</strong> (used by CachyOS, EndeavourOS, Manjaro, Garuda, and friends):</p>
-                            <ul>
+                            <ol>
                                 <li>The <strong>"Erase disk"</strong> automatic mode already does basically this layout for you: an EFI partition plus one big root partition (pick <code>Btrfs</code> if it asks which filesystem to use). This is the easy correct answer.</li>
                                 <li>If you want to do it by hand, choose <strong>Manual partitioning</strong> and: create a <code>~1GB</code> <code>FAT32</code> partition with the <code>boot</code> and <code>esp</code> flags, mounted at <code>/boot/efi</code>. Then create one <code>Btrfs</code> partition with the rest of the disk, mounted at <code>/</code>. No swap. That's it, you're done.</li>
-                            </ul>
+                            </ol>
 
                             <p><strong class="color firefox">Fedora family (Fedora, Bazzite):</strong> Current Fedora versions use the newer web-based Anaconda installer (older releases and Bazzite use the classic Anaconda installer, not Calamares). Either way, just take the automatic/default disk option. Fedora's default layout is a <code>Btrfs</code> volume split into <code>@</code> (system) and <code>@home</code> (your data) subvolumes, which gets you the "separate home" benefit without needing a separate partition. On Bazzite specifically, stick to the automatic path, the OS is an immutable image and manages itself.</p>
 
