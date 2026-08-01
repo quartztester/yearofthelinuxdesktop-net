@@ -1449,10 +1449,42 @@ footer a:hover {
 	only screen and (max-width: 750px) {
 	.main-content {
 		align-items: normal;
+		scroll-padding-top: 110px;
 	}
 
 	items tags {
 		flex: 2 1;
+	}
+
+	/* Mobile item rows: wrap instead of overflowing both edges */
+	box-table items item {
+		flex-wrap: wrap;
+		justify-content: flex-start;
+	}
+	box-table items item item-meta {
+		flex: 1 1 auto;
+		margin-right: 0;
+	}
+	box-table items item tags {
+		flex: 1 1 100%;
+		flex-flow: wrap !important;
+		margin-top: 8px;
+	}
+	box-table items item .button.small {
+		flex: 0 0 auto;
+		margin: 8px 0 0 auto;
+	}
+	box-table items item pre-x {
+		display: none !important;
+	}
+	box-table box-meta {
+		flex-wrap: wrap;
+	}
+	box-table box-meta name {
+		flex: 1 1 55%;
+	}
+	box-table box-meta .button.small {
+		white-space: nowrap;
 	}
 
 	.iframe-video {
