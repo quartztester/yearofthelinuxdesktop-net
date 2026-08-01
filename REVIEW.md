@@ -72,7 +72,7 @@ Final state: **8 GENERATED marker pairs** (`STATE`, `DESKTOPS`, `DISTROS`, `GAMI
 
 ## Remaining / deferred
 
-1. **Merge `dev` → `master` + deploy** — with the owner for review. Everything above is on `dev` only.
+1. ~~Merge `dev` → `master` + deploy~~ — ✅ **DONE 2026-08-01** — merged and pushed to `master`; the live site deploys from the web server's cron `git pull` of the repo.
 2. **P3-1 recurring freshness review** — DEFERRED to the owner as a recurring calendar task (first cycle effectively done in `d530b7a`).
 3. **COSMIC status-tag decision (owner)** — the refresh changed ALPHA→BETA (`d530b7a`), but verification found COSMIC actually shipped **1.0 STABLE on 2025-12-11**. Decide: keep the BETA tag or drop the status tag entirely (and update the legend entry if all ALPHA/BETA tags go).
 4. ~~App-suggestion placeholders~~ — ✅ **DONE `03b4c7a`** — 21 apps added across `password-managers` (Secrets, Buttercup, Proton Pass, Enpass, Vaultwarden), `utilities` (Gear Lever, Pika Backup, CPU-X, PeaZip, HardInfo2), `cad` (OpenSCAD, SolveSpace, QCAD, Horizon EDA), `dev-tools` (Bruno, Gittyup, Meld, DBeaver, Beekeeper Studio, Wireshark), `drawing` (Aseprite); all To-Do placeholders replaced with real notes. (Podman Desktop and Pixelorama were already present.) Export: 438 entries.
