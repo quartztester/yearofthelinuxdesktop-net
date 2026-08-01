@@ -184,7 +184,7 @@
           "pre_x_color": "firefox",
           "tags": [
             {
-              "text": "ALPHA STATUS",
+              "text": "BETA STATUS",
               "class": "bg hollow firefox",
               "icon": "bxf bx-alert-triangle"
             },

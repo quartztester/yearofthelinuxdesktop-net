@@ -82,6 +82,37 @@
         "href": "https://vectr.com/design/"
       },
       "website": "https://vectr.com"
+    },
+    {
+      "type": "app",
+      "name": "Graphite",
+      "name_color": "neutron",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/graphite.avif",
+      "tags": [
+        {
+          "text": "Web App",
+          "class": "bg hollow loonix",
+          "icon": "bx bx-globe"
+        },
+        {
+          "text": "ALPHA STATUS",
+          "class": "bg hollow firefox",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Node Based Procedural"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://editor.graphite.art/"
+      },
+      "website": "https://graphite.art"
     }
   ],
   "notes_html": "                        <p>Inkscape has changed a lot over the years to be a nice vector illustration editor. But I still think it needs a bit more work to match Affinity Designer. There's a reason I bought the Affinity Suite for my Mac.</p>\n                        <p>Boxy SVG looks to be great for SVG editing work for web designers, icons, and logo creation. It's free to use when you install the Flatpak. The online web app version requires a subscription.</p>"

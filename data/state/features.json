@@ -18,7 +18,7 @@
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
+      "icon": "bxf bx-check-circle color terminal",
       "name": "Raytracing - AMD",
       "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
@@ -32,7 +32,7 @@
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
+      "icon": "bxf bx-check-circle color terminal",
       "name": "Raytracing - Intel",
       "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
@@ -46,7 +46,7 @@
     },
     {
       "type": "status",
-      "icon": "bxf bx-minus-circle color loonix",
+      "icon": "bxf bx-check-circle color terminal",
       "name": "NVIDIA DLSS",
       "name_color": "neutron",
       "detail": "NVIDIA Game Upscaling"
@@ -64,8 +64,62 @@
       "name": "Wayland - Global Hotkeys",
       "name_color": "neutron",
       "detail": "Use global hotkeys for apps"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color terminal",
+      "name": "NVIDIA on Wayland",
+      "name_color": "neutron",
+      "detail": "NVIDIA GPUs on Wayland Sessions"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "Fractional Scaling",
+      "name_color": "neutron",
+      "detail": "Fractional Display Scaling on Wayland"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "Secure Boot",
+      "name_color": "neutron",
+      "detail": "UEFI Secure Boot with Linux"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color terminal",
+      "name": "Full Disk Encryption",
+      "name_color": "neutron",
+      "detail": "LUKS Disk Encryption"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "Fingerprint Login",
+      "name_color": "neutron",
+      "detail": "Fingerprint Reader Login (fprintd)"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "HDR Gaming",
+      "name_color": "neutron",
+      "detail": "HDR in Games (Gamescope/Proton)"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-minus-circle color loonix",
+      "name": "Wayland - Color Management",
+      "name_color": "neutron",
+      "detail": "Color Management Protocol on Wayland"
+    },
+    {
+      "type": "status",
+      "icon": "bxf bx-check-circle color winblows",
+      "name": "Android Apps - Waydroid",
+      "name_color": "neutron",
+      "detail": "Run Android Apps via Waydroid"
     }
-  ],
-  "notes_title": "",
-  "notes_html": "                        \u003cnotices\u003e\n                            \u003cnotice class=\"warn\"\u003e\n                                \u003cheading\u003e\u003ci class='bxf bx-alert-triangle' \u003e\u003c/i\u003e Section Needs More Work\u003c/heading\u003e\n                                \u003ccontent\u003eInformation is incomplete at the moment and figuring out what matters for this list is going to take time.\u003c/content\u003e\n                            \u003c/notice\u003e\n                        \u003c/notices\u003e"
+  ]
 }

@@ -231,6 +231,35 @@
         "state": "unavailable"
       },
       "website": "https://ladybird.org/"
+    },
+    {
+      "type": "app",
+      "name": "Helium",
+      "name_color": "winblows",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/helium.avif",
+      "tags": [
+        {
+          "text": "BETA STATUS",
+          "class": "bg hollow firefox",
+          "icon": "bxf bx-alert-triangle"
+        },
+        {
+          "text": "Chromium"
+        },
+        {
+          "text": "Ad \u0026 Tracker Blocking"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://helium.computer/download"
+      },
+      "website": "https://helium.computer"
     }
   ],
   "notes_html": "                        <p>I love Vivaldi. It's a power user's dream browser. Zen is a fork of Firefox with a minimalist UI. Base Chromium is fine but it is missing some things included in other Chromium-based browsers.</p>\n                        <p>Ladybird is only here for respect to the game - Not meant for you to consider in it's state.</p>\n                        <p>I highlighted in red the browsers that are company services tied and privacy invasive.</p>"

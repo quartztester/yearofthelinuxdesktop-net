@@ -164,7 +164,7 @@
           "icon": "include/img/COSMIC/cosmic.avif",
           "tags": [
             {
-              "text": "ALPHA STATUS",
+              "text": "BETA STATUS",
               "class": "bg hollow firefox",
               "icon": "bxf bx-alert-triangle"
             },

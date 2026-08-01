@@ -126,6 +126,23 @@
       "flatpak_id": "com.github.PintaProject.Pinta",
       "slug": "pinta-2",
       "website": "https://www.pinta-project.com"
+    },
+    {
+      "type": "app",
+      "name": "OpenToonz",
+      "name_color": "terminal",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/opentoonz.avif",
+      "tags": [
+        {
+          "text": "2D Animation"
+        },
+        {
+          "text": "Studio Ghibli's Toonz"
+        }
+      ],
+      "flatpak_id": "io.github.OpenToonz",
+      "website": "https://opentoonz.github.io/e/"
     }
   ],
   "notes_html": "                        <p>Krita is a painting app most artists are already using on Windows and macOS. It's actually fantastic and cross-platform.</p>\n                        <p>Pixelorama is for 2D pixel art and sprites and animating sprites.</p>\n                        <p>GIMP is good for image editing but it's poor for drawing compared to Krita.</p>"
