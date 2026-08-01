@@ -14,6 +14,7 @@ import (
 	"os"
 	"regexp"
 	"strings"
+	"time"
 )
 
 var (
@@ -365,7 +366,17 @@ func cmdBuild(args []string) int {
 	stdout := fs.Bool("stdout", false, "print rendered HTML to stdout")
 	rt := fs.Bool("round-trip", false, "byte-compare rendered tables against index.html source blocks")
 	verbose := fs.Bool("v", false, "with --round-trip: print every deviation hunk")
+	dateFlag := fs.String("date", "", "override the 'Updated:' date (YYYY-MM-DD); also stamps even when content is unchanged")
 	fs.parse()
+
+	buildDate := time.Now()
+	if *dateFlag != "" {
+		parsed, err := time.Parse("2006-01-02", *dateFlag)
+		if err != nil {
+			return fatal(fmt.Errorf("--date: %v", err))
+		}
+		buildDate = parsed
+	}
 
 	root, err := findRoot()
 	if err != nil {
@@ -561,6 +572,18 @@ func cmdBuild(args []string) int {
 			return fatal(err)
 		}
 	}
+	// stamp the "Updated:" date whenever the build writes index.html
+	// (an explicit --date forces a stamp even when content is unchanged)
+	stamped := false
+	if newText != indexText || *dateFlag != "" {
+		var ok bool
+		newText, ok = stampUpdatedDate(newText, buildDate)
+		if !ok {
+			fmt.Println("build: warning: <updated><date> element not found; date not stamped")
+		} else {
+			stamped = true
+		}
+	}
 	if newText == indexText {
 		fmt.Printf("build: index.html already up to date (%s)\n", summary)
 		return 0
@@ -577,6 +600,10 @@ func cmdBuild(args []string) int {
 		}
 		return 1
 	}
-	fmt.Printf("build: index.html updated (%s)\n", summary)
+	if stamped {
+		fmt.Printf("build: index.html updated (%s); Updated: %s\n", summary, formatSiteDate(buildDate))
+	} else {
+		fmt.Printf("build: index.html updated (%s)\n", summary)
+	}
 	return 0
 }

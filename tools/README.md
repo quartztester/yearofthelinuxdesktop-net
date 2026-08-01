@@ -125,6 +125,10 @@ Palette: `winblows terminal halt firefox loonix nebula neutron`. Tag classes:
 
 ```
 go run ./tools build                    # render + splice into index.html + validate
+                                        #   (also stamps the "Updated:" date at the top
+                                        #    of the page to today whenever it writes)
+go run ./tools build --date 2026-08-01  # override the stamped date; forces the stamp
+                                        #   even when content is unchanged
 go run ./tools build --check            # validate only, write nothing (pre-commit)
 go run ./tools build --only web-browsers --stdout   # render one apps table
 go run ./tools build --round-trip [-v]  # byte-diff all tables + regions vs index.html
