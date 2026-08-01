@@ -5,6 +5,7 @@ package main
 //	go run ./tools build [--check] [--only slug] [--stdout] [--round-trip]
 //	go run ./tools extract <table-id>... | --all | --list [--dir out]
 //	go run ./tools validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
+//	go run ./tools export [--out path]
 //
 // python3-free port of the original Python toolchain (tools/*.py, removed).
 
@@ -24,6 +25,7 @@ Usage:
   go run ./tools build [--check] [--only slug] [--stdout] [--round-trip]
   go run ./tools extract <table-id>... | --all | --list [--dir out]
   go run ./tools validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
+  go run ./tools export [--out path]
 
 Commands:
   build     render data/apps/*.json, validate, and splice into index.html
@@ -31,6 +33,8 @@ Commands:
   extract   ONE-TIME migration: parse box-table HTML from index.html to JSON
   validate  data-schema + rendered-HTML + whole-document checks
             (--external-links: probe all external http(s) links instead)
+  export    aggregate all data dirs into one JSON document for external
+            consumers (schema: data/README.md; default stdout)
 `
 
 // flagSet wraps flag.FlagSet with silent error handling (we print our own).
@@ -67,6 +71,8 @@ func main() {
 		code = cmdExtract(os.Args[2:])
 	case "validate":
 		code = cmdValidate(os.Args[2:])
+	case "export":
+		code = cmdExport(os.Args[2:])
 	default:
 		fmt.Print(usage)
 		code = 2

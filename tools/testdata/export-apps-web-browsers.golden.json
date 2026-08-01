@@ -1,0 +1,283 @@
+{
+  "id": "apps/web-browsers",
+  "name": "Web Browsers",
+  "entries": [
+    {
+      "slug": "vivaldi",
+      "name": "Vivaldi",
+      "detail": "Source Available",
+      "website": "https://vivaldi.com",
+      "icon": "include/img/icons/apps/vivaldi.avif",
+      "flatpak_id": "com.vivaldi.Vivaldi",
+      "appstream": "appstream://com.vivaldi.Vivaldi",
+      "tags": [
+        "RECOMMENDED",
+        "Mike's Pick",
+        "Chromium"
+      ],
+      "recommended": true,
+      "mikes_pick": true,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": [
+        "the_mike_way",
+        "all_recommended"
+      ]
+    },
+    {
+      "slug": "brave",
+      "name": "Brave",
+      "detail": "Open Source",
+      "website": "https://brave.com",
+      "icon": "include/img/icons/apps/brave.avif",
+      "flatpak_id": "com.brave.Browser",
+      "appstream": "appstream://com.brave.Browser",
+      "tags": [
+        "RECOMMENDED",
+        "Chromium"
+      ],
+      "recommended": true,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": [
+        "all_recommended"
+      ]
+    },
+    {
+      "slug": "firefox",
+      "name": "Firefox",
+      "detail": "Open Source",
+      "website": "https://firefox.com",
+      "icon": "include/img/icons/apps/firefox.avif",
+      "flatpak_id": "org.mozilla.firefox",
+      "appstream": "appstream://org.mozilla.firefox",
+      "tags": [
+        "RECOMMENDED",
+        "Firefox"
+      ],
+      "recommended": true,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": [
+        "all_recommended"
+      ]
+    },
+    {
+      "slug": "zen",
+      "name": "Zen",
+      "detail": "Open Source",
+      "website": "https://zen-browser.app",
+      "icon": "include/img/icons/apps/zen.avif",
+      "flatpak_id": "app.zen_browser.zen",
+      "appstream": "appstream://app.zen_browser.zen",
+      "tags": [
+        "BETA STATUS",
+        "Firefox",
+        "Minimalist UI"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": true,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "floorp",
+      "name": "Floorp",
+      "detail": "Open Source",
+      "website": "https://floorp.app/",
+      "icon": "include/img/icons/apps/floorp.avif",
+      "flatpak_id": "one.ablaze.floorp",
+      "appstream": "appstream://one.ablaze.floorp",
+      "tags": [
+        "Firefox"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "chrome",
+      "name": "Chrome",
+      "detail": "Freeware",
+      "website": "https://www.google.com/chrome/",
+      "icon": "include/img/icons/apps/chrome.avif",
+      "flatpak_id": "com.google.Chrome",
+      "appstream": "appstream://com.google.Chrome",
+      "tags": [
+        "Chromium",
+        "Google Services"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "edge",
+      "name": "Edge",
+      "detail": "Freeware",
+      "website": "https://www.microsoft.com/en-us/edge/",
+      "icon": "include/img/icons/apps/edge.avif",
+      "flatpak_id": "com.microsoft.Edge",
+      "appstream": "appstream://com.microsoft.Edge",
+      "tags": [
+        "Chromium",
+        "Microsoft Services"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "librewolf",
+      "name": "LibreWolf",
+      "detail": "Open Source",
+      "website": "https://librewolf.net",
+      "icon": "include/img/icons/apps/librewolf.avif",
+      "flatpak_id": "io.gitlab.librewolf-community",
+      "appstream": "appstream://io.gitlab.librewolf-community",
+      "tags": [
+        "Firefox"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "ungoogled-chromium",
+      "name": "Ungoogled Chromium",
+      "detail": "Open Source",
+      "website": "https://github.com/ungoogled-software/ungoogled-chromium",
+      "icon": "include/img/icons/apps/ungoogled-chromium.avif",
+      "flatpak_id": "io.github.ungoogled_software.ungoogled_chromium",
+      "appstream": "appstream://io.github.ungoogled_software.ungoogled_chromium",
+      "tags": [
+        "Chromium"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "chromium",
+      "name": "Chromium",
+      "detail": "Open Source",
+      "website": "https://www.chromium.org/getting-involved/download-chromium/",
+      "icon": "include/img/icons/apps/chromium.avif",
+      "flatpak_id": "org.chromium.Chromium",
+      "appstream": "appstream://org.chromium.Chromium",
+      "tags": [
+        "Chromium"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "opera",
+      "name": "Opera",
+      "detail": "Freeware",
+      "website": "https://www.opera.com/opera",
+      "icon": "include/img/icons/apps/opera.avif",
+      "flatpak_id": "com.opera.Opera",
+      "appstream": "appstream://com.opera.Opera",
+      "tags": [
+        "NOT RECOMMENDED",
+        "Chromium",
+        "Otello Ad Services"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "ladybird",
+      "name": "Ladybird",
+      "detail": "Open Source",
+      "website": "https://ladybird.org/",
+      "icon": "include/img/icons/apps/ladybird.avif",
+      "tags": [
+        "NOT RECOMMENDED",
+        "LibWeb",
+        "Compile from Git"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": true,
+      "sets": []
+    },
+    {
+      "slug": "helium",
+      "name": "Helium",
+      "detail": "Open Source",
+      "website": "https://helium.computer",
+      "icon": "include/img/icons/apps/helium.avif",
+      "tags": [
+        "BETA STATUS",
+        "Chromium",
+        "Ad & Tracker Blocking"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": true,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    }
+  ]
+}
