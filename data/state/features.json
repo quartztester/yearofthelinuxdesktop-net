@@ -1,125 +1,199 @@
 {
   "name": "State of Linux Desktop Features",
+  "class": "features",
   "back_to_top": false,
   "items": [
     {
+      "type": "heading",
+      "text": "Fully Works",
+      "color": "terminal"
+    },
+    {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "HDR",
       "name_color": "neutron",
       "detail": "HDR Display Support"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
-      "name": "Variable Refresh Rate",
-      "name_color": "neutron",
-      "detail": "VRR, Freesync, GSYNC Display Support"
-    },
-    {
-      "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "Raytracing - AMD",
       "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "Raytracing - NVIDIA",
       "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "Raytracing - Intel",
       "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "AMD FSR",
       "name_color": "neutron",
       "detail": "AMD Game Upscaling"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "NVIDIA DLSS",
       "name_color": "neutron",
-      "detail": "NVIDIA Game Upscaling"
+      "detail": "NVIDIA Game Upscaling & Frame Generation"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "Wayland - Screen Capture",
       "name_color": "neutron",
       "detail": "Stream and Capture on Wayland"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "Wayland - Global Hotkeys",
       "name_color": "neutron",
       "detail": "Use global hotkeys for apps"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "NVIDIA on Wayland",
       "name_color": "neutron",
       "detail": "NVIDIA GPUs on Wayland Sessions"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
-      "name": "Fractional Scaling",
-      "name_color": "neutron",
-      "detail": "Fractional Display Scaling on Wayland"
-    },
-    {
-      "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
-      "name": "Secure Boot",
-      "name_color": "neutron",
-      "detail": "UEFI Secure Boot with Linux"
-    },
-    {
-      "type": "status",
-      "icon": "bxf bx-check-circle color terminal",
+      "status": "works",
       "name": "Full Disk Encryption",
       "name_color": "neutron",
       "detail": "LUKS Disk Encryption"
     },
     {
+      "type": "heading",
+      "text": "Works — Needs More Development",
+      "color": "winblows",
+      "divider": true
+    },
+    {
       "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
+      "status": "partial",
+      "name": "Variable Refresh Rate",
+      "name_color": "neutron",
+      "detail": "VRR, Freesync, GSYNC Display Support",
+      "note": "Solid on KDE Plasma and most Wayland compositors; GNOME keeps it behind an opt-in flag; X11 sessions are spotty.",
+      "sources": [
+        {
+          "text": "Arch Wiki",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-link",
+          "href": "https://wiki.archlinux.org/title/Variable_refresh_rate"
+        }
+      ],
+      "checked": "2026-08"
+    },
+    {
+      "type": "status",
+      "status": "partial",
+      "name": "Fractional Scaling",
+      "name_color": "neutron",
+      "detail": "Fractional Display Scaling on Wayland",
+      "note": "Works on Wayland in KDE Plasma and GNOME; X11 sessions rely on hacky workarounds.",
+      "checked": "2026-08"
+    },
+    {
+      "type": "status",
+      "status": "partial",
+      "name": "Secure Boot",
+      "name_color": "neutron",
+      "detail": "UEFI Secure Boot with Linux",
+      "note": "Works out of the box on Ubuntu, Fedora and friends via shim; on Arch-likes you enroll your own keys with sbctl.",
+      "sources": [
+        {
+          "text": "Arch Wiki",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-link",
+          "href": "https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot"
+        }
+      ],
+      "checked": "2026-08"
+    },
+    {
+      "type": "status",
+      "status": "partial",
       "name": "Fingerprint Login",
       "name_color": "neutron",
-      "detail": "Fingerprint Reader Login (fprintd)"
+      "detail": "Fingerprint Reader Login (fprintd)",
+      "note": "Works well on supported readers (most ThinkPad/Dell/Framework sensors); check the supported-device list before buying.",
+      "sources": [
+        {
+          "text": "Supported Devices",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-link",
+          "href": "https://fprint.freedesktop.org/supported-devices.html"
+        }
+      ],
+      "checked": "2026-08"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
+      "status": "partial",
       "name": "HDR Gaming",
       "name_color": "neutron",
-      "detail": "HDR in Games (Gamescope/Proton)"
+      "detail": "HDR in Games (Gamescope/Proton)",
+      "note": "Works through Gamescope on HDR-capable Wayland desktops like KDE Plasma; per-game setup can still be fiddly.",
+      "sources": [
+        {
+          "text": "Arch Wiki",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-link",
+          "href": "https://wiki.archlinux.org/title/HDR_monitor_support"
+        }
+      ],
+      "checked": "2026-08"
     },
     {
       "type": "status",
-      "icon": "bxf bx-minus-circle color loonix",
+      "status": "partial",
       "name": "Wayland - Color Management",
       "name_color": "neutron",
-      "detail": "Color Management Protocol on Wayland"
+      "detail": "Color Management Protocol on Wayland",
+      "note": "Big progress: the color-management-v1 protocol is merged and KDE Plasma, GNOME and Mesa have landed support — app adoption is the remaining gap.",
+      "sources": [
+        {
+          "text": "Protocol",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-link",
+          "href": "https://wayland.app/protocols/color-management-v1"
+        }
+      ],
+      "checked": "2026-08"
     },
     {
       "type": "status",
-      "icon": "bxf bx-check-circle color winblows",
+      "status": "partial",
       "name": "Android Apps - Waydroid",
       "name_color": "neutron",
-      "detail": "Run Android Apps via Waydroid"
+      "detail": "Run Android Apps via Waydroid",
+      "note": "Works on Wayland desktops with a manual setup step; Google Play certification needs extra hoop-jumping.",
+      "sources": [
+        {
+          "text": "Waydroid Docs",
+          "class": "bg hollow terminal",
+          "icon": "bx bx-link",
+          "href": "https://docs.waydro.id"
+        }
+      ],
+      "checked": "2026-08"
     }
   ]
 }

@@ -2,10 +2,31 @@
   "type": "gallery",
   "summary": "Hyprland",
   "table": {
-    "name": "Debian/Ubuntu Distros",
+    "name": "Hyprland Distros",
     "class": "nebula",
     "back_to_top": false,
     "items": [
+      {
+        "type": "app",
+        "name": "Omarchy",
+        "name_color": "nebula",
+        "detail": "Arch Based",
+        "icon": "include/img/icons/distros/omarchy.avif",
+        "tags": [
+          {
+            "text": "RECOMMENDED",
+            "class": "bg hollow winblows",
+            "icon": "bxf bx-star"
+          },
+          {
+            "text": "Opinionated Setup"
+          },
+          {
+            "text": "Latest Updates"
+          }
+        ],
+        "website": "https://omarchy.org"
+      },
       {
         "type": "app",
         "name": "CachyOS",

@@ -39,9 +39,9 @@
     },
     {
       "type": "app",
-      "name": "Cider 2",
+      "name": "Cider",
       "name_color": "halt",
-      "detail": "Proprietary - $3.49",
+      "detail": "Proprietary - v4 Early Access",
       "icon": "include/img/icons/apps/cider2.avif",
       "tags": [
         {
@@ -62,7 +62,7 @@
       "copy_box": {
         "state": "unavailable",
         "value": "pay for flatpak file",
-        "slug": "cider-2"
+        "slug": "cider"
       },
       "install": {
         "label": "Install",
@@ -72,7 +72,7 @@
     },
     {
       "type": "app",
-      "name": "Cider 1",
+      "name": "Cider OSS/Legacy",
       "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/cider1.avif",
@@ -299,7 +299,7 @@
           "text": "Phone Apps"
         }
       ],
-      "flatpak_id": "com.github.iwalton3.jellyfin-media-player",
+      "flatpak_id": "org.jellyfin.JellyfinDesktop",
       "slug": "jellyfin-2",
       "website": "https://jellyfin.org"
     },

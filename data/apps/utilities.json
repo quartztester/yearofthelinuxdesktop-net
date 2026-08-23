@@ -401,6 +401,74 @@
         "href": "https://github.com/lpereira/hardinfo2/releases"
       },
       "website": "https://github.com/lpereira/hardinfo2"
+    },
+    {
+      "type": "app",
+      "name": "MagicPods",
+      "name_color": "winblows",
+      "detail": "Proprietary - $2.99 on Steam",
+      "icon": "include/img/icons/apps/magicpods.avif",
+      "tags": [
+        {
+          "text": "AirPods"
+        },
+        {
+          "text": "Beats"
+        },
+        {
+          "text": "Galaxy Buds"
+        },
+        {
+          "text": "GUI"
+        },
+        {
+          "text": "Build from Source",
+          "href": "https://github.com/steam3d/MagicPodsCore"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "steam purchase (buildable from source)"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://store.steampowered.com/app/4486410/MagicPods_for_Linux/"
+      },
+      "website": "https://magicpods.app/linux/"
+    },
+    {
+      "type": "app",
+      "name": "Lockpicker",
+      "name_color": "nebula",
+      "detail": "Password Hash Recovery",
+      "icon": "include/img/icons/apps/lockpicker.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "Security"
+        }
+      ],
+      "flatpak_id": "se.sjoerd.lockpicker",
+      "website": "https://codeberg.org/sstendahl/Lockpicker/"
+    },
+    {
+      "type": "app",
+      "name": "SaveDesktop",
+      "name_color": "terminal",
+      "detail": "Desktop Config Backup",
+      "icon": "include/img/icons/apps/savedesktop.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "Backup"
+        }
+      ],
+      "flatpak_id": "io.github.vikdevelop.SaveDesktop",
+      "website": "https://vikdevelop.github.io/SaveDesktop"
     }
   ],
   "notes_html": "                        <p>Gear Lever makes AppImages behave like properly installed apps with menu entries and updates. Pika Backup is a simple front-end for BorgBackup with encrypted, deduplicated backups.</p>"

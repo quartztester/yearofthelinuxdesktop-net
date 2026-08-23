@@ -33,7 +33,7 @@ const (
 // "apps"/"gaming-apps" are table sections (loadSection); the rest are
 // section bodies (loadBody). Directories with no app entries (state today)
 // simply contribute no categories.
-var exportDirs = []string{"apps", "gaming-apps", "state", "gaming", "desktops", "distros", "resources"}
+var exportDirs = []string{"apps", "gaming-apps", "state", "gaming", "desktops", "distros", "resources", "hardware"}
 
 // ExportDoc is the top-level export document.
 type ExportDoc struct {

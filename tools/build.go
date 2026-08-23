@@ -382,6 +382,7 @@ func cmdBuild(args []string) int {
 	if err != nil {
 		return fatal(err)
 	}
+	setImgRoot(root)
 	section, tables, err := loadSection(root + "/data/apps")
 	if err != nil {
 		return fatal(err)
@@ -469,6 +470,15 @@ func cmdBuild(args []string) int {
 		return fatal(err)
 	}
 	tocHTML := strings.Join(renderTocItems(section, tables, 6), "\n")
+	// every rendered <img> must have resolved dimensions by now — an
+	// unsniffable image means the page reflows as it lazy-loads
+	if probs := imgSizeProblems(); len(probs) > 0 {
+		fmt.Printf("build: %d image(s) without resolvable dimensions:\n", len(probs))
+		for i, p := range probs {
+			fmt.Printf("  %2d. %s\n", i+1, p)
+		}
+		return 1
+	}
 	nRegionItems := 0
 	for _, rg := range regions {
 		for _, t := range bodyTables(rg.blocks) {

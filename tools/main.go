@@ -205,6 +205,7 @@ func cmdValidate(args []string) int {
 	if *external {
 		return cmdExternalLinks(root, *workers, *timeout)
 	}
+	setImgRoot(root)
 	failed := false
 	report := func(title string, problems []string) {
 		if len(problems) > 0 {
@@ -265,6 +266,7 @@ func cmdValidate(args []string) int {
 	if len(allTables) > 1 {
 		report("cross-section (slug uniqueness)", validateSection(allTables, root, false))
 	}
+	report("image dimensions", imgSizeProblems())
 	if *dataOnly {
 		if failed {
 			return 1

@@ -15,6 +15,14 @@ const indentUnit = "    "
 // palette is the set of theme color classes used across the site.
 var palette = []string{"winblows", "terminal", "halt", "firefox", "loonix", "nebula", "neutron"}
 
+// statusIcons maps a status enum value to its pre-status icon class.
+var statusIcons = map[string]string{
+	"works":   "bxf bx-check-circle color terminal",
+	"partial": "bxf bx-check-circle color winblows",
+	"dev":     "bxf bx-minus-circle color loonix",
+	"broken":  "bxf bx-x-circle color halt",
+}
+
 func ind(n int) string { return strings.Repeat(indentUnit, n) }
 
 var nonAlnum = regexp.MustCompile(`[^a-z0-9]+`)
@@ -47,7 +55,7 @@ func copyCommand(item *AppItem) string {
 }
 
 func imgLine(src string, n int) string {
-	return fmt.Sprintf(`%s<img loading="lazy" decoding="async" class="app-icon" alt="" src="%s">`, ind(n), src)
+	return fmt.Sprintf(`%s<img loading="lazy" decoding="async"%s class="app-icon" alt="" src="%s">`, ind(n), imgAttrs(src), src)
 }
 
 func renderTag(tag Tag, n int) string {
@@ -257,21 +265,39 @@ func renderBlock(block Block, n int, used map[string]string) ([]string, error) {
 		}, nil
 	case "status":
 		s := block.Status
+		icon := s.Icon
+		if icon == "" {
+			icon = statusIcons[s.Status]
+		}
 		nameCls := ""
 		if s.NameColor != "" {
 			nameCls = fmt.Sprintf(` class="color %s"`, s.NameColor)
 		}
-		return []string{
+		lines := []string{
 			ind(n) + "<item>",
-			fmt.Sprintf(`%s<pre-status><i class='%s'></i></pre-status>`, ind(n+1), s.Icon),
+			fmt.Sprintf(`%s<pre-status><i class='%s'></i></pre-status>`, ind(n+1), icon),
 			ind(n+1) + "<item-meta>",
 			fmt.Sprintf("%s<name%s>%s</name>", ind(n+2), nameCls, s.Name),
 			fmt.Sprintf("%s<detail>%s</detail>", ind(n+2), s.Detail),
-			ind(n+1) + "</item-meta>",
-			ind(n+1) + "<tags>",
-			ind(n+1) + "</tags>",
-			ind(n) + "</item>",
-		}, nil
+		}
+		if s.Note != "" {
+			lines = append(lines, fmt.Sprintf("%s<note>%s</note>", ind(n+2), s.Note))
+		}
+		lines = append(lines, ind(n+1)+"</item-meta>")
+		if len(s.Sources) == 0 && s.Checked == "" {
+			lines = append(lines, ind(n+1)+"<tags>", ind(n+1)+"</tags>")
+		} else {
+			lines = append(lines, ind(n+1)+"<tags>")
+			for _, src := range s.Sources {
+				lines = append(lines, renderTag(src, n+2))
+			}
+			if s.Checked != "" {
+				lines = append(lines, fmt.Sprintf(`%s<tag class="muted">checked %s</tag>`, ind(n+2), s.Checked))
+			}
+			lines = append(lines, ind(n+1)+"</tags>")
+		}
+		lines = append(lines, ind(n)+"</item>")
+		return lines, nil
 	}
 	return nil, fmt.Errorf("unknown block type %q", block.Type)
 }
@@ -388,7 +414,7 @@ func renderGallery(g *GalleryBlock, n int, used map[string]string) ([]string, er
 				ind(n+2)+"</video>")
 		}
 		for _, s := range g.Shots {
-			lines = append(lines, fmt.Sprintf(`%s<img loading="lazy" decoding="async" class="%s" src="%s" alt="%s">`, ind(n+2), s.Class, s.Src, s.Alt))
+			lines = append(lines, fmt.Sprintf(`%s<img loading="lazy" decoding="async"%s class="%s" src="%s" alt="%s">`, ind(n+2), imgAttrs(s.Src), s.Class, s.Src, s.Alt))
 		}
 		lines = append(lines, "")
 		lines = append(lines, ind(n+1)+"</content>")

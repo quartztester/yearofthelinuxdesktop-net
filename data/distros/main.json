@@ -129,10 +129,10 @@
     },
     {
       "type": "app",
-      "name": "CachyOS",
+      "name": "Omarchy",
       "detail": "Arch Family",
       "icon": "include/img/Hyprland/hyprland.avif",
-      "icon2": "include/img/icons/distros/cachyos.svg",
+      "icon2": "include/img/icons/distros/omarchy.avif",
       "pre_x": "Hyprland",
       "pre_x_color": "nebula",
       "tags": [
@@ -142,11 +142,6 @@
           "icon": "bxf bx-star"
         },
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
-        },
-        {
           "text": "Pre-Configured Hyprland",
           "class": "bg hollow nebula"
         },
@@ -154,7 +149,7 @@
           "text": "Latest Updates"
         }
       ],
-      "website": "https://cachyos.org"
+      "website": "https://omarchy.org"
     },
     {
       "type": "divider"

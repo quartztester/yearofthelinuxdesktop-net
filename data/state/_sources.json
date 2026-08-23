@@ -1,0 +1,86 @@
+{
+  "_comment": "AGENT-FACING WATCH FILE — not rendered, not loaded by the build (underscore-prefixed files are skipped by tools/data.go's loaders). How to refresh the State of Linux Desktop Features table: (1) for each entry below, open the watch URLs and skim recent activity/releases; (2) if the situation changed, edit data/state/features.json — set status (works|partial|dev|broken), update note/sources, and bump checked to YYYY-MM; (3) bump checked here too; (4) go run ./tools build. Keep notes one line, honest, and link primary sources only.",
+  "checked": "2026-08",
+  "features": {
+    "HDR": {
+      "status": "works",
+      "watch": [
+        "https://wiki.archlinux.org/title/HDR_monitor_support",
+        "https://wayland.app/protocols/color-management-v1"
+      ],
+      "note": "Display HDR works on KDE Plasma/Wayland; watch for GNOME default-on and game-scope-free paths."
+    },
+    "Variable Refresh Rate": {
+      "status": "partial",
+      "watch": [
+        "https://wiki.archlinux.org/title/Variable_refresh_rate",
+        "https://gitlab.gnome.org/GNOME/mutter/-/issues?q=variable+refresh"
+      ],
+      "note": "Promote to works when GNOME enables VRR by default (currently opt-in flag)."
+    },
+    "Fractional Scaling": {
+      "status": "partial",
+      "watch": [
+        "https://wiki.archlinux.org/title/HiDPI"
+      ],
+      "note": "Wayland-only in practice; X11 will never get this properly."
+    },
+    "Secure Boot": {
+      "status": "partial",
+      "watch": [
+        "https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot",
+        "https://wiki.ubuntu.com/UEFI/SecureBoot"
+      ],
+      "note": " shim-based distros fine; watch TPM-bound setups and UKI adoption (systemd-boot)."
+    },
+    "Fingerprint Login": {
+      "status": "partial",
+      "watch": [
+        "https://fprint.freedesktop.org/supported-devices.html",
+        "https://gitlab.freedesktop.org/libfprint/libfprint/-/issues"
+      ],
+      "note": "Driven by libfprint device support; re-check after big libfprint releases."
+    },
+    "HDR Gaming": {
+      "status": "partial",
+      "watch": [
+        "https://wiki.archlinux.org/title/HDR_monitor_support",
+        "https://github.com/ValveSoftware/gamescope/releases"
+      ],
+      "note": "Promote to works when HDR through Proton/Gamescope needs no per-game fiddling on KDE."
+    },
+    "Wayland - Color Management": {
+      "status": "partial",
+      "watch": [
+        "https://wayland.app/protocols/color-management-v1",
+        "https://gitlab.freedesktop.org/wayland/wayland-protocols",
+        "https://planet.kde.org"
+      ],
+      "note": "Protocol merged; KDE/GNOME/Mesa landed. Watch app adoption (browsers, darktable, video players)."
+    },
+    "Android Apps - Waydroid": {
+      "status": "partial",
+      "watch": [
+        "https://docs.waydro.id",
+        "https://github.com/waydroid/waydroid/releases"
+      ],
+      "note": "Watch for official Play-certified images; multi-window/integration polish."
+    },
+    "NVIDIA DLSS": {
+      "status": "works",
+      "watch": [
+        "https://github.com/NVIDIA/DLSS",
+        "https://www.gamingonlinux.com"
+      ],
+      "note": "Full parity incl. frame gen + multi frame gen via Proton; Vulkan-native; FSR 4 still DX12-only (translated under Proton)."
+    },
+    "AMD FSR": {
+      "status": "works",
+      "watch": [
+        "https://github.com/GPUOpen-LibrariesAndSDKs",
+        "https://www.gamingonlinux.com"
+      ],
+      "note": "FSR 1-3 API-agnostic; FSR 4 lacks native Vulkan (runs via Proton translation). Promote detail if FSR 4 gets official Vulkan."
+    }
+  }
+}

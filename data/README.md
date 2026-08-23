@@ -10,13 +10,21 @@ For build/validate commands and the toolchain layout, see
 
 ```
 data/apps/          # 29 Apps tables (web-browsers, office, …) + _section.json
-data/gaming-apps/   # 4 Gaming-apps tables + _section.json
+data/gaming-apps/   # 5 Gaming-apps tables + _section.json
 data/state/         # ease (bar table), features (status table), notice, raw
 data/gaming/        # gaming-desktops, gaming-distros tables
 data/desktops/      # main DE table + 6 gallery blocks (kde-plasma…hyprland)
 data/distros/       # main distro table + 5 family gallery blocks
 data/resources/     # the resources table (main.json)
+data/hardware/      # the hardware table (main.json)
 ```
+
+Files prefixed with `_` are never loaded by the build. `data/state/_sources.json`
+is the agent-facing watch list for the features table: per feature it records
+the current status, the URLs to re-check for news, and what change would move
+the needle. Agents updating `features.json` follow its `_comment` instructions,
+bump the `checked` stamps, and rebuild. Nothing from `_` files reaches the
+frontend.
 
 Each directory has a `_section.json` whose `order` array lists the table
 files (without `.json`) in page order. Two file shapes exist:
@@ -54,8 +62,11 @@ Discriminated by `"type"`:
   more `app` blocks (used for "Other Options" groups in desktops/distros).
 - **`"raw"`** — `{html}` passthrough.
 - **`"bar"`** — `{label, icon, color, percent}` ease-rating bar (state only).
-- **`"status"`** — `{icon, name, name_color?, detail}` feature-status row
-  (state only).
+- **`"status"`** — `{status?, icon?, name, name_color?, detail, note?, sources?, checked?}`
+  feature-status row (state only). `status` is `works|partial|dev|broken` and
+  derives the icon; explicit `icon` still wins. `note` adds an "in the works"
+  line, `sources` is a `tags`-shaped array of link chips, `checked` is a
+  `YYYY-MM` freshness stamp.
 
 ### App entry (`{"type": "app", …}`)
 

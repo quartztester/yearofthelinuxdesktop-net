@@ -2,6 +2,7 @@
   "section_id": "gaming-apps",
   "order": [
     "game-launchers",
+    "game-tools",
     "game-emulation",
     "game-streaming",
     "gaming-devices"

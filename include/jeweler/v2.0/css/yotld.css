@@ -912,6 +912,14 @@ p.brandingLogo {
 	display: none;
 }
 
+/* width/height attributes reserve layout space for lazy images; keep the
+   attribute height from pinning the rendered height when CSS (e.g.
+   max-width on app icons) constrains the width — auto height + the
+   attribute-derived aspect ratio keeps every image proportional. */
+img {
+	height: auto;
+}
+
 img.app-icon {
 	max-width: 44px;
 	margin-right: 15px;
@@ -1004,6 +1012,41 @@ box-table items item pre-status {
 	display: flex;
 	align-items: center;
 	text-transform: uppercase;
+}
+
+/* State-of-features grid: status cards pack into columns; headings and
+   dividers span the full width. */
+box-table.features > items {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+	column-gap: 24px;
+}
+box-table.features > items > h5,
+box-table.features > items > .divider {
+	grid-column: 1 / -1;
+}
+box-table.features tag.muted {
+	opacity: 0.55;
+	font-style: italic;
+	white-space: nowrap;
+}
+box-table.features > items > item item-meta {
+	flex: 1 1 auto;
+}
+box-table.features > items > item > tags {
+	flex: 0 1 auto;
+}
+box-table.features item-meta note {
+	font-size: 12px;
+	font-weight: 300;
+	opacity: 0.8;
+	margin-top: 2px;
+	text-transform: none;
+}
+@media (max-width: 900px) {
+	box-table.features > items {
+		grid-template-columns: 1fr;
+	}
 }
 
 box-table.nebula items item pre-x {

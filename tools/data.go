@@ -112,11 +112,15 @@ type BarBlock struct {
 
 // StatusBlock is a pre-status icon row (State features table).
 type StatusBlock struct {
-	Type      string `json:"type"` // "status"
-	Icon      string `json:"icon"` // full boxicon class incl. color, e.g. "bxf bx-check-circle color terminal"
+	Type      string `json:"type"`             // "status"
+	Icon      string `json:"icon,omitempty"`   // full boxicon class incl. color; derived from Status when empty
+	Status    string `json:"status,omitempty"` // works | partial | dev | broken — derives the icon
 	Name      string `json:"name"`
 	NameColor string `json:"name_color,omitempty"`
 	Detail    string `json:"detail"`
+	Note      string `json:"note,omitempty"`    // extra "in the works" line under the detail
+	Sources   []Tag  `json:"sources,omitempty"` // source/news link chips
+	Checked   string `json:"checked,omitempty"` // freshness stamp, e.g. "2026-08"
 }
 
 // Block is a discriminated union over the items[] element kinds.

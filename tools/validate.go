@@ -13,17 +13,19 @@ import (
 )
 
 var (
-	tableIDRe   = regexp.MustCompile(`^[a-z0-9-]+$`)
-	flatpakIDRe = regexp.MustCompile(`^[a-z][a-z0-9_]*(\.[A-Za-z0-9_-]+)+$`)
-	urlRe       = regexp.MustCompile(`^https?://`)
-	tagClassRe  *regexp.Regexp
-	iconClassRe *regexp.Regexp
+	tableIDRe      = regexp.MustCompile(`^[a-z0-9-]+$`)
+	flatpakIDRe    = regexp.MustCompile(`^[a-z][a-z0-9_]*(\.[A-Za-z0-9_-]+)+$`)
+	urlRe          = regexp.MustCompile(`^https?://`)
+	tagClassRe     *regexp.Regexp
+	iconClassRe    *regexp.Regexp
+	checkedStampRe *regexp.Regexp
 )
 
 func init() {
 	colors := strings.Join(palette, "|")
 	tagClassRe = regexp.MustCompile(`^(bg hollow|color) (` + colors + `)$`)
 	iconClassRe = regexp.MustCompile(`^bx[fl]? bx-[a-z0-9-]+( color (` + colors + `))?$`)
+	checkedStampRe = regexp.MustCompile(`^\d{4}-\d{2}$`)
 }
 
 var customTags = []string{
@@ -128,10 +130,22 @@ func validateBlock(item Block, where string, v *violations, root string, checkFi
 		if s.Detail == "" {
 			v.add(where, "status missing detail")
 		}
-		if s.Icon == "" || !iconClassRe.MatchString(s.Icon) {
-			v.add(where, "status icon class %q malformed", s.Icon)
+		if s.Icon != "" {
+			if !iconClassRe.MatchString(s.Icon) {
+				v.add(where, "status icon class %q malformed", s.Icon)
+			}
+		} else if _, ok := statusIcons[s.Status]; !ok {
+			v.add(where, "status %q has no icon and unknown status enum %q", s.Name, s.Status)
 		}
 		checkColor(v, where, "status name_color", s.NameColor)
+		for _, src := range s.Sources {
+			if src.Text == "" || src.Href == "" {
+				v.add(where, "status %q source chip needs text and href", s.Name)
+			}
+		}
+		if s.Checked != "" && !checkedStampRe.MatchString(s.Checked) {
+			v.add(where, "status checked stamp %q malformed (want YYYY-MM)", s.Checked)
+		}
 	case "app":
 		validateApp(item.App, where, v, root, checkFiles)
 	default:

@@ -105,7 +105,7 @@
           "icon": "bx bx-server"
         }
       ],
-      "flatpak_id": "com.github.iwalton3.jellyfin-media-player",
+      "flatpak_id": "org.jellyfin.JellyfinDesktop",
       "website": "https://jellyfin.org"
     },
     {

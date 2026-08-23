@@ -639,6 +639,7 @@ var regionDefs = []regionDef{
 	{"desktops", [2]string{"<!-- GENERATED:DESKTOPS:BEGIN -->", "<!-- GENERATED:DESKTOPS:END -->"}},
 	{"distros", [2]string{"<!-- GENERATED:DISTROS:BEGIN -->", "<!-- GENERATED:DISTROS:END -->"}},
 	{"resources", [2]string{"<!-- GENERATED:RESOURCES:BEGIN -->", "<!-- GENERATED:RESOURCES:END -->"}},
+	{"hardware", [2]string{"<!-- GENERATED:HARDWARE:BEGIN -->", "<!-- GENERATED:HARDWARE:END -->"}},
 }
 
 // markerRegion returns the content span (start, end offsets) between a marker

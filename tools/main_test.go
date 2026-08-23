@@ -5,9 +5,22 @@ package main
 
 import (
 	"os"
+	"path/filepath"
 	"strings"
 	"testing"
 )
+
+// TestMain arms the image-dimension resolver at the repo root so golden
+// round-trip tests render the same width/height attributes the committed
+// index.html carries.
+func TestMain(m *testing.M) {
+	wd, err := os.Getwd()
+	if err != nil {
+		panic(err)
+	}
+	setImgRoot(filepath.Dir(wd))
+	os.Exit(m.Run())
+}
 
 // ---------- splice ----------
 

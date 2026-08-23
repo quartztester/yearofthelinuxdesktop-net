@@ -6,21 +6,25 @@ not HTML; one command rebuilds and validates. Written in Go, stdlib only.
 
 ```
 go.mod                        # module yotld (whole toolchain = ./tools)
-data/apps/                    # 29 Apps tables + _section.json (order, TOC, legend)
-data/gaming-apps/             # 4 Gaming-apps tables + _section.json
+data/apps/                    # 30 Apps tables + _section.json (order, TOC, legend)
+data/gaming-apps/             # 5 Gaming-apps tables + _section.json
 data/state/                   # ease (bar table), features (status table), notice, raw
+                              #   + _sources.json (agent watch list, never rendered)
 data/gaming/                  # gaming-desktops, gaming-distros
 data/desktops/                # main DE table + 6 gallery blocks (kde-plasma…hyprland)
 data/distros/                 # main distro table + 5 family gallery blocks
 data/resources/               # the resources table (main.json)
+data/hardware/                # the hardware table (main.json)
 tools/main.go                 # CLI: build / extract / validate
 tools/render.go               # JSON -> HTML renderer
+tools/imgsize.go              # image dimension sniffer (emits width/height attrs)
 tools/extract.go              # ONE-TIME migration extractor (positioned HTML parser)
 tools/validate.go             # data-schema + rendered/whole-document HTML checks
 tools/build.go                # render + splice + round-trip gate
 tools/data.go                 # JSON data model + loading
 tools/links.go                # external-link checker (validate --external-links)
 tools/main_test.go            # unit tests (splice, validator, golden round-trips)
+tools/imgsize_test.go         # unit tests (dimension sniffers)
 tools/links_test.go           # unit tests (link extraction, classifier, probing)
 ```
 
@@ -35,9 +39,17 @@ before. Generated regions:
 <!-- GENERATED:GAMING:BEGIN/END -->         (gaming-desktops + gaming-distros)
 <!-- GENERATED:GAMING-APPS:BEGIN/END -->    (4 gaming-apps tables)
 <!-- GENERATED:APPS-TOC:BEGIN/END -->       (the <li> lines of the Apps TOC)
-<!-- GENERATED:APPS:BEGIN/END -->           (29 Apps tables)
+<!-- GENERATED:APPS:BEGIN/END -->           (30 Apps tables)
 <!-- GENERATED:RESOURCES:BEGIN/END -->      (resources table)
+<!-- GENERATED:HARDWARE:BEGIN/END -->       (hardware table)
 ```
+
+Every rendered `<img>` gets real `width`/`height` attributes sniffed from the
+image file at build time (tools/imgsize.go — avif/webp/png/jpg/gif/svg). This
+reserves layout space so `loading="lazy"` images don't reflow the page and
+break in-page anchor jumps. An image that can't be dimension-sniffed **fails
+the build**; hand-written `<img>` tags outside the markers must carry
+width/height by hand.
 
 ## Daily workflow
 
@@ -92,9 +104,15 @@ group), `{"type": "raw", "html"}`.
 
 ```json
 {"type": "bar", "label": "Gaming", "icon": "bx bx-joystick", "color": "winblows", "percent": 90}
-{"type": "status", "icon": "bxf bx-check-circle color terminal", "name": "HDR",
- "name_color": "neutron", "detail": "HDR Display Support"}
+{"type": "status", "status": "works", "name": "HDR", "name_color": "neutron", "detail": "HDR Display Support"}
+{"type": "status", "status": "partial", "name": "HDR Gaming", "detail": "HDR in Games (Gamescope/Proton)",
+ "note": "one-line in-the-works detail", "checked": "2026-08",
+ "sources": [{"text": "Arch Wiki", "class": "bg hollow terminal", "icon": "bx bx-link", "href": "https://…"}]}
 ```
+
+`status` is `works|partial|dev|broken` and derives the icon; explicit `"icon"`
+still works. `note`/`sources`/`checked` are optional. Refresh workflow for the
+features table lives in `data/state/_sources.json` (agent-facing, not rendered).
 
 **Gallery blocks** (data/desktops, data/distros — one file per expandable
 section):

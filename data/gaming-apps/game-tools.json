@@ -1,0 +1,28 @@
+{
+  "id": "apps-game-tools",
+  "name": "Gaming Tools",
+  "class": "nebula",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "PKVault",
+      "name_color": "halt",
+      "detail": "Pokémon Save & Storage Manager",
+      "icon": "include/img/icons/apps/pkvault.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        },
+        {
+          "text": "Pokémon"
+        },
+        {
+          "text": "Save Management"
+        }
+      ],
+      "flatpak_id": "io.github.chnapy.pkvault",
+      "website": "https://github.com/Chnapy/PKVault"
+    }
+  ]
+}
