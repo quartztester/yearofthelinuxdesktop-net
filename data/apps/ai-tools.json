@@ -10,6 +10,27 @@
     },
     {
       "type": "app",
+      "name": "T3 Code",
+      "name_color": "loonix",
+      "detail": "Open source - MIT",
+      "icon": "include/img/icons/apps/t3.avif",
+      "tags": [
+        {
+          "text": "Multi-Harness control"
+        },
+        {
+          "text": "Agentic Coding"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md"
+      },
+      "command": "npx t3@latest",
+      "website": "https://t3.codes"
+    },
+    {
+      "type": "app",
       "name": "ChatGPT Desktop",
       "name_color": "terminal",
       "detail": "Freemium - OpenAI",
@@ -42,7 +63,7 @@
       "name": "Claude Desktop",
       "name_color": "firefox",
       "detail": "Freemium - Anthropic",
-      "icon": "include/img/icons/apps/anthropic.avif",
+      "icon": "include/img/icons/apps/claudecode.avif",
       "tags": [
         {
           "text": "Official Beta",
@@ -66,7 +87,7 @@
     {
       "type": "app",
       "name": "ZCode",
-      "name_color": "neutron",
+      "name_color": "loonix",
       "detail": "Freemium - Z.ai",
       "icon": "include/img/icons/apps/zcode.avif",
       "tags": [
@@ -199,7 +220,7 @@
       "name": "Claude Code",
       "name_color": "firefox",
       "detail": "Proprietary - Subscription",
-      "icon": "include/img/icons/apps/anthropic.avif",
+      "icon": "include/img/icons/apps/claudecode.avif",
       "tags": [
         {
           "text": "Anthropic"
@@ -210,6 +231,23 @@
       ],
       "command": "curl -fsSL https://claude.ai/install.sh | bash",
       "website": "https://www.anthropic.com/claude-code"
+    },
+    {
+      "type": "app",
+      "name": "OpenCode",
+      "name_color": "loonix",
+      "detail": "Open Source - MIT",
+      "icon": "include/img/icons/apps/opencode.avif",
+      "tags": [
+        {
+          "text": "SST / Anomaly"
+        },
+        {
+          "text": "BYO API Keys"
+        }
+      ],
+      "command": "curl -fsSL https://opencode.ai/install | bash",
+      "website": "https://opencode.ai"
     },
     {
       "type": "app",
@@ -230,25 +268,8 @@
     },
     {
       "type": "app",
-      "name": "OpenCode",
-      "name_color": "winblows",
-      "detail": "Open Source - MIT",
-      "icon": "include/img/icons/apps/opencode.avif",
-      "tags": [
-        {
-          "text": "SST / Anomaly"
-        },
-        {
-          "text": "BYO API Keys"
-        }
-      ],
-      "command": "curl -fsSL https://opencode.ai/install | bash",
-      "website": "https://opencode.ai"
-    },
-    {
-      "type": "app",
       "name": "Hermes",
-      "name_color": "halt",
+      "name_color": "winblows",
       "detail": "Open Source - MIT",
       "icon": "include/img/icons/apps/hermes.avif",
       "tags": [
@@ -265,7 +286,7 @@
     {
       "type": "app",
       "name": "Pi",
-      "name_color": "neutron",
+      "name_color": "winblows",
       "detail": "Open Source - MIT",
       "icon": "include/img/icons/apps/piagent.avif",
       "tags": [
@@ -282,7 +303,7 @@
     {
       "type": "app",
       "name": "Grok Build",
-      "name_color": "neutron",
+      "name_color": "loonix",
       "detail": "Open Source - Apache-2.0",
       "icon": "include/img/icons/apps/grokbuild.avif",
       "tags": [

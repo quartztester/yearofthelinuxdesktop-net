@@ -28,22 +28,37 @@
     },
     {
       "type": "app",
-      "name": "Brave",
-      "name_color": "firefox",
+      "name": "Helium",
+      "name_color": "winblows",
       "detail": "Open Source",
-      "icon": "include/img/icons/apps/brave.avif",
+      "icon": "include/img/icons/apps/helium.avif",
       "tags": [
-        {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
-        },
+	      {
+	        "text": "RECOMMENDED",
+	        "class": "bg hollow winblows",
+	        "icon": "bxf bx-star"
+	      },
+	      {
+	        "text": "Mike's Pick",
+	        "class": "bg hollow terminal",
+	        "icon": "bxf bx-badge-check"
+	      },
         {
           "text": "Chromium"
+        },
+        {
+          "text": "Ad \u0026 Tracker Blocking"
         }
       ],
-      "flatpak_id": "com.brave.Browser",
-      "website": "https://brave.com"
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://helium.computer/download"
+      },
+      "website": "https://helium.computer"
     },
     {
       "type": "app",
@@ -72,11 +87,6 @@
       "icon": "include/img/icons/apps/zen.avif",
       "tags": [
         {
-          "text": "BETA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
-        },
-        {
           "text": "Firefox"
         },
         {
@@ -85,6 +95,20 @@
       ],
       "flatpak_id": "app.zen_browser.zen",
       "website": "https://zen-browser.app"
+    },
+    {
+      "type": "app",
+      "name": "Brave",
+      "name_color": "firefox",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/brave.avif",
+      "tags": [
+        {
+          "text": "Chromium"
+        }
+      ],
+      "flatpak_id": "com.brave.Browser",
+      "website": "https://brave.com"
     },
     {
       "type": "app",
@@ -231,35 +255,6 @@
         "state": "unavailable"
       },
       "website": "https://ladybird.org/"
-    },
-    {
-      "type": "app",
-      "name": "Helium",
-      "name_color": "winblows",
-      "detail": "Open Source",
-      "icon": "include/img/icons/apps/helium.avif",
-      "tags": [
-        {
-          "text": "BETA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
-        },
-        {
-          "text": "Chromium"
-        },
-        {
-          "text": "Ad \u0026 Tracker Blocking"
-        }
-      ],
-      "copy_box": {
-        "state": "unavailable",
-        "value": "flatpak unavailable"
-      },
-      "install": {
-        "label": "Install",
-        "href": "https://helium.computer/download"
-      },
-      "website": "https://helium.computer"
     }
   ],
   "notes_html": "                        <p>I love Vivaldi. It's a power user's dream browser. Zen is a fork of Firefox with a minimalist UI. Base Chromium is fine but it is missing some things included in other Chromium-based browsers.</p>\n                        <p>Ladybird is only here for respect to the game - Not meant for you to consider in it's state.</p>\n                        <p>I highlighted in red the browsers that are company services tied and privacy invasive.</p>"
