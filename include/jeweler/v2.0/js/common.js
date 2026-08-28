@@ -44,6 +44,34 @@ function scrollToActive() {
   }
 }
 
+// Chromium skips fragment navigation on reload when the scroll container has
+// CSS scroll-behavior: smooth (.main-content), so reloading a #hash URL lands
+// at the top. Firefox/WebKit are unaffected. Re-run the fragment scroll after
+// parsing, after full load, and once web fonts settle (Oxygen shifts text
+// metrics). Chrome also restores nested-scroller offsets asynchronously after
+// load, which would override the re-anchor, so opt hash entries out of scroll
+// restoration; engines that already scrolled get a no-op because the target
+// is already in view.
+function scrollToFragment() {
+	if (!location.hash) return;
+	let id = location.hash.slice(1);
+	try { id = decodeURIComponent(id); } catch (e) {}
+	const target = document.getElementById(id);
+	if (target) target.scrollIntoView();
+}
+if (location.hash) {
+	history.scrollRestoration = 'manual';
+	document.addEventListener('DOMContentLoaded', scrollToFragment);
+	if (document.fonts && document.fonts.ready) {
+		// Double rAF: fonts.ready can resolve before the font swap is laid
+		// out, so wait until a frame rendered with final metrics.
+		document.fonts.ready.then(() => {
+			requestAnimationFrame(() => { requestAnimationFrame(scrollToFragment); });
+		});
+	}
+}
+window.addEventListener('load', scrollToFragment);
+
 
 
 document.addEventListener("DOMContentLoaded", function () {
