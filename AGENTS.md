@@ -3,7 +3,7 @@
 <!-- ATLAS:BEGIN -->
 ## Atlas tracker
 
-This project is tracked by Atlas (status: **active**). Dashboard: http://atlas.dev.lan (slug `yearofthelinuxdesktop-yearofthelinuxdesktop.net`).
+This project is tracked by Atlas (status: **active**). Dashboard: this host (slug `yearofthelinuxdesktop-yearofthelinuxdesktop.net`).
 
 Update via the `atlas` CLI (`atlas status`, `atlas task`, `atlas heartbeat`) or the API.
 TRACKING.md is generated — do not hand-edit it.
