@@ -9,29 +9,20 @@
     {
       "type": "app",
       "name": "KDE Plasma",
-      "name_color": "winblows",
       "detail": "Desktop Environment",
       "icon": "include/img/KDE/plasma-white.avif",
       "tags": [
         {
-          "text": "HIGHLY RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star color loonix"
+          "text": "HIGHLY RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "HDR",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-sun"
+          "text": "HDR"
         },
         {
-          "text": "Variable Refresh Rate",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-refresh-cw-dot"
+          "text": "Variable Refresh Rate"
         },
         {
           "text": "Very Customizable"
@@ -40,50 +31,42 @@
           "text": "Windows-like"
         }
       ],
-      "website": "https://kde.org/plasma-desktop/"
+      "website": "https://kde.org/plasma-desktop/",
+      "preview": "include/img/KDE/Screenshot_KDE_2025-05-10_19:48:20.avif"
     },
     {
       "type": "app",
       "name": "Cinnamon",
-      "name_color": "terminal",
       "detail": "Desktop Environment",
       "icon": "include/img/Cinnamon/cinnamon.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Customizable"
         },
         {
-          "text": "windows-like"
+          "text": "Windows-like"
         }
       ],
-      "website": "https://en.wikipedia.org/wiki/Cinnamon_(desktop_environment)"
+      "website": "https://en.wikipedia.org/wiki/Cinnamon_(desktop_environment)",
+      "preview": "include/img/Cinnamon/Screenshot_Cinnamon_2025-05-10_17:28:05.avif"
     },
     {
       "type": "app",
       "name": "GNOME",
-      "name_color": "halt",
       "detail": "Desktop Environment",
       "icon": "include/img/GNOME/gnome.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "HDR",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-sun"
+          "text": "HDR"
         },
         {
-          "text": "Variable Refresh Rate",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-refresh-cw-dot"
+          "text": "Variable Refresh Rate"
         },
         {
           "text": "macOS-like"
@@ -92,34 +75,26 @@
           "text": "Laptop Optimized"
         }
       ],
-      "website": "https://www.gnome.org"
+      "website": "https://www.gnome.org",
+      "preview": "include/img/GNOME/Screenshot_GNOME_2025-05-10_17:36:08.avif"
     },
     {
       "type": "app",
       "name": "Hyprland",
-      "name_color": "nebula",
       "detail": "Window Manager",
       "icon": "include/img/Hyprland/hyprland.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "HDR",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-sun"
+          "text": "HDR"
         },
         {
           "text": "Dynamic Window Tiling"
@@ -131,7 +106,8 @@
           "text": "Keyboard Oriented"
         }
       ],
-      "website": "https://hyprland.org"
+      "website": "https://hyprland.org",
+      "preview": "include/img/Hyprland/aylur.webp"
     },
     {
       "type": "divider"
@@ -143,7 +119,6 @@
         {
           "type": "app",
           "name": "Pantheon",
-          "name_color": "neutron",
           "detail": "Desktop Environment",
           "icon": "include/img/Pantheon/elementary.avif",
           "tags": [
@@ -154,23 +129,17 @@
               "text": "Laptop Optimized"
             }
           ],
-          "website": "https://elementary.io"
+          "website": "https://elementary.io",
+          "preview": "include/img/Pantheon/Screenshot_Pantheon_2025-05-10_17:50:23.avif"
         },
         {
           "type": "app",
           "name": "COSMIC",
-          "name_color": "firefox",
           "detail": "Desktop Environment",
           "icon": "include/img/COSMIC/cosmic.avif",
           "tags": [
             {
-              "text": "BETA STATUS",
-              "class": "bg hollow firefox",
-              "icon": "bxf bx-alert-triangle"
-            },
-            {
-              "text": "HDR Planned",
-              "class": "bg hollow nebula"
+              "text": "HDR Planned"
             },
             {
               "text": "Dynamic Window Tiling Option"
@@ -182,19 +151,17 @@
               "text": "Laptop Optimized"
             }
           ],
-          "website": "https://system76.com/cosmic/"
+          "website": "https://system76.com/cosmic/",
+          "preview": "include/img/COSMIC/Screenshot_COSMIC_2025-05-10_19:07:24.avif"
         },
         {
           "type": "app",
           "name": "Sway",
-          "name_color": "loonix",
           "detail": "Window Manager",
           "icon": "include/img/icons/desktops/sway.avif",
           "tags": [
             {
-              "text": "ADVANCED",
-              "class": "bg hollow halt",
-              "icon": "bxf bx-alert-triangle"
+              "text": "ADVANCED"
             },
             {
               "text": "Window Tiling"
@@ -211,14 +178,11 @@
         {
           "type": "app",
           "name": "Xfce",
-          "name_color": "winblows",
           "detail": "Desktop Environment",
           "icon": "include/img/icons/desktops/xfce.avif",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Windows-like"
@@ -229,14 +193,11 @@
         {
           "type": "app",
           "name": "Budgie",
-          "name_color": "winblows",
           "detail": "Desktop Environment",
           "icon": "include/img/icons/desktops/budgie.avif",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Windows-like"
@@ -247,14 +208,11 @@
         {
           "type": "app",
           "name": "Mate",
-          "name_color": "terminal",
           "detail": "Desktop Environment",
           "icon": "include/img/icons/desktops/mate.avif",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Windows-like"
@@ -265,14 +223,11 @@
         {
           "type": "app",
           "name": "LXQt",
-          "name_color": "nebula",
           "detail": "Desktop Environment",
           "icon": "include/img/icons/desktops/lxqt.avif",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Windows-like"
@@ -283,14 +238,11 @@
         {
           "type": "app",
           "name": "Deepin",
-          "name_color": "winblows",
           "detail": "Desktop Environment",
           "icon": "include/img/icons/desktops/deepin.avif",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Windows-like"
@@ -301,5 +253,6 @@
       ]
     }
   ],
-  "notes_html": "                        \u003cp\u003eThese are not all the Desktop Environments or Window Managers available. These are just some of the most prominent and/or ones that support modern features going forward.\u003c/p\u003e"
+  "notes_html": "                        <p>These are not all the Desktop Environments or Window Managers available. These are just some of the most prominent and/or ones that support modern features going forward.</p>",
+  "icon": "bx bx-window"
 }

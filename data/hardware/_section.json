@@ -1,6 +1,6 @@
 {
-  "section_id": "hardware",
   "order": [
-    "main"
+    "main",
+    "desktops"
   ]
 }

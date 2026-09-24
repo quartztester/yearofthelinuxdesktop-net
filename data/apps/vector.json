@@ -5,19 +5,14 @@
     {
       "type": "app",
       "name": "Inkscape",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/inkscape.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Affinity Designer-like"
@@ -29,22 +24,17 @@
     {
       "type": "app",
       "name": "Boxy SVG",
-      "name_color": "halt",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/boxysvg.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
-          "text": "SVG GUI \u0026 code editor"
+          "text": "SVG GUI & code editor"
         },
         {
           "text": "Simple UI"
@@ -60,14 +50,11 @@
     {
       "type": "app",
       "name": "Vectr",
-      "name_color": "terminal",
       "detail": "Web - Freemium",
       "icon": "include/img/icons/apps/vectr.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "AI Tool Assisted"
@@ -86,19 +73,14 @@
     {
       "type": "app",
       "name": "Graphite",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/graphite.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
-          "text": "ALPHA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ALPHA STATUS"
         },
         {
           "text": "Node Based Procedural"
@@ -115,5 +97,7 @@
       "website": "https://graphite.art"
     }
   ],
-  "notes_html": "                        <p>Inkscape has changed a lot over the years to be a nice vector illustration editor. But I still think it needs a bit more work to match Affinity Designer. There's a reason I bought the Affinity Suite for my Mac.</p>\n                        <p>Boxy SVG looks to be great for SVG editing work for web designers, icons, and logo creation. It's free to use when you install the Flatpak. The online web app version requires a subscription.</p>"
+  "notes_html": "                        <p>Inkscape has changed a lot over the years to be a nice vector illustration editor. But I still think it needs a bit more work to match Affinity Designer. There's a reason I bought the Affinity Suite for my Mac.</p>\n                        <p>Boxy SVG looks to be great for SVG editing work for web designers, icons, and logo creation. It's free to use when you install the Flatpak. The online web app version requires a subscription.</p>",
+  "icon": "bx bx-vector",
+  "toc_label": "Vector Graphics"
 }

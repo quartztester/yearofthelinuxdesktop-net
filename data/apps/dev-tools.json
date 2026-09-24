@@ -5,8 +5,7 @@
     {
       "type": "app",
       "name": "Dev Toolbox",
-      "name_color": "winblows",
-      "detail": "Common Simple Dev Tools and Convertors",
+      "detail": "Common Simple Dev Tools and Converters",
       "icon": "include/img/icons/apps/devtoolbox.avif",
       "flatpak_id": "me.iepure.devtoolbox",
       "website": "https://github.com/aleiepure/devtoolbox"
@@ -14,7 +13,6 @@
     {
       "type": "app",
       "name": "Hashes",
-      "name_color": "loonix",
       "detail": "Identify hashing algorithms",
       "icon": "include/img/icons/apps/hashes.avif",
       "flatpak_id": "io.github.zefr0x.hashes",
@@ -22,26 +20,15 @@
     },
     {
       "type": "app",
-      "name": "Cipher",
-      "name_color": "loonix",
-      "detail": "Text Encode and Decode",
-      "icon": "include/img/icons/apps/cipher.avif",
-      "flatpak_id": "com.github.arshubham.cipher",
-      "website": "https://github.com/arshubham/cipher"
-    },
-    {
-      "type": "app",
       "name": "Sequeler",
-      "name_color": "halt",
       "detail": "Connect to SQL Databases",
       "icon": "include/img/icons/apps/sequeler.avif",
-      "flatpak_id": "com.github.alecaddd.sequeler",
-      "website": "https://github.com/Alecaddd/sequeler"
+      "flatpak_id": "io.github.ellie_commons.sequeler",
+      "website": "https://github.com/ellie-commons/sequeler"
     },
     {
       "type": "app",
       "name": "Restfox",
-      "name_color": "winblows",
       "detail": "RESTful API Tester",
       "icon": "include/img/icons/apps/restfox.avif",
       "flatpak_id": "dev.restfox.Restfox",
@@ -50,7 +37,6 @@
     {
       "type": "app",
       "name": "Share Preview",
-      "name_color": "nebula",
       "detail": "Test social media cards",
       "icon": "include/img/icons/apps/sharepreview.avif",
       "flatpak_id": "com.rafaelmardojai.SharePreview",
@@ -59,7 +45,6 @@
     {
       "type": "app",
       "name": "Whaler",
-      "name_color": "winblows",
       "detail": "Docker Manager",
       "icon": "include/img/icons/apps/whaler.avif",
       "flatpak_id": "com.github.sdv43.whaler",
@@ -68,7 +53,6 @@
     {
       "type": "app",
       "name": "Seabird",
-      "name_color": "winblows",
       "detail": "Kubernetes Manager",
       "icon": "include/img/icons/apps/seabird.avif",
       "flatpak_id": "dev.skynomads.Seabird",
@@ -77,7 +61,6 @@
     {
       "type": "app",
       "name": "Podman Desktop",
-      "name_color": "nebula",
       "detail": "Podman Manager",
       "icon": "include/img/icons/apps/podman.avif",
       "flatpak_id": "io.podman_desktop.PodmanDesktop",
@@ -87,7 +70,6 @@
     {
       "type": "app",
       "name": "Bruno",
-      "name_color": "halt",
       "detail": "API Client",
       "icon": "include/img/icons/apps/bruno.avif",
       "tags": [
@@ -107,7 +89,6 @@
     {
       "type": "app",
       "name": "Gittyup",
-      "name_color": "loonix",
       "detail": "Git GUI",
       "icon": "include/img/icons/apps/gittyup.avif",
       "tags": [
@@ -121,7 +102,6 @@
     {
       "type": "app",
       "name": "Meld",
-      "name_color": "terminal",
       "detail": "Diff & Merge Tool",
       "icon": "include/img/icons/apps/meld.avif",
       "tags": [
@@ -135,7 +115,6 @@
     {
       "type": "app",
       "name": "DBeaver Community",
-      "name_color": "winblows",
       "detail": "Database GUI",
       "icon": "include/img/icons/apps/dbeaver.avif",
       "tags": [
@@ -155,7 +134,6 @@
     {
       "type": "app",
       "name": "Beekeeper Studio",
-      "name_color": "firefox",
       "detail": "Database GUI",
       "icon": "include/img/icons/apps/beekeeper.avif",
       "tags": [
@@ -172,7 +150,6 @@
     {
       "type": "app",
       "name": "Wireshark",
-      "name_color": "neutron",
       "detail": "Packet Analyzer",
       "icon": "include/img/icons/apps/wireshark.avif",
       "tags": [
@@ -187,5 +164,7 @@
       "website": "https://www.wireshark.org"
     }
   ],
-  "notes_html": "                        <p>Bruno is the open-source Postman alternative that stores your API collections as plain files you can commit to git. DBeaver Community and Beekeeper Studio cover most database GUI needs.</p>"
+  "notes_html": "                        <p>Bruno is the open-source Postman alternative that stores your API collections as plain files you can commit to git. DBeaver Community and Beekeeper Studio cover most database GUI needs.</p>",
+  "icon": "bx bx-terminal",
+  "toc_label": "Developer Tools"
 }

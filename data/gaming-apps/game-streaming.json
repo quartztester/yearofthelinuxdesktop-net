@@ -1,19 +1,16 @@
 {
   "id": "apps-game-streaming",
   "name": "Game Streaming",
-  "class": "nebula",
   "back_to_top": false,
   "items": [
     {
       "type": "app",
       "name": "Steam Link",
-      "name_color": "winblows",
       "detail": "Steam Game Streaming",
       "icon": "include/img/icons/apps/steamlink.avif",
       "tags": [
         {
-          "text": "Steam",
-          "class": "bg hollow winblows"
+          "text": "Steam"
         }
       ],
       "flatpak_id": "com.valvesoftware.SteamLink",
@@ -22,21 +19,17 @@
     {
       "type": "app",
       "name": "WiVRn Server",
-      "name_color": "winblows",
       "detail": "VR Headset Game Streaming",
       "icon": "include/img/icons/apps/wivrn.avif",
       "tags": [
         {
-          "text": "VR",
-          "class": "bg hollow neutron"
+          "text": "VR"
         },
         {
-          "text": "Meta Quest",
-          "class": "bg hollow winblows"
+          "text": "Meta Quest"
         },
         {
-          "text": "HTC Vive",
-          "class": "bg hollow terminal"
+          "text": "HTC Vive"
         }
       ],
       "flatpak_id": "io.github.wivrn.wivrn",
@@ -46,17 +39,14 @@
     {
       "type": "app",
       "name": "Greenlight",
-      "name_color": "terminal",
       "detail": "Xbox and xCloud Game Streaming",
       "icon": "include/img/icons/apps/greenlight.avif",
       "tags": [
         {
-          "text": "Xbox",
-          "class": "bg hollow terminal"
+          "text": "Xbox"
         },
         {
-          "text": "xCloud",
-          "class": "bg hollow terminal"
+          "text": "xCloud"
         }
       ],
       "flatpak_id": "io.github.unknownskl.greenlight",
@@ -64,22 +54,44 @@
     },
     {
       "type": "app",
+      "name": "GeForce NOW",
+      "detail": "Freemium - NVIDIA Cloud Gaming",
+      "icon": "include/img/icons/apps/geforcenow.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Cloud Gaming"
+        },
+        {
+          "text": "Native Linux App"
+        },
+        {
+          "text": "Up to 5K 120 FPS"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.nvidia.com/en-us/geforce-now/download/"
+      },
+      "website": "https://www.nvidia.com/en-us/geforce-now/"
+    },
+    {
+      "type": "app",
       "name": "Moonlight",
-      "name_color": "neutron",
-      "detail": "PC \u0026 GeForce Experience Game Streaming Client",
+      "detail": "PC Game Streaming Client",
       "icon": "include/img/icons/apps/moonlight.avif",
       "tags": [
         {
-          "text": "GeForce Experience",
-          "class": "bg hollow terminal"
+          "text": "Sunshine"
         },
         {
-          "text": "Sunshine",
-          "class": "bg hollow firefox"
-        },
-        {
-          "text": "Moonlight",
-          "class": "bg hollow neutron"
+          "text": "Apollo"
         },
         {
           "text": "Any Client Device"
@@ -91,22 +103,20 @@
     {
       "type": "app",
       "name": "Sunshine",
-      "name_color": "firefox",
       "detail": "PC Game Streaming Server",
       "icon": "include/img/icons/apps/sunshine.avif",
       "tags": [
         {
-          "text": "Moonlight",
-          "class": "bg hollow neutron"
+          "text": "Moonlight"
         },
         {
-          "text": "Sunshine",
-          "class": "bg hollow firefox"
+          "text": "Sunshine"
         }
       ],
       "flatpak_id": "dev.lizardbyte.app.Sunshine",
       "website": "https://app.lizardbyte.dev/Sunshine/"
     }
   ],
-  "notes_html": "                        <p>Steam Link is the client for Streaming your Steam games from another PC</p>\n                        <p>WiVRn is for VR headsets</p>\n                        <p>Greenlight and Moonlight are clients for streaming games from your Xbox, or xCloud, GeForce Experience cloud gaming, or from your PC using the Sunshine server.</p>"
+  "notes_html": "                        <p>Steam Link is the client for streaming your Steam games from another PC.</p>\n                        <p>WiVRn is for VR headsets.</p>\n                        <p>Greenlight streams games from your Xbox or Xbox Cloud Gaming (xCloud). GeForce NOW is NVIDIA's cloud gaming service, with a native Linux app since 2026 (NVIDIA provides it as a Flatpak from its own repository). Moonlight streams games from your own PC running the Sunshine (or Apollo) server; NVIDIA's old GameStream is gone.</p>",
+  "icon": "bx bx-broadcast"
 }

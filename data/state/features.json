@@ -5,107 +5,97 @@
   "items": [
     {
       "type": "heading",
-      "text": "Fully Works",
-      "color": "terminal"
+      "text": "Fully Works"
     },
     {
       "type": "status",
       "status": "works",
       "name": "HDR",
-      "name_color": "neutron",
       "detail": "HDR Display Support"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Raytracing - AMD",
-      "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Raytracing - NVIDIA",
-      "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Raytracing - Intel",
-      "name_color": "neutron",
       "detail": "Vulkan Raytracing in Games"
     },
     {
       "type": "status",
       "status": "works",
       "name": "AMD FSR",
-      "name_color": "neutron",
       "detail": "AMD Game Upscaling"
     },
     {
       "type": "status",
       "status": "works",
       "name": "NVIDIA DLSS",
-      "name_color": "neutron",
       "detail": "NVIDIA Game Upscaling & Frame Generation"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Wayland - Screen Capture",
-      "name_color": "neutron",
       "detail": "Stream and Capture on Wayland"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Wayland - Global Hotkeys",
-      "name_color": "neutron",
       "detail": "Use global hotkeys for apps"
     },
     {
       "type": "status",
       "status": "works",
       "name": "NVIDIA on Wayland",
-      "name_color": "neutron",
       "detail": "NVIDIA GPUs on Wayland Sessions"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Full Disk Encryption",
-      "name_color": "neutron",
       "detail": "LUKS Disk Encryption"
     },
     {
       "type": "heading",
       "text": "Works — Needs More Development",
-      "color": "winblows",
       "divider": true
     },
     {
       "type": "status",
       "status": "partial",
       "name": "Variable Refresh Rate",
-      "name_color": "neutron",
       "detail": "VRR, Freesync, GSYNC Display Support",
-      "note": "Solid on KDE Plasma and most Wayland compositors; GNOME keeps it behind an opt-in flag; X11 sessions are spotty.",
+      "note": "Solid on KDE Plasma and most Wayland compositors; GNOME 50 moved it into normal Display settings (still off by default); X11 sessions are spotty.",
       "sources": [
         {
           "text": "Arch Wiki",
-          "class": "bg hollow terminal",
           "icon": "bx bx-link",
           "href": "https://wiki.archlinux.org/title/Variable_refresh_rate"
+        },
+        {
+          "text": "GNOME 50 VRR",
+          "icon": "bx bx-news",
+          "href": "https://www.phoronix.com/news/GNOME-50-VRR-Not-Experimental"
         }
       ],
-      "checked": "2026-08"
+      "checked": "2026-09"
     },
     {
       "type": "status",
       "status": "partial",
       "name": "Fractional Scaling",
-      "name_color": "neutron",
       "detail": "Fractional Display Scaling on Wayland",
       "note": "Works on Wayland in KDE Plasma and GNOME; X11 sessions rely on hacky workarounds.",
       "checked": "2026-08"
@@ -114,13 +104,11 @@
       "type": "status",
       "status": "partial",
       "name": "Secure Boot",
-      "name_color": "neutron",
       "detail": "UEFI Secure Boot with Linux",
       "note": "Works out of the box on Ubuntu, Fedora and friends via shim; on Arch-likes you enroll your own keys with sbctl.",
       "sources": [
         {
           "text": "Arch Wiki",
-          "class": "bg hollow terminal",
           "icon": "bx bx-link",
           "href": "https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot"
         }
@@ -131,13 +119,11 @@
       "type": "status",
       "status": "partial",
       "name": "Fingerprint Login",
-      "name_color": "neutron",
       "detail": "Fingerprint Reader Login (fprintd)",
       "note": "Works well on supported readers (most ThinkPad/Dell/Framework sensors); check the supported-device list before buying.",
       "sources": [
         {
           "text": "Supported Devices",
-          "class": "bg hollow terminal",
           "icon": "bx bx-link",
           "href": "https://fprint.freedesktop.org/supported-devices.html"
         }
@@ -148,13 +134,11 @@
       "type": "status",
       "status": "partial",
       "name": "HDR Gaming",
-      "name_color": "neutron",
       "detail": "HDR in Games (Gamescope/Proton)",
       "note": "Works through Gamescope on HDR-capable Wayland desktops like KDE Plasma; per-game setup can still be fiddly.",
       "sources": [
         {
           "text": "Arch Wiki",
-          "class": "bg hollow terminal",
           "icon": "bx bx-link",
           "href": "https://wiki.archlinux.org/title/HDR_monitor_support"
         }
@@ -165,13 +149,11 @@
       "type": "status",
       "status": "partial",
       "name": "Wayland - Color Management",
-      "name_color": "neutron",
       "detail": "Color Management Protocol on Wayland",
       "note": "Big progress: the color-management-v1 protocol is merged and KDE Plasma, GNOME and Mesa have landed support — app adoption is the remaining gap.",
       "sources": [
         {
           "text": "Protocol",
-          "class": "bg hollow terminal",
           "icon": "bx bx-link",
           "href": "https://wayland.app/protocols/color-management-v1"
         }
@@ -182,18 +164,61 @@
       "type": "status",
       "status": "partial",
       "name": "Android Apps - Waydroid",
-      "name_color": "neutron",
       "detail": "Run Android Apps via Waydroid",
       "note": "Works on Wayland desktops with a manual setup step; Google Play certification needs extra hoop-jumping.",
       "sources": [
         {
           "text": "Waydroid Docs",
-          "class": "bg hollow terminal",
           "icon": "bx bx-link",
           "href": "https://docs.waydro.id"
         }
       ],
       "checked": "2026-08"
+    },
+    {
+      "type": "heading",
+      "text": "Under Active Development",
+      "divider": true
+    },
+    {
+      "type": "status",
+      "status": "dev",
+      "name": "HDMI 2.1 - AMD",
+      "detail": "4K above 60Hz over HDMI on AMD GPUs",
+      "note": "The HDMI Forum blocked an open source HDMI 2.1 driver for years. AMD's support landed in Linux 7.2 but is off by default until Linux 7.4 (around the end of 2026), with VRR over HDMI still being finished. Until then, use DisplayPort for 4K 120Hz on AMD. NVIDIA's driver already supports HDMI 2.1.",
+      "sources": [
+        {
+          "text": "Phoronix",
+          "icon": "bx bx-news",
+          "href": "https://www.phoronix.com/news/AMDGPU-HDMI-2.1-FRL-Default"
+        },
+        {
+          "text": "GamingOnLinux",
+          "icon": "bx bx-news",
+          "href": "https://www.gamingonlinux.com/2026/05/expanded-amd-hdmi-2-1-support-is-coming-to-linux/"
+        }
+      ],
+      "checked": "2026-09"
+    },
+    {
+      "type": "heading",
+      "text": "Doesn't Work",
+      "divider": true
+    },
+    {
+      "type": "status",
+      "status": "broken",
+      "name": "4K Streaming Services",
+      "detail": "4K and HDR on Netflix and other DRM streaming sites",
+      "note": "Linux browsers only get software DRM (Widevine L3), so Netflix tops out at 1080p and no major service streams 4K or HDR to Linux. On Windows, 4K Netflix needs Edge or the Netflix app.",
+      "sources": [
+        {
+          "text": "Netflix Help",
+          "icon": "bx bx-link",
+          "href": "https://help.netflix.com/en/node/23742"
+        }
+      ],
+      "checked": "2026-09"
     }
   ]
 }

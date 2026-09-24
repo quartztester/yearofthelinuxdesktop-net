@@ -1,6 +1,6 @@
 # Data contract
 
-Every box-table on yearofthelinuxdesktop.net is generated from the JSON files
+Every table on yearofthelinuxdesktop.net is generated from the JSON files
 in this directory. **Edit data, not HTML.** This document is the contract for
 both editors of the data and external consumers (via `go run ./tools export`).
 For build/validate commands and the toolchain layout, see
@@ -9,31 +9,38 @@ For build/validate commands and the toolchain layout, see
 ## Directory layout
 
 ```
-data/apps/          # 29 Apps tables (web-browsers, office, …) + _section.json
+data/apps/          # 31 Apps tables (web-browsers, office, …) + _section.json
 data/gaming-apps/   # 5 Gaming-apps tables + _section.json
-data/state/         # ease (bar table), features (status table), notice, raw
-data/gaming/        # gaming-desktops, gaming-distros tables
+data/state/         # ease (readiness), features (status cards), notice, raw
+data/gaming/        # gaming-resources, gaming-desktops, gaming-distros tables
 data/desktops/      # main DE table + 6 gallery blocks (kde-plasma…hyprland)
 data/distros/       # main distro table + 5 family gallery blocks
 data/resources/     # the resources table (main.json)
-data/hardware/      # the hardware table (main.json)
+data/hardware/      # laptops (main.json) + desktops, handhelds & consoles (desktops.json)
 ```
 
-Files prefixed with `_` are never loaded by the build. `data/state/_sources.json`
-is the agent-facing watch list for the features table: per feature it records
-the current status, the URLs to re-check for news, and what change would move
-the needle. Agents updating `features.json` follow its `_comment` instructions,
-bump the `checked` stamps, and rebuild. Nothing from `_` files reaches the
-frontend.
+Files prefixed with `_` (other than `_section.json`) are never loaded by the
+build. `data/state/_sources.json` is the agent-facing watch list for the
+features table: per feature it records the current status, the URLs to
+re-check for news, and what change would move the needle. Agents updating
+`features.json` follow its `_comment` instructions, bump the `checked`
+stamps, and rebuild. Nothing from `_` files reaches the frontend.
 
-Each directory has a `_section.json` whose `order` array lists the table
-files (without `.json`) in page order. Two file shapes exist:
+Each directory has a `_section.json`: `order` lists the data files (without
+`.json`) in page order — every data file must be listed, an unlisted file is
+a validation error — and the Apps one adds `extra_toc_links`
+(`[{label, anchor: "#…", icon?}]`, extra tiles on the category strip). Two
+file shapes exist:
 
-- **Plain table file** (apps, gaming-apps, gaming, resources, state,
+- **Plain table file** (apps, gaming-apps, gaming, resources, hardware, state,
   desktops/main, distros/main): a top-level table object with an `items` array.
 - **Body-block file** (desktops, distros galleries; state notice/raw): an
   object with a `"type"` key — `"gallery"` (expandable section wrapping a
   nested `table`), `"notice"`, or `"raw"`.
+
+**Decoding is strict**: a field not listed below (a typo, or a field retired
+in the 2026-09 redesign such as `name_color` or tag `class`) fails the build
+with the field's name.
 
 ## Per-file schema
 
@@ -41,67 +48,85 @@ files (without `.json`) in page order. Two file shapes exist:
 
 | field | meaning | optionality |
 |---|---|---|
-| `id` | HTML table id (e.g. `apps-web-browsers`) | optional |
+| `id` | HTML id (e.g. `apps-web-browsers`); Apps and gaming-apps tables need an `apps-` id | optional elsewhere |
 | `name` | display name | required |
-| `class` / `class_first` | palette class + placement | optional |
-| `back_to_top` | back-to-top link (default true) | optional |
-| `toc_label` | TOC label override | optional |
+| `class` | plain modifier words, each rendered as `shelf--<word>` (not palette names) | optional |
+| `back_to_top` | app count + "All categories" link in the title bar (default true; `false` outside the Apps catalog) | optional |
+| `toc_label` | short label for the Apps category tile and sidebar entry (default: `name`) | optional |
+| `icon` | Boxicons class for the title bar and category tile, e.g. `bx bx-globe` | optional |
+| `legend` | ease table: `[{color, label, icon?}]`, what each item colour means (app availability) | optional |
+| `scale` | ease table: `[{value, label, detail?, color?, icon?}]`, readiness tiers by minimum percent | optional |
 | `items` | array of item blocks (below) | required |
 | `notes_title` | notes heading (`"Notes"` default, `"Legend"`, `""` = none) | optional |
-| `notes_html` | raw inner HTML of the notes box | optional |
+| `notes_html` | raw inner HTML of the notes box (must have text) | optional |
 
 ### Item blocks (`items[]` elements)
 
 Discriminated by `"type"`:
 
 - **`"app"`** — an app / desktop / distro / resource entry (schema below).
-- **`"heading"`** — `{text, color?, divider?}` section sub-heading.
-- **`"divider"`** — no fields.
+- **`"heading"`** — `{text, divider?}` sub-heading; `divider: true` draws a
+  rule above it.
+- **`"divider"`** — no fields; a rule.
 - **`"notice"`** — `{style ("info"|"warn"), heading_html, content_html}` callout.
-- **`"details"`** — `{summary, items}` collapsible group; `items` may nest
-  more `app` blocks (used for "Other Options" groups in desktops/distros).
+- **`"details"`** — `{summary, items, howto?}` collapsible group; `items` may
+  nest more `app` blocks (used for "Other Options" groups in
+  desktops/distros). `howto: true` marks a fold of instructions rather than
+  entries (the per-distro Steam install commands): the export skips it.
 - **`"raw"`** — `{html}` passthrough.
-- **`"bar"`** — `{label, icon, color, percent}` ease-rating bar (state only).
-- **`"status"`** — `{status?, icon?, name, name_color?, detail, note?, sources?, checked?}`
-  feature-status row (state only). `status` is `works|partial|dev|broken` and
-  derives the icon; explicit `icon` still wins. `note` adds an "in the works"
-  line, `sources` is a `tags`-shaped array of link chips, `checked` is a
-  `YYYY-MM` freshness stamp.
+- **`"bar"`** — `{label, icon, color, percent, short?, note?, links?}` ease
+  item (state only; a table of bars holds nothing else): `percent` picks its
+  readiness tier from the table's `scale`, `color` its app-availability line
+  from `legend`, `links` are `[{text, href: "#anchor"}]` app-category chips.
+- **`"status"`** — `{status, icon?, name, detail, note?, sources?, checked?}`
+  feature-status card (state only). `status` is required,
+  `works|partial|dev|broken`, and derives the icon (explicit `icon` wins).
+  Cards are grouped under `heading` blocks and every card in a group must
+  share one status. `note` adds an "in the works" line, `sources` is
+  `[{text, href, icon?}]` link chips, `checked` is a `YYYY-MM` freshness
+  stamp.
 
 ### App entry (`{"type": "app", …}`)
 
 | field | meaning | optionality |
 |---|---|---|
 | `name` | display name | required |
-| `name_color` | palette color for the name | optional |
 | `detail` | one-line subtitle (e.g. "Open Source") | required |
-| `icon`, `icon2` | repo-relative image paths | optional |
-| `pre_x`, `pre_x_color` | leading badge text (distro rows) | optional |
-| `tags` | array of `{text, class?, icon?, href?}` chips | optional |
+| `icon` | repo-relative image path; on distro rows, the default desktop's icon | optional |
+| `icon2` | distro rows: the distro's own logo (shown as the main icon) | optional |
+| `pre_x` | distro rows: the default desktop's name | optional |
+| `tags` | array of `{text, href?, caution?}`. Rating texts (below) become badges; other tags form the traits line; `caution: true` moves a trait to a highlighted warning line. Rating tags can't carry `href`/`caution`. | optional |
 | `description` | prose one-liner **instead of** tags (resource rows) | optional |
-| `flatpak_id` | Flathub app id, reverse-DNS (e.g. `org.mozilla.firefox`) — the single source of truth for the copy-box command and `appstream://` href | optional |
-| `command` | copy-box command override (non-flatpak installs) | optional |
-| `slug` | copy-box id slug override (default: derived from `name`); must be unique site-wide | optional |
-| `copy_id` | full copy-box id override (e.g. `cargo-av1an`) | optional |
-| `copy_box` | `{state: "unavailable", value, slug?, button_unavailable?}` — replaces the wired copy-box with static text | optional |
-| `install` | `{label ("Install"|"Launch"), href?, state?}` — `state: "unavailable"` = disabled button; empty `href` + `flatpak_id` = `appstream://` derived | optional |
-| `website` | URL string, or `null` = unavailable Website button. **The key is always present in generated files.** | required key |
+| `flatpak_id` | Flathub app id, reverse-DNS (e.g. `org.mozilla.firefox`) — the single source of truth for the copy command and `appstream://` Install href | optional |
+| `command` | copy-button command for non-Flatpak installs (e.g. `sudo pacman -S steam`) | optional |
+| `slug` | copy-button id slug override (default: derived from `name`); ids must be unique site-wide | optional |
+| `copy_id` | full copy-button id override (e.g. `cargo-av1an`) | optional |
+| `copy_box` | `{state: "unavailable", value}` — no copy button; `value` is a short "how to get it" hint shown when there's no Install button (the generic "Flatpak unavailable" is never shown) | optional |
+| `install` | `{label ("Install"\|"Launch"), href?, state?}` — `href` = download/web-app link; `state: "unavailable"` = no Install button; omitted + `flatpak_id` = `appstream://` Install | optional |
+| `website` | URL string, or `null` = no Website button. **The key is always present.** | required key |
 | `website_text` | Website button label override | optional |
+| `preview` | repo-relative screenshot shown as the entry's card image (desktops) | optional |
 
-Recognized status tag texts (parsed into booleans by the export):
-`RECOMMENDED`, `HIGHLY RECOMMENDED`, `Mike's Pick`, `ALPHA STATUS`,
-`BETA STATUS`, `ADVANCED`, `Web App`, `Web App Option`. Matching is exact —
-`NOT RECOMMENDED` is its own tag and does **not** imply `recommended`.
+The copy button's id is `flatpak-<slug>` for Flatpak installs and
+`cmd-<slug>` for `command` installs, unless `copy_id` is set.
+
+Recognized status tag texts. Rendered as badges: `HIGHLY RECOMMENDED`,
+`RECOMMENDED` (both blue, and both set the Recommended filter), `Mike's
+Pick`, `ADVANCED`, `ALPHA STATUS`, `BETA STATUS`, `NOT RECOMMENDED`. Parsed
+into booleans by the export: those plus `Web App` and `Web App Option`
+(which stay ordinary traits on the page). Matching is exact — `NOT
+RECOMMENDED` is its own tag and does **not** imply `recommended`.
 
 ## Export document (`go run ./tools export [--out path]`)
 
 A single JSON document aggregating every `app` entry from all data dirs,
 normalized for external consumers. Prose blocks (heading/notice/raw/bar/
-status) are excluded; categories with no app entries are omitted.
+status) and how-to folds (`details` with `howto: true`) are excluded;
+categories with no app entries are omitted.
 
 ```json
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "generated_from": "yearofthelinuxdesktop.net",
   "categories": [
     {
@@ -122,7 +147,9 @@ Each entry:
 | `detail` | string | one-line subtitle |
 | `description` | string | prose (resources rows); omitted when absent |
 | `website` | string\|null | `null` = no website; key always present |
-| `icon` | string | repo-relative image path; omitted when absent |
+| `icon` | string | repo-relative image path of the entry's own logo (a distro's logo, not its desktop's); omitted when absent |
+| `desktop` | string | distro rows: the default desktop's name; omitted otherwise |
+| `desktop_icon` | string | distro rows: the default desktop's icon; omitted otherwise |
 | `flatpak_id` | string | the installable unit; omitted when absent |
 | `appstream` | string | `appstream://<flatpak_id>`, derived; omitted when absent |
 | `tags` | string[] | raw tag texts; `[]` when none |
@@ -131,7 +158,7 @@ Each entry:
 | `alpha` / `beta` | bool | has `ALPHA STATUS` / `BETA STATUS` tag |
 | `advanced` | bool | has `ADVANCED` tag |
 | `web_app` | bool | has `Web App` / `Web App Option` tag |
-| `unavailable` | bool | `install.state == "unavailable"` (site shows a disabled install button) |
+| `unavailable` | bool | `install.state == "unavailable"` (the site shows no Install button) |
 | `sets` | string[] | preset selections this entry belongs to (see below) |
 
 ### Selection sets
@@ -154,6 +181,11 @@ The export format is versioned for consumers to pin against:
   must ignore unknown fields.
 - **Major** changes — field renames, removals, or changed meaning of an
   existing field — bump `schema_version` and must be called out to consumers.
+
+History: **2** (2026-09) — `icon` on distro rows is now the distro's logo
+(it was the desktop's), new `desktop` / `desktop_icon`, how-to folds (the
+per-distro Steam install rows) are no longer exported as entries. **1** —
+initial format.
 
 ## Consuming this from the future Go installer app
 

@@ -1,0 +1,50 @@
+{
+  "id": "gaming-resources",
+  "name": "Gaming on Linux Resources and Wikis",
+  "icon": "bx bx-book-bookmark",
+  "back_to_top": false,
+  "items": [
+    {
+      "type": "app",
+      "name": "ProtonDB",
+      "detail": "Proton Game Status DB",
+      "description": "Check a game's Proton and Steam Deck compatibility on Linux. Users report whether games work, and how to get them working.",
+      "website": "https://www.protondb.com"
+    },
+    {
+      "type": "app",
+      "name": "Are We Anti-Cheat Yet?",
+      "detail": "Linux Game Anti-Cheat Compatibility DB",
+      "description": "Detailed list table of what games with Anti-Cheat work and don't work.",
+      "website": "https://areweanticheatyet.com"
+    },
+    {
+      "type": "app",
+      "name": "Emulation Wiki",
+      "detail": "Game Emulation Wiki",
+      "description": "A vast, information-rich wiki on game emulation and retro gaming.",
+      "website": "https://emulation.gametechwiki.com/"
+    },
+    {
+      "type": "app",
+      "name": "Bazzite Linux Gaming Docs",
+      "detail": "Gaming on Linux Guides",
+      "description": "Good information on Gaming on Linux, not only for Bazzite",
+      "website": "https://docs.bazzite.gg/Gaming/"
+    },
+    {
+      "type": "app",
+      "name": "PC Gaming Wiki",
+      "detail": "Game Wiki",
+      "description": "Vast and information rich Wiki on every PC Game",
+      "website": "https://www.pcgamingwiki.com"
+    },
+    {
+      "type": "app",
+      "name": "Linux Gaming Wiki",
+      "detail": "Linux Gaming Wiki",
+      "description": "Vast and information rich Wiki on Linux Gaming",
+      "website": "https://linux-gaming.kwindu.eu/"
+    }
+  ]
+}

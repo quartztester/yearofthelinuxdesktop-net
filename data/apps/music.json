@@ -4,34 +4,25 @@
   "items": [
     {
       "type": "heading",
-      "text": "Internet Streaming",
-      "color": "halt"
+      "text": "Internet Streaming"
     },
     {
       "type": "app",
       "name": "Spotify",
-      "name_color": "terminal",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/spotify.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": "Spotify",
-          "class": "bg hollow terminal"
+          "text": "Spotify"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         }
       ],
       "flatpak_id": "com.spotify.Client",
@@ -40,29 +31,22 @@
     {
       "type": "app",
       "name": "Cider",
-      "name_color": "halt",
-      "detail": "Proprietary - v4 Early Access",
+      "detail": "Proprietary - Paid",
       "icon": "include/img/icons/apps/cider2.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": "Apple Music",
-          "class": "bg hollow halt"
+          "text": "Apple Music"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         }
       ],
       "copy_box": {
         "state": "unavailable",
-        "value": "pay for flatpak file",
-        "slug": "cider"
+        "value": "pay for flatpak file"
       },
       "install": {
         "label": "Install",
@@ -73,23 +57,17 @@
     {
       "type": "app",
       "name": "Cider OSS/Legacy",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/cider1.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": "Apple Music",
-          "class": "bg hollow halt"
+          "text": "Apple Music"
         },
         {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
+          "text": "NOT RECOMMENDED"
         }
       ],
       "flatpak_id": "sh.cider.Cider",
@@ -99,23 +77,17 @@
     {
       "type": "app",
       "name": "Apple Music Web",
-      "name_color": "halt",
       "detail": "Proprietary - Web App",
       "icon": "include/img/icons/apps/applemusic.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": "Apple Music",
-          "class": "bg hollow halt"
+          "text": "Apple Music"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         }
       ],
       "copy_box": {
@@ -131,62 +103,47 @@
     {
       "type": "app",
       "name": "Nuclear",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/nuclear.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": "YouTube",
-          "class": "bg hollow halt"
+          "text": "YouTube"
         },
         {
-          "text": "Soundcloud",
-          "class": "bg hollow firefox"
+          "text": "Soundcloud"
         },
         {
-          "text": "Bandcamp",
-          "class": "bg hollow terminal"
+          "text": "Bandcamp"
         }
       ],
-      "flatpak_id": "org.js.nuclear.Nuclear",
+      "flatpak_id": "com.nuclearplayer.Nuclear",
       "website": "https://nuclearplayer.com"
     },
     {
       "type": "heading",
       "text": "Media Server Streaming",
-      "color": "winblows",
       "divider": true
     },
     {
       "type": "app",
       "name": "Feishin",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/feishin.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": " JELLYFIN",
-          "class": "bg hollow nebula"
+          "text": "Jellyfin"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         }
       ],
       "copy_box": {
@@ -202,28 +159,20 @@
     {
       "type": "app",
       "name": "Navidrome",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/navidrome.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": " Navidrome",
-          "class": "bg hollow nebula"
+          "text": "Navidrome"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Phone Apps"
@@ -242,23 +191,17 @@
     {
       "type": "app",
       "name": "Finamp",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/finamp.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": " JELLYFIN",
-          "class": "bg hollow nebula"
+          "text": "Jellyfin"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         }
       ],
       "flatpak_id": "com.unicornsonlsd.finamp",
@@ -267,33 +210,23 @@
     {
       "type": "app",
       "name": "Jellyfin",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/jellyfin.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": " JELLYFIN",
-          "class": "bg hollow nebula"
+          "text": "Jellyfin"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Phone Apps"
@@ -306,48 +239,36 @@
     {
       "type": "app",
       "name": "Plexamp",
-      "name_color": "loonix",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/plexamp.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": " Plex",
-          "class": "bg hollow loonix"
+          "text": "Plex"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         }
       ],
-      "flatpak_id": "tv.plex.Plexamp",
+      "flatpak_id": "com.plexamp.Plexamp",
       "website": "https://www.plex.tv/plexamp/"
     },
     {
       "type": "app",
       "name": "Plex",
-      "name_color": "loonix",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/plex.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": " Plex",
-          "class": "bg hollow loonix"
+          "text": "Plex"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         }
       ],
       "flatpak_id": "tv.plex.PlexDesktop",
@@ -357,19 +278,14 @@
     {
       "type": "app",
       "name": "Emby",
-      "name_color": "terminal",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/emby.avif",
       "tags": [
         {
-          "text": "STREAMING",
-          "class": "bg hollow winblows",
-          "icon": "bx bx-broadcast"
+          "text": "STREAMING"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         }
       ],
       "flatpak_id": "media.emby.EmbyTheater",
@@ -379,29 +295,22 @@
     {
       "type": "heading",
       "text": "Local Music",
-      "color": "loonix",
       "divider": true
     },
     {
       "type": "app",
       "name": "Recordbox",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/recordbox.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Simple",
-          "class": "bg hollow nebula"
+          "text": "Simple"
         }
       ],
       "flatpak_id": "ca.edestcroix.Recordbox",
@@ -410,18 +319,14 @@
     {
       "type": "app",
       "name": "Moosync",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/moosync.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Simple",
-          "class": "bg hollow nebula"
+          "text": "Simple"
         }
       ],
       "flatpak_id": "app.moosync.moosync",
@@ -430,18 +335,14 @@
     {
       "type": "app",
       "name": "VVAVE",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/vvave.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "KDE Integration",
-          "class": "bg hollow winblows"
+          "text": "KDE Integration"
         }
       ],
       "flatpak_id": "org.kde.vvave",
@@ -450,14 +351,11 @@
     {
       "type": "app",
       "name": "Tauon",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/tauon.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         }
       ],
       "flatpak_id": "com.github.taiko2k.tauonmb",
@@ -466,7 +364,6 @@
     {
       "type": "app",
       "name": "Strawberry",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/strawberry.avif",
       "flatpak_id": "org.strawberrymusicplayer.strawberry",
@@ -475,57 +372,44 @@
     {
       "type": "heading",
       "text": "Specialized Apps",
-      "color": "nebula",
       "divider": true
     },
     {
       "type": "app",
       "name": "Cozy",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/cozy.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Super Simple",
-          "class": "bg hollow nebula"
+          "text": "Super Simple"
         },
         {
           "text": "Audiobook Library Player"
         }
       ],
       "flatpak_id": "com.github.geigi.cozy",
-      "website": "https://cozy.sh/"
+      "website": "https://github.com/geigi/cozy"
     },
     {
       "type": "app",
       "name": "Audio Player",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/audioplayer.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Super Simple",
-          "class": "bg hollow nebula"
+          "text": "Super Simple"
         }
       ],
       "flatpak_id": "org.gnome.Decibels",
@@ -535,23 +419,17 @@
     {
       "type": "app",
       "name": "Ear Tag",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/eartag.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Super Simple",
-          "class": "bg hollow nebula"
+          "text": "Super Simple"
         },
         {
           "text": "Audio File Tag Editor"
@@ -562,5 +440,7 @@
       "website": "https://gitlab.gnome.org/World/eartag"
     }
   ],
-  "notes_html": "                        <p>Spotify has good web and desktop clients. I use Apple Music though and the Apple Music Web client kinda sucks and there's no desktop app. However Cider fixes this is a very good Apple Music app for Linux. Cider 2 is a paid app. Cider 1 has issues cause it is mostly unmaintained now despite being open source.</p>\n                        <p>If you host your own media server, while they have official desktop clients, there's also music focused apps for them!</p>"
+  "notes_html": "                        <p>Spotify has good web and desktop clients. I use Apple Music though and the Apple Music Web client kinda sucks and there's no desktop app. However, Cider fixes this: it's a very good Apple Music app for Linux. Current Cider (version 4) is a paid app. The old open source Cider 1 has issues because it's mostly unmaintained.</p>\n                        <p>If you host your own media server, while they have official desktop clients, there are also music-focused apps for them!</p>",
+  "icon": "bx bx-music",
+  "toc_label": "Music Players"
 }

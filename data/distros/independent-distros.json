@@ -3,13 +3,11 @@
   "summary": "Independent Distros",
   "table": {
     "name": "Independent or Bespoke Distros",
-    "class": "nebula",
     "back_to_top": false,
     "items": [
       {
         "type": "app",
         "name": "Gentoo",
-        "name_color": "nebula",
         "detail": "Gentoo",
         "icon": "include/img/icons/distros/gentoo.avif",
         "tags": [
@@ -22,7 +20,6 @@
       {
         "type": "app",
         "name": "Slackware",
-        "name_color": "neutron",
         "detail": "Slackware",
         "icon": "include/img/icons/distros/slackware.avif",
         "tags": [
@@ -35,7 +32,6 @@
       {
         "type": "app",
         "name": "Android",
-        "name_color": "terminal",
         "detail": "Android",
         "icon": "include/img/icons/distros/android.avif",
         "tags": [
@@ -54,7 +50,6 @@
       {
         "type": "app",
         "name": "Alpine Linux",
-        "name_color": "winblows",
         "detail": "Alpine Linux",
         "icon": "include/img/icons/distros/alpine.avif",
         "tags": [
@@ -70,7 +65,6 @@
       {
         "type": "app",
         "name": "NixOS",
-        "name_color": "winblows",
         "detail": "NixOS",
         "icon": "include/img/icons/distros/nixos.avif",
         "tags": [
@@ -89,7 +83,6 @@
       {
         "type": "app",
         "name": "Void Linux",
-        "name_color": "terminal",
         "detail": "Void",
         "icon": "include/img/icons/distros/void.avif",
         "tags": [
@@ -105,7 +98,6 @@
       {
         "type": "app",
         "name": "GoboLinux",
-        "name_color": "loonix",
         "detail": "GoboLinux",
         "icon": "include/img/icons/distros/gobolinux.avif",
         "tags": [
@@ -118,7 +110,6 @@
         ],
         "website": "https://gobolinux.org"
       }
-    ],
-    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+    ]
   }
 }

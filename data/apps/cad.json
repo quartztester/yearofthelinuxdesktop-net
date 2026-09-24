@@ -5,13 +5,11 @@
     {
       "type": "app",
       "name": "CAD Sketcher for Blender",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/cadsketcher.avif",
       "tags": [
         {
-          "text": "Blender Plugin",
-          "class": "bg hollow firefox"
+          "text": "Blender Plugin"
         },
         {
           "text": "3D Modeling"
@@ -23,7 +21,7 @@
           "text": "CAD"
         },
         {
-          "text": "Animation \u0026 Rigging"
+          "text": "Animation & Rigging"
         },
         {
           "text": "Video Editing"
@@ -42,7 +40,6 @@
     {
       "type": "app",
       "name": "BricsCAD",
-      "name_color": "winblows",
       "detail": "Paid",
       "icon": "include/img/icons/apps/bricscad.avif",
       "tags": [
@@ -62,7 +59,7 @@
           "text": "Parametric"
         },
         {
-          "text": "Mechnical"
+          "text": "Mechanical"
         }
       ],
       "copy_box": {
@@ -78,7 +75,6 @@
     {
       "type": "app",
       "name": "FreeCAD",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/freecad.avif",
       "tags": [
@@ -95,7 +91,6 @@
     {
       "type": "app",
       "name": "KiCad",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/kicad.avif",
       "tags": [
@@ -109,7 +104,6 @@
     {
       "type": "app",
       "name": "Onshape",
-      "name_color": "terminal",
       "detail": "Freemium - Web App",
       "icon": "include/img/icons/apps/onshape.avif",
       "tags": [
@@ -120,8 +114,7 @@
           "text": "Electronics and PCB Design"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix"
+          "text": "Web App"
         }
       ],
       "copy_box": {
@@ -137,7 +130,6 @@
     {
       "type": "app",
       "name": "VariCAD",
-      "name_color": "winblows",
       "detail": "Paid",
       "icon": "include/img/icons/apps/vericad.avif",
       "tags": [
@@ -154,7 +146,7 @@
           "text": "Parametric"
         },
         {
-          "text": "Mechnical"
+          "text": "Mechanical"
         }
       ],
       "copy_box": {
@@ -170,7 +162,6 @@
     {
       "type": "app",
       "name": "LibreCAD",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/librecad.avif",
       "tags": [
@@ -190,7 +181,6 @@
     {
       "type": "app",
       "name": "OpenSCAD",
-      "name_color": "terminal",
       "detail": "Code-Based CAD",
       "icon": "include/img/icons/apps/openscad.avif",
       "tags": [
@@ -213,7 +203,6 @@
     {
       "type": "app",
       "name": "SolveSpace",
-      "name_color": "loonix",
       "detail": "Lightweight Parametric CAD",
       "icon": "include/img/icons/apps/solvespace.avif",
       "tags": [
@@ -236,7 +225,6 @@
     {
       "type": "app",
       "name": "QCAD",
-      "name_color": "halt",
       "detail": "2D CAD - Community Edition",
       "icon": "include/img/icons/apps/qcad.avif",
       "tags": [
@@ -263,7 +251,6 @@
     {
       "type": "app",
       "name": "Horizon EDA",
-      "name_color": "neutron",
       "detail": "PCB Design Suite",
       "icon": "include/img/icons/apps/horizoneda.avif",
       "tags": [
@@ -278,5 +265,7 @@
       "website": "https://horizon-eda.org"
     }
   ],
-  "notes_html": "                        <p>OpenSCAD is CAD for programmers — you write code instead of drawing. QCAD and LibreCAD cover 2D drafting, while Horizon EDA and KiCad handle PCB design.</p>"
+  "notes_html": "                        <p>OpenSCAD is CAD for programmers — you write code instead of drawing. QCAD and LibreCAD cover 2D drafting, while Horizon EDA and KiCad handle PCB design.</p>",
+  "icon": "bx bx-compass-tool",
+  "toc_label": "CAD"
 }

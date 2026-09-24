@@ -103,9 +103,9 @@ func TestCollectExternalLinks(t *testing.T) {
 			t.Fatal(err)
 		}
 	}
-	write("data/apps/_section.json", `{"section_id":"apps","order":["t"]}`)
+	write("data/apps/_section.json", `{"order":["t"]}`)
 	write("data/apps/t.json", `{"name":"T","items":[
-		{"type":"app","name":"A","detail":"d","website":"https://w.example.com"},
+		{"type":"app","name":"A","detail":"d","website":"https://w.example.com","flatpak_id":"org.example.A"},
 		{"type":"raw","html":"<a href=\"https://raw.example.com\">r</a>"}]}`)
 	write("index.html", strings.Join([]string{
 		`<a href="https://hand.example.com">hand</a>`,
@@ -120,6 +120,74 @@ func TestCollectExternalLinks(t *testing.T) {
 	want := []string{"https://hand.example.com", "https://raw.example.com", "https://w.example.com"}
 	if !slices.Equal(got, want) {
 		t.Fatalf("collectExternalLinks = %v, want %v", got, want)
+	}
+	ids, err := collectFlatpakIDs(root)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !slices.Equal(ids, []string{"org.example.A"}) {
+		t.Fatalf("collectFlatpakIDs = %v", ids)
+	}
+}
+
+func TestStatusAndNoteLinks(t *testing.T) {
+	table := &Table{Name: "T", Items: []Block{
+		{Type: "status", Status: &StatusBlock{Type: "status", Status: "works", Name: "S",
+			Detail: `see <a href="https://detail.example.com">x</a>`, Note: `<a href="https://note.example.com">n</a>`,
+			Sources: []Tag{{Text: "src", Href: "https://source.example.com"}}}},
+		{Type: "bar", Bar: &BarBlock{Type: "bar", Label: "B", Note: `<a href="https://bar.example.com">b</a>`,
+			Links: []Link{{Text: "in page", Href: "#apps-x"}}}},
+		{Type: "app", App: &AppItem{Type: "app", Name: "A", Description: strp(`<a href="https://desc.example.com">d</a>`),
+			CopyBox: &CopyBox{State: "unavailable", Value: `<a href="https://box.example.com">get it</a>`}}},
+	}}
+	got := tableLinks(table)
+	for _, want := range []string{"https://detail.example.com", "https://note.example.com", "https://source.example.com",
+		"https://bar.example.com", "https://desc.example.com", "https://box.example.com"} {
+		if !slices.Contains(got, want) {
+			t.Errorf("missing %s in %v", want, got)
+		}
+	}
+	if slices.Contains(got, "#apps-x") {
+		t.Errorf("in-page link collected: %v", got)
+	}
+}
+
+func TestProbeFlathub(t *testing.T) {
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		switch r.URL.Path {
+		case "/summary/org.gone.App":
+			http.NotFound(w, r)
+		case "/summary/org.flaky.App":
+			w.WriteHeader(http.StatusBadGateway)
+		case "/eol/message/org.old.App":
+			w.Write([]byte(`"This application is end-of-life."`))
+		case "/eol/message/org.good.App":
+			w.Write([]byte(`null`))
+		case "/eol/rebase":
+			w.Write([]byte(`{"org.new.App": ["org.old.App"]}`))
+		default:
+			w.Write([]byte(`{}`))
+		}
+	}))
+	defer srv.Close()
+	saved := flathubAPI
+	flathubAPI = srv.URL
+	defer func() { flathubAPI = saved }()
+
+	results := checkFlathub([]string{"org.good.App", "org.gone.App", "org.old.App", "org.flaky.App"}, 2, 5*time.Second)
+	want := []struct {
+		class  linkClass
+		detail string
+	}{
+		{linkOK, ""},
+		{linkBroken, "not on Flathub"},
+		{linkBroken, "end-of-life on Flathub: This application is end-of-life. (replaced by org.new.App)"},
+		{linkUncertain, "summary HTTP 502"},
+	}
+	for i, w := range want {
+		if results[i].class != w.class || results[i].detail != w.detail {
+			t.Errorf("%s: got (%v, %q), want (%v, %q)", results[i].url, results[i].class, results[i].detail, w.class, w.detail)
+		}
 	}
 }
 
@@ -196,6 +264,12 @@ func testMux() *http.ServeMux {
 		w.WriteHeader(403)
 	})
 	mux.HandleFunc("/li", func(w http.ResponseWriter, r *http.Request) { w.WriteHeader(999) })
+	mux.HandleFunc("/browser-wall", func(w http.ResponseWriter, r *http.Request) {
+		if strings.HasPrefix(r.UserAgent(), "Mozilla/") {
+			w.WriteHeader(403) // refuses "browsers" that can't run its challenge
+		}
+	})
+	mux.HandleFunc("/forbidden", func(w http.ResponseWriter, r *http.Request) { w.WriteHeader(403) })
 	mux.HandleFunc("/redirect", func(w http.ResponseWriter, r *http.Request) {
 		http.Redirect(w, r, "/ok", http.StatusFound)
 	})
@@ -214,15 +288,17 @@ func TestProbe(t *testing.T) {
 		want linkClass
 	}{
 		{srv.URL + "/ok", linkOK},
-		{srv.URL + "/redirect", linkOK},     // followed to /ok
-		{srv.URL + "/no-head", linkOK},      // GET fallback after HEAD 405
-		{srv.URL + "/no-head-400", linkOK},  // GET fallback after HEAD 400
-		{srv.URL + "/no-head-403", linkOK},  // GET fallback after HEAD 403
-		{srv.URL + "/loop", linkOK},         // GET fallback after HEAD redirect loop
-		{srv.URL + "/missing", linkBroken},  // 404
-		{srv.URL + "/cf", linkUncertain},    // cloudflare 403
-		{srv.URL + "/li", linkUncertain},    // 999
-		{"http://127.0.0.1:1/", linkBroken}, // connection refused
+		{srv.URL + "/redirect", linkOK},      // followed to /ok
+		{srv.URL + "/no-head", linkOK},       // GET fallback after HEAD 405
+		{srv.URL + "/no-head-400", linkOK},   // GET fallback after HEAD 400
+		{srv.URL + "/no-head-403", linkOK},   // GET fallback after HEAD 403
+		{srv.URL + "/loop", linkOK},          // GET fallback after HEAD redirect loop
+		{srv.URL + "/missing", linkBroken},   // 404
+		{srv.URL + "/cf", linkUncertain},     // cloudflare 403
+		{srv.URL + "/li", linkUncertain},     // 999
+		{srv.URL + "/browser-wall", linkOK},  // 403 for browsers, 200 for the tool UA
+		{srv.URL + "/forbidden", linkBroken}, // 403 for everyone
+		{"http://127.0.0.1:1/", linkBroken},  // connection refused
 	}
 	for _, c := range cases {
 		if got := probe(client, c.url); got.class != c.want {

@@ -111,3 +111,25 @@ func TestExportSetsMatchFlags(t *testing.T) {
 		}
 	}
 }
+
+// TestExportShape pins the v2 semantics: how-to folds aren't entries, and
+// distro rows export their own logo with the desktop's alongside.
+func TestExportShape(t *testing.T) {
+	entries := exportItems([]Block{
+		{Type: "app", App: &AppItem{Name: "Fedora KDE", Icon: "kde.avif", Icon2: "fedora.avif", PreX: "KDE Plasma"}},
+		{Type: "details", Details: &DetailsBlock{Howto: true, Items: []Block{{Type: "app", App: &AppItem{Name: "Arch Family"}}}}},
+		{Type: "details", Details: &DetailsBlock{Items: []Block{{Type: "app", App: &AppItem{Name: "Other", Icon: "o.avif"}}}}},
+	})
+	if len(entries) != 2 {
+		t.Fatalf("got %d entries, want 2 (how-to fold skipped): %+v", len(entries), entries)
+	}
+	if e := entries[0]; e.Icon != "fedora.avif" || e.DesktopIcon != "kde.avif" || e.Desktop != "KDE Plasma" {
+		t.Errorf("distro row = %+v", e)
+	}
+	if e := entries[1]; e.Icon != "o.avif" || e.DesktopIcon != "" {
+		t.Errorf("plain row = %+v", e)
+	}
+	if doc := mustBuildExport(t); doc.SchemaVersion != 2 {
+		t.Errorf("schema_version = %d", doc.SchemaVersion)
+	}
+}

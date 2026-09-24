@@ -3,13 +3,11 @@
   "summary": "Arch Family",
   "table": {
     "name": "Arch Based Distros",
-    "class": "nebula",
     "back_to_top": false,
     "items": [
       {
         "type": "app",
         "name": "Arch Linux",
-        "name_color": "winblows",
         "detail": "Upstream",
         "icon": "include/img/icons/distros/arch.avif",
         "tags": [
@@ -22,14 +20,11 @@
       {
         "type": "app",
         "name": "CachyOS",
-        "name_color": "terminal",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/cachyos.svg",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Latest Updates"
@@ -40,14 +35,11 @@
       {
         "type": "app",
         "name": "SteamOS",
-        "name_color": "halt",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/steamos.avif",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Valve Software"
@@ -61,7 +53,6 @@
       {
         "type": "app",
         "name": "Endeavour OS",
-        "name_color": "nebula",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/endeavor.avif",
         "tags": [
@@ -74,14 +65,11 @@
       {
         "type": "app",
         "name": "Garuda Linux",
-        "name_color": "firefox",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/garuda.avif",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Latest Updates"
@@ -92,7 +80,6 @@
       {
         "type": "app",
         "name": "Manjaro",
-        "name_color": "terminal",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/manjaro.svg",
         "tags": [
@@ -105,7 +92,6 @@
       {
         "type": "app",
         "name": "Artix Linux",
-        "name_color": "winblows",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/artix.avif",
         "tags": [
@@ -118,7 +104,6 @@
         ],
         "website": "https://artixlinux.org"
       }
-    ],
-    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+    ]
   }
 }

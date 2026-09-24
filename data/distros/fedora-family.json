@@ -3,13 +3,11 @@
   "summary": "Fedora Family",
   "table": {
     "name": "Fedora Based Distros",
-    "class": "nebula",
     "back_to_top": false,
     "items": [
       {
         "type": "app",
         "name": "Fedora",
-        "name_color": "winblows",
         "detail": "Upstream",
         "icon": "include/img/icons/distros/fedora.avif",
         "tags": [
@@ -22,14 +20,11 @@
       {
         "type": "app",
         "name": "Bazzite",
-        "name_color": "nebula",
         "detail": "Fedora Based",
         "icon": "include/img/icons/distros/bazzite.avif",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Immutable"
@@ -40,26 +35,26 @@
       {
         "type": "app",
         "name": "Asahi Linux",
-        "name_color": "halt",
         "detail": "Fedora Based",
         "icon": "include/img/icons/distros/asahi.svg",
         "tags": [
           {
-            "text": "Apple Silicon",
-            "class": "bg hollow neutron"
+            "text": "Apple Silicon"
+          },
+          {
+            "text": "M1 / M2 / M3 Macs"
           }
         ],
-        "website": "https://bazzite.gg"
+        "website": "https://asahilinux.org"
       },
       {
         "type": "app",
         "name": "CentOS Stream",
-        "name_color": "nebula",
         "detail": "Fedora Based",
         "icon": "include/img/icons/distros/centos.svg",
         "tags": [
           {
-            "text": "Red hat"
+            "text": "Red Hat"
           },
           {
             "text": "Fast Updates"
@@ -70,7 +65,6 @@
       {
         "type": "app",
         "name": "Red Hat Enterprise Linux",
-        "name_color": "halt",
         "detail": "CentOS Based",
         "icon": "include/img/icons/distros/redhat.avif",
         "tags": [
@@ -92,7 +86,6 @@
       {
         "type": "app",
         "name": "AlmaLinux",
-        "name_color": "loonix",
         "detail": "Red Hat Based",
         "icon": "include/img/icons/distros/almalinux.avif",
         "tags": [
@@ -108,7 +101,6 @@
       {
         "type": "app",
         "name": "Rocky Linux",
-        "name_color": "terminal",
         "detail": "Red Hat Based",
         "icon": "include/img/icons/distros/rocky.avif",
         "tags": [
@@ -124,7 +116,6 @@
       {
         "type": "app",
         "name": "Oracle Linux",
-        "name_color": "halt",
         "detail": "Red Hat Based",
         "icon": "include/img/icons/distros/oracle.avif",
         "tags": [
@@ -140,7 +131,6 @@
         ],
         "website": "https://www.oracle.com/linux/"
       }
-    ],
-    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+    ]
   }
 }

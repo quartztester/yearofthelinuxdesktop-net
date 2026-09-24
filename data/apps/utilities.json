@@ -6,14 +6,11 @@
     {
       "type": "app",
       "name": "Piper",
-      "name_color": "loonix",
       "detail": "Gaming Mouse Manager",
       "icon": "include/img/icons/apps/piper.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         }
       ],
       "copy_box": {
@@ -29,7 +26,6 @@
     {
       "type": "app",
       "name": "Mission Center",
-      "name_color": "winblows",
       "detail": "Task Manager-like Monitor",
       "icon": "include/img/icons/apps/missioncenter.avif",
       "flatpak_id": "io.missioncenter.MissionCenter",
@@ -38,7 +34,6 @@
     {
       "type": "app",
       "name": "Resources",
-      "name_color": "halt",
       "detail": "Resource Monitor",
       "icon": "include/img/icons/apps/resources.avif",
       "flatpak_id": "net.nokyan.Resources",
@@ -47,7 +42,6 @@
     {
       "type": "app",
       "name": "Warehouse",
-      "name_color": "firefox",
       "detail": "Flatpak App Manager",
       "icon": "include/img/icons/apps/warehouse.avif",
       "flatpak_id": "io.github.flattool.Warehouse",
@@ -56,7 +50,6 @@
     {
       "type": "app",
       "name": "Flatseal",
-      "name_color": "neutron",
       "detail": "Flatpak App Permissions Manager",
       "icon": "include/img/icons/apps/flatseal.avif",
       "flatpak_id": "com.github.tchx84.Flatseal",
@@ -65,7 +58,6 @@
     {
       "type": "app",
       "name": "Spider",
-      "name_color": "halt",
       "detail": "Install Websites as Apps",
       "icon": "include/img/icons/apps/spider.avif",
       "flatpak_id": "io.github.zaedus.spider",
@@ -74,7 +66,6 @@
     {
       "type": "app",
       "name": "Junction",
-      "name_color": "loonix",
       "detail": "App Open Chooser",
       "icon": "include/img/icons/apps/junction.avif",
       "flatpak_id": "re.sonny.Junction",
@@ -83,7 +74,6 @@
     {
       "type": "app",
       "name": "AntiMicroX",
-      "name_color": "neutron",
       "detail": "Gamepad Mapper",
       "icon": "include/img/icons/apps/antimicrox.avif",
       "flatpak_id": "io.github.antimicrox.antimicrox",
@@ -93,7 +83,6 @@
     {
       "type": "app",
       "name": "Oversteer",
-      "name_color": "firefox",
       "detail": "Steering Wheel Manager",
       "icon": "include/img/icons/apps/oversteer.avif",
       "tags": [
@@ -108,13 +97,11 @@
     {
       "type": "app",
       "name": "RazerGenie",
-      "name_color": "terminal",
       "detail": "Razer Device Manager",
       "icon": "include/img/icons/apps/razergenie.avif",
       "tags": [
         {
-          "text": "Razer",
-          "class": "bg hollow terminal"
+          "text": "Razer"
         }
       ],
       "flatpak_id": "xyz.z3ntu.razergenie",
@@ -124,13 +111,11 @@
     {
       "type": "app",
       "name": "StreamController",
-      "name_color": "loonix",
       "detail": "Elgato Stream Deck Controller",
       "icon": "include/img/icons/apps/streamcontroller.avif",
       "tags": [
         {
-          "text": "Elgato",
-          "class": "bg hollow neutron"
+          "text": "Elgato"
         }
       ],
       "flatpak_id": "com.core447.StreamController",
@@ -140,7 +125,6 @@
     {
       "type": "app",
       "name": "OpenRGB",
-      "name_color": "halt",
       "detail": "RGB LED Controller",
       "icon": "include/img/icons/apps/openrgb.avif",
       "tags": [
@@ -155,12 +139,14 @@
     {
       "type": "app",
       "name": "Play Timer",
-      "name_color": "winblows",
       "detail": "Native Timers",
       "icon": "include/img/icons/apps/playtimer.avif",
       "tags": [
         {
-          "text": "RGB Lighting"
+          "text": "Media Controls"
+        },
+        {
+          "text": "Notifications"
         }
       ],
       "flatpak_id": "io.github.efogdev.mpris-timer",
@@ -170,7 +156,6 @@
     {
       "type": "app",
       "name": "Time Tracker",
-      "name_color": "nebula",
       "detail": "Track and sync time",
       "icon": "include/img/icons/apps/timetracker.avif",
       "flatpak_id": "com.lynnmichaelmartin.TimeTracker",
@@ -180,7 +165,6 @@
     {
       "type": "app",
       "name": "Text Compare",
-      "name_color": "neutron",
       "detail": "Compare Text Changes",
       "icon": "include/img/icons/apps/textcompare.avif",
       "flatpak_id": "io.github.josephmawa.TextCompare",
@@ -190,7 +174,6 @@
     {
       "type": "app",
       "name": "Ignition",
-      "name_color": "halt",
       "detail": "Startup App Manager",
       "icon": "include/img/icons/apps/ignition.avif",
       "tags": [
@@ -207,7 +190,6 @@
     {
       "type": "app",
       "name": "Mousai",
-      "name_color": "nebula",
       "detail": "Music Identifier",
       "icon": "include/img/icons/apps/mousai.avif",
       "tags": [
@@ -224,7 +206,6 @@
     {
       "type": "app",
       "name": "Impression",
-      "name_color": "firefox",
       "detail": "Bootable USB Maker",
       "icon": "include/img/icons/apps/impression.avif",
       "flatpak_id": "io.gitlab.adhami3310.Impression",
@@ -233,7 +214,6 @@
     {
       "type": "app",
       "name": "Railway",
-      "name_color": "halt",
       "detail": "Train Trip Planner",
       "icon": "include/img/icons/apps/railway.avif",
       "flatpak_id": "de.schmidhuberj.DieBahn",
@@ -242,7 +222,6 @@
     {
       "type": "app",
       "name": "Stellarium",
-      "name_color": "nebula",
       "detail": "Desktop Planetarium",
       "icon": "include/img/icons/apps/stellarium.avif",
       "flatpak_id": "org.stellarium.Stellarium",
@@ -251,7 +230,6 @@
     {
       "type": "app",
       "name": "KDiskMark",
-      "name_color": "winblows",
       "detail": "Disk Benchmark",
       "icon": "include/img/icons/apps/kdiskmark.avif",
       "tags": [
@@ -265,7 +243,6 @@
     {
       "type": "app",
       "name": "Turn On",
-      "name_color": "halt",
       "detail": "Turn on PCs with WoL",
       "icon": "include/img/icons/apps/turnon.avif",
       "tags": [
@@ -280,7 +257,6 @@
     {
       "type": "app",
       "name": "Frog",
-      "name_color": "terminal",
       "detail": "OCR Text Image Extract",
       "icon": "include/img/icons/apps/frog.avif",
       "flatpak_id": "com.github.tenderowl.frog",
@@ -289,7 +265,6 @@
     {
       "type": "app",
       "name": "Warpinator",
-      "name_color": "nebula",
       "detail": "Local Device File Transfer",
       "icon": "include/img/icons/apps/warpinator.avif",
       "flatpak_id": "org.x.Warpinator",
@@ -298,7 +273,6 @@
     {
       "type": "app",
       "name": "Mousam",
-      "name_color": "loonix",
       "detail": "Weather",
       "icon": "include/img/icons/apps/mousam.avif",
       "flatpak_id": "io.github.amit9838.mousam",
@@ -307,7 +281,6 @@
     {
       "type": "app",
       "name": "Gear Lever",
-      "name_color": "neutron",
       "detail": "AppImage Manager",
       "icon": "include/img/icons/apps/gearlever.avif",
       "tags": [
@@ -324,7 +297,6 @@
     {
       "type": "app",
       "name": "Pika Backup",
-      "name_color": "winblows",
       "detail": "Backup Manager",
       "icon": "include/img/icons/apps/pikabackup.avif",
       "tags": [
@@ -344,7 +316,6 @@
     {
       "type": "app",
       "name": "CPU-X",
-      "name_color": "halt",
       "detail": "CPU-Z Alternative",
       "icon": "include/img/icons/apps/cpux.avif",
       "tags": [
@@ -361,7 +332,6 @@
     {
       "type": "app",
       "name": "PeaZip",
-      "name_color": "loonix",
       "detail": "Archive Manager",
       "icon": "include/img/icons/apps/peazip.avif",
       "tags": [
@@ -378,7 +348,6 @@
     {
       "type": "app",
       "name": "HardInfo2",
-      "name_color": "firefox",
       "detail": "System Info & Benchmark",
       "icon": "include/img/icons/apps/hardinfo2.avif",
       "tags": [
@@ -405,7 +374,6 @@
     {
       "type": "app",
       "name": "MagicPods",
-      "name_color": "winblows",
       "detail": "Proprietary - $2.99 on Steam",
       "icon": "include/img/icons/apps/magicpods.avif",
       "tags": [
@@ -439,7 +407,6 @@
     {
       "type": "app",
       "name": "Lockpicker",
-      "name_color": "nebula",
       "detail": "Password Hash Recovery",
       "icon": "include/img/icons/apps/lockpicker.avif",
       "tags": [
@@ -456,7 +423,6 @@
     {
       "type": "app",
       "name": "SaveDesktop",
-      "name_color": "terminal",
       "detail": "Desktop Config Backup",
       "icon": "include/img/icons/apps/savedesktop.avif",
       "tags": [
@@ -469,7 +435,85 @@
       ],
       "flatpak_id": "io.github.vikdevelop.SaveDesktop",
       "website": "https://vikdevelop.github.io/SaveDesktop"
+    },
+    {
+      "type": "heading",
+      "text": "Virtual Machines & Windows Apps",
+      "divider": true
+    },
+    {
+      "type": "app",
+      "name": "GNOME Boxes",
+      "detail": "Open Source - Simple VMs",
+      "icon": "include/img/icons/apps/boxes.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Virtual Machines"
+        },
+        {
+          "text": "Simple"
+        }
+      ],
+      "flatpak_id": "org.gnome.Boxes",
+      "website": "https://apps.gnome.org/Boxes/"
+    },
+    {
+      "type": "app",
+      "name": "Virtual Machine Manager",
+      "detail": "Open Source - virt-manager",
+      "icon": "include/img/icons/apps/virtmanager.avif",
+      "tags": [
+        {
+          "text": "ADVANCED"
+        },
+        {
+          "text": "Virtual Machines"
+        },
+        {
+          "text": "KVM / QEMU"
+        }
+      ],
+      "flatpak_id": "org.virt_manager.virt-manager",
+      "slug": "virt-manager",
+      "website": "https://virt-manager.org"
+    },
+    {
+      "type": "app",
+      "name": "WinBoat",
+      "detail": "Open Source - Windows apps on Linux",
+      "icon": "include/img/icons/apps/winboat.avif",
+      "tags": [
+        {
+          "text": "BETA STATUS"
+        },
+        {
+          "text": "ADVANCED"
+        },
+        {
+          "text": "Windows Apps"
+        },
+        {
+          "text": "Needs Docker or Podman"
+        },
+        {
+          "text": "No GPU acceleration",
+          "caution": true
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.winboat.app"
+      },
+      "website": "https://www.winboat.app"
     }
   ],
-  "notes_html": "                        <p>Gear Lever makes AppImages behave like properly installed apps with menu entries and updates. Pika Backup is a simple front-end for BorgBackup with encrypted, deduplicated backups.</p>"
+  "notes_html": "                        <p>Gear Lever makes AppImages behave like properly installed apps with menu entries and updates. Pika Backup is a simple front-end for BorgBackup with encrypted, deduplicated backups.</p>\n                        <p>For the one Windows app you can't replace, run Windows in a virtual machine: GNOME Boxes is the simple option, and Virtual Machine Manager the powerful one. WinBoat runs Windows apps in a hidden Windows VM and shows them as regular windows on your desktop; it's in beta and needs Docker or Podman, and games won't run well without GPU acceleration. For Windows games and simpler apps, try Bottles (in Game Launchers) first.</p>",
+  "icon": "bx bx-cog"
 }

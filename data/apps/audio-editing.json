@@ -1,29 +1,22 @@
 {
   "id": "apps-audio-editing",
   "name": "Music Composing, Audio Editing & Production, DAWs (Digital Audio Workstations)",
-  "toc_label": "Audio Editing & Production, DAWs (Digital Audio Workstations)",
+  "toc_label": "Audio & DAWs",
   "items": [
     {
       "type": "app",
       "name": "Waveform",
-      "name_color": "nebula",
       "detail": "Free & Paid",
       "icon": "include/img/icons/apps/waveform.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Digital Audio Workstation",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-headphone"
+          "text": "Digital Audio Workstation"
         },
         {
-          "text": "DJ Deck",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-disc"
+          "text": "DJ Deck"
         }
       ],
       "copy_box": {
@@ -39,24 +32,17 @@
     {
       "type": "app",
       "name": "Mixbus",
-      "name_color": "halt",
       "detail": "Paid",
       "icon": "include/img/icons/apps/mixbus.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Digital Audio Workstation",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-headphone"
+          "text": "Digital Audio Workstation"
         },
         {
-          "text": "Dolby Atmos",
-          "class": "bg hollow neutron",
-          "icon": "bx bx-circle"
+          "text": "Dolby Atmos"
         }
       ],
       "copy_box": {
@@ -72,19 +58,14 @@
     {
       "type": "app",
       "name": "Bitwig Studio",
-      "name_color": "firefox",
       "detail": "Paid",
       "icon": "include/img/icons/apps/bitwig.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Digital Audio Workstation",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-headphone"
+          "text": "Digital Audio Workstation"
         }
       ],
       "flatpak_id": "com.bitwig.BitwigStudio",
@@ -94,19 +75,14 @@
     {
       "type": "app",
       "name": "REAPER",
-      "name_color": "terminal",
       "detail": "Paid",
       "icon": "include/img/icons/apps/reaper.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Digital Audio Workstation",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-headphone"
+          "text": "Digital Audio Workstation"
         }
       ],
       "flatpak_id": "fm.reaper.Reaper",
@@ -114,46 +90,41 @@
     },
     {
       "type": "app",
-      "name": "ZRYTHM",
-      "name_color": "loonix",
+      "name": "Zrythm",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/zrythm.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Digital Audio Workstation",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-headphone"
+          "text": "Digital Audio Workstation"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         }
       ],
-      "flatpak_id": "org.zrythm.Zrythm",
-      "website": "https://www.zrythm.org/"
+      "website": "https://www.zrythm.org/",
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.zrythm.org/en/download.html"
+      }
     },
     {
       "type": "app",
       "name": "Renoise + Redux",
-      "name_color": "firefox",
       "detail": "Paid",
       "icon": "include/img/icons/apps/renoise.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Digital Audio Workstation",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-headphone"
+          "text": "Digital Audio Workstation"
         }
       ],
       "copy_box": {
@@ -169,24 +140,17 @@
     {
       "type": "app",
       "name": "Ardour",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/ardour.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Digital Audio Workstation",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-headphone"
+          "text": "Digital Audio Workstation"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         }
       ],
       "flatpak_id": "org.ardour.Ardour",
@@ -194,20 +158,15 @@
     },
     {
       "type": "app",
-      "name": "MIXXX",
-      "name_color": "firefox",
+      "name": "Mixxx",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/mixxx.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "DJ Deck",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-disc"
+          "text": "DJ Deck"
         }
       ],
       "flatpak_id": "org.mixxx.Mixxx",
@@ -216,24 +175,17 @@
     {
       "type": "app",
       "name": "Audacity",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/audacity.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Audio Editing",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-music"
+          "text": "Audio Editing"
         }
       ],
       "flatpak_id": "org.audacityteam.Audacity",
@@ -242,23 +194,46 @@
     {
       "type": "app",
       "name": "Tenacity",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/tenacity.avif",
       "tags": [
         {
-          "text": "Audacity Based",
-          "class": "color winblows"
+          "text": "Audacity Based"
         },
         {
-          "text": "Audio Editing",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-music"
+          "text": "Audio Editing"
         }
       ],
       "flatpak_id": "org.tenacityaudio.Tenacity",
       "website": "https://tenacityaudio.org"
+    },
+    {
+      "type": "app",
+      "name": "yabridge",
+      "detail": "Open Source - Windows VST plugins on Linux",
+      "icon": "include/img/icons/apps/wine.avif",
+      "tags": [
+        {
+          "text": "ADVANCED"
+        },
+        {
+          "text": "VST2 / VST3 / CLAP"
+        },
+        {
+          "text": "Wine"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/robbert-vdh/yabridge#readme"
+      },
+      "website": "https://github.com/robbert-vdh/yabridge"
     }
   ],
-  "notes_html": "                        <p>ZRYTHM and Ardour are free and open source digital audio workstations and work well for most project needs.</p>\n                        <p>Mixbus is used in studios for recording and has Dolby Atmos spatial audio functionality.</p>\n                        <p>Waveform seems to have a ton of features in the pro version with a capable free version.</p>\n                        <p>Bitwig and REAPER offer a professional audio workstation experience.</p>\n                        <p>For most typical audio editing needs, Audacity is more than enough.</p>\n                        <p>MIXXX is a full featured live & recorded DJ deck software.</p>"
+  "notes_html": "                        <p>Zrythm and Ardour are free and open source digital audio workstations and work well for most project needs. Zrythm's Flatpak is no longer maintained, so get it from its website.</p>\n                        <p>Ableton Live, FL Studio, and Pro Tools don't run on Linux, and most commercial VST plugins are Windows-only. yabridge runs many Windows VST plugins inside a Linux DAW through Wine; expect some setup and the odd plugin that won't work.</p>\n                        <p>Mixbus is used in studios for recording and has Dolby Atmos spatial audio functionality.</p>\n                        <p>Waveform seems to have a ton of features in the pro version with a capable free version.</p>\n                        <p>Bitwig and REAPER offer a professional audio workstation experience.</p>\n                        <p>For most typical audio editing needs, Audacity is more than enough.</p>\n                        <p>Mixxx is full-featured DJ software for live and recorded sets.</p>",
+  "icon": "bx bx-headphone"
 }

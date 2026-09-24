@@ -5,19 +5,14 @@
     {
       "type": "app",
       "name": "Krita",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/krita.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Drawing Oriented"
@@ -30,7 +25,6 @@
     {
       "type": "app",
       "name": "FireAlpaca",
-      "name_color": "firefox",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/firealpaca.avif",
       "tags": [
@@ -51,14 +45,11 @@
     {
       "type": "app",
       "name": "Pixelorama",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/pixelrama.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Pixel Art"
@@ -73,14 +64,11 @@
     {
       "type": "app",
       "name": "Photopea",
-      "name_color": "terminal",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/photopea.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Photoshop-like"
@@ -99,7 +87,6 @@
     {
       "type": "app",
       "name": "GIMP",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/gimp.avif",
       "tags": [
@@ -114,13 +101,11 @@
     {
       "type": "app",
       "name": "Pinta",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/pinta.avif",
       "tags": [
         {
-          "text": "Simple",
-          "class": "color nebula"
+          "text": "Simple"
         }
       ],
       "flatpak_id": "com.github.PintaProject.Pinta",
@@ -130,7 +115,6 @@
     {
       "type": "app",
       "name": "OpenToonz",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/opentoonz.avif",
       "tags": [
@@ -147,7 +131,6 @@
     {
       "type": "app",
       "name": "Aseprite",
-      "name_color": "winblows",
       "detail": "Pixel Art Editor",
       "icon": "include/img/icons/apps/aseprite.avif",
       "tags": [
@@ -172,5 +155,7 @@
       "website": "https://www.aseprite.org"
     }
   ],
-  "notes_html": "                        <p>Krita is a painting app most artists are already using on Windows and macOS. It's actually fantastic and cross-platform.</p>\n                        <p>Pixelorama is for 2D pixel art and sprites and animating sprites. Aseprite is the paid industry-standard alternative for pixel art.</p>\n                        <p>GIMP is good for image editing but it's poor for drawing compared to Krita.</p>"
+  "notes_html": "                        <p>Krita is a painting app most artists are already using on Windows and macOS. It's actually fantastic and cross-platform.</p>\n                        <p>Pixelorama is for 2D pixel art and sprites and animating sprites. Aseprite is the paid industry-standard alternative for pixel art.</p>\n                        <p>GIMP is good for image editing but it's poor for drawing compared to Krita.</p>",
+  "icon": "bx bx-brush",
+  "toc_label": "Painting & Drawing"
 }

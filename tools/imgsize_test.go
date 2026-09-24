@@ -16,6 +16,8 @@ func TestSniffImgSize(t *testing.T) {
 		{"fixture.jpg", 9, 17},
 		{"fixture-lossy.webp", 13, 29},
 		{"fixture-lossless.webp", 21, 8},
+		// extended (VP8X) header; 512 wide so the 24-bit width spans two bytes
+		{"fixture-vp8x.webp", 512, 3},
 		{"fixture.avif", 33, 21},
 		{"fixture-viewbox.svg", 48, 24},
 		{"fixture-wh.svg", 60, 30},

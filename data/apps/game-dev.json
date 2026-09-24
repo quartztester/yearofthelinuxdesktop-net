@@ -5,7 +5,6 @@
     {
       "type": "app",
       "name": "Unreal Engine",
-      "name_color": "neutron",
       "detail": "Free - Source Available",
       "icon": "include/img/icons/apps/unrealengine.avif",
       "tags": [
@@ -53,7 +52,6 @@
     {
       "type": "app",
       "name": "Unity engine",
-      "name_color": "nebula",
       "detail": "Free",
       "icon": "include/img/icons/apps/unity.avif",
       "tags": [
@@ -107,7 +105,6 @@
     {
       "type": "app",
       "name": "Unigine",
-      "name_color": "loonix",
       "detail": "Free",
       "icon": "include/img/icons/apps/unigine.avif",
       "tags": [
@@ -137,13 +134,11 @@
     {
       "type": "app",
       "name": "Godot",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/godot.avif",
       "tags": [
         {
-          "text": "Royalty Free",
-          "class": "bg hollow nebula"
+          "text": "Royalty Free"
         },
         {
           "text": "3D Games"
@@ -185,17 +180,14 @@
     {
       "type": "app",
       "name": "Blazium",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/blazium.avif",
       "tags": [
         {
-          "text": "Royalty Free",
-          "class": "bg hollow nebula"
+          "text": "Royalty Free"
         },
         {
-          "text": "Godot-based",
-          "class": "color winblows"
+          "text": "Godot-based"
         },
         {
           "text": "3D Games"
@@ -244,21 +236,17 @@
     {
       "type": "app",
       "name": "o3DE",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/o3de.avif",
       "tags": [
         {
-          "text": "Royalty Free",
-          "class": "bg hollow nebula"
+          "text": "Royalty Free"
         },
         {
-          "text": "Crytek CryEngine-based",
-          "class": "color winblows"
+          "text": "Crytek CryEngine-based"
         },
         {
-          "text": "Amazon Lumberyard-based",
-          "class": "color loonix"
+          "text": "Amazon Lumberyard-based"
         },
         {
           "text": "3D Games"
@@ -292,13 +280,11 @@
     {
       "type": "app",
       "name": "Source Engine",
-      "name_color": "loonix",
       "detail": "Free non-commercial - Source Available",
       "icon": "include/img/icons/apps/source.avif",
       "tags": [
         {
-          "text": "Steam Release Only",
-          "class": "color winblows"
+          "text": "Steam Release Only"
         },
         {
           "text": "3D Games"
@@ -338,17 +324,14 @@
     {
       "type": "app",
       "name": "Blender UPBGE",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/upbge.avif",
       "tags": [
         {
-          "text": "Royalty Free",
-          "class": "bg hollow nebula"
+          "text": "Royalty Free"
         },
         {
-          "text": "Blender-based",
-          "class": "color firefox"
+          "text": "Blender-based"
         },
         {
           "text": "3D Modeling"
@@ -357,7 +340,7 @@
           "text": "Physics VFX Simulations"
         },
         {
-          "text": "Animation \u0026 Rigging"
+          "text": "Animation & Rigging"
         },
         {
           "text": "3D Games"
@@ -379,7 +362,6 @@
     {
       "type": "app",
       "name": "Wonderland",
-      "name_color": "halt",
       "detail": "Free",
       "icon": "include/img/icons/apps/wonderland.avif",
       "tags": [
@@ -396,7 +378,6 @@
     {
       "type": "app",
       "name": "Flax Engine",
-      "name_color": "nebula",
       "detail": "Free - Source Available",
       "icon": "include/img/icons/apps/flaxengine.avif",
       "tags": [
@@ -441,13 +422,11 @@
     {
       "type": "app",
       "name": "Fyrox",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/fyrox.avif",
       "tags": [
         {
-          "text": "Royalty Free",
-          "class": "bg hollow nebula"
+          "text": "Royalty Free"
         },
         {
           "text": "3D Games"
@@ -483,5 +462,7 @@
       "website": "https://fyrox.rs"
     }
   ],
-  "notes_html": "                        <p>Gonna be honest, this is a personal/team decision.</p>"
+  "notes_html": "                        <p>Gonna be honest, this is a personal/team decision.</p>",
+  "icon": "bx bx-joystick",
+  "toc_label": "Game Development"
 }

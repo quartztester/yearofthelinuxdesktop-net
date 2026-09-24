@@ -5,19 +5,14 @@
     {
       "type": "app",
       "name": "OnlyOffice",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/onlyoffice.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         }
       ],
       "flatpak_id": "org.onlyoffice.desktopeditors",
@@ -26,19 +21,14 @@
     {
       "type": "app",
       "name": "Google Docs",
-      "name_color": "loonix",
       "detail": "Web",
       "icon": "include/img/icons/apps/googledocs.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Web Based"
@@ -46,8 +36,7 @@
       ],
       "copy_box": {
         "state": "unavailable",
-        "value": "flatpak unavailable",
-        "button_unavailable": true
+        "value": "flatpak unavailable"
       },
       "install": {
         "label": "Install",
@@ -58,14 +47,11 @@
     {
       "type": "app",
       "name": "LibreOffice",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/libreoffice.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         }
       ],
       "flatpak_id": "org.libreoffice.LibreOffice",
@@ -74,7 +60,6 @@
     {
       "type": "app",
       "name": "WPS Office",
-      "name_color": "halt",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/wps.avif",
       "flatpak_id": "com.wps.Office",
@@ -84,7 +69,6 @@
     {
       "type": "app",
       "name": "Microsoft Office 365",
-      "name_color": "winblows",
       "detail": "Web - Paid",
       "icon": "include/img/icons/apps/m365.avif",
       "tags": [
@@ -94,8 +78,7 @@
       ],
       "copy_box": {
         "state": "unavailable",
-        "value": "flatpak unavailable",
-        "button_unavailable": true
+        "value": "flatpak unavailable"
       },
       "install": {
         "label": "Install",
@@ -106,7 +89,6 @@
     {
       "type": "app",
       "name": "Zoho Workplace",
-      "name_color": "firefox",
       "detail": "Web - Paid",
       "icon": "include/img/icons/apps/zohooffice.avif",
       "tags": [
@@ -116,8 +98,7 @@
       ],
       "copy_box": {
         "state": "unavailable",
-        "value": "flatpak unavailable",
-        "button_unavailable": true
+        "value": "flatpak unavailable"
       },
       "install": {
         "label": "Install",
@@ -128,13 +109,11 @@
     {
       "type": "app",
       "name": "SoftMaker FreeOffice",
-      "name_color": "halt",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/freeoffice.avif",
       "copy_box": {
         "state": "unavailable",
-        "value": "flatpak unavailable",
-        "button_unavailable": true
+        "value": "flatpak unavailable"
       },
       "install": {
         "label": "Install",
@@ -143,5 +122,7 @@
       "website": "https://www.freeoffice.com/en/"
     }
   ],
-  "notes_html": "                        <p>Most people today just use Google Docs. OnlyOffice provides great local document apps. Microsoft Office 365 is web based. WPS Office ans SoftMaker make Microsoft Office like clones and are quite good. LibreOffice is decent but leaves much to be desired, but has a Access/database app.</p>"
+  "notes_html": "                        <p>Most people today just use Google Docs. OnlyOffice provides great local document apps. Microsoft Office 365 is web based. WPS Office and SoftMaker make Microsoft Office-like clones and are quite good. LibreOffice is decent but leaves much to be desired, though it has an Access-like database app.</p>",
+  "icon": "bx bx-file-detail",
+  "toc_label": "Office Suites"
 }

@@ -21,7 +21,9 @@ import (
 // exportSchemaVersion is the export document schema version. Bump per the
 // rules in data/README.md: additive new fields = minor (no bump needed
 // beyond documenting), renames/removals/meaning changes = major (bump).
-const exportSchemaVersion = 1
+// v2: icon is the entry's own logo (a distro's, not its desktop's), new
+// desktop/desktop_icon, how-to folds are no longer exported as entries.
+const exportSchemaVersion = 2
 
 // Preset selection sets the future installer filters on.
 const (
@@ -54,12 +56,14 @@ type ExportEntry struct {
 	Slug        string   `json:"slug"` // explicit slug or name-derived; always present
 	Name        string   `json:"name"`
 	Detail      string   `json:"detail"`
-	Description string   `json:"description,omitempty"` // resources rows: prose instead of tags
-	Website     *string  `json:"website"`               // null = no website (key always present)
-	Icon        string   `json:"icon,omitempty"`        // repo-relative image path
-	FlatpakID   string   `json:"flatpak_id,omitempty"`  // the installable unit, when present
-	Appstream   string   `json:"appstream,omitempty"`   // "appstream://<flatpak_id>", derived
-	Tags        []string `json:"tags"`                  // raw tag texts, may be empty
+	Description string   `json:"description,omitempty"`  // resources rows: prose instead of tags
+	Website     *string  `json:"website"`                // null = no website (key always present)
+	Icon        string   `json:"icon,omitempty"`         // repo-relative image path of the entry's own logo
+	Desktop     string   `json:"desktop,omitempty"`      // distro rows: the default desktop's name
+	DesktopIcon string   `json:"desktop_icon,omitempty"` // distro rows: that desktop's icon
+	FlatpakID   string   `json:"flatpak_id,omitempty"`   // the installable unit, when present
+	Appstream   string   `json:"appstream,omitempty"`    // "appstream://<flatpak_id>", derived
+	Tags        []string `json:"tags"`                   // raw tag texts, may be empty
 	Recommended bool     `json:"recommended"`
 	MikesPick   bool     `json:"mikes_pick"`
 	Alpha       bool     `json:"alpha"`
@@ -150,6 +154,8 @@ func bodyOrder(dataDir string) ([]string, error) {
 
 // exportItems flattens app entries out of a table's items, recursing into
 // details blocks (desktops/distros "Other Options" groups), in file order.
+// How-to folds (details "howto": true, e.g. per-distro Steam install
+// commands) hold instructions, not entries, and are skipped.
 func exportItems(items []Block) []ExportEntry {
 	var out []ExportEntry
 	for _, b := range items {
@@ -157,7 +163,9 @@ func exportItems(items []Block) []ExportEntry {
 		case "app":
 			out = append(out, exportEntry(b.App))
 		case "details":
-			out = append(out, exportItems(b.Details.Items)...)
+			if !b.Details.Howto {
+				out = append(out, exportItems(b.Details.Items)...)
+			}
 		}
 	}
 	return out
@@ -177,6 +185,14 @@ func exportEntry(a *AppItem) ExportEntry {
 		Icon:    a.Icon,
 		Tags:    []string{},
 		Sets:    []string{},
+	}
+	// distro rows carry the distro logo in icon2 and the desktop's in icon
+	if a.Icon2 != "" {
+		e.Icon = a.Icon2
+		e.DesktopIcon = a.Icon
+	}
+	if a.PreX != "" {
+		e.Desktop = plain(a.PreX)
 	}
 	if a.Description != nil {
 		e.Description = *a.Description
@@ -214,8 +230,8 @@ func exportEntry(a *AppItem) ExportEntry {
 	return e
 }
 
-// marshalExport renders the document exactly like writeJSON (2-space indent,
-// no HTML escaping, trailing newline) so output is byte-stable.
+// marshalExport renders the document with a 2-space indent, no HTML
+// escaping and a trailing newline, so output is byte-stable.
 func marshalExport(doc *ExportDoc) ([]byte, error) {
 	var buf bytes.Buffer
 	enc := json.NewEncoder(&buf)

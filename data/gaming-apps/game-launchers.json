@@ -1,29 +1,22 @@
 {
   "id": "apps-game-launchers",
   "name": "Game Launchers & Installers",
-  "class": "nebula",
   "back_to_top": false,
   "items": [
     {
       "type": "app",
       "name": "Steam",
-      "name_color": "winblows",
-      "detail": "Game Store \u0026 Launcher",
+      "detail": "Game Store & Launcher",
       "icon": "include/img/icons/apps/steam.avif",
       "tags": [
         {
-          "text": "HIGHLY RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star color loonix"
+          "text": "HIGHLY RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Steam",
-          "class": "bg hollow winblows"
+          "text": "Steam"
         }
       ],
       "copy_box": {
@@ -39,12 +32,13 @@
     {
       "type": "notice",
       "style": "warn",
-      "heading_html": "\u003ci class='bxf bx-alert-triangle'\u003e\u003c/i\u003e Install Steam from your package manager, NOT from Steam's website",
-      "content_html": "                                Some distros have Steam pre-installed, like Bazzite. Most do not\n                                \u003cp\u003eFor Fedora, make sure Third Party Repos are enabled in the App Store or Discover, and search and install Steam. NOT the Flatpak/Flathub version. \u003ca href=\"https://docs.fedoraproject.org/en-US/gaming/proton/\" target=\"_blank\" rel=\"noopener\"\u003eRead More here\u003c/a\u003e\u003c/p\u003e\n                                \u003cp\u003eFor CachyOS, use the CachyOS Hello welcome app, in Apps/Tweaks, click Install Gaming Packages. \u003ca href=\"https://wiki.cachyos.org/configuration/gaming/\" target=\"_blank\" rel=\"noopener\"\u003eRead More here\u003c/a\u003e\u003c/p\u003e"
+      "heading_html": "<i class='bxf bx-alert-triangle'></i> Install Steam from your package manager, NOT from Steam's website",
+      "content_html": "                                <p>Some distros, like Bazzite, have Steam preinstalled. Most don't.</p>\n                                <p>For Fedora, make sure third-party repositories are enabled in GNOME Software or Discover, then search for Steam and install it. Pick the RPM version, NOT the Flatpak/Flathub one. <a href=\"https://docs.fedoraproject.org/en-US/gaming/proton/\" target=\"_blank\" rel=\"noopener\">Read more</a></p>\n                                <p>For CachyOS, open the CachyOS Hello welcome app, go to Apps/Tweaks, and click Install Gaming Packages. <a href=\"https://wiki.cachyos.org/configuration/gaming/\" target=\"_blank\" rel=\"noopener\">Read more</a></p>"
     },
     {
       "type": "details",
       "summary": "How to install Steam on your distro",
+      "howto": true,
       "items": [
         {
           "type": "app",
@@ -68,7 +62,7 @@
           "type": "app",
           "name": "Ubuntu & Mint",
           "icon": "include/img/icons/distros/ubuntu.avif",
-          "detail": "Ubuntu, Kubuntu, Linux Mint — from the multiverse repo (on Mint you can also use the Software Manager)",
+          "detail": "Ubuntu, Kubuntu, Linux Mint — from the multiverse repo (in Mint's Software Manager, pick the System Package version, not Flathub)",
           "command": "sudo apt install steam-installer",
           "website": "https://packages.ubuntu.com/noble/steam-installer",
           "website_text": "Guide"
@@ -97,7 +91,7 @@
           "icon": "include/img/icons/distros/nixos.avif",
           "detail": "Declarative — add this to configuration.nix and rebuild",
           "command": "programs.steam.enable = true;",
-          "website": "https://nixos.wiki/wiki/Steam",
+          "website": "https://wiki.nixos.org/wiki/Steam",
           "website_text": "Guide"
         },
         {
@@ -120,19 +114,14 @@
     {
       "type": "app",
       "name": "Epic Games Launcher",
-      "name_color": "neutron",
       "detail": "Game Store & Launcher — native Linux version in development",
       "icon": "include/img/icons/apps/epicgames.avif",
       "tags": [
         {
-          "text": "COMING SOON",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-time-five"
+          "text": "COMING SOON"
         },
         {
           "text": "Announcement",
-          "class": "bg hollow neutron",
-          "icon": "bx bx-link",
           "href": "https://www.tweaktown.com/news/113119/linux-support-is-coming-to-the-reworked-epic-games-launcher-new-app-will-run-on-tauri-instead-of-unreal-engine/index.html"
         },
         {
@@ -152,26 +141,20 @@
     {
       "type": "app",
       "name": "Heroic Games Launcher",
-      "name_color": "terminal",
       "detail": "Launcher",
       "icon": "include/img/icons/apps/heroic.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Epic Games",
-          "class": "bg hollow neutron"
+          "text": "Epic Games"
         },
         {
-          "text": "GOG",
-          "class": "bg hollow nebula"
+          "text": "GOG"
         },
         {
-          "text": "Amazon Games",
-          "class": "bg hollow loonix"
+          "text": "Amazon Games"
         }
       ],
       "flatpak_id": "com.heroicgameslauncher.hgl",
@@ -181,14 +164,11 @@
     {
       "type": "app",
       "name": "Lutris",
-      "name_color": "loonix",
       "detail": "Windows Game Installer",
       "icon": "include/img/icons/apps/lutris.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Community Game Install Scripts"
@@ -200,14 +180,11 @@
     {
       "type": "app",
       "name": "Bottles",
-      "name_color": "halt",
       "detail": "Windows Game and App Installer",
       "icon": "include/img/icons/apps/bottles.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Windows Apps"
@@ -225,14 +202,11 @@
     {
       "type": "app",
       "name": "Prism Launcher",
-      "name_color": "nebula",
-      "detail": "Multi Minecraft \u0026 Mod Launcher",
+      "detail": "Multi Minecraft & Mod Launcher",
       "icon": "include/img/icons/apps/prism.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Minecraft"
@@ -245,7 +219,6 @@
     {
       "type": "app",
       "name": "Sober",
-      "name_color": "terminal",
       "detail": "Roblox Launcher",
       "icon": "include/img/icons/apps/sober.avif",
       "tags": [
@@ -259,7 +232,6 @@
     {
       "type": "app",
       "name": "Mocktail",
-      "name_color": "halt",
       "detail": "Roblox Launcher",
       "icon": "include/img/icons/apps/mocktail.avif",
       "tags": [
@@ -274,5 +246,6 @@
       "website": "https://github.com/komaruworld/mocktail"
     }
   ],
-  "notes_html": "                        <p>Steam with Proton will be one of the best ways to play PC games. Installers and launchers for other games and game platforms also exist but you can even add something like Battle.net launcher in Steam and have Blizzard Games run on Steam Proton.</p>"
+  "notes_html": "                        <p>Steam with Proton is the best way to play most PC games. Launchers for other game stores exist too, but you can even add a launcher like Battle.net to Steam and run Blizzard games through Proton.</p>",
+  "icon": "bx bx-rocket"
 }

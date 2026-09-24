@@ -3,13 +3,11 @@
   "summary": "Debian Family",
   "table": {
     "name": "Debian/Ubuntu Based Distros",
-    "class": "nebula",
     "back_to_top": false,
     "items": [
       {
         "type": "app",
         "name": "Debian",
-        "name_color": "halt",
         "detail": "Upstream",
         "icon": "include/img/icons/distros/debian.avif",
         "tags": [
@@ -22,7 +20,6 @@
       {
         "type": "app",
         "name": "Deepin",
-        "name_color": "winblows",
         "detail": "Debian Based",
         "icon": "include/img/icons/desktops/deepin.avif",
         "tags": [
@@ -35,7 +32,6 @@
       {
         "type": "app",
         "name": "Ubuntu",
-        "name_color": "firefox",
         "detail": "Debian Based",
         "icon": "include/img/icons/distros/ubuntu.avif",
         "tags": [
@@ -54,7 +50,6 @@
       {
         "type": "app",
         "name": "Ubuntu Studio",
-        "name_color": "winblows",
         "detail": "Ubuntu Based",
         "icon": "include/img/icons/distros/ubuntustudio.avif",
         "tags": [
@@ -65,8 +60,7 @@
             "text": "Regular Updates"
           },
           {
-            "text": "Media Creation Optimized",
-            "class": "bg hollow nebula"
+            "text": "Media Creation Optimized"
           }
         ],
         "website": "https://ubuntustudio.org"
@@ -74,7 +68,6 @@
       {
         "type": "app",
         "name": "Ubuntu Flavors",
-        "name_color": "neutron",
         "detail": "Ubuntu Based",
         "icon": "include/img/icons/distros/kubuntu.avif",
         "tags": [
@@ -91,7 +84,7 @@
             "text": "Lubuntu - LXQt"
           },
           {
-            "text": "Xubuntu - XFCE"
+            "text": "Xubuntu - Xfce"
           },
           {
             "text": "Edubuntu"
@@ -117,7 +110,6 @@
       {
         "type": "app",
         "name": "Linux Mint",
-        "name_color": "terminal",
         "detail": "Ubuntu LTS Based",
         "icon": "include/img/icons/distros/mint.avif",
         "tags": [
@@ -130,12 +122,11 @@
       {
         "type": "app",
         "name": "Pop!_OS",
-        "name_color": "firefox",
         "detail": "Ubuntu LTS Based",
         "icon": "include/img/icons/distros/popos.avif",
         "tags": [
           {
-            "text": "System_76"
+            "text": "System76"
           },
           {
             "text": "Slow Updates"
@@ -146,7 +137,6 @@
       {
         "type": "app",
         "name": "elementary OS",
-        "name_color": "neutron",
         "detail": "Ubuntu LTS Based",
         "icon": "include/img/Pantheon/elementary.avif",
         "tags": [
@@ -159,7 +149,6 @@
       {
         "type": "app",
         "name": "Zorin OS",
-        "name_color": "winblows",
         "detail": "Ubuntu LTS Based",
         "icon": "include/img/icons/distros/zorin.avif",
         "tags": [
@@ -175,7 +164,6 @@
       {
         "type": "app",
         "name": "KDE Neon",
-        "name_color": "winblows",
         "detail": "Ubuntu LTS Based",
         "icon": "include/img/icons/distros/kdeneon.avif",
         "tags": [
@@ -188,7 +176,6 @@
         ],
         "website": "https://neon.kde.org"
       }
-    ],
-    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+    ]
   }
 }

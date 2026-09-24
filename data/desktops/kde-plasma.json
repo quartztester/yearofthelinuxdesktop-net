@@ -3,13 +3,11 @@
   "summary": "KDE Plasma",
   "table": {
     "name": "KDE Plasma Distros",
-    "class": "nebula",
     "back_to_top": false,
     "items": [
       {
         "type": "app",
         "name": "Fedora KDE",
-        "name_color": "winblows",
         "detail": "Fedora Family",
         "icon": "include/img/icons/distros/fedora.avif",
         "tags": [
@@ -22,14 +20,11 @@
       {
         "type": "app",
         "name": "Bazzite",
-        "name_color": "nebula",
         "detail": "Fedora Based",
         "icon": "include/img/icons/distros/bazzite.avif",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Fast Updates"
@@ -43,14 +38,11 @@
       {
         "type": "app",
         "name": "CachyOS",
-        "name_color": "terminal",
         "detail": "Arch Family",
         "icon": "include/img/icons/distros/cachyos.svg",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Latest Updates"
@@ -61,7 +53,6 @@
       {
         "type": "app",
         "name": "Endeavour OS",
-        "name_color": "nebula",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/endeavor.avif",
         "tags": [
@@ -74,14 +65,11 @@
       {
         "type": "app",
         "name": "Garuda Linux",
-        "name_color": "firefox",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/garuda.avif",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Latest Updates"
@@ -92,7 +80,6 @@
       {
         "type": "app",
         "name": "Manjaro",
-        "name_color": "terminal",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/manjaro.svg",
         "tags": [
@@ -105,7 +92,6 @@
       {
         "type": "app",
         "name": "Kubuntu",
-        "name_color": "winblows",
         "detail": "Ubuntu Family",
         "icon": "include/img/icons/distros/kubuntu.avif",
         "tags": [
@@ -121,7 +107,6 @@
       {
         "type": "app",
         "name": "Ubuntu Studio",
-        "name_color": "winblows",
         "detail": "Ubuntu Family",
         "icon": "include/img/icons/distros/ubuntustudio.avif",
         "tags": [
@@ -132,8 +117,7 @@
             "text": "Regular Updates"
           },
           {
-            "text": "Media Creation Optimized",
-            "class": "bg hollow nebula"
+            "text": "Media Creation Optimized"
           }
         ],
         "website": "https://ubuntustudio.org"
@@ -141,7 +125,6 @@
       {
         "type": "app",
         "name": "KDE Neon",
-        "name_color": "winblows",
         "detail": "Ubuntu Based",
         "icon": "include/img/icons/distros/kdeneon.avif",
         "tags": [
@@ -157,7 +140,6 @@
       {
         "type": "app",
         "name": "openSUSE Tumbleweed",
-        "name_color": "terminal",
         "detail": "Upstream",
         "icon": "include/img/icons/distros/opensuse.avif",
         "tags": [
@@ -173,7 +155,6 @@
       {
         "type": "app",
         "name": "openSUSE Leap",
-        "name_color": "terminal",
         "detail": "openSUSE Based",
         "icon": "include/img/icons/distros/opensuse.avif",
         "tags": [
@@ -189,7 +170,6 @@
       {
         "type": "app",
         "name": "SUSE Linux Enterprise",
-        "name_color": "terminal",
         "detail": "openSUSE Leap Based",
         "icon": "include/img/icons/distros/suse.avif",
         "tags": [
@@ -205,13 +185,11 @@
       {
         "type": "app",
         "name": "Asahi Linux",
-        "name_color": "halt",
         "detail": "Fedora Based",
         "icon": "include/img/icons/distros/asahi.svg",
         "tags": [
           {
-            "text": "Apple Silicon",
-            "class": "bg hollow neutron"
+            "text": "Apple Silicon"
           }
         ],
         "website": "https://asahilinux.org"
@@ -219,7 +197,6 @@
       {
         "type": "app",
         "name": "Arch Linux",
-        "name_color": "winblows",
         "detail": "Upstream",
         "icon": "include/img/icons/distros/arch.avif",
         "tags": [
@@ -232,7 +209,6 @@
       {
         "type": "app",
         "name": "Artix Linux",
-        "name_color": "winblows",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/artix.avif",
         "tags": [
@@ -245,34 +221,28 @@
         ],
         "website": "https://artixlinux.org"
       }
-    ],
-    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+    ]
   },
   "shots": [
     {
       "src": "include/img/KDE/Screenshot_KDE_2025-05-10_17:14:10.avif",
-      "alt": "KDE screenshot",
-      "class": "full"
+      "alt": "KDE screenshot"
     },
     {
       "src": "include/img/KDE/Screenshot_KDE_2025-05-10_19:48:20.avif",
-      "alt": "KDE screenshot",
-      "class": "full space-top"
+      "alt": "KDE screenshot"
     },
     {
       "src": "include/img/KDE/Screenshot_KDE_2025-05-10_17:15:23.avif",
-      "alt": "KDE screenshot",
-      "class": "full space-top"
+      "alt": "KDE screenshot"
     },
     {
       "src": "include/img/KDE/Screenshot_20250510_172102.avif",
-      "alt": "KDE screenshot",
-      "class": "center space-top"
+      "alt": "KDE screenshot"
     },
     {
       "src": "include/img/KDE/Screenshot_20250510_171722-1.avif",
-      "alt": "KDE screenshot",
-      "class": "center space-top"
+      "alt": "KDE screenshot"
     }
   ]
 }

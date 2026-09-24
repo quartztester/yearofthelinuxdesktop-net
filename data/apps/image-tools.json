@@ -1,12 +1,11 @@
 {
   "id": "apps-image-tools",
   "name": "Image Processing Tools",
-  "toc_label": "Image Processing and Tools",
+  "toc_label": "Image Tools",
   "items": [
     {
       "type": "app",
       "name": "darktable",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/darktable.avif",
       "tags": [
@@ -20,7 +19,6 @@
     {
       "type": "app",
       "name": "RawTherapee",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/rawtherapee.avif",
       "tags": [
@@ -34,14 +32,11 @@
     {
       "type": "app",
       "name": "DisplayCAL",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/displaycal.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Display Color Calibration"
@@ -53,7 +48,6 @@
     {
       "type": "app",
       "name": "LuminanceHDR",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/luminancehdr.avif",
       "tags": [
@@ -67,7 +61,6 @@
     {
       "type": "app",
       "name": "digiKam",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/digikam.avif",
       "tags": [
@@ -76,9 +69,10 @@
         }
       ],
       "flatpak_id": "org.kde.digikam",
-      "slug": "digiKam",
+      "slug": "digikam",
       "website": "https://www.digikam.org/"
     }
   ],
-  "notes_html": "                        <p>darktable and RawTherapee are raw image processors and alternatives to Lightroom.</p>"
+  "notes_html": "                        <p>darktable and RawTherapee are raw image processors and alternatives to Lightroom.</p>",
+  "icon": "bx bx-images"
 }

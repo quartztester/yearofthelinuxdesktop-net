@@ -5,29 +5,20 @@
     {
       "type": "app",
       "name": "Obsidian",
-      "name_color": "nebula",
       "detail": "Free - Paid Sync",
       "icon": "include/img/icons/apps/obsidian.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
           "text": "Team Collaboration"
@@ -48,38 +39,26 @@
     {
       "type": "app",
       "name": "AppFlowy",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/appflowy.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable Server"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
-          "text": "Notion-like",
-          "class": "bg hollow neutron"
+          "text": "Notion-like"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Kanban"
@@ -106,28 +85,20 @@
     {
       "type": "app",
       "name": "Notion + Cohesion",
-      "name_color": "neutron",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/notion.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
-          "text": "Notion",
-          "class": "bg hollow neutron"
+          "text": "Notion"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Kanban"
@@ -155,34 +126,23 @@
     {
       "type": "app",
       "name": "Notesnook",
-      "name_color": "neutron",
       "detail": "Freemium - Open Source",
       "icon": "include/img/icons/apps/notesnook.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Note Linking"
@@ -197,14 +157,11 @@
     {
       "type": "app",
       "name": "Tangent",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/tangent.avif",
       "tags": [
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
           "text": "Note Mapping"
@@ -222,24 +179,17 @@
     {
       "type": "app",
       "name": "Standard Notes",
-      "name_color": "winblows",
       "detail": "Freemium - Open Source",
       "icon": "include/img/icons/apps/standardnotes.avif",
       "tags": [
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Note Linking"
@@ -254,19 +204,14 @@
     {
       "type": "app",
       "name": "Beaver Notes",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/beaver.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
           "text": "Note Linking"
@@ -279,12 +224,11 @@
         }
       ],
       "flatpak_id": "com.beavernotes.beavernotes",
-      "website": "https://standardnotes.com"
+      "website": "https://beavernotes.com"
     },
     {
       "type": "app",
       "name": "Joplin",
-      "name_color": "winblows",
       "detail": "Free",
       "icon": "include/img/icons/apps/joplin.avif",
       "tags": [
@@ -301,19 +245,14 @@
     {
       "type": "app",
       "name": "Simplenote",
-      "name_color": "winblows",
       "detail": "Free",
       "icon": "include/img/icons/apps/simplenote.avif",
       "tags": [
         {
-          "text": "Markdown",
-          "class": "bg hollow nebula",
-          "icon": "bx bx-font-color"
+          "text": "Markdown"
         },
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "Team Collaboration"
@@ -324,8 +263,7 @@
       ],
       "copy_box": {
         "state": "unavailable",
-        "value": "flatpak unavailable",
-        "slug": "simplenote"
+        "value": "flatpak unavailable"
       },
       "install": {
         "label": "Launch",
@@ -334,5 +272,7 @@
       "website": "https://simplenote.com/"
     }
   ],
-  "notes_html": "                        <p>Obsidian is a notes monster. Tangent is an open source clone of it.</p>\n                        <p>If you're doing notes with a team, AppFlowy may be what you're looking for more</p>\n                        <p>Notion doesn't have a Linux app but there's a Linux app that gives you a desktop web wrapper for Notion called Cohesion</p>\n                        <p>NotesNook is, in my opinion, a better app than Standard Notes even though Standard Notes has unique features to it. Features I don't know why a notes app has, though.</p>\n                        <p>Beaver Notes is a prime choice if you just need a simple but feature rich note taking app.</p>"
+  "notes_html": "                        <p>Obsidian is a notes monster. Tangent is an open source clone of it.</p>\n                        <p>If you're doing notes with a team, AppFlowy may be more what you're looking for.</p>\n                        <p>Notion doesn't have a Linux app but there's a Linux app that gives you a desktop web wrapper for Notion called Cohesion.</p>\n                        <p>Notesnook is, in my opinion, a better app than Standard Notes even though Standard Notes has unique features to it. Features I don't know why a notes app has, though.</p>\n                        <p>Beaver Notes is a prime choice if you just need a simple but feature-rich note-taking app.</p>",
+  "icon": "bx bx-note",
+  "toc_label": "Notes"
 }

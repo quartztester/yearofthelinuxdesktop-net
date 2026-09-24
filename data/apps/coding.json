@@ -4,29 +4,22 @@
   "items": [
     {
       "type": "heading",
-      "text": "GUI Editors",
-      "color": "winblows"
+      "text": "GUI Editors"
     },
     {
       "type": "app",
       "name": "VSCodium",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/vscodium.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "VS Code",
-          "class": "bg hollow winblows"
+          "text": "VS Code"
         },
         {
           "text": "Open VSX"
@@ -38,22 +31,18 @@
     {
       "type": "app",
       "name": "VS Code",
-      "name_color": "winblows",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/vscode.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Microsoft Services",
-          "class": "bg hollow halt"
+          "caution": true
         },
         {
-          "text": "VS Code",
-          "class": "bg hollow winblows"
+          "text": "VS Code"
         }
       ],
       "flatpak_id": "com.visualstudio.code",
@@ -63,33 +52,20 @@
     {
       "type": "app",
       "name": "Zed",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/zed.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "BETA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
+          "text": "Sublime Text-like"
         },
         {
-          "text": "Sublime Text-like",
-          "class": "color firefox"
-        },
-        {
-          "text": "Fast",
-          "class": "color terminal",
-          "icon": "bxf bx-rocket"
+          "text": "Fast"
         }
       ],
       "flatpak_id": "dev.zed.Zed",
@@ -98,23 +74,17 @@
     {
       "type": "app",
       "name": "Lapce",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/lapce.avif",
       "tags": [
         {
-          "text": "BETA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
+          "text": "BETA STATUS"
         },
         {
-          "text": "Sublime Text-like",
-          "class": "color firefox"
+          "text": "Sublime Text-like"
         },
         {
-          "text": "Fast",
-          "class": "color terminal",
-          "icon": "bxf bx-rocket"
+          "text": "Fast"
         }
       ],
       "flatpak_id": "dev.lapce.lapce",
@@ -123,18 +93,14 @@
     {
       "type": "app",
       "name": "Phoenix Code",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/phoenix.svg",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
-          "text": "Web Dev",
-          "class": "color winblows"
+          "text": "Web Dev"
         }
       ],
       "command": "wget -qO- https://updates.phcode.io/linux/installer.sh | bash",
@@ -147,47 +113,12 @@
     },
     {
       "type": "app",
-      "name": "JetBrains Fleet",
-      "name_color": "terminal",
-      "detail": "Free in Preview - Paid",
-      "icon": "include/img/icons/apps/fleet.avif",
-      "tags": [
-        {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
-        },
-        {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
-        },
-        {
-          "text": "BETA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
-        }
-      ],
-      "copy_box": {
-        "state": "unavailable",
-        "value": "flatpak unavailable"
-      },
-      "install": {
-        "label": "Install",
-        "href": "https://www.jetbrains.com/fleet/download/#section=linux"
-      },
-      "website": "https://www.jetbrains.com/fleet/"
-    },
-    {
-      "type": "app",
       "name": "Sublime Text",
-      "name_color": "firefox",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/sublime.avif",
       "tags": [
         {
-          "text": "Fast",
-          "class": "color terminal",
-          "icon": "bxf bx-rocket"
+          "text": "Fast"
         }
       ],
       "copy_box": {
@@ -203,23 +134,17 @@
     {
       "type": "app",
       "name": "CudaText",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/cudatext.avif",
       "tags": [
         {
-          "text": "BETA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
+          "text": "BETA STATUS"
         },
         {
-          "text": "Sublime Text-like",
-          "class": "color firefox"
+          "text": "Sublime Text-like"
         },
         {
-          "text": "Fast",
-          "class": "color terminal",
-          "icon": "bxf bx-rocket"
+          "text": "Fast"
         }
       ],
       "flatpak_id": "io.github.cudatext.CudaText-Qt",
@@ -228,7 +153,6 @@
     {
       "type": "app",
       "name": "Kate",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/kate.avif",
       "tags": [
@@ -236,8 +160,7 @@
           "text": "LSP Support"
         },
         {
-          "text": "VS Code-like",
-          "class": "color winblows"
+          "text": "VS Code-like"
         }
       ],
       "flatpak_id": "org.kde.kate",
@@ -246,7 +169,6 @@
     {
       "type": "app",
       "name": "Howl",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/howl.avif",
       "tags": [
@@ -260,39 +182,31 @@
     {
       "type": "heading",
       "text": "Specific IDEs",
-      "color": "halt",
       "divider": true
     },
     {
       "type": "app",
       "name": "Android Studio",
-      "name_color": "terminal",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/androidstudio.avif",
       "tags": [
         {
-          "text": "Android",
-          "class": "bg hollow terminal"
+          "text": "Android"
         },
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "Java",
-          "class": "color firefox"
+          "text": "Java"
         },
         {
-          "text": "Kotlin",
-          "class": "color loonix"
+          "text": "Kotlin"
         },
         {
-          "text": "C",
-          "class": "color winblows"
+          "text": "C"
         },
         {
-          "text": "C++",
-          "class": "color winblows"
+          "text": "C++"
         }
       ],
       "flatpak_id": "com.google.AndroidStudio",
@@ -301,17 +215,14 @@
     {
       "type": "app",
       "name": "JetBrains GoLand",
-      "name_color": "terminal",
       "detail": "Paid",
       "icon": "include/img/icons/apps/goland.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "Go",
-          "class": "color terminal"
+          "text": "Go"
         }
       ],
       "flatpak_id": "com.jetbrains.GoLand",
@@ -321,17 +232,14 @@
     {
       "type": "app",
       "name": "JetBrains RustRover",
-      "name_color": "firefox",
       "detail": "Free - Paid Commercial",
       "icon": "include/img/icons/apps/rustrover.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "Rust",
-          "class": "color firefox"
+          "text": "Rust"
         }
       ],
       "flatpak_id": "com.jetbrains.RustRover",
@@ -341,17 +249,14 @@
     {
       "type": "app",
       "name": "JetBrains PyCharm",
-      "name_color": "loonix",
       "detail": "Free - Paid Commercial",
       "icon": "include/img/icons/apps/pycharm.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "Python",
-          "class": "color loonix"
+          "text": "Python"
         }
       ],
       "flatpak_id": "com.jetbrains.PyCharm-Professional",
@@ -361,41 +266,40 @@
     {
       "type": "app",
       "name": "JetBrains RubyMine",
-      "name_color": "halt",
       "detail": "Paid",
       "icon": "include/img/icons/apps/rubymine.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "Ruby",
-          "class": "color halt"
+          "text": "Ruby"
         }
       ],
-      "flatpak_id": "com.jetbrains.RubyMine",
-      "slug": "rubymine",
-      "website": "https://www.jetbrains.com/ruby/"
+      "website": "https://www.jetbrains.com/ruby/",
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.jetbrains.com/ruby/download/#section=linux"
+      }
     },
     {
       "type": "app",
       "name": "JetBrains IntelliJ IDEA",
-      "name_color": "winblows",
       "detail": "Paid",
       "icon": "include/img/icons/apps/intellij.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "Java",
-          "class": "color firefox"
+          "text": "Java"
         },
         {
-          "text": "Kotlin",
-          "class": "color nebula"
+          "text": "Kotlin"
         }
       ],
       "flatpak_id": "com.jetbrains.IntelliJ-IDEA-Ultimate",
@@ -405,17 +309,14 @@
     {
       "type": "app",
       "name": "JetBrains PhpStorm",
-      "name_color": "nebula",
       "detail": "Paid",
       "icon": "include/img/icons/apps/phpstorm.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "PHP",
-          "class": "color nebula"
+          "text": "PHP"
         }
       ],
       "flatpak_id": "com.jetbrains.PhpStorm",
@@ -425,17 +326,14 @@
     {
       "type": "app",
       "name": "JetBrains WebStorm",
-      "name_color": "loonix",
       "detail": "Free - Paid Commercial",
       "icon": "include/img/icons/apps/webstorm.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "JavaScript",
-          "class": "color loonix"
+          "text": "JavaScript"
         }
       ],
       "flatpak_id": "com.jetbrains.WebStorm",
@@ -445,21 +343,17 @@
     {
       "type": "app",
       "name": "JetBrains CLion",
-      "name_color": "terminal",
       "detail": "Free - Paid Commercial",
       "icon": "include/img/icons/apps/clion.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": "C",
-          "class": "color winblows"
+          "text": "C"
         },
         {
-          "text": "C++",
-          "class": "color winblows"
+          "text": "C++"
         }
       ],
       "flatpak_id": "com.jetbrains.CLion",
@@ -469,17 +363,14 @@
     {
       "type": "app",
       "name": "JetBrains Rider",
-      "name_color": "winblows",
       "detail": "Free - Paid Commercial",
       "icon": "include/img/icons/apps/rider.avif",
       "tags": [
         {
-          "text": "JetBrains",
-          "class": "bg hollow firefox"
+          "text": "JetBrains"
         },
         {
-          "text": ".NET",
-          "class": "color winblows"
+          "text": ".NET"
         }
       ],
       "flatpak_id": "com.jetbrains.Rider",
@@ -489,7 +380,6 @@
     {
       "type": "app",
       "name": "OneWare Studio",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/oneware.avif",
       "tags": [
@@ -497,16 +387,13 @@
           "text": "Electronics Development"
         },
         {
-          "text": "VHDL",
-          "class": "bg hollow terminal"
+          "text": "VHDL"
         },
         {
-          "text": "Verilog",
-          "class": "color loonix"
+          "text": "Verilog"
         },
         {
-          "text": "C++",
-          "class": "color winblows"
+          "text": "C++"
         }
       ],
       "flatpak_id": "com.one_ware.OneWare",
@@ -516,17 +403,14 @@
     {
       "type": "app",
       "name": "Qt Creator",
-      "name_color": "terminal",
       "detail": "Free - Paid Commercial",
       "icon": "include/img/icons/apps/qtcreator.avif",
       "tags": [
         {
-          "text": "Qt",
-          "class": "bg hollow terminal"
+          "text": "Qt"
         },
         {
-          "text": "C++",
-          "class": "color winblows"
+          "text": "C++"
         }
       ],
       "flatpak_id": "io.qt.QtCreator",
@@ -536,17 +420,14 @@
     {
       "type": "app",
       "name": "GNOME Builder",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/gnomebuilder.avif",
       "tags": [
         {
-          "text": "GNOME",
-          "class": "bg hollow halt"
+          "text": "GNOME"
         },
         {
-          "text": "GTK+",
-          "class": "color halt"
+          "text": "GTK+"
         }
       ],
       "flatpak_id": "org.gnome.Builder",
@@ -555,42 +436,32 @@
     {
       "type": "app",
       "name": "Eclipse",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/eclipse.avif",
       "tags": [
         {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
+          "text": "NOT RECOMMENDED"
         },
         {
-          "text": "Java",
-          "class": "color firefox"
+          "text": "Java"
         },
         {
-          "text": "JavaScript",
-          "class": "color loonix"
+          "text": "JavaScript"
         },
         {
-          "text": "TypeScript",
-          "class": "color winblows"
+          "text": "TypeScript"
         },
         {
-          "text": "C",
-          "class": "color winblows"
+          "text": "C"
         },
         {
-          "text": "C++",
-          "class": "color winblows"
+          "text": "C++"
         },
         {
-          "text": "PHP",
-          "class": "color nebula"
+          "text": "PHP"
         },
         {
-          "text": "Rust",
-          "class": "color firefox"
+          "text": "Rust"
         }
       ],
       "flatpak_id": "org.eclipse.Java",
@@ -599,34 +470,26 @@
     {
       "type": "app",
       "name": "Apache NetBeans",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/netbeans.avif",
       "tags": [
         {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
+          "text": "NOT RECOMMENDED"
         },
         {
-          "text": "Java",
-          "class": "color firefox"
+          "text": "Java"
         },
         {
-          "text": "JavaScript",
-          "class": "color loonix"
+          "text": "JavaScript"
         },
         {
-          "text": "TypeScript",
-          "class": "color winblows"
+          "text": "TypeScript"
         },
         {
-          "text": "HTML + CSS",
-          "class": "color winblows"
+          "text": "HTML + CSS"
         },
         {
-          "text": "PHP",
-          "class": "color nebula"
+          "text": "PHP"
         }
       ],
       "flatpak_id": "org.apache.netbeans",
@@ -636,37 +499,28 @@
     {
       "type": "heading",
       "text": "Terminal CLI Editors",
-      "color": "loonix",
       "divider": true
     },
     {
       "type": "app",
       "name": "NeoVim",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/neovim.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "LSP Support"
         },
         {
-          "text": "Vim-like",
-          "class": "color terminal"
+          "text": "Vim-like"
         }
       ],
       "copy_box": {
@@ -682,14 +536,11 @@
     {
       "type": "app",
       "name": "Emacs",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/emacs.avif",
       "tags": [
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
           "text": "LSP Support"
@@ -708,25 +559,20 @@
     {
       "type": "app",
       "name": "Helix",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/helix.avif",
       "tags": [
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
           "text": "LSP Support"
         },
         {
-          "text": "Neovim-like",
-          "class": "color terminal"
+          "text": "Neovim-like"
         },
         {
-          "text": "Kakoune-like",
-          "class": "color firefox"
+          "text": "Kakoune-like"
         }
       ],
       "copy_box": {
@@ -742,23 +588,17 @@
     {
       "type": "app",
       "name": "Kakoune",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/kakoune.avif",
       "tags": [
         {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
+          "text": "NOT RECOMMENDED"
         },
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
-          "text": "Vim-like",
-          "class": "color terminal"
+          "text": "Vim-like"
         }
       ],
       "copy_box": {
@@ -774,23 +614,17 @@
     {
       "type": "app",
       "name": "Vim",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/vim.avif",
       "tags": [
         {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
+          "text": "NOT RECOMMENDED"
         },
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
-          "text": "Vim-like",
-          "class": "color terminal"
+          "text": "Vim-like"
         }
       ],
       "copy_box": {
@@ -804,5 +638,7 @@
       "website": "https://www.vim.org"
     }
   ],
-  "notes_html": "                        <p>VSCodium is just VS Code without Microsoft telemetry data.</p>\n                        <p>Zed is a new upcoming open source editor backed by a company that is native built in rust making it very fast and a replacement for Sublime Text. In active early development so there may be issues but it looks extremely promising.</p>\n                        <p>Kate (by KDE) is great as a quick editor for text files and configuration files. While it has a VS Code like environment and a lot of features, I wouldn't personally use it over VSCodium.</p>\n\n                        <p>I don't use AI editors but they work on Linux if you want them.</p>\n\n                        <p>There's a lot of specific IDEs, mainly from JetBrains. You can install them on Linux and they all have Flatpak versions.</p>\n\n                        <p>Terminal CLI Editors are very popular for advanced programmers and are fast and keyboard oriented for speed and efficiency. Many backend and system language developers usually wind up on them.</p>\n                        <p>NeoVim has become a developer favorite for being modern Vim with support for extensions and LSP servers making it very powerful. There's no reason to use Vim over NeoVim.</p>\n                        <p>Emacs is a cult classic and extremely powerful. Wizards use it. Not for the weak hearted.</p>\n                        <p>Helix is a NeoVim alternative.</p>"
+  "notes_html": "                        <p>VSCodium is just VS Code without Microsoft telemetry data.</p>\n                        <p>Zed is an open source editor backed by a company, written natively in Rust, which makes it very fast: a replacement for Sublime Text. It reached 1.0 in 2026 and is a solid daily driver now.</p>\n                        <p>Kate (by KDE) is great as a quick editor for text files and configuration files. While it has a VS Code-like environment and a lot of features, I wouldn't personally use it over VSCodium.</p>\n\n                        <p>I don't use AI editors but they work on Linux if you want them.</p>\n\n                        <p>There are a lot of language-specific IDEs, mainly from JetBrains. You can install them on Linux, and most have Flatpak versions; for the rest (like RubyMine), use JetBrains' own download or its Toolbox app.</p>\n\n                        <p>Terminal CLI Editors are very popular for advanced programmers and are fast and keyboard oriented for speed and efficiency. Many backend and system language developers usually wind up on them.</p>\n                        <p>NeoVim has become a developer favorite for being modern Vim with support for extensions and LSP servers making it very powerful. There's no reason to use Vim over NeoVim.</p>\n                        <p>Emacs is a cult classic and extremely powerful. Wizards use it. Not for the faint of heart.</p>\n                        <p>Helix is a NeoVim alternative.</p>",
+  "icon": "bx bx-code-alt",
+  "toc_label": "Code Editors & IDEs"
 }

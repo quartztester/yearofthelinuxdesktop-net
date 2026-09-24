@@ -5,19 +5,14 @@
     {
       "type": "app",
       "name": "Blender",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/blender.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "3D Modeling"
@@ -29,7 +24,7 @@
           "text": "CAD"
         },
         {
-          "text": "Animation \u0026 Rigging"
+          "text": "Animation & Rigging"
         },
         {
           "text": "Video Editing"
@@ -48,21 +43,17 @@
     {
       "type": "app",
       "name": "JangaFX Elemental Suite",
-      "name_color": "winblows",
       "detail": "Paid",
       "icon": "include/img/icons/apps/jangafx.svg",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Game Industry Physics Simulation VFX",
-          "class": "color nebula"
+          "text": "Game Industry Physics Simulation VFX"
         },
         {
-          "text": "Animation \u0026 Rigging"
+          "text": "Animation & Rigging"
         },
         {
           "text": "Composited Effects"
@@ -84,24 +75,20 @@
     {
       "type": "app",
       "name": "SideFX Houdini",
-      "name_color": "halt",
       "detail": "Paid",
       "icon": "include/img/icons/apps/houdini.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Movie Industry Physics VFX Simulations",
-          "class": "color terminal"
+          "text": "Movie Industry Physics VFX Simulations"
         },
         {
           "text": "3D Modeling"
         },
         {
-          "text": "Animation \u0026 Rigging"
+          "text": "Animation & Rigging"
         },
         {
           "text": "Composited Effects"
@@ -119,24 +106,18 @@
     },
     {
       "type": "app",
-      "name": "Foundry Suite - Mari",
-      "name_color": "loonix",
+      "name": "Foundry Mari",
       "detail": "Paid",
       "icon": "include/img/icons/apps/foundrymari.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "3D Modeling"
+          "text": "3D Texture Painting"
         },
         {
-          "text": "Animation \u0026 Rigging"
-        },
-        {
-          "text": "Composited Effects"
+          "text": "VFX"
         }
       ],
       "copy_box": {
@@ -151,8 +132,7 @@
     },
     {
       "type": "app",
-      "name": "AutoDesk Maya",
-      "name_color": "nebula",
+      "name": "Autodesk Maya",
       "detail": "Paid",
       "icon": "include/img/icons/apps/maya.avif",
       "tags": [
@@ -160,7 +140,7 @@
           "text": "3D Modeling"
         },
         {
-          "text": "Animation \u0026 Rigging"
+          "text": "Animation & Rigging"
         },
         {
           "text": "Composited Effects"
@@ -179,19 +159,17 @@
     {
       "type": "app",
       "name": "Bforartists",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/bforartists.avif",
       "tags": [
         {
-          "text": "Blender-based",
-          "class": "color firefox"
+          "text": "Blender-based"
         },
         {
           "text": "3D Modeling"
         },
         {
-          "text": "Animation \u0026 Rigging"
+          "text": "Animation & Rigging"
         },
         {
           "text": "Video Editing"
@@ -209,14 +187,11 @@
     {
       "type": "app",
       "name": "Vectary",
-      "name_color": "nebula",
       "detail": "Web - Freemium",
       "icon": "include/img/icons/apps/vectary.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "3D Modeling"
@@ -236,5 +211,7 @@
       "website": "https://www.vectary.com"
     }
   ],
-  "notes_html": "                        <p>Blender is an industry leading 3D modeling and animation app that's popular and gaining a lot of traction. Many game studios and animation studios are using Blender in-house.</p>\n                        <p>SideFX Houdini is an industry leading movie grade Visual FX, 3D Modeling, and Physics Simulation tool used for actual movies.</p>\n                        <p>JangaFX specializes in real-time GPU accelerated elemental physics simulation VFX that is heavily used in video games and 3D animated projects.</p>\n                        <p>Foundry has a movie industry suite for 3D modeling, VFX, and studio set production.</p>\n                        <p>AutoDesk Maya works on Linux. It's one of the only AutoDesk tools that does though.</p>\n                        <p>Bforartists is a fork of Blender to have a more user friendly UI.</p>"
+  "notes_html": "                        <p>Blender is an industry leading 3D modeling and animation app that's popular and gaining a lot of traction. Many game studios and animation studios are using Blender in-house.</p>\n                        <p>SideFX Houdini is an industry leading movie grade Visual FX, 3D Modeling, and Physics Simulation tool used for actual movies.</p>\n                        <p>JangaFX specializes in real-time GPU accelerated elemental physics simulation VFX that is heavily used in video games and 3D animated projects.</p>\n                        <p>Foundry makes movie-industry tools that run on Linux: Mari for painting textures on 3D models, plus Nuke for compositing and Katana for lighting. (Its Modo modeler has been discontinued.)</p>\n                        <p>Autodesk Maya works on Linux. It's one of the only Autodesk tools that does, though.</p>\n                        <p>Bforartists is a fork of Blender with a more user-friendly UI.</p>",
+  "icon": "bx bx-cube",
+  "toc_label": "3D Modeling"
 }

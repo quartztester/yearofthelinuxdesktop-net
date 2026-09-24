@@ -1,20 +1,16 @@
 {
   "id": "hardware-laptops",
   "name": "Linux Optimized Laptops",
-  "class": "terminal",
   "back_to_top": false,
   "items": [
     {
       "type": "app",
       "name": "Dell XPS 13",
-      "name_color": "winblows",
       "detail": "2026 Model - 13 inch",
       "icon": "include/img/icons/hardware/dell.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "XPS Lineup"
@@ -28,14 +24,11 @@
     {
       "type": "app",
       "name": "Dell XPS 14",
-      "name_color": "winblows",
       "detail": "2026 Model - 14 inch",
       "icon": "include/img/icons/hardware/dell.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "XPS Lineup"
@@ -46,14 +39,11 @@
     {
       "type": "app",
       "name": "Dell XPS 16",
-      "name_color": "winblows",
       "detail": "2026 Model - 16 inch",
       "icon": "include/img/icons/hardware/dell.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "XPS Lineup"
@@ -64,18 +54,14 @@
     {
       "type": "app",
       "name": "Framework Laptop 12",
-      "name_color": "halt",
       "detail": "Repairable & Upgradeable - 12 inch",
       "icon": "include/img/icons/hardware/framework.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Repairable",
-          "class": "bg hollow terminal"
+          "text": "Repairable"
         },
         {
           "text": "Linux First-Class"
@@ -86,18 +72,14 @@
     {
       "type": "app",
       "name": "Framework Laptop 13",
-      "name_color": "halt",
       "detail": "Repairable & Upgradeable - 13 inch",
       "icon": "include/img/icons/hardware/framework.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Repairable",
-          "class": "bg hollow terminal"
+          "text": "Repairable"
         },
         {
           "text": "Linux First-Class"
@@ -108,13 +90,11 @@
     {
       "type": "app",
       "name": "Framework Laptop 13 Pro",
-      "name_color": "halt",
       "detail": "Repairable & Upgradeable - 13 inch Pro",
       "icon": "include/img/icons/hardware/framework.avif",
       "tags": [
         {
-          "text": "Repairable",
-          "class": "bg hollow terminal"
+          "text": "Repairable"
         },
         {
           "text": "Linux First-Class"
@@ -125,13 +105,11 @@
     {
       "type": "app",
       "name": "Framework Laptop 16",
-      "name_color": "halt",
       "detail": "Repairable & Upgradeable - 16 inch",
       "icon": "include/img/icons/hardware/framework.avif",
       "tags": [
         {
-          "text": "Repairable",
-          "class": "bg hollow terminal"
+          "text": "Repairable"
         },
         {
           "text": "Linux First-Class"
@@ -144,19 +122,33 @@
     },
     {
       "type": "app",
+      "name": "Lenovo ThinkPad",
+      "detail": "T, X1 & P Series - Linux option",
+      "icon": "include/img/icons/hardware/lenovo.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Fedora or Ubuntu Preinstalled Option"
+        },
+        {
+          "text": "Great Linux Track Record"
+        }
+      ],
+      "website": "https://www.lenovo.com/us/en/d/linux-laptops-desktops/"
+    },
+    {
+      "type": "app",
       "name": "System76 Laptops",
-      "name_color": "firefox",
       "detail": "Any Model - Ships with Pop!_OS",
       "icon": "include/img/icons/hardware/system76.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Linux Pre-Installed",
-          "class": "bg hollow terminal"
+          "text": "Linux Pre-Installed"
         },
         {
           "text": "Open Firmware"
@@ -165,5 +157,6 @@
       "website": "https://system76.com/laptops"
     }
   ],
-  "notes_html": "                        <p>These laptops are known-good Linux machines. Dell's XPS line has a long history of solid Linux support (past Developer Editions shipped Ubuntu from the factory). Framework laptops are fully repairable and upgradeable, with Linux as a first-class supported OS. System76 builds laptops exclusively for Linux and ships them with their own distro, Pop!_OS.</p>"
+  "notes_html": "                        <p>These laptops are known-good Linux machines. Dell's XPS line has a long history of solid Linux support (past Developer Editions shipped Ubuntu from the factory). Framework laptops are fully repairable and upgradeable, with Linux as a first-class supported OS. Lenovo sells many ThinkPads with Fedora or Ubuntu preinstalled, and they're a safe pick even with Windows on them. System76 builds laptops exclusively for Linux and ships them with their own distro, Pop!_OS.</p>",
+  "icon": "bx bx-laptop"
 }

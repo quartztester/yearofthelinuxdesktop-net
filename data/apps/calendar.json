@@ -5,19 +5,14 @@
     {
       "type": "app",
       "name": "Thunderbird",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/thunderbird.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "CalDAV / CardDAV / WebDAV"
@@ -26,14 +21,13 @@
           "text": "Exchange"
         }
       ],
-      "flatpak_id": "org.mozilla.Thunderbird",
+      "flatpak_id": "org.mozilla.thunderbird",
       "slug": "thunderbird-2",
       "website": "https://www.thunderbird.net/"
     },
     {
       "type": "app",
       "name": "BlueMail",
-      "name_color": "winblows",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/bluemail.avif",
       "tags": [
@@ -51,13 +45,11 @@
     {
       "type": "app",
       "name": "Merkuro / Kontact",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/merkuro.avif",
       "tags": [
         {
-          "text": "KDE Only",
-          "class": "bg hollow halt"
+          "text": "KDE Only"
         },
         {
           "text": "CalDAV / CardDAV / WebDAV"
@@ -73,13 +65,11 @@
     {
       "type": "app",
       "name": "GNOME Calendar",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/gnomecalendar.avif",
       "tags": [
         {
-          "text": "GNOME Only",
-          "class": "bg hollow halt"
+          "text": "GNOME Only"
         },
         {
           "text": "CalDAV / WebDAV"
@@ -91,7 +81,6 @@
     {
       "type": "app",
       "name": "Vivaldi",
-      "name_color": "halt",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/vivaldi.avif",
       "tags": [
@@ -104,5 +93,7 @@
       "website": "https://vivaldi.com"
     }
   ],
-  "notes_html": "                        <p>I can't believe Thunderbird is this back.</p>"
+  "notes_html": "                        <p>I can't believe how far Thunderbird has come back.</p>",
+  "icon": "bx bx-calendar",
+  "toc_label": "Calendar"
 }

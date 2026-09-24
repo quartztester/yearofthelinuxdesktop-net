@@ -1,6 +1,6 @@
 {
-  "section_id": "gaming",
   "order": [
+    "gaming-resources",
     "gaming-desktops",
     "gaming-distros"
   ]

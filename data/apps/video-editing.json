@@ -4,25 +4,19 @@
   "items": [
     {
       "type": "heading",
-      "text": "Video Editors",
-      "color": "nebula"
+      "text": "Video Editors"
     },
     {
       "type": "app",
-      "name": "Davinci Resolve",
-      "name_color": "halt",
+      "name": "DaVinci Resolve",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/davinciresolve.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Video Editing"
@@ -53,14 +47,11 @@
     {
       "type": "app",
       "name": "Lightworks",
-      "name_color": "loonix",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/lightworks.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Video Editing"
@@ -91,19 +82,14 @@
     {
       "type": "app",
       "name": "Blender",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/blender.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
           "text": "Video Editing"
@@ -124,19 +110,14 @@
     {
       "type": "app",
       "name": "Kdenlive",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/kdenlive.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Video Editing"
@@ -154,14 +135,11 @@
     {
       "type": "app",
       "name": "Flowblade",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/flowblade.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Video Editing"
@@ -179,7 +157,6 @@
     {
       "type": "app",
       "name": "Shotcut",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/shotcut.avif",
       "tags": [
@@ -199,13 +176,11 @@
     {
       "type": "app",
       "name": "Pitivi",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/pitivi.avif",
       "tags": [
         {
-          "text": "SUPER Simple",
-          "class": "bg hollow nebula"
+          "text": "SUPER Simple"
         },
         {
           "text": "iMovie-like"
@@ -229,19 +204,14 @@
     {
       "type": "app",
       "name": "Olive",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/olive.avif",
       "tags": [
         {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
+          "text": "NOT RECOMMENDED"
         },
         {
-          "text": "ALPHA STATUS",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ALPHA STATUS"
         },
         {
           "text": "Video Editing"
@@ -259,18 +229,14 @@
     {
       "type": "app",
       "name": "OpenShot",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/openshot.avif",
       "tags": [
         {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
+          "text": "NOT RECOMMENDED"
         },
         {
-          "text": "Simple",
-          "class": "color nebula"
+          "text": "Simple"
         },
         {
           "text": "Video Editing"
@@ -288,25 +254,19 @@
     {
       "type": "heading",
       "text": "Video Trimming",
-      "color": "winblows",
       "divider": true
     },
     {
       "type": "app",
       "name": "LosslessCut",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/losslesscut.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Lossless"
@@ -330,23 +290,17 @@
     {
       "type": "app",
       "name": "Footage",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/footage.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Very Simple",
-          "class": "bg hollow nebula"
+          "text": "Very Simple"
         },
         {
           "text": "Lossless Option"
@@ -369,35 +323,12 @@
     },
     {
       "type": "app",
-      "name": "VidCutter",
-      "name_color": "winblows",
-      "detail": "Open Source",
-      "icon": "include/img/icons/apps/vidcutter.avif",
-      "tags": [
-        {
-          "text": "Simple",
-          "class": "color nebula"
-        },
-        {
-          "text": "Clip Cut + Join"
-        },
-        {
-          "text": "FFmpeg Based"
-        }
-      ],
-      "flatpak_id": "com.ozmartians.VidCutter",
-      "website": "https://vidcutter.ozmartians.com/"
-    },
-    {
-      "type": "app",
       "name": "Video Trimmer",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/videotrimmer.avif",
       "tags": [
         {
-          "text": "SUPER Simple",
-          "class": "bg hollow nebula"
+          "text": "SUPER Simple"
         },
         {
           "text": "Trim"
@@ -414,5 +345,7 @@
       "website": "https://gitlab.gnome.org/YaLTeR/video-trimmer"
     }
   ],
-  "notes_html": "                        <h5 class=\"color halt\">Video Editing</h5>\n                        <p>Davinci Resolve is an industry leading video editor and supports Linux! They distribute it as an installer file. They officially support Red Hat distros, but it probably installs fine on Ubuntu ones too. If you run Arch, you may want to consider the AUR install, but if you use the official installer you will need <code>fuse2</code> and launch it with <code>LD_PRELOAD=\"/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so\" /opt/resolve/bin/resolve</code>. I did this and it <span class=\"color loonix strong bold\">works on my machine</span>. For the icon, set in Envrionment Variables: <code>LD_PRELOAD=\"/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so\"</code></p>\n                        <p>Lightworks is another industry level video editor with a ton of featurss you'd expect from a paid product. The free version is very limited. It supports Debian/Ubuntu and Fedora/Red Hat for installs. Arch users need the AUR to install it.</p>\n                        <p>Kdenlive is a decent video editor that is easier to install and use. It's not as full featured as Adobe Premiere and not as easy as Final Cut Pro but for the typical video editor for content creators, it gets it done.</p>\n                        <p>Blender is amazing and extremely powerful but it is complex for video editing since it's designed for 3D modeling and 3D animation. But if you can learn it, it's industry leading.</p>\n                        <p>Flowblade looks great, seems like the UI is nice and it seems comparable to Kdenlive.</p>\n                        <p>Pitivi would be for very simple iMovie/Movie Maker like experience.</p>\n\n\n                        <h5 class=\"color winblows\">Video Trimming</h5>\n                        <p>LosslessCut is one of the best tools if you're trimming videos to work with later for editing or encoding. It's very precise and just works.</p>\n                        <p>Footage is is my recommendation. It can transcode or losslessly trim video and it stays simple while providing options and looks good.</p>\n                        <p>Video Trimmer is VERY basic and simple for clipping a video. Like how Twitch Clips work.</p>"
+  "notes_html": "                        <h5 class=\"color halt\">Video Editing</h5>\n                        <p>DaVinci Resolve is an industry-leading video editor and supports Linux! They distribute it as an installer file. They officially support Red Hat distros, but it probably installs fine on Ubuntu ones too. If you run Arch, you may want to consider the AUR install, but if you use the official installer you will need <code>fuse2</code> and launch it with <code>LD_PRELOAD=\"/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so\" /opt/resolve/bin/resolve</code>. I did this and it <span class=\"color loonix strong bold\">works on my machine</span>. For the icon, set this in Environment Variables: <code>LD_PRELOAD=\"/usr/lib/libgio-2.0.so /usr/lib/libgmodule-2.0.so /usr/lib64/libglib-2.0.so\"</code></p>\n                        <p><strong>Codecs catch:</strong> the free DaVinci Resolve on Linux can't decode or encode H.264, H.265 (HEVC), or AAC audio, which is what phones, cameras, and OBS usually record. Resolve Studio (paid) adds H.264 and H.265 but still no AAC. Convert that footage first (Handbrake or Footage can), or edit it in Kdenlive, which handles it all.</p>\n                        <p>Lightworks is another industry level video editor with a ton of features you'd expect from a paid product. The free version is very limited. It supports Debian/Ubuntu and Fedora/Red Hat for installs. Arch users need the AUR to install it.</p>\n                        <p>Kdenlive is a decent video editor that is easier to install and use. It's not as full featured as Adobe Premiere and not as easy as Final Cut Pro but for the typical video editor for content creators, it gets it done.</p>\n                        <p>Blender is amazing and extremely powerful but it is complex for video editing since it's designed for 3D modeling and 3D animation. But if you can learn it, it's industry leading.</p>\n                        <p>Flowblade looks great, seems like the UI is nice and it seems comparable to Kdenlive.</p>\n                        <p>Pitivi is for a very simple iMovie or Movie Maker-like experience.</p>\n\n\n                        <h5 class=\"color winblows\">Video Trimming</h5>\n                        <p>LosslessCut is one of the best tools if you're trimming videos to work with later for editing or encoding. It's very precise and just works.</p>\n                        <p>Footage is my recommendation. It can transcode or losslessly trim video and it stays simple while providing options and looks good.</p>\n                        <p>Video Trimmer is VERY basic and simple for clipping a video. Like how Twitch Clips work.</p>",
+  "icon": "bx bx-film",
+  "toc_label": "Video Editing"
 }

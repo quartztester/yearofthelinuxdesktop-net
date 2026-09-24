@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Year of the Linux Desktop</title>
+<defs><clipPath id="t"><rect width="64" height="64" rx="14"/></clipPath></defs>
+<g clip-path="url(#t)"><rect width="64" height="64" fill="#1a1b26"/><rect x="0.000" y="52" width="10.717" height="12" fill="#f7768e"/><rect x="10.667" y="52" width="10.717" height="12" fill="#ff9e64"/><rect x="21.333" y="52" width="10.717" height="12" fill="#e0af68"/><rect x="32.000" y="52" width="10.717" height="12" fill="#9ece6a"/><rect x="42.667" y="52" width="10.717" height="12" fill="#7aa2f7"/><rect x="53.333" y="52" width="10.717" height="12" fill="#bb9af7"/></g>
+<g transform="translate(0 0)"><path d="M14 16 27 27.5 14 39" fill="none" stroke="#7aa2f7" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="31" y="35" width="19" height="6" rx="2" fill="#e0af68"/></g>
+</svg>

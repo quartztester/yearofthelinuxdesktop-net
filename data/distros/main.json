@@ -9,12 +9,9 @@
       "icon": "include/img/KDE/plasma-white.avif",
       "icon2": "include/img/icons/distros/fedora.avif",
       "pre_x": "KDE Plasma",
-      "pre_x_color": "winblows",
       "tags": [
         {
-          "text": "HIGHLY RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star color loonix"
+          "text": "HIGHLY RECOMMENDED"
         },
         {
           "text": "Fast Updates"
@@ -29,17 +26,12 @@
       "icon": "include/img/KDE/plasma-white.avif",
       "icon2": "include/img/icons/distros/bazzite.avif",
       "pre_x": "KDE Plasma",
-      "pre_x_color": "winblows",
       "tags": [
         {
-          "text": "HIGHLY RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star color loonix"
+          "text": "HIGHLY RECOMMENDED"
         },
         {
-          "text": "Gaming Optimized",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-joystick"
+          "text": "Gaming Optimized"
         },
         {
           "text": "Fast Updates"
@@ -57,22 +49,15 @@
       "icon": "include/img/KDE/plasma-white.avif",
       "icon2": "include/img/icons/distros/cachyos.svg",
       "pre_x": "KDE Plasma",
-      "pre_x_color": "winblows",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Gaming Optimized",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-joystick"
+          "text": "Gaming Optimized"
         },
         {
           "text": "Latest Updates"
@@ -87,12 +72,9 @@
       "icon": "include/img/Cinnamon/cinnamon.avif",
       "icon2": "include/img/icons/distros/mint.avif",
       "pre_x": "Cinnamon",
-      "pre_x_color": "terminal",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Long Term Support - Slow Updates"
@@ -114,12 +96,9 @@
       "icon": "include/img/GNOME/gnome.avif",
       "icon2": "include/img/icons/distros/fedora.avif",
       "pre_x": "GNOME",
-      "pre_x_color": "halt",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "Fast Updates"
@@ -134,16 +113,15 @@
       "icon": "include/img/Hyprland/hyprland.avif",
       "icon2": "include/img/icons/distros/omarchy.avif",
       "pre_x": "Hyprland",
-      "pre_x_color": "nebula",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Pre-Configured Hyprland",
-          "class": "bg hollow nebula"
+          "text": "ADVANCED"
+        },
+        {
+          "text": "Pre-Configured Hyprland"
         },
         {
           "text": "Latest Updates"
@@ -163,7 +141,6 @@
           "name": "elementary OS",
           "detail": "Debian/Ubuntu Family",
           "pre_x": "Pantheon",
-          "pre_x_color": "neutron",
           "tags": [
             {
               "text": "Long Term Support - Slow Updates"
@@ -173,33 +150,24 @@
         },
         {
           "type": "app",
-          "name": "CachyOS",
-          "detail": "Arch Family",
+          "name": "Pop!_OS",
+          "detail": "Debian/Ubuntu Family",
           "pre_x": "COSMIC",
-          "pre_x_color": "firefox",
           "tags": [
             {
-              "text": "BETA STATUS",
-              "class": "bg hollow firefox",
-              "icon": "bxf bx-alert-triangle"
-            },
-            {
-              "text": "Latest Updates"
+              "text": "Long Term Support - Slow Updates"
             }
           ],
-          "website": "https://cachyos.org"
+          "website": "https://system76.com/pop/"
         },
         {
           "type": "app",
           "name": "CachyOS",
           "detail": "Arch Family",
           "pre_x": "Sway",
-          "pre_x_color": "loonix",
           "tags": [
             {
-              "text": "ADVANCED",
-              "class": "bg hollow halt",
-              "icon": "bxf bx-alert-triangle"
+              "text": "ADVANCED"
             },
             {
               "text": "Latest Updates"
@@ -212,12 +180,9 @@
           "name": "CachyOS",
           "detail": "Arch Family",
           "pre_x": "Budgie",
-          "pre_x_color": "winblows",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Latest Updates"
@@ -230,12 +195,9 @@
           "name": "Linux Mint",
           "detail": "Debian/Ubuntu Family",
           "pre_x": "Xfce",
-          "pre_x_color": "winblows",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Long Term Support - Slow Updates"
@@ -248,12 +210,9 @@
           "name": "Linux Mint",
           "detail": "Debian/Ubuntu Family",
           "pre_x": "Mate",
-          "pre_x_color": "terminal",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Long Term Support - Slow Updates"
@@ -266,12 +225,9 @@
           "name": "CachyOS",
           "detail": "Arch Family",
           "pre_x": "LXQt",
-          "pre_x_color": "nebula",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Latest Updates"
@@ -284,12 +240,9 @@
           "name": "CachyOS",
           "detail": "Arch Family",
           "pre_x": "Deepin",
-          "pre_x_color": "winblows",
           "tags": [
             {
-              "text": "NOT RECOMMENDED",
-              "class": "bg hollow loonix",
-              "icon": "bxf bx-alert-triangle"
+              "text": "NOT RECOMMENDED"
             },
             {
               "text": "Latest Updates"
@@ -300,5 +253,6 @@
       ]
     }
   ],
-  "notes_html": "                        \u003cp\u003eWhile I use KDE Plasma on CachyOS, an Arch based distro, I Highly Recommend Fedora for either KDE and GNOME for most people or Cinnamon on Linux Mint. If you don't mind tinkering, use CachyOS.\u003c/p\u003e\n                        \u003cp class=\"strong bold\"\u003eBazzite is the best gaming oriented distro. Nearly everything is done for you out-of-the-box. CachyOS is great too, technically even better, but you have to put a tiny bit of effort.\u003c/p\u003e\n                        \u003cp\u003eWindow managers like Hyprland should be for only Advanced Users who know what they're doing.\u003c/p\u003e\n                        \u003cp\u003eUbuntu has a modified GNOME Desktop Environment with some tweaks but Ubuntu, though popular, isn't that great anymore and excels at nothing. Therefore it didn't make this list.\u003c/p\u003e\n                        \u003cp\u003eGenerally this list is either an easy and good Arch distro like CachyOS, Linux Mint, Fedora, and distros with more bespoke DEs. Window Managers should usually be used on an Arch based system.\u003c/p\u003e"
+  "notes_html": "                        <p>While I use KDE Plasma on CachyOS, an Arch based distro, I highly recommend Fedora with either KDE or GNOME for most people, or Cinnamon on Linux Mint. If you don't mind tinkering, use CachyOS.</p>\n                        <p class=\"strong bold\">Bazzite is the best gaming oriented distro. Nearly everything is done for you out-of-the-box. CachyOS is great too, technically even better, but you have to put in a tiny bit of effort.</p>\n                        <p>Window managers like Hyprland are only for advanced users who know what they're doing. That includes Omarchy: it needs Secure Boot turned off and sets up full disk encryption for you.</p>\n                        <p>Ubuntu has a modified GNOME Desktop Environment with some tweaks but Ubuntu, though popular, isn't that great anymore and excels at nothing. Therefore it didn't make this list.</p>\n                        <p>Generally, this list sticks to Fedora, Linux Mint, an easy Arch-based distro like CachyOS, and the distros made for a specific desktop (like Pop!_OS for COSMIC). Window managers are usually best on an Arch-based system.</p>",
+  "icon": "bx bx-git-merge"
 }

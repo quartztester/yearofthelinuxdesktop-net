@@ -5,19 +5,14 @@
     {
       "type": "app",
       "name": "Thunderbird",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/thunderbird.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "CalDAV / CardDAV / WebDAV"
@@ -26,20 +21,17 @@
           "text": "Exchange"
         }
       ],
-      "flatpak_id": "org.mozilla.Thunderbird",
+      "flatpak_id": "org.mozilla.thunderbird",
       "website": "https://www.thunderbird.net/"
     },
     {
       "type": "app",
       "name": "Mailspring",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/mailspring.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         }
       ],
       "flatpak_id": "com.getmailspring.Mailspring",
@@ -47,8 +39,29 @@
     },
     {
       "type": "app",
+      "name": "Evolution",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/evolution.avif",
+      "tags": [
+        {
+          "text": "Exchange (EWS)"
+        },
+        {
+          "text": "Microsoft 365"
+        },
+        {
+          "text": "CalDAV / CardDAV / WebDAV"
+        },
+        {
+          "text": "GNOME"
+        }
+      ],
+      "flatpak_id": "org.gnome.Evolution",
+      "website": "https://gitlab.gnome.org/GNOME/evolution/-/wikis/home"
+    },
+    {
+      "type": "app",
       "name": "BlueMail",
-      "name_color": "winblows",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/bluemail.avif",
       "tags": [
@@ -65,7 +78,6 @@
     {
       "type": "app",
       "name": "Vivaldi",
-      "name_color": "halt",
       "detail": "Freeware",
       "icon": "include/img/icons/apps/vivaldi.avif",
       "tags": [
@@ -78,5 +90,7 @@
       "website": "https://vivaldi.com"
     }
   ],
-  "notes_html": "                        <p>Apparently Thunderbird is so back.</p>"
+  "notes_html": "                        <p>Apparently Thunderbird is so back.</p>\n                        <p>If your work uses Microsoft Exchange or Microsoft 365, Evolution connects to it directly, with mail, calendar, and contacts in one app.</p>",
+  "icon": "bx bx-envelope",
+  "toc_label": "Email"
 }

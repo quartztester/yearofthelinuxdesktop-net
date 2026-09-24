@@ -28,25 +28,28 @@
       ]
     },
     {
-      "slug": "brave",
-      "name": "Brave",
+      "slug": "helium",
+      "name": "Helium",
       "detail": "Open Source",
-      "website": "https://brave.com",
-      "icon": "include/img/icons/apps/brave.avif",
-      "flatpak_id": "com.brave.Browser",
-      "appstream": "appstream://com.brave.Browser",
+      "website": "https://helium.computer",
+      "icon": "include/img/icons/apps/helium.avif",
       "tags": [
         "RECOMMENDED",
-        "Chromium"
+        "Mike's Pick",
+        "BETA STATUS",
+        "Chromium",
+        "Ad & Tracker Blocking",
+        "AppImage doesn't auto-update"
       ],
       "recommended": true,
-      "mikes_pick": false,
+      "mikes_pick": true,
       "alpha": false,
-      "beta": false,
+      "beta": true,
       "advanced": false,
       "web_app": false,
       "unavailable": false,
       "sets": [
+        "the_mike_way",
         "all_recommended"
       ]
     },
@@ -82,14 +85,33 @@
       "flatpak_id": "app.zen_browser.zen",
       "appstream": "appstream://app.zen_browser.zen",
       "tags": [
-        "BETA STATUS",
         "Firefox",
         "Minimalist UI"
       ],
       "recommended": false,
       "mikes_pick": false,
       "alpha": false,
-      "beta": true,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
+      "slug": "brave",
+      "name": "Brave",
+      "detail": "Open Source",
+      "website": "https://brave.com",
+      "icon": "include/img/icons/apps/brave.avif",
+      "flatpak_id": "com.brave.Browser",
+      "appstream": "appstream://com.brave.Browser",
+      "tags": [
+        "Chromium"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": false,
+      "beta": false,
       "advanced": false,
       "web_app": false,
       "unavailable": false,
@@ -228,7 +250,7 @@
       "tags": [
         "NOT RECOMMENDED",
         "Chromium",
-        "Otello Ad Services"
+        "Ad & Crypto Services"
       ],
       "recommended": false,
       "mikes_pick": false,
@@ -257,26 +279,6 @@
       "advanced": false,
       "web_app": false,
       "unavailable": true,
-      "sets": []
-    },
-    {
-      "slug": "helium",
-      "name": "Helium",
-      "detail": "Open Source",
-      "website": "https://helium.computer",
-      "icon": "include/img/icons/apps/helium.avif",
-      "tags": [
-        "BETA STATUS",
-        "Chromium",
-        "Ad & Tracker Blocking"
-      ],
-      "recommended": false,
-      "mikes_pick": false,
-      "alpha": false,
-      "beta": true,
-      "advanced": false,
-      "web_app": false,
-      "unavailable": false,
       "sets": []
     }
   ]

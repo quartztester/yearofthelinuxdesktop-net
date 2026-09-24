@@ -1,0 +1,265 @@
+{
+  "id": "apps-cloud-storage",
+  "name": "Cloud Storage, Sync & Phone",
+  "toc_label": "Cloud & Sync",
+  "icon": "bx bx-cloud",
+  "items": [
+    {
+      "type": "heading",
+      "text": "Cloud Storage"
+    },
+    {
+      "type": "app",
+      "name": "Nextcloud",
+      "detail": "Open Source - Self-Hostable",
+      "icon": "include/img/icons/apps/nextcloud.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Self-Hostable Server"
+        },
+        {
+          "text": "Files"
+        },
+        {
+          "text": "Calendar & Contacts"
+        }
+      ],
+      "flatpak_id": "com.nextcloud.desktopclient.nextcloud",
+      "slug": "nextcloud",
+      "website": "https://nextcloud.com"
+    },
+    {
+      "type": "app",
+      "name": "Insync",
+      "detail": "Paid - Google Drive & OneDrive",
+      "icon": "include/img/icons/apps/insync.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Google Drive"
+        },
+        {
+          "text": "OneDrive"
+        },
+        {
+          "text": "Dropbox"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.insynchq.com/downloads/linux"
+      },
+      "website": "https://www.insynchq.com"
+    },
+    {
+      "type": "app",
+      "name": "Dropbox",
+      "detail": "Freemium",
+      "icon": "include/img/icons/apps/dropbox.avif",
+      "tags": [
+        {
+          "text": "Official Linux Client"
+        }
+      ],
+      "flatpak_id": "com.dropbox.Client",
+      "website": "https://www.dropbox.com"
+    },
+    {
+      "type": "app",
+      "name": "Rclone Shuttle",
+      "detail": "Open Source - rclone GUI",
+      "icon": "include/img/icons/apps/rcloneshuttle.avif",
+      "tags": [
+        {
+          "text": "Google Drive"
+        },
+        {
+          "text": "OneDrive"
+        },
+        {
+          "text": "70+ Cloud Services"
+        }
+      ],
+      "flatpak_id": "io.github.pieterdd.RcloneShuttle",
+      "website": "https://github.com/pieterdd/RcloneShuttle"
+    },
+    {
+      "type": "app",
+      "name": "rclone",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/rclone.avif",
+      "tags": [
+        {
+          "text": "ADVANCED"
+        },
+        {
+          "text": "Command Line"
+        },
+        {
+          "text": "70+ Cloud Services"
+        },
+        {
+          "text": "Mount as a Drive"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://rclone.org/install/"
+      },
+      "website": "https://rclone.org"
+    },
+    {
+      "type": "app",
+      "name": "iCloud",
+      "detail": "Web App - Apple",
+      "icon": "include/img/icons/apps/icloud.avif",
+      "tags": [
+        {
+          "text": "Web App"
+        },
+        {
+          "text": "iCloud Drive"
+        },
+        {
+          "text": "Photos"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Launch",
+        "href": "https://www.icloud.com"
+      },
+      "website": "https://www.icloud.com"
+    },
+    {
+      "type": "heading",
+      "text": "Sync Between Your Devices",
+      "divider": true
+    },
+    {
+      "type": "app",
+      "name": "Syncthing Tray",
+      "detail": "Open Source - Syncthing",
+      "icon": "include/img/icons/apps/syncthingtray.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Syncthing"
+        },
+        {
+          "text": "No Cloud Needed"
+        },
+        {
+          "text": "Phone Apps"
+        }
+      ],
+      "flatpak_id": "io.github.martchus.syncthingtray",
+      "website": "https://syncthing.net"
+    },
+    {
+      "type": "app",
+      "name": "LocalSend",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/localsend.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "AirDrop-like"
+        },
+        {
+          "text": "Local Network"
+        },
+        {
+          "text": "Phone Apps"
+        }
+      ],
+      "flatpak_id": "org.localsend.localsend_app",
+      "website": "https://localsend.org"
+    },
+    {
+      "type": "app",
+      "name": "KDE Connect",
+      "detail": "Open Source - Phone Integration",
+      "icon": "include/img/icons/apps/kdeconnect.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "iPhone (Limited)"
+        },
+        {
+          "text": "Notifications"
+        },
+        {
+          "text": "Texts"
+        },
+        {
+          "text": "Files"
+        },
+        {
+          "text": "Clipboard"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://kdeconnect.kde.org/download.html"
+      },
+      "website": "https://kdeconnect.kde.org"
+    },
+    {
+      "type": "app",
+      "name": "GSConnect",
+      "detail": "Open Source - KDE Connect for GNOME",
+      "icon": "include/img/icons/apps/gsconnect.avif",
+      "tags": [
+        {
+          "text": "GNOME Extension"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "iPhone (Limited)"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://extensions.gnome.org/extension/1319/gsconnect/"
+      },
+      "website": "https://github.com/GSConnect/gnome-shell-extension-gsconnect"
+    }
+  ],
+  "notes_html": "                        <p>OneDrive, Google Drive, and iCloud have no official Linux apps. Insync is the easiest way to sync Google Drive and OneDrive folders (paid). rclone connects to almost any cloud service and can mount one like a drive, but it's a command-line tool; Rclone Shuttle is a simple app for browsing and transferring files with it. GNOME users can also add a Google account in Settings &gt; Online Accounts to browse Google Drive in Files. iCloud only works in the browser.</p>\n                        <p>Syncthing keeps folders in sync between your own devices, no cloud or account needed. LocalSend is AirDrop for everything: send files to any nearby phone or PC. Warpinator (in Utilities) does the same between Linux PCs.</p>\n                        <p>KDE Connect links your phone to your PC: notifications, texts, file sharing, a shared clipboard, and media controls. It comes with KDE Plasma; on GNOME, use the GSConnect extension. Both work best with Android; the iPhone app can do less.</p>"
+}

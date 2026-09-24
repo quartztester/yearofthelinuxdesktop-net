@@ -1,13 +1,88 @@
 {
   "id": "apps-game-tools",
   "name": "Gaming Tools",
-  "class": "nebula",
   "back_to_top": false,
   "items": [
     {
       "type": "app",
+      "name": "MangoHud",
+      "detail": "Open Source - Performance Overlay",
+      "icon": "include/img/icons/apps/mangohud.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "FPS & Frame Times"
+        },
+        {
+          "text": "CPU / GPU Stats"
+        },
+        {
+          "text": "Preinstalled on Bazzite"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/flightlessmango/MangoHud#installation"
+      },
+      "website": "https://github.com/flightlessmango/MangoHud"
+    },
+    {
+      "type": "app",
+      "name": "GameMode",
+      "detail": "Open Source - Performance Tweaks",
+      "icon": "include/img/icons/apps/gamemode.avif",
+      "tags": [
+        {
+          "text": "Feral Interactive"
+        },
+        {
+          "text": "Preinstalled on Bazzite"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/FeralInteractive/gamemode#readme"
+      },
+      "website": "https://github.com/FeralInteractive/gamemode"
+    },
+    {
+      "type": "app",
+      "name": "LACT",
+      "detail": "Open Source - GPU Control",
+      "icon": "include/img/icons/apps/lact.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "MSI Afterburner-like"
+        },
+        {
+          "text": "Fan Curves"
+        },
+        {
+          "text": "Overclocking & Undervolting"
+        },
+        {
+          "text": "AMD / NVIDIA / Intel"
+        }
+      ],
+      "flatpak_id": "io.github.ilya_zlobintsev.LACT",
+      "website": "https://github.com/ilya-zlobintsev/LACT"
+    },
+    {
+      "type": "app",
       "name": "PKVault",
-      "name_color": "halt",
       "detail": "Pokémon Save & Storage Manager",
       "icon": "include/img/icons/apps/pkvault.avif",
       "tags": [
@@ -24,5 +99,7 @@
       "flatpak_id": "io.github.chnapy.pkvault",
       "website": "https://github.com/Chnapy/PKVault"
     }
-  ]
+  ],
+  "icon": "bx bx-cog",
+  "notes_html": "                        <p>MangoHud is the Linux version of the FPS and stats overlay you know from MSI Afterburner. Install it with your distro's package manager (it's already on Bazzite), then add <code>mangohud %command%</code> to a game's Steam launch options. GameMode applies temporary performance tweaks while a game runs: add <code>gamemoderun %command%</code>. CachyOS's gaming packages include both.</p>\n                        <p>LACT controls your graphics card: fan curves, power limits, overclocking, and undervolting.</p>"
 }

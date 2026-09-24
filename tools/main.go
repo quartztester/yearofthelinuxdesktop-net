@@ -1,13 +1,14 @@
 package main
 
-// main.go — CLI for the Apps-section build system.
+// main.go — CLI for the data-driven site build.
 //
-//	go run ./tools build [--check] [--only slug] [--stdout] [--round-trip]
-//	go run ./tools extract <table-id>... | --all | --list [--dir out]
+//	go run ./tools build [--check | --round-trip | --stdout [--only slug]] [--date YYYY-MM-DD]
 //	go run ./tools validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
 //	go run ./tools export [--out path]
 //
 // python3-free port of the original Python toolchain (tools/*.py, removed).
+// The one-time HTML->JSON migration extractor was retired with the 2026-09
+// redesign: data/ is the only source of truth.
 
 import (
 	"flag"
@@ -15,24 +16,27 @@ import (
 	"io"
 	"os"
 	"path/filepath"
-	"strings"
 	"time"
 )
 
-const usage = `yotld build tools — Apps-section generator for index.html
+const usage = `yotld build tools — data-driven generator for index.html
 
 Usage:
-  go run ./tools build [--check] [--only slug] [--stdout] [--round-trip]
-  go run ./tools extract <table-id>... | --all | --list [--dir out]
+  go run ./tools build [--check | --round-trip | --stdout [--only slug]] [--date YYYY-MM-DD]
   go run ./tools validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
   go run ./tools export [--out path]
 
 Commands:
-  build     render data/apps/*.json, validate, and splice into index.html
-            (splice runs only once the GENERATED:APPS markers exist)
-  extract   ONE-TIME migration: parse box-table HTML from index.html to JSON
+  build     validate data/**/*.json, render it, splice it into index.html
+            between the GENERATED markers and stamp stats; the Updated
+            date is stamped only when the page changes (or with --date).
+            Nothing is written unless everything validates.
+              --check       validate; report whether index.html is current
+              --round-trip  fail unless index.html equals a fresh build
+              --stdout      print the Apps tables (--only slug: just one)
   validate  data-schema + rendered-HTML + whole-document checks
-            (--external-links: probe all external http(s) links instead)
+            (--external-links: probe all external http(s) links and
+            Flathub app ids instead)
   export    aggregate all data dirs into one JSON document for external
             consumers (schema: data/README.md; default stdout)
 `
@@ -66,9 +70,7 @@ func main() {
 	var code int
 	switch os.Args[1] {
 	case "build":
-		code = cmdBuild(nil)
-	case "extract":
-		code = cmdExtract(os.Args[2:])
+		code = cmdBuild()
 	case "validate":
 		code = cmdValidate(os.Args[2:])
 	case "export":
@@ -78,111 +80,6 @@ func main() {
 		code = 2
 	}
 	os.Exit(code)
-}
-
-// cmdExtract implements: extract <table-id>... | --all | --list | --regions [--dir out]
-func cmdExtract(args []string) int {
-	fs := flag.NewFlagSet("extract", flag.ContinueOnError)
-	fs.SetOutput(io.Discard)
-	all := fs.Bool("all", false, "extract every apps-* table")
-	list := fs.Bool("list", false, "list extractable table ids")
-	regions := fs.Bool("regions", false, "extract the 5 body regions (state/gaming/desktops/distros/resources)")
-	dir := fs.String("dir", "", "output directory (default <root>/data/apps)")
-	if err := fs.Parse(args); err != nil {
-		fmt.Fprintf(os.Stderr, "error: %s\n", err)
-		return 2
-	}
-
-	root, err := findRoot()
-	if err != nil {
-		return fatal(err)
-	}
-	srcBytes, err := os.ReadFile(filepath.Join(root, "index.html"))
-	if err != nil {
-		return fatal(err)
-	}
-	src := string(srcBytes)
-	outDir := *dir
-	if outDir == "" {
-		outDir = filepath.Join(root, "data", "apps")
-	}
-
-	if *regions {
-		for _, def := range regionDefs {
-			blocks, err := extractRegion(src, def)
-			if err != nil {
-				return fatal(err)
-			}
-			dirPath := filepath.Join(root, "data", def.name)
-			var order []string
-			for i, b := range blocks {
-				slug := bodyBlockSlug(b, i)
-				if err := writeJSON(filepath.Join(dirPath, slug+".json"), b); err != nil {
-					return fatal(err)
-				}
-				order = append(order, slug)
-				fmt.Printf("extracted %-12s %-36s (%s)\n", def.name, slug, b.Type)
-			}
-			sec := Section{SectionID: def.name, Order: order}
-			if err := writeJSON(filepath.Join(dirPath, "_section.json"), sec); err != nil {
-				return fatal(err)
-			}
-		}
-		for _, note := range normalizations {
-			fmt.Fprintln(os.Stderr, "NORMALIZE:", note)
-		}
-		for _, dev := range deviations {
-			fmt.Fprintln(os.Stderr, "DEVIATION:", dev)
-		}
-		return 0
-	}
-
-	if *list {
-		for _, id := range listTables(src) {
-			fmt.Println(id)
-		}
-		return 0
-	}
-
-	ids := fs.Args()
-	if *all {
-		ids = nil
-		for _, id := range listTables(src) {
-			if strings.HasPrefix(id, "apps-") {
-				ids = append(ids, id)
-			}
-		}
-	}
-	if len(ids) == 0 {
-		fmt.Fprintln(os.Stderr, "error: give a table id, --all, or --list")
-		return 2
-	}
-
-	for _, id := range ids {
-		table, err := extractTable(src, id)
-		if err != nil {
-			return fatal(err)
-		}
-		path := filepath.Join(outDir, tableSlug(id)+".json")
-		if err := writeJSON(path, table); err != nil {
-			return fatal(err)
-		}
-		nItems := 0
-		for _, b := range table.Items {
-			if b.Type == "app" {
-				nItems++
-			}
-		}
-		rel, _ := filepath.Rel(root, path)
-		fmt.Printf("extracted %-28s %2d items -> %s\n", id, nItems, rel)
-	}
-	for _, note := range normalizations {
-		fmt.Fprintln(os.Stderr, "NORMALIZE:", note)
-	}
-	for _, dev := range deviations {
-		fmt.Fprintln(os.Stderr, "DEVIATION:", dev)
-	}
-	return 0
 }
 
 // cmdValidate implements: validate [--data] [--external-links [--workers n] [--timeout d]] [index.html]
@@ -231,42 +128,13 @@ func cmdValidate(args []string) int {
 		return 0
 	}
 
-	dataDir := filepath.Join(root, "data", "apps")
-	var allTables []Table
-	if _, err := os.Stat(dataDir); err == nil {
-		_, tables, err := loadSection(dataDir)
-		if err != nil {
-			return fatal(err)
-		}
-		report("data/apps (schema)", validateSection(tables, root, true))
-		report("data/apps (rendered HTML)", validateRenderedTables(tables, root))
-		allTables = append(allTables, tables...)
+	s, err := loadSite(root)
+	if err != nil {
+		return fatal(err)
 	}
-	gamingDir := filepath.Join(root, "data", "gaming-apps")
-	if _, err := os.Stat(gamingDir); err == nil {
-		_, tables, err := loadSection(gamingDir)
-		if err == nil && len(tables) > 0 {
-			report("data/gaming-apps (schema)", validateSection(tables, root, true))
-			report("data/gaming-apps (rendered HTML)", validateRenderedTables(tables, root))
-			allTables = append(allTables, tables...)
-		}
+	for _, r := range s.validateSite() {
+		report(r.title, r.problems)
 	}
-	for _, def := range regionDefs {
-		dir := filepath.Join(root, "data", def.name)
-		if _, err := os.Stat(filepath.Join(dir, "_section.json")); err != nil {
-			continue
-		}
-		_, blocks, err := loadBody(dir)
-		if err != nil {
-			return fatal(err)
-		}
-		report("data/"+def.name+" (body)", validateBody(blocks, root))
-		allTables = append(allTables, bodyTables(blocks)...)
-	}
-	if len(allTables) > 1 {
-		report("cross-section (slug uniqueness)", validateSection(allTables, root, false))
-	}
-	report("image dimensions", imgSizeProblems())
 	if *dataOnly {
 		if failed {
 			return 1

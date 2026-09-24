@@ -5,28 +5,20 @@
     {
       "type": "app",
       "name": "RustDesk",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/rustdesk.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         },
         {
-          "text": "TeamViewer-like",
-          "class": "color winblows"
+          "text": "TeamViewer-like"
         },
         {
           "text": "P2P"
@@ -44,16 +36,13 @@
           "text": "Business IT"
         },
         {
-          "text": "AV1",
-          "class": "bg hollow loonix"
+          "text": "AV1"
         },
         {
-          "text": "HEVC",
-          "class": "bg hollow winblows"
+          "text": "HEVC"
         },
         {
-          "text": "VP9",
-          "class": "bg hollow terminal"
+          "text": "VP9"
         }
       ],
       "flatpak_id": "com.rustdesk.RustDesk",
@@ -63,7 +52,6 @@
     {
       "type": "app",
       "name": "AnyDesk",
-      "name_color": "halt",
       "detail": "Paid",
       "icon": "include/img/icons/apps/anydesk.avif",
       "tags": [
@@ -80,28 +68,20 @@
     {
       "type": "app",
       "name": "Remmina",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/remmina.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         },
         {
-          "text": "Windows Remote Desktop-like",
-          "class": "color winblows"
+          "text": "Windows Remote Desktop-like"
         },
         {
           "text": "RDP"
@@ -116,14 +96,11 @@
     {
       "type": "app",
       "name": "Remote Desktop Manager",
-      "name_color": "winblows",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/remotedesktopmanager.avif",
       "tags": [
         {
-          "text": "Self-Hosted",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hosted"
         },
         {
           "text": "Cross-Platform"
@@ -138,10 +115,18 @@
           "text": "VNC"
         }
       ],
-      "flatpak_id": "net.devolutions.RDM",
-      "slug": "rd-manager",
-      "website": "https://devolutions.net/remote-desktop-manager/"
+      "website": "https://devolutions.net/remote-desktop-manager/",
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://docs.devolutions.net/rdm/getting-started/installation/client/"
+      }
     }
   ],
-  "notes_html": "                        <p>RustDesk is great. It's an a better and open source version of TeamViewer. Perfect for remoting into a PC, whether yours, a family member's, friend's, or even a business client for support. You can host your own management server for it too, which is needed for business support or team use.</p>\n                        <p>If you use RDP (Windows Remote Desktop) Remmina is great at that and has a lot of advanced optional features and multi-monitor support.</p>"
+  "notes_html": "                        <p>RustDesk is great. It's a better, open source version of TeamViewer. Perfect for remoting into a PC, whether yours, a family member's, friend's, or even a business client for support. You can host your own management server for it too, which is needed for business support or team use.</p>\n                        <p>If you use RDP (Windows Remote Desktop), Remmina is great at that and has a lot of advanced optional features and multi-monitor support.</p>",
+  "icon": "bx bx-devices",
+  "toc_label": "Remote Desktop"
 }

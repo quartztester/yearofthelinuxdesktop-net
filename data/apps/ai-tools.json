@@ -5,13 +5,11 @@
   "items": [
     {
       "type": "heading",
-      "text": "Desktop Apps",
-      "color": "winblows"
+      "text": "Desktop Apps"
     },
     {
       "type": "app",
       "name": "T3 Code",
-      "name_color": "loonix",
       "detail": "Open source - MIT",
       "icon": "include/img/icons/apps/t3.avif",
       "tags": [
@@ -32,14 +30,11 @@
     {
       "type": "app",
       "name": "ChatGPT Desktop",
-      "name_color": "terminal",
       "detail": "Freemium - OpenAI",
       "icon": "include/img/icons/apps/openai.avif",
       "tags": [
         {
-          "text": "Official Preview",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-flask"
+          "text": "Official Preview"
         },
         {
           "text": "ChatGPT"
@@ -61,17 +56,18 @@
     {
       "type": "app",
       "name": "Claude Desktop",
-      "name_color": "firefox",
       "detail": "Freemium - Anthropic",
       "icon": "include/img/icons/apps/claudecode.avif",
       "tags": [
         {
-          "text": "Official Beta",
-          "class": "bg hollow firefox",
-          "icon": "bxf bx-flask"
+          "text": "Official Beta"
         },
         {
           "text": "Claude"
+        },
+        {
+          "text": "Ubuntu & Debian only",
+          "caution": true
         }
       ],
       "copy_box": {
@@ -87,7 +83,6 @@
     {
       "type": "app",
       "name": "ZCode",
-      "name_color": "loonix",
       "detail": "Freemium - Z.ai",
       "icon": "include/img/icons/apps/zcode.avif",
       "tags": [
@@ -111,23 +106,19 @@
     {
       "type": "heading",
       "text": "AI Editors",
-      "color": "nebula",
       "divider": true
     },
     {
       "type": "app",
       "name": "Cursor",
-      "name_color": "neutron",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/cursorai.avif",
       "tags": [
         {
-          "text": "AI Services",
-          "class": "bg hollow halt"
+          "text": "AI Services"
         },
         {
-          "text": "VS Code",
-          "class": "bg hollow winblows"
+          "text": "VS Code"
         }
       ],
       "copy_box": {
@@ -143,17 +134,14 @@
     {
       "type": "app",
       "name": "Trae",
-      "name_color": "halt",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/trae.avif",
       "tags": [
         {
-          "text": "AI Services",
-          "class": "bg hollow halt"
+          "text": "AI Services"
         },
         {
-          "text": "VS Code",
-          "class": "bg hollow winblows"
+          "text": "VS Code"
         }
       ],
       "copy_box": {
@@ -169,17 +157,14 @@
     {
       "type": "app",
       "name": "Windsurf",
-      "name_color": "terminal",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/windsurf.avif",
       "tags": [
         {
-          "text": "AI Services",
-          "class": "bg hollow halt"
+          "text": "AI Services"
         },
         {
-          "text": "VS Code",
-          "class": "bg hollow winblows"
+          "text": "VS Code"
         }
       ],
       "copy_box": {
@@ -195,16 +180,17 @@
     {
       "type": "heading",
       "text": "Terminal Agents (TUI)",
-      "color": "terminal",
       "divider": true
     },
     {
       "type": "app",
       "name": "Codex",
-      "name_color": "terminal",
       "detail": "Open Source - Apache-2.0",
       "icon": "include/img/icons/apps/openai.avif",
       "tags": [
+        {
+          "text": "ADVANCED"
+        },
         {
           "text": "OpenAI"
         },
@@ -218,10 +204,12 @@
     {
       "type": "app",
       "name": "Claude Code",
-      "name_color": "firefox",
       "detail": "Proprietary - Subscription",
       "icon": "include/img/icons/apps/claudecode.avif",
       "tags": [
+        {
+          "text": "ADVANCED"
+        },
         {
           "text": "Anthropic"
         },
@@ -235,10 +223,12 @@
     {
       "type": "app",
       "name": "OpenCode",
-      "name_color": "loonix",
       "detail": "Open Source - MIT",
       "icon": "include/img/icons/apps/opencode.avif",
       "tags": [
+        {
+          "text": "ADVANCED"
+        },
         {
           "text": "SST / Anomaly"
         },
@@ -252,10 +242,12 @@
     {
       "type": "app",
       "name": "Kimi Code",
-      "name_color": "nebula",
       "detail": "Open Source - MIT",
       "icon": "include/img/icons/apps/kimicode.avif",
       "tags": [
+        {
+          "text": "ADVANCED"
+        },
         {
           "text": "Moonshot AI"
         },
@@ -269,10 +261,12 @@
     {
       "type": "app",
       "name": "Hermes",
-      "name_color": "winblows",
       "detail": "Open Source - MIT",
       "icon": "include/img/icons/apps/hermes.avif",
       "tags": [
+        {
+          "text": "ADVANCED"
+        },
         {
           "text": "Nous Research"
         },
@@ -286,10 +280,12 @@
     {
       "type": "app",
       "name": "Pi",
-      "name_color": "winblows",
       "detail": "Open Source - MIT",
       "icon": "include/img/icons/apps/piagent.avif",
       "tags": [
+        {
+          "text": "ADVANCED"
+        },
         {
           "text": "Minimal AI Harness"
         },
@@ -303,10 +299,12 @@
     {
       "type": "app",
       "name": "Grok Build",
-      "name_color": "loonix",
       "detail": "Open Source - Apache-2.0",
       "icon": "include/img/icons/apps/grokbuild.avif",
       "tags": [
+        {
+          "text": "ADVANCED"
+        },
         {
           "text": "xAI"
         },
@@ -318,5 +316,6 @@
       "website": "https://github.com/xai-org/grok-build"
     }
   ],
-  "notes_html": "                        <p>Terminal agents run in your shell and drive coding and automation tasks from the command line; most need a subscription or API key from their model provider. The desktop apps and AI editors are graphical. ChatGPT Desktop and Claude Desktop only recently gained official Linux builds (2026) — both are still pre-release quality.</p>"
+  "notes_html": "                        <p>Terminal agents run in your shell and drive coding and automation tasks from the command line; most need a subscription or API key from their model provider. The desktop apps and AI editors are graphical. ChatGPT Desktop and Claude Desktop only recently gained official Linux builds (2026), and both are still pre-release quality. Claude Desktop's Linux beta only supports Ubuntu and Debian so far.</p>",
+  "icon": "bx bx-sparkles"
 }

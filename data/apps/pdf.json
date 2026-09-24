@@ -5,18 +5,13 @@
     {
       "type": "app",
       "name": "Any Web Browser",
-      "name_color": "neutron",
       "detail": "Web",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Web Based"
@@ -24,8 +19,7 @@
       ],
       "copy_box": {
         "state": "unavailable",
-        "value": "flatpak unavailable",
-        "button_unavailable": true
+        "value": "flatpak unavailable"
       },
       "install": {
         "label": "Install",
@@ -36,19 +30,14 @@
     {
       "type": "app",
       "name": "OnlyOffice",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/onlyoffice.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         }
       ],
       "flatpak_id": "org.onlyoffice.desktopeditors",
@@ -58,19 +47,14 @@
     {
       "type": "app",
       "name": "Okular",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/okular.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         }
       ],
       "flatpak_id": "org.kde.okular",
@@ -78,14 +62,56 @@
     },
     {
       "type": "app",
-      "name": "GNOME Document Viewer (Evince)",
-      "name_color": "halt",
+      "name": "Papers",
       "detail": "Open Source",
-      "icon": "include/img/icons/apps/evince.avif",
-      "flatpak_id": "org.gnome.Evince",
-      "slug": "evince",
-      "website": "https://apps.gnome.org/en/Evince/"
+      "icon": "include/img/icons/apps/papers.avif",
+      "flatpak_id": "org.gnome.Papers",
+      "slug": "papers",
+      "website": "https://apps.gnome.org/Papers/"
+    },
+    {
+      "type": "app",
+      "name": "PDF Arranger",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/pdfarranger.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Merge"
+        },
+        {
+          "text": "Split"
+        },
+        {
+          "text": "Rotate & Reorder Pages"
+        }
+      ],
+      "flatpak_id": "com.github.jeromerobert.pdfarranger",
+      "website": "https://pdfarranger.org"
+    },
+    {
+      "type": "app",
+      "name": "Xournal++",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/xournalpp.avif",
+      "tags": [
+        {
+          "text": "Annotate"
+        },
+        {
+          "text": "Sign"
+        },
+        {
+          "text": "Handwriting & Pen Input"
+        }
+      ],
+      "flatpak_id": "com.github.xournalpp.xournalpp",
+      "website": "https://xournalpp.github.io"
     }
   ],
-  "notes_html": "                        <p>Web browsers have great PDF viewers built in. Okular is fast for viewing PDFs locally. OnlyOffice is good for making interactive PDF forms or fillable PDFs.</p>"
+  "notes_html": "                        <p>Web browsers have great PDF viewers built in. Okular is fast for viewing PDFs locally. OnlyOffice is good for making interactive PDF forms or fillable PDFs.</p>\n                        <p>PDF Arranger merges, splits, rotates, and reorders pages. Xournal++ lets you write on, annotate, and sign PDFs, great with a pen tablet. Papers replaced Evince as GNOME's document viewer.</p>",
+  "icon": "bx bx-file",
+  "toc_label": "PDFs"
 }

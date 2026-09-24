@@ -1,32 +1,25 @@
 {
   "id": "gaming-distros",
   "name": "Gaming Linux Distros",
-  "class": "nebula",
-  "class_first": true,
   "back_to_top": false,
   "items": [
     {
       "type": "app",
       "name": "Bazzite",
-      "name_color": "nebula",
       "detail": "Fedora Based",
       "icon": "include/img/icons/distros/bazzite.avif",
       "tags": [
         {
-          "text": "HIGHLY RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star color loonix"
+          "text": "HIGHLY RECOMMENDED"
         },
         {
-          "text": "Gaming Optimized",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-joystick"
+          "text": "Gaming Optimized"
         },
         {
-          "text": "Optional SteamDeck Console UI"
+          "text": "Optional Steam Deck Console UI"
         },
         {
-          "text": "Regular Updates"
+          "text": "Fast Updates"
         },
         {
           "text": "Immutable"
@@ -37,24 +30,17 @@
     {
       "type": "app",
       "name": "CachyOS",
-      "name_color": "terminal",
       "detail": "Arch Based",
       "icon": "include/img/icons/distros/cachyos.svg",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Gaming Optimized",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-joystick"
+          "text": "Gaming Optimized"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Latest Updates"
@@ -68,7 +54,6 @@
     {
       "type": "app",
       "name": "Lakka",
-      "name_color": "halt",
       "detail": "Retro Game Console",
       "icon": "include/img/icons/distros/lakka.avif",
       "tags": [
@@ -85,5 +70,6 @@
       "website": "https://www.lakka.tv"
     }
   ],
-  "notes_html": "                        \u003cp\u003eBazzite is the defacto gaming Linux distro IMO. It is fully setup out-of-the-box for gaming, performance optimized already, and it's immutable, meaning it is very hard to accidentally mess it up. With that tailored ease of use comes some limitations for advanced users.\u003c/p\u003e\n                        \u003cp\u003eBazzite also has a SteamDeck UI version so you can boot straight into a SteamDeck SteamOS setup and optionally exit it to a real desktop. Just like the SteamDeck.\u003c/p\u003e\n                        \u003cp\u003eCachyOS is probably the best gaming Linux distro overall with the best performance, comes with special Steam and Proton optimized packages, and is Arch based and flexible for intermediate and advanced users who want full control.\u003c/p\u003e\n                        \u003cp\u003eLakka is a distro for making your own Retro Console PC. It only displays a console like UI for playing games\u003c/p\u003e"
+  "notes_html": "                        <p>Bazzite is the de facto gaming Linux distro IMO. It's fully set up out of the box for gaming, performance optimized already, and it's immutable, meaning it is very hard to accidentally mess it up. With that tailored ease of use comes some limitations for advanced users.</p>\n                        <p>Bazzite also has a Steam Deck UI version so you can boot straight into a Steam Deck-style SteamOS setup and optionally exit it to a real desktop, just like on the Steam Deck. It works on AMD and Intel Arc GPUs, and there's an NVIDIA image for GTX 16-series, RTX 20-series, and newer cards.</p>\n                        <p>CachyOS is probably the best gaming Linux distro overall with the best performance, comes with special Steam and Proton optimized packages, and is Arch based and flexible for intermediate and advanced users who want full control.</p>\n                        <p>Lakka is a distro for making your own Retro Console PC. It only displays a console-like UI for playing games.</p>",
+  "icon": "bx bx-git-merge"
 }

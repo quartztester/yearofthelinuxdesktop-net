@@ -1,20 +1,20 @@
 {
   "id": "apps-game-emulation",
   "name": "Retro Gaming & Emulation",
-  "class": "nebula",
   "back_to_top": false,
   "items": [
     {
+      "type": "heading",
+      "text": "All-in-One"
+    },
+    {
       "type": "app",
       "name": "RetroArch",
-      "name_color": "neutron",
       "detail": "Retro Game Emulation",
       "icon": "include/img/icons/apps/retroarch.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "RetroArch"
@@ -29,14 +29,11 @@
     {
       "type": "app",
       "name": "RetroDeck",
-      "name_color": "nebula",
       "detail": "Retro Game Emulation",
       "icon": "include/img/icons/apps/retrodeck.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
           "text": "EmulationStation"
@@ -47,7 +44,190 @@
       ],
       "flatpak_id": "net.retrodeck.retrodeck",
       "website": "https://retrodeck.net"
+    },
+    {
+      "type": "app",
+      "name": "EmuDeck",
+      "detail": "Open Source - Emulation Setup Wizard",
+      "icon": "include/img/icons/apps/emudeck.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Steam Deck"
+        },
+        {
+          "text": "Installs & Configures Emulators"
+        },
+        {
+          "text": "Steam Library Integration"
+        }
+      ],
+      "copy_box": {
+        "state": "unavailable",
+        "value": "flatpak unavailable"
+      },
+      "install": {
+        "label": "Install",
+        "href": "https://www.emudeck.com/#download"
+      },
+      "website": "https://www.emudeck.com"
+    },
+    {
+      "type": "app",
+      "name": "Steam ROM Manager",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/steamrommanager.avif",
+      "tags": [
+        {
+          "text": "Adds Games to Steam"
+        },
+        {
+          "text": "Artwork"
+        }
+      ],
+      "flatpak_id": "com.steamgriddb.steam-rom-manager",
+      "website": "https://steamgriddb.github.io/steam-rom-manager/"
+    },
+    {
+      "type": "heading",
+      "text": "Standalone Emulators",
+      "divider": true
+    },
+    {
+      "type": "app",
+      "name": "Dolphin",
+      "detail": "GameCube & Wii",
+      "icon": "include/img/icons/apps/dolphin.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "org.DolphinEmu.dolphin-emu",
+      "website": "https://dolphin-emu.org"
+    },
+    {
+      "type": "app",
+      "name": "PCSX2",
+      "detail": "PlayStation 2",
+      "icon": "include/img/icons/apps/pcsx2.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "net.pcsx2.PCSX2",
+      "website": "https://pcsx2.net"
+    },
+    {
+      "type": "app",
+      "name": "RPCS3",
+      "detail": "PlayStation 3",
+      "icon": "include/img/icons/apps/rpcs3.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "net.rpcs3.RPCS3",
+      "website": "https://rpcs3.net"
+    },
+    {
+      "type": "app",
+      "name": "PPSSPP",
+      "detail": "PlayStation Portable",
+      "icon": "include/img/icons/apps/ppsspp.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "org.ppsspp.PPSSPP",
+      "website": "https://www.ppsspp.org"
+    },
+    {
+      "type": "app",
+      "name": "Cemu",
+      "detail": "Wii U",
+      "icon": "include/img/icons/apps/cemu.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "info.cemu.Cemu",
+      "website": "https://cemu.info"
+    },
+    {
+      "type": "app",
+      "name": "Azahar",
+      "detail": "Nintendo 3DS",
+      "icon": "include/img/icons/apps/azahar.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "org.azahar_emu.Azahar",
+      "website": "https://azahar-emu.org"
+    },
+    {
+      "type": "app",
+      "name": "melonDS",
+      "detail": "Nintendo DS",
+      "icon": "include/img/icons/apps/melonds.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "net.kuribo64.melonDS",
+      "website": "https://melonds.kuribo64.net"
+    },
+    {
+      "type": "app",
+      "name": "mGBA",
+      "detail": "Game Boy Advance",
+      "icon": "include/img/icons/apps/mgba.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "io.mgba.mGBA",
+      "website": "https://mgba.io"
+    },
+    {
+      "type": "app",
+      "name": "xemu",
+      "detail": "Original Xbox",
+      "icon": "include/img/icons/apps/xemu.avif",
+      "tags": [
+        {
+          "text": "Open Source"
+        }
+      ],
+      "flatpak_id": "app.xemu.xemu",
+      "website": "https://xemu.app"
     }
   ],
-  "notes_html": "                        <p>RetroArch is an emulation setup. RetroDeck is a complete package that can use RetroArch and Steam to provide a console like UI for playing games.</p>"
+  "notes_html": "                        <p>RetroArch is an emulation setup. RetroDeck is a complete package that can use RetroArch and Steam to provide a console like UI for playing games. EmuDeck installs and configures a whole set of emulators for you and adds your games to Steam (with Steam ROM Manager), which is great on a Steam Deck or in Bazzite's Deck mode.</p>\n                        <p>The standalone emulators are usually the most accurate and fastest for their console. You need your own game files (and console BIOS/firmware where required), dumped from games and hardware you own.</p>",
+  "icon": "bx bx-ghost"
 }

@@ -1,6 +1,6 @@
 {
   "_comment": "AGENT-FACING WATCH FILE — not rendered, not loaded by the build (underscore-prefixed files are skipped by tools/data.go's loaders). How to refresh the State of Linux Desktop Features table: (1) for each entry below, open the watch URLs and skim recent activity/releases; (2) if the situation changed, edit data/state/features.json — set status (works|partial|dev|broken), update note/sources, and bump checked to YYYY-MM; (3) bump checked here too; (4) go run ./tools build. Keep notes one line, honest, and link primary sources only.",
-  "checked": "2026-08",
+  "checked": "2026-09",
   "features": {
     "HDR": {
       "status": "works",
@@ -14,9 +14,10 @@
       "status": "partial",
       "watch": [
         "https://wiki.archlinux.org/title/Variable_refresh_rate",
-        "https://gitlab.gnome.org/GNOME/mutter/-/issues?q=variable+refresh"
+        "https://gitlab.gnome.org/GNOME/mutter/-/issues?q=variable+refresh",
+        "https://www.phoronix.com/news/GNOME-50-VRR-Not-Experimental"
       ],
-      "note": "Promote to works when GNOME enables VRR by default (currently opt-in flag)."
+      "note": "GNOME 50 moved VRR into normal Display settings but keeps it off by default. Promote to works when GNOME turns it on by default and X11 stops mattering."
     },
     "Fractional Scaling": {
       "status": "partial",
@@ -81,6 +82,21 @@
         "https://www.gamingonlinux.com"
       ],
       "note": "FSR 1-3 API-agnostic; FSR 4 lacks native Vulkan (runs via Proton translation). Promote detail if FSR 4 gets official Vulkan."
+    },
+    "HDMI 2.1 - AMD": {
+      "status": "dev",
+      "watch": [
+        "https://www.phoronix.com/news/AMDGPU-HDMI-2.1-FRL-Default",
+        "https://www.phoronix.com/linux/AMD"
+      ],
+      "note": "FRL landed in Linux 7.2 behind a default-off switch; promote to partial when Linux 7.4 turns it on by default (and distros ship it), to works once DSC and VRR over HDMI land."
+    },
+    "4K Streaming Services": {
+      "status": "broken",
+      "watch": [
+        "https://help.netflix.com/en/node/23742"
+      ],
+      "note": "Blocked by DRM: needs hardware-backed Widevine (L1) on Linux desktops. Watch Netflix's supported-browsers page for a Linux resolution change."
     }
   }
 }

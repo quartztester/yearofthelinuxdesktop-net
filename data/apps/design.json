@@ -5,14 +5,11 @@
     {
       "type": "app",
       "name": "Figma",
-      "name_color": "winblows",
       "detail": "Web - Freemium",
       "icon": "include/img/icons/apps/figma.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "AI Tools"
@@ -34,14 +31,11 @@
     {
       "type": "app",
       "name": "Canva",
-      "name_color": "nebula",
       "detail": "Web - Freemium",
       "icon": "include/img/icons/apps/canva.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         },
         {
           "text": "AI Tools"
@@ -63,7 +57,6 @@
     {
       "type": "app",
       "name": "Lunacy",
-      "name_color": "winblows",
       "detail": "Free",
       "icon": "include/img/icons/apps/lunacy.avif",
       "tags": [
@@ -84,5 +77,7 @@
       "website": "https://icons8.com/lunacy"
     }
   ],
-  "notes_html": "                        <p>Figma is the industry standard for app UI design.</p>\n                        <p>Canva is popular for marketing, social media, and planning</p>"
+  "notes_html": "                        <p>Figma is the industry standard for app UI design.</p>\n                        <p>Canva is popular for marketing, social media, and planning.</p>",
+  "icon": "bx bx-palette",
+  "toc_label": "Design"
 }

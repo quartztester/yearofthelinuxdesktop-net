@@ -2,19 +2,17 @@
   "type": "gallery",
   "summary": "COSMIC",
   "table": {
-    "name": "Debian/Ubuntu Distros",
-    "class": "nebula",
+    "name": "COSMIC Distros",
     "back_to_top": false,
     "items": [
       {
         "type": "app",
         "name": "Pop!_OS",
-        "name_color": "firefox",
         "detail": "Ubuntu LTS Based",
         "icon": "include/img/icons/distros/popos.avif",
         "tags": [
           {
-            "text": "System_76"
+            "text": "System76"
           },
           {
             "text": "Slow Updates"
@@ -25,14 +23,11 @@
       {
         "type": "app",
         "name": "CachyOS",
-        "name_color": "terminal",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/cachyos.svg",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Latest Updates"
@@ -43,14 +38,11 @@
       {
         "type": "app",
         "name": "Garuda Linux",
-        "name_color": "firefox",
         "detail": "Arch Based",
         "icon": "include/img/icons/distros/garuda.avif",
         "tags": [
           {
-            "text": "Gaming Optimized",
-            "class": "bg hollow nebula",
-            "icon": "bxf bx-joystick"
+            "text": "Gaming Optimized"
           },
           {
             "text": "Latest Updates"
@@ -61,7 +53,6 @@
       {
         "type": "app",
         "name": "Arch Linux",
-        "name_color": "winblows",
         "detail": "Upstream",
         "icon": "include/img/icons/distros/arch.avif",
         "tags": [
@@ -71,44 +62,36 @@
         ],
         "website": "https://archlinux.org"
       }
-    ],
-    "notes_html": "                                \u003cp\u003e\u003c/p\u003e"
+    ]
   },
   "shots": [
     {
       "src": "include/img/COSMIC/Screenshot_COSMIC_2025-05-10_19:07:24.avif",
-      "alt": "Cosmic screenshot",
-      "class": "full"
+      "alt": "Cosmic screenshot"
     },
     {
       "src": "include/img/COSMIC/Screenshot_COSMIC_2025-05-10_19:04:38.avif",
-      "alt": "Cosmic screenshot",
-      "class": "full space-top"
+      "alt": "Cosmic screenshot"
     },
     {
       "src": "include/img/COSMIC/Screenshot_COSMIC_2025-05-10_19:07:44.avif",
-      "alt": "Cosmic screenshot",
-      "class": "full space-top"
+      "alt": "Cosmic screenshot"
     },
     {
       "src": "include/img/COSMIC/Screenshot_20250510_190833.avif",
-      "alt": "Cosmic screenshot",
-      "class": "center space-top"
+      "alt": "Cosmic screenshot"
     },
     {
       "src": "include/img/COSMIC/Screenshot_20250510_190805.avif",
-      "alt": "Cosmic screenshot",
-      "class": "center space-top"
+      "alt": "Cosmic screenshot"
     },
     {
       "src": "include/img/COSMIC/Screenshot_20250510_190800.avif",
-      "alt": "Cosmic screenshot",
-      "class": "center space-top"
+      "alt": "Cosmic screenshot"
     },
     {
       "src": "include/img/COSMIC/Screenshot_20250510_190755.avif",
-      "alt": "Cosmic screenshot",
-      "class": "center space-top"
+      "alt": "Cosmic screenshot"
     }
   ]
 }

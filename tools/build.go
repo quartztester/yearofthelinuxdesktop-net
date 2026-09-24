@@ -1,17 +1,23 @@
 package main
 
-// build.go — generate the Apps section HTML from data/apps/*.json, splice it
-// into index.html between marker comments (once the cutover adds them), and
-// verify round-trip fidelity. Port of build.py.
+// build.go — load and validate all data, render it, splice the HTML into
+// index.html between the GENERATED marker pairs, stamp data-derived stats
+// and the "Updated" date, and validate the whole page before writing.
 //
-// Marker contract (the splice owns exactly two regions of index.html):
+// Every mode assembles the complete page in memory with the same code
+// (assemblePage), so `build --check` and `build --round-trip` see exactly
+// what `build` would write.
 //
-//	<!-- GENERATED:APPS-TOC:BEGIN --> ... <!-- GENERATED:APPS-TOC:END -->
-//	<!-- GENERATED:APPS:BEGIN -->     ... <!-- GENERATED:APPS:END -->
+// Marker pairs owned by the build (each must appear exactly once):
+//
+//	GENERATED:APPS-TOC  Apps category strip       GENERATED:APPS-NAV  sidebar categories
+//	GENERATED:APPS      Apps tables               GENERATED:GAMING-APPS  gaming-apps tables
+//	plus one pair per body region in regionDefs (state, gaming, desktops, …)
 
 import (
 	"fmt"
 	"os"
+	"path/filepath"
 	"regexp"
 	"strings"
 	"time"
@@ -21,6 +27,7 @@ var (
 	markerTOC    = [2]string{"<!-- GENERATED:APPS-TOC:BEGIN -->", "<!-- GENERATED:APPS-TOC:END -->"}
 	markerApps   = [2]string{"<!-- GENERATED:APPS:BEGIN -->", "<!-- GENERATED:APPS:END -->"}
 	markerGaming = [2]string{"<!-- GENERATED:GAMING-APPS:BEGIN -->", "<!-- GENERATED:GAMING-APPS:END -->"}
+	markerNav    = [2]string{"<!-- GENERATED:APPS-NAV:BEGIN -->", "<!-- GENERATED:APPS-NAV:END -->"}
 )
 
 // spliceRegion replaces the lines strictly between the begin/end marker
@@ -48,7 +55,7 @@ func spliceRegion(text, begin, end, newContent string) (string, error) {
 	return strings.Join(lines[:b+1], "\n") + "\n" + newContent + "\n" + strings.Join(lines[e:], "\n"), nil
 }
 
-// spliceIntoIndex splices both generated regions into index.html text.
+// spliceIntoIndex splices the Apps tables and category strip into index.html.
 func spliceIntoIndex(sectionHTML, tocHTML, indexText string) (string, error) {
 	out, err := spliceRegion(indexText, markerTOC[0], markerTOC[1], tocHTML)
 	if err != nil {
@@ -57,325 +64,336 @@ func spliceIntoIndex(sectionHTML, tocHTML, indexText string) (string, error) {
 	return spliceRegion(out, markerApps[0], markerApps[1], sectionHTML)
 }
 
-// findBoxTableBlock returns the exact source text of one box-table block.
-func findBoxTableBlock(text, tableID string) (string, error) {
-	lines := strings.Split(text, "\n")
-	pat := regexp.MustCompile(`<box-table\b[^>]*\bid="` + regexp.QuoteMeta(tableID) + `"`)
-	start := -1
-	for i, l := range lines {
-		if pat.MatchString(l) {
-			start = i
-			break
-		}
-	}
-	if start < 0 {
-		return "", fmt.Errorf("no <box-table> with id %q", tableID)
-	}
-	depth := 0
-	for i := start; i < len(lines); i++ {
-		depth += strings.Count(lines[i], "<box-table") - strings.Count(lines[i], "</box-table>")
-		if depth == 0 {
-			return strings.Join(lines[start:i+1], "\n"), nil
-		}
-	}
-	return "", fmt.Errorf("unbalanced <box-table> at line %d", start+1)
+// ---------- loading + validating all data ----------
+
+// loadedRegion is one body region (state, gaming, desktops, …) and its blocks.
+type loadedRegion struct {
+	def     regionDef
+	section *Section
+	blocks  []BodyBlock
 }
 
-// ---------- classified round-trip gate ----------
-
-// diffLine is one line of an aligned diff: kind is ' ' (context), '-' (source
-// only) or '+' (rendered only).
-type diffLine struct {
-	kind byte
-	text string
+// site is every data directory, loaded.
+type site struct {
+	root          string
+	appsSection   *Section
+	apps          []Table
+	gamingSection *Section
+	gaming        []Table
+	regions       []loadedRegion
 }
 
-// lcsDiff aligns two line slices via longest common subsequence.
-func lcsDiff(a, b []string) []diffLine {
-	n, m := len(a), len(b)
-	// dp[i][j] = LCS length of a[i:], b[j:]
-	dp := make([][]int, n+1)
-	for i := range dp {
-		dp[i] = make([]int, m+1)
+// loadSite loads every data directory. Any load error is fatal: a data file
+// that doesn't parse must never be silently skipped.
+func loadSite(root string) (*site, error) {
+	s := &site{root: root}
+	var err error
+	if s.appsSection, s.apps, err = loadSection(filepath.Join(root, "data", "apps")); err != nil {
+		return nil, err
 	}
-	for i := n - 1; i >= 0; i-- {
-		for j := m - 1; j >= 0; j-- {
-			if a[i] == b[j] {
-				dp[i][j] = dp[i+1][j+1] + 1
-			} else if dp[i+1][j] >= dp[i][j+1] {
-				dp[i][j] = dp[i+1][j]
-			} else {
-				dp[i][j] = dp[i][j+1]
-			}
+	if s.gamingSection, s.gaming, err = loadSection(filepath.Join(root, "data", "gaming-apps")); err != nil {
+		return nil, err
+	}
+	for _, def := range regionDefs {
+		dir := filepath.Join(root, "data", def.name)
+		if _, err := os.Stat(filepath.Join(dir, "_section.json")); err != nil {
+			return nil, fmt.Errorf("data/%s/_section.json: %w", def.name, err)
 		}
-	}
-	var out []diffLine
-	i, j := 0, 0
-	for i < n && j < m {
-		switch {
-		case a[i] == b[j]:
-			out = append(out, diffLine{' ', a[i]})
-			i++
-			j++
-		case dp[i+1][j] >= dp[i][j+1]:
-			out = append(out, diffLine{'-', a[i]})
-			i++
-		default:
-			out = append(out, diffLine{'+', b[j]})
-			j++
-		}
-	}
-	for ; i < n; i++ {
-		out = append(out, diffLine{'-', a[i]})
-	}
-	for ; j < m; j++ {
-		out = append(out, diffLine{'+', b[j]})
-	}
-	return out
-}
-
-// hunk is a maximal run of non-context diff lines.
-type hunk struct{ minus, plus []string }
-
-func hunks(d []diffLine) []hunk {
-	var out []hunk
-	var cur hunk
-	open := false
-	for _, l := range d {
-		if l.kind == ' ' {
-			if open {
-				out = append(out, cur)
-				cur, open = hunk{}, false
-			}
-			continue
-		}
-		open = true
-		if l.kind == '-' {
-			cur.minus = append(cur.minus, l.text)
-		} else {
-			cur.plus = append(cur.plus, l.text)
-		}
-	}
-	if open {
-		out = append(out, cur)
-	}
-	return out
-}
-
-var iconSpaceRe = regexp.MustCompile(`<i class='([^']*)' ?\s?></i> ?`)
-
-func canonIconSpacing(s string) string {
-	return iconSpaceRe.ReplaceAllString(s, "<i class='$1' ></i> ")
-}
-
-func allBlank(lines []string) bool {
-	for _, l := range lines {
-		if strings.TrimSpace(l) != "" {
-			return false
-		}
-	}
-	return len(lines) > 0
-}
-
-// classifyHunk assigns a hunk to a known intentional-deviation category.
-// Returns "" when the hunk is NOT explainable (a real round-trip failure).
-func classifyHunk(h hunk) string {
-	// ignore blank-only lines on both sides
-	var minus, plus []string
-	for _, l := range h.minus {
-		if strings.TrimSpace(l) != "" {
-			minus = append(minus, l)
-		}
-	}
-	for _, l := range h.plus {
-		if strings.TrimSpace(l) != "" {
-			plus = append(plus, l)
-		}
-	}
-	if len(minus) == 0 && len(plus) == 0 {
-		return "blank-lines"
-	}
-	// stray duplicated </items> dropped by the parser
-	if len(plus) == 0 {
-		stray := len(minus) > 0
-		for _, l := range minus {
-			if strings.TrimSpace(l) != "</items>" {
-				stray = false
-			}
-		}
-		if stray {
-			return "stray-</items>-dropped"
-		}
-	}
-	if len(minus) == len(plus) && len(minus) > 0 {
-		iconOnly, idFix, cmdFix, hrefFix := true, true, true, true
-		for k := range minus {
-			if canonIconSpacing(minus[k]) != canonIconSpacing(plus[k]) {
-				iconOnly = false
-			}
-			if stripFlatpakID(minus[k]) != stripFlatpakID(plus[k]) {
-				idFix = false
-			}
-			if stripFlathubCmd(minus[k]) != stripFlathubCmd(plus[k]) {
-				cmdFix = false
-			}
-			if stripHREF(minus[k]) != stripHREF(plus[k]) {
-				hrefFix = false
-			}
-		}
-		switch {
-		case iconOnly:
-			return "icon-spacing"
-		case idFix:
-			return "copy-box-id-fix"
-		case cmdFix:
-			return "copy-command-fix"
-		case hrefFix:
-			return "href-fix"
-		}
-	}
-	// wrapped source element collapsed to one line (e.g. <name>…\n</name>)
-	if collapseJoin(canonLines(minus)) == collapseJoin(canonLines(plus)) {
-		return "line-wrap"
-	}
-	return ""
-}
-
-func collapseJoin(lines []string) string {
-	s := strings.Join(strings.Fields(strings.Join(lines, " ")), " ")
-	return strings.ReplaceAll(s, " </", "</")
-}
-
-func canonLines(lines []string) []string {
-	out := make([]string, len(lines))
-	for i, l := range lines {
-		out[i] = canonIconSpacing(l)
-	}
-	return out
-}
-
-var flatpakIDInLineRe = regexp.MustCompile(`flatpak-[a-z0-9-]+`)
-var flathubCmdInLineRe = regexp.MustCompile(`flathub \S+`)
-var hrefInLineRe = regexp.MustCompile(`href="[^"]*"`)
-
-func stripFlatpakID(s string) string  { return flatpakIDInLineRe.ReplaceAllString(s, "flatpak-X") }
-func stripFlathubCmd(s string) string { return flathubCmdInLineRe.ReplaceAllString(s, "flathub X") }
-func stripHREF(s string) string       { return hrefInLineRe.ReplaceAllString(s, `href="X"`) }
-
-// rtOutcome is the per-table round-trip result.
-type rtOutcome struct {
-	table    string
-	ident    bool           // byte-identical
-	devs     map[string]int // deviation category -> hunk count (when not identical)
-	hunks    []devHunk      // classified deviation hunks (evidence)
-	failures []string       // unexplained hunks
-}
-
-type devHunk struct {
-	cat         string
-	minus, plus []string
-}
-
-// classifyDiff compares source vs rendered text; returns deviation hunks and
-// unexplained failures (empty both = byte-identical).
-func classifyDiff(source, rendered string) (ident bool, devs map[string]int, devHunks []devHunk, failures []string) {
-	devs = map[string]int{}
-	if rendered == source {
-		return true, devs, nil, nil
-	}
-	for _, h := range hunks(lcsDiff(strings.Split(source, "\n"), strings.Split(rendered, "\n"))) {
-		if cat := classifyHunk(h); cat != "" {
-			devs[cat]++
-			devHunks = append(devHunks, devHunk{cat, h.minus, h.plus})
-		} else {
-			failures = append(failures, fmt.Sprintf(
-				"unexplained hunk:\n  - %s\n  + %s",
-				strings.Join(h.minus, "\n  - "), strings.Join(h.plus, "\n  + ")))
-		}
-	}
-	return false, devs, devHunks, failures
-}
-
-// roundTrip compares each rendered table against its source block, classifying
-// every diff hunk into known intentional-deviation categories.
-func roundTrip(tables []Table, indexText string) []rtOutcome {
-	var out []rtOutcome
-	for i := range tables {
-		t := &tables[i]
-		oc := rtOutcome{table: t.ID, devs: map[string]int{}}
-		out = append(out, oc)
-		res := &out[len(out)-1]
-		source, err := findBoxTableBlock(indexText, t.ID)
+		sec, blocks, err := loadBody(dir)
 		if err != nil {
-			res.failures = append(res.failures, err.Error())
-			continue
+			return nil, err
 		}
-		lines, err := renderBoxTable(t, 3, nil)
+		s.regions = append(s.regions, loadedRegion{def, sec, blocks})
+	}
+	return s, nil
+}
+
+// report is one titled group of violations.
+type report struct {
+	title    string
+	problems []string
+}
+
+// validateSite runs every data-level check, grouped for display. Each check
+// runs exactly once: per-table schema here, id uniqueness once site-wide.
+func (s *site) validateSite() []report {
+	root := s.root
+	var out []report
+	add := func(title string, problems []string) { out = append(out, report{title, problems}) }
+	schema := func(tables []Table) []string {
+		var problems []string
+		for i := range tables {
+			problems = append(problems, validateTable(&tables[i], root, true)...)
+		}
+		return problems
+	}
+	for _, sec := range []struct {
+		name   string
+		meta   *Section
+		tables []Table
+	}{{"apps", s.appsSection, s.apps}, {"gaming-apps", s.gamingSection, s.gaming}} {
+		problems := append(schema(sec.tables), validateCatalog(sec.tables)...)
+		problems = append(problems, validateSectionMeta(filepath.Join(root, "data", sec.name), sec.meta)...)
+		add("data/"+sec.name+" (schema)", problems)
+		add("data/"+sec.name+" (rendered HTML)", validateRenderedTables(sec.tables, root))
+	}
+	all := append(append([]Table{}, s.apps...), s.gaming...)
+	for _, rg := range s.regions {
+		tables := bodyTables(rg.blocks)
+		all = append(all, tables...)
+		problems := append(schema(tables), validateSectionMeta(filepath.Join(root, "data", rg.def.name), rg.section)...)
+		add("data/"+rg.def.name, append(problems, validateBody(rg.blocks, root)...))
+	}
+	add("site-wide (unique ids)", validateUniqueness(all))
+	add("image dimensions", imgSizeProblems())
+	return out
+}
+
+// ---------- data-driven stats stamped into hand-written markup ----------
+
+// statRe matches <span data-stat="key">value</span> placeholders.
+var statRe = regexp.MustCompile(`(<span data-stat="([^"]+)">)[^<]*(</span>)`)
+
+// computeStats derives the numbers the hand-written parts of the page quote
+// (hero readout, section leads) from the data, so they never drift:
+//
+//	apps, categories             Apps section: top-level entries, tables
+//	gaming-apps                  gaming-apps: top-level entries
+//	catalog, flatpaks            both together: entries, and those with a Flatpak
+//	                             (folds hold install how-tos and extras, not counted)
+//	features, features-works     feature-status rows (all / fully working)
+//	ease:<label>                 percent of the ease item with that label
+//	tier:<label>                 its readiness tier name (e.g. "Nearly ready")
+func computeStats(apps, gaming []Table, regionBlocks [][]BodyBlock) map[string]string {
+	stats := map[string]string{}
+	nApps, nCatalog, nFlatpaks := 0, 0, 0
+	for i, t := range append(append([]Table{}, apps...), gaming...) {
+		for _, b := range t.Items {
+			if b.Type != "app" {
+				continue
+			}
+			nCatalog++
+			if i < len(apps) {
+				nApps++
+			}
+			if b.App.FlatpakID != "" && b.App.CopyBox == nil {
+				nFlatpaks++
+			}
+		}
+	}
+	stats["apps"] = fmt.Sprint(nApps)
+	stats["gaming-apps"] = fmt.Sprint(nCatalog - nApps)
+	stats["catalog"] = fmt.Sprint(nCatalog)
+	stats["flatpaks"] = fmt.Sprint(nFlatpaks)
+	stats["categories"] = fmt.Sprint(len(apps))
+	nFeatures, nWorks := 0, 0
+	for _, blocks := range regionBlocks {
+		for _, t := range bodyTables(blocks) {
+			for _, b := range t.Items {
+				switch b.Type {
+				case "status":
+					nFeatures++
+					if b.Status.Status == "works" {
+						nWorks++
+					}
+				case "bar":
+					stats["ease:"+b.Bar.Label] = fmt.Sprint(b.Bar.Percent)
+					if i := easeTier(t.Scale, b.Bar.Percent); i >= 0 {
+						stats["tier:"+b.Bar.Label] = t.Scale[i].Label
+					}
+				}
+			}
+		}
+	}
+	stats["features"] = fmt.Sprint(nFeatures)
+	stats["features-works"] = fmt.Sprint(nWorks)
+	return stats
+}
+
+// stampStats fills every data-stat placeholder; unknown keys are returned.
+func stampStats(text string, stats map[string]string) (string, []string) {
+	var unknown []string
+	out := statRe.ReplaceAllStringFunc(text, func(m string) string {
+		sub := statRe.FindStringSubmatch(m)
+		v, ok := stats[sub[2]]
+		if !ok {
+			unknown = append(unknown, sub[2])
+			return m
+		}
+		return sub[1] + v + sub[3]
+	})
+	return out, unknown
+}
+
+// ---------- assembling the page ----------
+
+// renderTableGroup renders tables joined by blank lines with site-wide
+// copy-id uniqueness enforced through used.
+func renderTableGroup(ts []Table, used map[string]string) (string, error) {
+	var rendered []string
+	for i := range ts {
+		lines, err := renderBoxTable(&ts[i], 3, used)
 		if err != nil {
-			res.failures = append(res.failures, "render failed: "+err.Error())
+			return "", err
+		}
+		rendered = append(rendered, strings.Join(lines, "\n"))
+	}
+	return strings.Join(rendered, "\n\n"), nil
+}
+
+// assemblePage renders every generated region, splices them into indexText,
+// and stamps stats. When date is non-nil the "Updated" date is stamped too;
+// otherwise the page keeps its current date. Problems are data or page
+// violations; err is for failures that stop assembly outright.
+func (s *site) assemblePage(indexText string, date *time.Time) (string, []string, error) {
+	used := map[string]string{}
+	appsHTML, err := renderTableGroup(s.apps, used)
+	if err != nil {
+		return "", nil, err
+	}
+	gamingHTML, err := renderTableGroup(s.gaming, used)
+	if err != nil {
+		return "", nil, err
+	}
+	splices := []struct {
+		marker [2]string
+		html   string
+	}{
+		{markerTOC, strings.Join(renderTocItems(s.appsSection, s.apps, 6), "\n")},
+		{markerNav, strings.Join(renderNavItems(s.apps, 7), "\n")},
+		{markerApps, appsHTML},
+		{markerGaming, gamingHTML},
+	}
+	var regionBlocks [][]BodyBlock
+	for _, rg := range s.regions {
+		html, err := renderBody(rg.blocks, 3)
+		if err != nil {
+			return "", nil, fmt.Errorf("%s: %w", rg.def.name, err)
+		}
+		splices = append(splices, struct {
+			marker [2]string
+			html   string
+		}{rg.def.markers, html})
+		regionBlocks = append(regionBlocks, rg.blocks)
+	}
+	text := indexText
+	for _, sp := range splices {
+		if text, err = spliceRegion(text, sp.marker[0], sp.marker[1], sp.html); err != nil {
+			return "", nil, err
+		}
+	}
+	var problems []string
+	text, unknown := stampStats(text, computeStats(s.apps, s.gaming, regionBlocks))
+	for _, k := range unknown {
+		problems = append(problems, fmt.Sprintf("index.html: unknown data-stat key %q (see computeStats)", k))
+	}
+	if date != nil {
+		var ok bool
+		if text, ok = stampUpdatedDate(text, *date); !ok {
+			problems = append(problems, `index.html: no <time data-stamp="updated"> element to stamp`)
+		}
+	}
+	for _, p := range validateHTML(text, s.root, true) {
+		problems = append(problems, "index.html: "+p)
+	}
+	if probs := imgSizeProblems(); len(probs) > 0 {
+		problems = append(problems, probs...)
+	}
+	return text, problems, nil
+}
+
+// regionDiffs names which generated regions differ between the current page
+// and a fresh build, and whether anything outside them does (stats, date).
+func regionDiffs(current, fresh string) []string {
+	markers := [][2]string{markerTOC, markerNav, markerApps, markerGaming}
+	for _, d := range regionDefs {
+		markers = append(markers, d.markers)
+	}
+	var out []string
+	outsideC, outsideF := current, fresh
+	for _, m := range markers {
+		clo, chi, err1 := markerRegion(current, m[0], m[1])
+		flo, fhi, err2 := markerRegion(fresh, m[0], m[1])
+		if err1 != nil || err2 != nil {
 			continue
 		}
-		res.ident, res.devs, res.hunks, res.failures = classifyDiff(source, strings.Join(lines, "\n"))
+		outsideC = strings.Replace(outsideC, current[clo:chi], "", 1)
+		outsideF = strings.Replace(outsideF, fresh[flo:fhi], "", 1)
+		if current[clo:chi] != fresh[flo:fhi] {
+			name := strings.TrimSuffix(strings.TrimPrefix(m[0], "<!-- GENERATED:"), ":BEGIN -->")
+			line := strings.Count(current[:clo], "\n")
+			out = append(out, name+" differs: "+firstDiff(current[clo:chi], fresh[flo:fhi], line))
+		}
+	}
+	if outsideC != outsideF {
+		out = append(out, "outside the generated regions (data-stat values): "+firstDiff(outsideC, outsideF, -1))
 	}
 	return out
 }
 
-// roundTripRegion compares one rendered body region against the current
-// content between its marker pair.
-func roundTripRegion(def regionDef, blocks []BodyBlock, indexText string) rtOutcome {
-	oc := rtOutcome{table: def.name, devs: map[string]int{}}
-	lo, hi, err := markerRegion(indexText, def.markers[0], def.markers[1])
-	if err != nil {
-		oc.failures = append(oc.failures, err.Error())
-		return oc
-	}
-	source := strings.TrimRight(indexText[lo:hi], "\n")
-	rendered, err := renderBody(blocks, 3)
-	if err != nil {
-		oc.failures = append(oc.failures, "render failed: "+err.Error())
-		return oc
-	}
-	oc.ident, oc.devs, oc.hunks, oc.failures = classifyDiff(source, rendered)
-	return oc
-}
-
-// firstDiff describes the first differing line between two texts.
-func firstDiff(a, b string) string {
+// firstDiff describes the first differing line between two texts, showing
+// the neighbourhood of the first differing byte. offset turns region-relative
+// line numbers into index.html line numbers (-1: don't report a line).
+func firstDiff(a, b string, offset int) string {
 	al, bl := strings.Split(a, "\n"), strings.Split(b, "\n")
 	for i := 0; i < len(al) && i < len(bl); i++ {
 		if al[i] != bl[i] {
-			return fmt.Sprintf("first diff at line %d:\n  source:   %s\n  rendered: %s", i+1, trunc(al[i]), trunc(bl[i]))
+			col := 0
+			for col < len(al[i]) && col < len(bl[i]) && al[i][col] == bl[i][col] {
+				col++
+			}
+			where := ""
+			if offset >= 0 {
+				where = fmt.Sprintf(" at index.html:%d", offset+i+1)
+			}
+			return fmt.Sprintf("first diff%s:\n  current: %s\n  fresh:   %s", where, window(al[i], col), window(bl[i], col))
 		}
 	}
 	return fmt.Sprintf("line count differs (%d vs %d)", len(al), len(bl))
 }
 
-func trunc(s string) string {
-	s = strings.TrimSpace(s)
-	if len(s) > 100 {
-		return s[:100] + "…"
+// window returns up to 100 bytes of s around byte col, trimmed of indentation.
+func window(s string, col int) string {
+	lead := len(s) - len(strings.TrimLeft(s, " \t"))
+	lo := max(lead, col-40)
+	hi := min(len(s), lo+100)
+	out := s[lo:hi]
+	if lo > lead {
+		out = "…" + out
 	}
-	return s
+	if hi < len(s) {
+		out += "…"
+	}
+	return out
 }
 
-// cmdBuild implements: build [--check] [--only slug] [--stdout] [--round-trip]
-func cmdBuild(args []string) int {
-	fs := newFlagSet("build", args)
-	check := fs.Bool("check", false, "validate data + rendered output; write nothing")
-	only := fs.String("only", "", "process only the named table (slug or id)")
-	stdout := fs.Bool("stdout", false, "print rendered HTML to stdout")
-	rt := fs.Bool("round-trip", false, "byte-compare rendered tables against index.html source blocks")
-	verbose := fs.Bool("v", false, "with --round-trip: print every deviation hunk")
-	dateFlag := fs.String("date", "", "override the 'Updated:' date (YYYY-MM-DD); also stamps even when content is unchanged")
+func printProblems(title string, problems []string) {
+	fmt.Printf("%s: %d violation(s)\n", title, len(problems))
+	for i, p := range problems {
+		fmt.Printf("  %2d. %s\n", i+1, p)
+	}
+}
+
+// cmdBuild implements: build [--check | --round-trip | --stdout [--only t]] [--date d]
+func cmdBuild() int {
+	fs := newFlagSet("build", nil)
+	check := fs.Bool("check", false, "validate everything and report whether index.html is current; write nothing")
+	only := fs.String("only", "", "with --stdout: render only the named Apps table (slug or id)")
+	stdout := fs.Bool("stdout", false, "print the rendered Apps tables to stdout; write nothing")
+	rt := fs.Bool("round-trip", false, "fail unless index.html is byte-identical to a fresh build (date aside)")
+	dateFlag := fs.String("date", "", "stamp this 'Updated' date (YYYY-MM-DD), even when nothing else changed")
 	fs.parse()
 
-	buildDate := time.Now()
+	if *only != "" && !*stdout {
+		return fatal(fmt.Errorf("--only only works with --stdout (a partial build would drop the other tables from index.html)"))
+	}
+	var stampDate *time.Time
 	if *dateFlag != "" {
 		parsed, err := time.Parse("2006-01-02", *dateFlag)
 		if err != nil {
 			return fatal(fmt.Errorf("--date: %v", err))
 		}
-		buildDate = parsed
+		stampDate = &parsed
 	}
 
 	root, err := findRoot()
@@ -383,237 +401,112 @@ func cmdBuild(args []string) int {
 		return fatal(err)
 	}
 	setImgRoot(root)
-	section, tables, err := loadSection(root + "/data/apps")
+	s, err := loadSite(root)
 	if err != nil {
 		return fatal(err)
-	}
-	_, gamingTables, gerr := loadSection(root + "/data/gaming-apps")
-	hasGaming := gerr == nil && len(gamingTables) > 0
-	// body regions (state/gaming/desktops/distros/resources)
-	type loadedRegion struct {
-		def    regionDef
-		blocks []BodyBlock
-		render string
-	}
-	var regions []loadedRegion
-	for _, def := range regionDefs {
-		dir := root + "/data/" + def.name
-		if _, err := os.Stat(dir + "/_section.json"); err != nil {
-			continue
-		}
-		_, blocks, err := loadBody(dir)
-		if err != nil {
-			return fatal(err)
-		}
-		rendered, err := renderBody(blocks, 3)
-		if err != nil {
-			return fatal(err)
-		}
-		regions = append(regions, loadedRegion{def, blocks, rendered})
-	}
-	if *only != "" {
-		var filtered []Table
-		for _, t := range tables {
-			if t.ID == "apps-"+*only || t.ID == *only {
-				filtered = append(filtered, t)
-			}
-		}
-		if len(filtered) == 0 {
-			return fatal(fmt.Errorf("no table matching --only %q", *only))
-		}
-		tables = filtered
-	}
-
-	// 1. data validation (schema + cross-table uniqueness)
-	allTables := append(append([]Table{}, tables...), gamingTables...)
-	for _, rg := range regions {
-		allTables = append(allTables, bodyTables(rg.blocks)...)
-	}
-	problems := validateSection(allTables, root, true)
-	// 2. render + validate the generated HTML itself
-	problems = append(problems, validateRenderedTables(append(append([]Table{}, tables...), gamingTables...), root)...)
-	for _, rg := range regions {
-		problems = append(problems, validateBody(rg.blocks, root)...)
-	}
-	if len(problems) > 0 {
-		fmt.Printf("build: %d validation violation(s)\n", len(problems))
-		for i, p := range problems {
-			fmt.Printf("  %2d. %s\n", i+1, p)
-		}
-		return 1
-	}
-
-	renderGroup := func(ts []Table) (string, int, error) {
-		used := map[string]string{}
-		var rendered []string
-		nItems := 0
-		for i := range ts {
-			lines, err := renderBoxTable(&ts[i], 3, used)
-			if err != nil {
-				return "", 0, err
-			}
-			rendered = append(rendered, strings.Join(lines, "\n"))
-			for _, b := range ts[i].Items {
-				if b.Type == "app" {
-					nItems++
-				}
-			}
-		}
-		return strings.Join(rendered, "\n\n"), nItems, nil
-	}
-	sectionHTML, nItems, err := renderGroup(tables)
-	if err != nil {
-		return fatal(err)
-	}
-	gamingHTML, nGamingItems, err := renderGroup(gamingTables)
-	if err != nil {
-		return fatal(err)
-	}
-	tocHTML := strings.Join(renderTocItems(section, tables, 6), "\n")
-	// every rendered <img> must have resolved dimensions by now — an
-	// unsniffable image means the page reflows as it lazy-loads
-	if probs := imgSizeProblems(); len(probs) > 0 {
-		fmt.Printf("build: %d image(s) without resolvable dimensions:\n", len(probs))
-		for i, p := range probs {
-			fmt.Printf("  %2d. %s\n", i+1, p)
-		}
-		return 1
-	}
-	nRegionItems := 0
-	for _, rg := range regions {
-		for _, t := range bodyTables(rg.blocks) {
-			for _, b := range t.Items {
-				if b.Type == "app" || b.Type == "bar" || b.Type == "status" {
-					nRegionItems++
-				}
-			}
-		}
-	}
-	summary := fmt.Sprintf("%d+%d tables, %d items", len(tables), len(gamingTables), nItems+nGamingItems)
-	if len(regions) > 0 {
-		summary += fmt.Sprintf("; %d regions, %d items", len(regions), nRegionItems)
 	}
 
 	if *stdout {
-		fmt.Println(sectionHTML)
+		tables := s.apps
+		if *only != "" {
+			var filtered []Table
+			for _, t := range s.apps {
+				if t.ID == "apps-"+*only || t.ID == *only {
+					filtered = append(filtered, t)
+				}
+			}
+			if len(filtered) == 0 {
+				return fatal(fmt.Errorf("no Apps table matching --only %q", *only))
+			}
+			tables = filtered
+		}
+		html, err := renderTableGroup(tables, map[string]string{})
+		if err != nil {
+			return fatal(err)
+		}
+		fmt.Println(html)
 		return 0
 	}
 
-	indexPath := root + "/index.html"
+	failed := false
+	for _, r := range s.validateSite() {
+		if len(r.problems) > 0 {
+			printProblems(r.title, r.problems)
+			failed = true
+		}
+	}
+	if failed {
+		fmt.Println("build: fix the data violations above; nothing written")
+		return 1
+	}
+
+	indexPath := filepath.Join(root, "index.html")
 	indexBytes, err := os.ReadFile(indexPath)
 	if err != nil {
 		return fatal(err)
 	}
-	indexText := string(indexBytes)
-
-	if *rt {
-		outcomes := roundTrip(append(append([]Table{}, tables...), gamingTables...), indexText)
-		for _, rg := range regions {
-			outcomes = append(outcomes, roundTripRegion(rg.def, rg.blocks, indexText))
-		}
-		nIdent, nDeviated, failed := 0, 0, false
-		for _, oc := range outcomes {
-			switch {
-			case oc.ident:
-				nIdent++
-			case len(oc.failures) == 0:
-				nDeviated++
-				var cats []string
-				for cat, n := range oc.devs {
-					cats = append(cats, fmt.Sprintf("%s×%d", cat, n))
-				}
-				fmt.Printf("  DEVIATIONS %-26s %s\n", oc.table, strings.Join(cats, ", "))
-				if *verbose {
-					for _, h := range oc.hunks {
-						fmt.Printf("      [%s]\n", h.cat)
-						for _, l := range h.minus {
-							fmt.Printf("      - %s\n", trunc(l))
-						}
-						for _, l := range h.plus {
-							fmt.Printf("      + %s\n", trunc(l))
-						}
-					}
-				}
-			default:
-				failed = true
-				fmt.Printf("  FAIL %-26s\n", oc.table)
-				for _, f := range oc.failures {
-					fmt.Println("    " + strings.ReplaceAll(f, "\n", "\n    "))
-				}
-			}
-		}
-		fmt.Printf("round-trip: %d byte-identical, %d with documented deviations (%s)\n", nIdent, nDeviated, summary)
-		if failed {
-			return 1
-		}
-		return 0
-	}
-
-	if *check {
-		fmt.Printf("build --check: OK (%s)\n", summary)
-		return 0
-	}
-
-	// 3. splice — only once the marker pairs exist in index.html
-	markersPresent := strings.Contains(indexText, markerApps[0]) && strings.Contains(indexText, markerApps[1]) &&
-		strings.Contains(indexText, markerTOC[0]) && strings.Contains(indexText, markerTOC[1])
-	if !markersPresent {
-		fmt.Printf("build: rendered + validated OK (%s)\n", summary)
-		fmt.Println("build: GENERATED:APPS markers not in index.html — splice skipped")
-		return 0
-	}
-
-	newText, err := spliceIntoIndex(sectionHTML, tocHTML, indexText)
+	current := string(indexBytes)
+	// assemble keeping the page's current date: equal to the page means the
+	// page is up to date with the data
+	page, problems, err := s.assemblePage(current, nil)
 	if err != nil {
 		return fatal(err)
 	}
-	if hasGaming && strings.Contains(newText, markerGaming[0]) {
-		newText, err = spliceRegion(newText, markerGaming[0], markerGaming[1], gamingHTML)
-		if err != nil {
-			return fatal(err)
-		}
+	nItems := 0
+	for _, t := range append(append([]Table{}, s.apps...), s.gaming...) {
+		nItems += countApps(t.Items)
 	}
-	for _, rg := range regions {
-		if !strings.Contains(newText, rg.def.markers[0]) {
-			continue
-		}
-		newText, err = spliceRegion(newText, rg.def.markers[0], rg.def.markers[1], rg.render)
-		if err != nil {
-			return fatal(err)
-		}
+	summary := fmt.Sprintf("%d+%d tables, %d entries; %d regions", len(s.apps), len(s.gaming), nItems, len(s.regions))
+	if len(problems) > 0 {
+		printProblems("index.html (assembled)", problems)
+		fmt.Println("build: nothing written")
+		return 1
 	}
-	// stamp the "Updated:" date whenever the build writes index.html
-	// (an explicit --date forces a stamp even when content is unchanged)
-	stamped := false
-	if newText != indexText || *dateFlag != "" {
-		var ok bool
-		newText, ok = stampUpdatedDate(newText, buildDate)
-		if !ok {
-			fmt.Println("build: warning: <updated><date> element not found; date not stamped")
-		} else {
-			stamped = true
+
+	switch {
+	case *rt:
+		if page != current {
+			fmt.Println("round-trip: index.html does not match a fresh build:")
+			for _, d := range regionDiffs(current, page) {
+				fmt.Println("  " + strings.ReplaceAll(d, "\n", "\n  "))
+			}
+			return 1
 		}
+		fmt.Printf("round-trip: index.html is byte-identical to a fresh build (%s)\n", summary)
+		return 0
+	case *check:
+		if page != current {
+			fmt.Printf("build --check: OK, but index.html is out of date; run `go run ./tools build` (%s)\n", summary)
+			for _, d := range regionDiffs(current, page) {
+				fmt.Println("  " + strings.ReplaceAll(d, "\n", "\n  "))
+			}
+			return 0
+		}
+		fmt.Printf("build --check: OK, index.html is current (%s)\n", summary)
+		return 0
 	}
-	if newText == indexText {
+
+	if page == current && stampDate == nil {
 		fmt.Printf("build: index.html already up to date (%s)\n", summary)
 		return 0
 	}
-	if err := os.WriteFile(indexPath, []byte(newText), 0o644); err != nil {
+	// content changed (or --date given): stamp the Updated date and write
+	date := time.Now()
+	if stampDate != nil {
+		date = *stampDate
+	}
+	page, problems, err = s.assemblePage(current, &date)
+	if err != nil {
 		return fatal(err)
 	}
-	// 4. post-splice whole-file validation
-	problems = validateHTML(newText, root, true)
 	if len(problems) > 0 {
-		fmt.Printf("build: spliced, but post-validation found %d violation(s):\n", len(problems))
-		for i, p := range problems {
-			fmt.Printf("  %2d. %s\n", i+1, p)
-		}
+		printProblems("index.html (assembled)", problems)
+		fmt.Println("build: nothing written")
 		return 1
 	}
-	if stamped {
-		fmt.Printf("build: index.html updated (%s); Updated: %s\n", summary, formatSiteDate(buildDate))
-	} else {
-		fmt.Printf("build: index.html updated (%s)\n", summary)
+	if err := os.WriteFile(indexPath, []byte(page), 0o644); err != nil {
+		return fatal(err)
 	}
+	fmt.Printf("build: index.html updated (%s); Updated: %s\n", summary, formatSiteDate(date))
 	return 0
 }

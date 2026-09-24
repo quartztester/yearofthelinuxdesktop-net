@@ -4,29 +4,22 @@
   "items": [
     {
       "type": "heading",
-      "text": "Video + Audio Encoding",
-      "color": "halt"
+      "text": "Video + Audio Encoding"
     },
     {
       "type": "app",
-      "name": "Handbrake",
-      "name_color": "halt",
+      "name": "HandBrake",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/handbrake.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Simple",
-          "class": "color nebula"
+          "text": "Simple"
         },
         {
           "text": "Video"
@@ -35,8 +28,7 @@
           "text": "Audio"
         },
         {
-          "text": "Multi-Codec",
-          "class": "bg hollow terminal"
+          "text": "Multi-Codec"
         },
         {
           "text": "Filters"
@@ -51,23 +43,17 @@
     {
       "type": "app",
       "name": "Aviator",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/aviator.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "SUPER Simple",
-          "class": "bg hollow nebula"
+          "text": "SUPER Simple"
         },
         {
           "text": "Video"
@@ -76,15 +62,13 @@
           "text": "Audio"
         },
         {
-          "text": "AV1",
-          "class": "bg hollow loonix"
+          "text": "AV1"
         },
         {
-          "text": "Opus",
-          "class": "bg hollow neutron"
+          "text": "Opus"
         },
         {
-          "text": "SVT-AV1-PSY"
+          "text": "SVT-AV1"
         },
         {
           "text": "FFmpeg"
@@ -96,24 +80,17 @@
     {
       "type": "app",
       "name": "Av1an",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/av1an.avif",
       "tags": [
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
-          "text": "Terminal CLI Tool",
-          "class": "bg hollow terminal",
-          "icon": "bx bx-terminal"
+          "text": "Terminal CLI Tool"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Parallel Encoding"
@@ -125,12 +102,10 @@
           "text": "Audio"
         },
         {
-          "text": "Multi-Codec",
-          "class": "bg hollow terminal"
+          "text": "Multi-Codec"
         },
         {
-          "text": "AV1",
-          "class": "bg hollow loonix"
+          "text": "AV1"
         },
         {
           "text": "FFmpeg"
@@ -147,24 +122,17 @@
     {
       "type": "app",
       "name": "FFmpeg",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/ffmpeg.avif",
       "tags": [
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
-          "text": "Terminal CLI Tool",
-          "class": "bg hollow terminal",
-          "icon": "bx bx-terminal"
+          "text": "Terminal CLI Tool"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Multi-Threaded Encoding"
@@ -182,12 +150,10 @@
           "text": "Containers"
         },
         {
-          "text": "Multi-Codec",
-          "class": "bg hollow terminal"
+          "text": "Multi-Codec"
         },
         {
-          "text": "Multi-Format",
-          "class": "bg hollow terminal"
+          "text": "Multi-Format"
         },
         {
           "text": "FFmpeg"
@@ -206,29 +172,22 @@
     {
       "type": "heading",
       "text": "Image Encoding",
-      "color": "winblows",
       "divider": true
     },
     {
       "type": "app",
       "name": "Switcheroo",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/switcheroo.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "SUPER Simple",
-          "class": "bg hollow nebula"
+          "text": "SUPER Simple"
         },
         {
           "text": "Image"
@@ -237,32 +196,25 @@
           "text": "Batch"
         },
         {
-          "text": "Multi-Codec",
-          "class": "bg hollow terminal"
+          "text": "Multi-Codec"
         },
         {
-          "text": "AVIF",
-          "class": "bg hollow loonix"
+          "text": "AVIF"
         },
         {
-          "text": "JPEG XL",
-          "class": "bg hollow nebula"
+          "text": "JPEG XL"
         },
         {
-          "text": "WEBP",
-          "class": "bg hollow terminal"
+          "text": "WEBP"
         },
         {
-          "text": "HEIF",
-          "class": "bg hollow winblows"
+          "text": "HEIF"
         },
         {
-          "text": "PNG",
-          "class": "bg hollow firefox"
+          "text": "PNG"
         },
         {
-          "text": "JPEG",
-          "class": "bg hollow neutron"
+          "text": "JPEG"
         },
         {
           "text": "ImageMagick"
@@ -275,7 +227,6 @@
     {
       "type": "app",
       "name": "GIMP",
-      "name_color": "loonix",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/gimp.avif",
       "tags": [
@@ -290,13 +241,11 @@
     {
       "type": "app",
       "name": "XL Converter",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/xlconverter.avif",
       "tags": [
         {
-          "text": "Simple",
-          "class": "color nebula"
+          "text": "Simple"
         },
         {
           "text": "Image"
@@ -305,24 +254,19 @@
           "text": "Batch"
         },
         {
-          "text": "AVIF",
-          "class": "bg hollow loonix"
+          "text": "AVIF"
         },
         {
-          "text": "JPEG XL",
-          "class": "bg hollow nebula"
+          "text": "JPEG XL"
         },
         {
-          "text": "WEBP",
-          "class": "bg hollow terminal"
+          "text": "WEBP"
         },
         {
-          "text": "PNG",
-          "class": "bg hollow firefox"
+          "text": "PNG"
         },
         {
-          "text": "JPEG",
-          "class": "bg hollow neutron"
+          "text": "JPEG"
         }
       ],
       "flatpak_id": "eu.codepoems.xl-converter",
@@ -331,31 +275,23 @@
     {
       "type": "app",
       "name": "ImageMagick",
-      "name_color": "firefox",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/imagemagick.avif",
       "tags": [
         {
-          "text": "ADVANCED",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-alert-triangle"
+          "text": "ADVANCED"
         },
         {
-          "text": "Terminal CLI Tool",
-          "class": "bg hollow terminal",
-          "icon": "bx bx-terminal"
+          "text": "Terminal CLI Tool"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
           "text": "Image"
         },
         {
-          "text": "Multi-Codec",
-          "class": "bg hollow terminal"
+          "text": "Multi-Codec"
         },
         {
           "text": "ImageMagick"
@@ -372,5 +308,7 @@
       "website": "https://imagemagick.org"
     }
   ],
-  "notes_html": "                        <h5 class=\"color halt\">Video Encoding</h5>\n                        <p>Handbrake is Ubiquitous, easy, and supports just about any codec and fomat you want.</p>\n                        <p>Av1ator provides a super simple AV1 and Opus (modern codecs) encoding option.</p>\n                        <h5 class=\"color winblows\">Image Encoding</h5>\n                        <p>Switcheroo offers the easiest and fastest image conversion. GIMP may offer more encoding options for each format but it's a little more cumbersome.</p>"
+  "notes_html": "                        <h5 class=\"color halt\">Video Encoding</h5>\n                        <p>HandBrake is ubiquitous, easy, and supports just about any codec and format you want.</p>\n                        <p>Aviator provides a super simple AV1 and Opus (modern codecs) encoding option.</p>\n                        <h5 class=\"color winblows\">Image Encoding</h5>\n                        <p>Switcheroo offers the easiest and fastest image conversion. GIMP may offer more encoding options for each format but it's a little more cumbersome.</p>",
+  "icon": "bx bx-file-zip",
+  "toc_label": "Media Encoding"
 }

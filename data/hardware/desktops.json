@@ -1,0 +1,75 @@
+{
+  "id": "hardware-desktops",
+  "name": "Desktops, Handhelds & Consoles",
+  "back_to_top": false,
+  "icon": "bx bx-desktop",
+  "items": [
+    {
+      "type": "app",
+      "name": "Steam Deck",
+      "detail": "Handheld - SteamOS",
+      "icon": "include/img/icons/distros/steamos.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "SteamOS"
+        },
+        {
+          "text": "Full Linux Desktop Mode"
+        }
+      ],
+      "website": "https://www.steamdeck.com"
+    },
+    {
+      "type": "app",
+      "name": "Steam Machine",
+      "detail": "Living-Room PC - SteamOS (2026)",
+      "icon": "include/img/icons/apps/steam.avif",
+      "tags": [
+        {
+          "text": "SteamOS"
+        },
+        {
+          "text": "Console-like"
+        },
+        {
+          "text": "Full Linux Desktop Mode"
+        }
+      ],
+      "website": "https://store.steampowered.com/hardware/steammachine"
+    },
+    {
+      "type": "app",
+      "name": "Framework Desktop",
+      "detail": "Mini PC - AMD Ryzen AI Max",
+      "icon": "include/img/icons/hardware/framework.avif",
+      "tags": [
+        {
+          "text": "RECOMMENDED"
+        },
+        {
+          "text": "Linux First-Class"
+        },
+        {
+          "text": "Compact"
+        }
+      ],
+      "website": "https://frame.work/desktop"
+    },
+    {
+      "type": "app",
+      "name": "System76 Desktops",
+      "detail": "Thelio & Meerkat - Ships with Pop!_OS",
+      "icon": "include/img/icons/hardware/system76.avif",
+      "tags": [
+        {
+          "text": "Linux Pre-Installed"
+        }
+      ],
+      "website": "https://system76.com/desktops"
+    }
+  ],
+  "notes_html": "                        <p>The Steam Deck and Steam Machine run SteamOS, Valve's Arch-based Linux, and both have a full KDE Plasma desktop mode. Building your own PC? My <a href=\"https://pctiers.com\" target=\"_blank\" rel=\"noopener\">PCTiers</a> site helps you pick the parts.</p>\n                        <h5>Which graphics card?</h5>\n                        <p><strong>AMD Radeon</strong> is the easiest pick for Linux, especially for gaming: the drivers are built in and everything just works. <strong>NVIDIA</strong> works well with current drivers on GTX 16-series, RTX 20-series, and newer; GTX 10-series and older cards are stuck on NVIDIA's legacy 580 driver, so don't buy one for Linux. <strong>Intel Arc</strong> works with built-in drivers too, though it's the least tested for gaming.</p>\n                        <p>One AMD catch for TVs: HDMI 2.1 (4K above 60Hz) isn't on by default yet, so use DisplayPort for high-refresh 4K. See the <a href=\"#features\">feature list</a> in State of Linux.</p>"
+}

@@ -1,36 +1,25 @@
 {
   "id": "gaming-desktops",
   "name": "Gaming Linux Desktops",
-  "class": "nebula",
-  "class_first": true,
   "back_to_top": false,
   "items": [
     {
       "type": "app",
       "name": "KDE Plasma",
-      "name_color": "winblows",
       "detail": "Desktop Environment",
       "icon": "include/img/KDE/plasma-white.avif",
       "tags": [
         {
-          "text": "HIGHLY RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star color loonix"
+          "text": "HIGHLY RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "HDR",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-sun"
+          "text": "HDR"
         },
         {
-          "text": "Variable Refresh Rate",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-refresh-cw-dot"
+          "text": "Variable Refresh Rate"
         },
         {
           "text": "Very Customizable"
@@ -44,19 +33,14 @@
     {
       "type": "app",
       "name": "GNOME",
-      "name_color": "halt",
       "detail": "Desktop Environment",
       "icon": "include/img/GNOME/gnome.avif",
       "tags": [
         {
-          "text": "HDR",
-          "class": "bg hollow nebula",
-          "icon": "bxf bx-sun"
+          "text": "HDR"
         },
         {
-          "text": "Variable Refresh Rate",
-          "class": "bg hollow halt",
-          "icon": "bxf bx-refresh-cw-dot"
+          "text": "Variable Refresh Rate"
         },
         {
           "text": "macOS-like"
@@ -70,7 +54,6 @@
     {
       "type": "app",
       "name": "Cinnamon",
-      "name_color": "terminal",
       "detail": "Desktop Environment",
       "icon": "include/img/Cinnamon/cinnamon.avif",
       "tags": [
@@ -84,5 +67,6 @@
       "website": "https://en.wikipedia.org/wiki/Cinnamon_(desktop_environment)"
     }
   ],
-  "notes_html": "                        \u003cp\u003eKDE Plasma is the best Desktop Environment for gaming. It's also a lot like Windows UI unlike GNOME.\u003c/p\u003e\n                        \u003cp\u003eCinnamon is decent and windows-like, but its Wayland support is early so it doesn't support modern features like HDR and VRR/Freesync.\u003c/p\u003e"
+  "notes_html": "                        <p>KDE Plasma is the best desktop environment for gaming. It also feels a lot like Windows, unlike GNOME.</p>\n                        <p>Cinnamon is decent and Windows-like, but its Wayland support is still experimental, so it doesn't support modern features like HDR and VRR/Freesync.</p>",
+  "icon": "bx bx-window"
 }

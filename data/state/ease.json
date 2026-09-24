@@ -1,86 +1,372 @@
 {
   "id": "ease",
-  "name": "Ease of Switching to Linux by task types",
+  "name": "Readiness by type of work",
   "back_to_top": false,
   "items": [
+    {
+      "type": "bar",
+      "label": "Everyday Use",
+      "icon": "bx bx-globe",
+      "color": "terminal",
+      "percent": 100,
+      "short": "Everyday use",
+      "note": "Every major browser runs, including Chrome and Edge. Spotify has a desktop app, and Apple Music works through Cider.",
+      "links": [
+        {
+          "text": "Web browsers",
+          "href": "#apps-web-browsers"
+        },
+        {
+          "text": "Music players",
+          "href": "#apps-music"
+        },
+        {
+          "text": "Video players",
+          "href": "#apps-video"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "label": "Chat & Video Calls",
+      "icon": "bx bx-message-bubble-dots",
+      "color": "terminal",
+      "percent": 100,
+      "short": "Chat &amp; calls",
+      "note": "Discord, Slack, Zoom, Signal, and Telegram have Linux apps, and Teams and Google Meet run in the browser.",
+      "links": [
+        {
+          "text": "Messaging",
+          "href": "#apps-messaging"
+        }
+      ]
+    },
     {
       "type": "bar",
       "label": "General Office Work",
       "icon": "bx bx-briefcase",
       "color": "winblows",
-      "percent": 100
+      "percent": 100,
+      "short": "Office work",
+      "note": "Google Docs and Microsoft 365 run in the browser, and OnlyOffice and LibreOffice run natively.",
+      "links": [
+        {
+          "text": "Office suites",
+          "href": "#apps-office"
+        },
+        {
+          "text": "PDFs",
+          "href": "#apps-pdf"
+        },
+        {
+          "text": "Email",
+          "href": "#apps-email"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "Office Accounting",
       "icon": "bxf bx-bank",
-      "color": "winblows",
-      "percent": 75
+      "color": "loonix",
+      "percent": 75,
+      "short": "Accounting",
+      "note": "Web apps like Wave, FreshBooks, and QuickBooks Online work, and Frappe Books runs natively. Windows-only desktop accounting software, like QuickBooks Desktop, doesn't.",
+      "links": [
+        {
+          "text": "Finance &amp; accounting",
+          "href": "#apps-finance"
+        },
+        {
+          "text": "Taxes",
+          "href": "#apps-taxes"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "Gaming",
       "icon": "bx bx-joystick",
       "color": "winblows",
-      "percent": 90
+      "percent": 90,
+      "short": "Gaming",
+      "note": "Most Steam games run through Proton. Games whose anti-cheat blocks Linux won't, so check yours first.",
+      "links": [
+        {
+          "text": "Gaming on Linux",
+          "href": "#gaming"
+        },
+        {
+          "text": "Launchers",
+          "href": "#apps-game-launchers"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "Programming",
       "icon": "bxf bx-terminal",
       "color": "terminal",
-      "percent": 100
+      "percent": 100,
+      "short": "Programming",
+      "note": "The same editors and tools you already use, like VS Code, JetBrains IDEs, and Neovim, with every language running natively.",
+      "links": [
+        {
+          "text": "Code editors",
+          "href": "#apps-coding"
+        },
+        {
+          "text": "Developer tools",
+          "href": "#apps-dev-tools"
+        }
+      ]
     },
     {
       "type": "bar",
-      "label": "Graphic \u0026 Vector Design",
+      "label": "AI Tools",
+      "icon": "bx bx-sparkles",
+      "color": "terminal",
+      "percent": 90,
+      "short": "AI tools",
+      "note": "Terminal agents like Claude Code and Codex, and AI editors like Cursor and Windsurf, run natively. The ChatGPT and Claude desktop apps are still in preview and beta on Linux (Claude's only on Ubuntu and Debian).",
+      "links": [
+        {
+          "text": "AI agent tools",
+          "href": "#apps-ai-tools"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "label": "Graphic & Vector Design",
       "icon": "bx bx-image",
       "color": "loonix",
-      "percent": 90
+      "percent": 90,
+      "short": "Graphic design",
+      "note": "Adobe apps don't run on Linux. Photopea and Figma work in the browser, and GIMP and Inkscape are capable, if not quite Affinity-level.",
+      "links": [
+        {
+          "text": "Image editors",
+          "href": "#apps-image-editors"
+        },
+        {
+          "text": "Vector graphics",
+          "href": "#apps-vector"
+        },
+        {
+          "text": "Design",
+          "href": "#apps-design"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "label": "Photography",
+      "icon": "bx bx-camera",
+      "color": "loonix",
+      "percent": 90,
+      "short": "Photography",
+      "note": "Lightroom doesn't run on Linux. darktable and RawTherapee are the RAW editors to use instead.",
+      "links": [
+        {
+          "text": "Image tools",
+          "href": "#apps-image-tools"
+        },
+        {
+          "text": "Image editors",
+          "href": "#apps-image-editors"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "2D Drawing/Painting",
       "icon": "bx bx-palette",
       "color": "winblows",
-      "percent": 100
+      "percent": 100,
+      "short": "Drawing",
+      "note": "Krita, the painting app many artists already use on Windows and macOS, runs natively.",
+      "links": [
+        {
+          "text": "Painting &amp; drawing",
+          "href": "#apps-drawing"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "3D Modeling",
       "icon": "bxf bx-pyramid",
       "color": "winblows",
-      "percent": 100
+      "percent": 100,
+      "short": "3D modeling",
+      "note": "Blender, Houdini, Maya, and Foundry's tools all run natively.",
+      "links": [
+        {
+          "text": "3D modeling",
+          "href": "#apps-3d-modeling"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "CAD",
       "icon": "bx bx-cylinder",
       "color": "loonix",
-      "percent": 90
+      "percent": 75,
+      "short": "CAD",
+      "note": "FreeCAD, Onshape, BricsCAD, and KiCad work, but AutoCAD, SolidWorks, Fusion, and Revit don't.",
+      "links": [
+        {
+          "text": "CAD",
+          "href": "#apps-cad"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "Game Development",
       "icon": "bx bx-code",
       "color": "terminal",
-      "percent": 100
+      "percent": 100,
+      "short": "Game dev",
+      "note": "Unreal, Unity, and Godot all run on Linux.",
+      "links": [
+        {
+          "text": "Game development",
+          "href": "#apps-game-dev"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "Video Editing",
       "icon": "bx bx-movie-play",
       "color": "winblows",
-      "percent": 100
+      "percent": 90,
+      "short": "Video editing",
+      "note": "DaVinci Resolve and Lightworks run natively, and Kdenlive is a great free option. The free Resolve can't open the H.264/H.265 video and AAC audio most phones and OBS record, so convert that footage first or use Kdenlive.",
+      "links": [
+        {
+          "text": "Video editing",
+          "href": "#apps-video-editing"
+        },
+        {
+          "text": "Media encoding",
+          "href": "#apps-encoding"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "label": "Streaming & Recording",
+      "icon": "bx bx-broadcast",
+      "color": "terminal",
+      "percent": 100,
+      "short": "Streaming",
+      "note": "OBS Studio, which nearly every Twitch and YouTube streamer uses, runs natively, and GPU Screen Recorder is great for capturing games.",
+      "links": [
+        {
+          "text": "Screen capture",
+          "href": "#apps-screen-capture"
+        }
+      ]
     },
     {
       "type": "bar",
       "label": "Audio/Music Editing and DJing",
       "icon": "bxl bx-deezer",
       "color": "winblows",
-      "percent": 100
+      "percent": 90,
+      "short": "Audio &amp; DJing",
+      "note": "Bitwig, REAPER, Mixbus, and Ardour for production, Audacity for quick edits, and Mixxx for DJing. Ableton, FL Studio, and Pro Tools don't run on Linux, and most commercial VST plugins are Windows-only (yabridge runs many of them).",
+      "links": [
+        {
+          "text": "Audio &amp; DAWs",
+          "href": "#apps-audio-editing"
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "label": "Remote Desktop & IT Support",
+      "icon": "bx bx-devices",
+      "color": "terminal",
+      "percent": 100,
+      "short": "Remote desktop",
+      "note": "RustDesk and AnyDesk handle remote support, and Remmina connects to Windows Remote Desktop (RDP).",
+      "links": [
+        {
+          "text": "Remote desktop",
+          "href": "#apps-remote-desktop"
+        }
+      ]
     }
   ],
-  "notes_title": "Legend",
-  "notes_html": "                        \u003cdiv class=\"spacer\"\u003e\u003c/div\u003e\n                        \u003ctags class=\"flex row align-baseline space-around\"\u003e\n                            \u003ctag class=\"bg terminal\"\u003eSame Apps Exist\u003c/tag\u003e\n                            \u003ctag class=\"bg winblows\"\u003eVery high quality Apps exist\u003c/tag\u003e\n                            \u003ctag class=\"bg loonix\"\u003eMight need alt Apps that aren't the best\u003c/tag\u003e\n                            \u003ctag class=\"bg halt\"\u003ePoor or Undesired Experience\u003c/tag\u003e\n                        \u003c/tags\u003e\n                        \u003cdiv class=\"spacer\"\u003e\u003c/div\u003e\n                        \u003ctags class=\"flex row align-baseline space-around\"\u003e\n                            \u003ctag\u003e100% - Fully usable or same experience\u003c/tag\u003e\n                            \u003ctag\u003e75% - Usable with caveats\u003c/tag\u003e\n                            \u003ctag\u003e50% - Limited Mediocre Options\u003c/tag\u003e\n                            \u003ctag\u003e25% - Don't bother\u003c/tag\u003e\n                            \u003ctag\u003e0% - Impossible\u003c/tag\u003e\n                        \u003c/tags\u003e"
+  "legend": [
+    {
+      "color": "terminal",
+      "label": "Same apps as on Windows",
+      "icon": "bx bx-check-square"
+    },
+    {
+      "color": "winblows",
+      "label": "Great Linux apps",
+      "icon": "bx bx-star"
+    },
+    {
+      "color": "loonix",
+      "label": "Alternatives may fall short",
+      "icon": "bx bx-shuffle"
+    },
+    {
+      "color": "halt",
+      "label": "Poor options",
+      "icon": "bx bx-block"
+    }
+  ],
+  "scale": [
+    {
+      "value": 0,
+      "label": "Not possible",
+      "detail": "Can't be done on Linux",
+      "color": "halt",
+      "icon": "bxf bx-block"
+    },
+    {
+      "value": 25,
+      "label": "Don't bother",
+      "detail": "A poor experience",
+      "color": "halt",
+      "icon": "bxf bx-x-circle"
+    },
+    {
+      "value": 50,
+      "label": "Limited",
+      "detail": "Only mediocre options",
+      "color": "firefox",
+      "icon": "bxf bx-minus-circle"
+    },
+    {
+      "value": 75,
+      "label": "Usable with caveats",
+      "detail": "Works, but expect some limits",
+      "color": "loonix",
+      "icon": "bxf bx-alert-circle"
+    },
+    {
+      "value": 90,
+      "label": "Nearly ready",
+      "detail": "A few gaps, with good workarounds",
+      "color": "winblows",
+      "icon": "bxf bx-circle-half"
+    },
+    {
+      "value": 100,
+      "label": "Ready",
+      "detail": "Works as well as on Windows",
+      "color": "terminal",
+      "icon": "bxf bx-check-circle"
+    }
+  ]
 }

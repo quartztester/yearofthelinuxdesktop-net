@@ -1,8 +1,8 @@
 package main
 
-// data.go — JSON data model for the Apps-section build system.
-// Mirrors the schema produced/consumed by the original Python tools
-// (see tools/README.md). encoding/json only.
+// data.go — JSON data model for the site generator (schema: data/README.md).
+// Decoding is strict: an unknown field in a data file is an error, so typos
+// and retired fields can't slip through unnoticed. encoding/json only.
 
 import (
 	"bytes"
@@ -16,47 +16,58 @@ import (
 
 // ---------- concrete block types (items[] elements) ----------
 
+// Tag is an app trait or a status source link. App tags render as text
+// (badges for the recognised rating texts); only status sources use Icon.
 type Tag struct {
-	Text  string `json:"text"`
-	Class string `json:"class,omitempty"`
-	Icon  string `json:"icon,omitempty"`
-	Href  string `json:"href,omitempty"`
+	Text string `json:"text"`
+	Icon string `json:"icon,omitempty"` // status sources only
+	Href string `json:"href,omitempty"`
+	// Caution marks a trait as a warning (e.g. "Google Services"): it gets
+	// its own highlighted line on the tile.
+	Caution bool `json:"caution,omitempty"`
 }
 
+// Link is an in-page link chip (href is a "#anchor").
+type Link struct {
+	Text string `json:"text"`
+	Href string `json:"href"`
+}
+
+// CopyBox marks an entry with no install command; Value is a short "how to
+// get it" hint shown when the entry has no Install button either.
 type CopyBox struct {
-	State             string `json:"state"` // always "unavailable"
-	Value             string `json:"value"`
-	Slug              string `json:"slug,omitempty"`
-	ButtonUnavailable bool   `json:"button_unavailable,omitempty"`
+	State string `json:"state"` // always "unavailable"
+	Value string `json:"value"`
 }
 
 type Install struct {
 	Label string `json:"label"`           // Install | Launch
 	Href  string `json:"href,omitempty"`  // empty + flatpak_id => appstream derived
-	State string `json:"state,omitempty"` // "unavailable" => disabled button
+	State string `json:"state,omitempty"` // "unavailable" => no Install button
 }
 
 type AppItem struct {
 	Type        string   `json:"type"` // "app"
 	Name        string   `json:"name"`
-	NameColor   string   `json:"name_color,omitempty"`
 	Detail      string   `json:"detail"`
 	Icon        string   `json:"icon,omitempty"`
 	Icon2       string   `json:"icon2,omitempty"`
-	PreX        string   `json:"pre_x,omitempty"`
-	PreXColor   string   `json:"pre_x_color,omitempty"`
+	PreX        string   `json:"pre_x,omitempty"` // desktop name on distro rows
 	Tags        []Tag    `json:"tags,omitempty"`
 	Description *string  `json:"description,omitempty"`
 	FlatpakID   string   `json:"flatpak_id,omitempty"`
 	Command     string   `json:"command,omitempty"`
 	Slug        string   `json:"slug,omitempty"`
-	CopyID      string   `json:"copy_id,omitempty"` // full copy-box id override (e.g. "cargo-av1an")
+	CopyID      string   `json:"copy_id,omitempty"` // full copy-button id override (e.g. "cargo-av1an")
 	CopyBox     *CopyBox `json:"copy_box,omitempty"`
 	Install     *Install `json:"install,omitempty"`
-	// Website has no omitempty on purpose: the extractor always writes the key
-	// (null = unavailable Website button), so generated files always carry it.
+	// Website has no omitempty on purpose: every entry states it explicitly
+	// (null = no website, so no Website button).
 	Website     *string `json:"website"`
 	WebsiteText string  `json:"website_text,omitempty"`
+	// Preview is an optional screenshot shown as the entry's card image
+	// (desktop environments).
+	Preview string `json:"preview,omitempty"`
 
 	WebsiteSet bool `json:"-"` // key present in source JSON (validation only)
 }
@@ -68,18 +79,13 @@ func (a *AppItem) UnmarshalJSON(data []byte) error {
 		return err
 	}
 	_, a.WebsiteSet = raw["website"]
-	return json.Unmarshal(data, (*alias)(a))
+	return strictUnmarshal(data, (*alias)(a))
 }
 
 type HeadingBlock struct {
 	Type    string `json:"type"` // "heading"
 	Text    string `json:"text"`
-	Color   string `json:"color,omitempty"`
 	Divider bool   `json:"divider,omitempty"`
-}
-
-type DividerBlock struct {
-	Type string `json:"type"` // "divider"
 }
 
 type NoticeBlock struct {
@@ -93,6 +99,9 @@ type DetailsBlock struct {
 	Type    string  `json:"type"` // "details"
 	Summary string  `json:"summary"`
 	Items   []Block `json:"items"`
+	// Howto marks a fold of instructions (e.g. per-distro Steam install
+	// commands) rather than more entries: its rows aren't exported as apps.
+	Howto bool `json:"howto,omitempty"`
 }
 
 type RawBlock struct {
@@ -100,27 +109,28 @@ type RawBlock struct {
 	HTML string `json:"html"`
 }
 
-// BarBlock is a horizontal ease-rating bar (State #ease table):
-// <bar-wrapper><bar style="width: N%"><name><i/> label</name><per>N</per></bar></bar-wrapper>
+// BarBlock is one ease item (State "readiness by type of work" table).
 type BarBlock struct {
 	Type    string `json:"type"` // "bar"
 	Label   string `json:"label"`
-	Icon    string `json:"icon"`  // full boxicon class
-	Color   string `json:"color"` // palette color for wrapper+bar
-	Percent int    `json:"percent"`
+	Icon    string `json:"icon"`            // full boxicon class
+	Color   string `json:"color"`           // app availability: a key of the table's legend
+	Percent int    `json:"percent"`         // picks the readiness tier from the table's scale
+	Short   string `json:"short,omitempty"` // short label for the tier ladder
+	Note    string `json:"note,omitempty"`  // what to know, one or two sentences (HTML)
+	Links   []Link `json:"links,omitempty"` // app categories to look at
 }
 
-// StatusBlock is a pre-status icon row (State features table).
+// StatusBlock is one feature-status card (State features table).
 type StatusBlock struct {
-	Type      string `json:"type"`             // "status"
-	Icon      string `json:"icon,omitempty"`   // full boxicon class incl. color; derived from Status when empty
-	Status    string `json:"status,omitempty"` // works | partial | dev | broken — derives the icon
-	Name      string `json:"name"`
-	NameColor string `json:"name_color,omitempty"`
-	Detail    string `json:"detail"`
-	Note      string `json:"note,omitempty"`    // extra "in the works" line under the detail
-	Sources   []Tag  `json:"sources,omitempty"` // source/news link chips
-	Checked   string `json:"checked,omitempty"` // freshness stamp, e.g. "2026-08"
+	Type    string `json:"type"`           // "status"
+	Icon    string `json:"icon,omitempty"` // boxicon class override; derived from Status when empty
+	Status  string `json:"status"`         // works | partial | dev | broken (required)
+	Name    string `json:"name"`
+	Detail  string `json:"detail"`
+	Note    string `json:"note,omitempty"`    // extra "in the works" line under the detail
+	Sources []Tag  `json:"sources,omitempty"` // source/news link chips
+	Checked string `json:"checked,omitempty"` // freshness stamp, e.g. "2026-08"
 }
 
 // Block is a discriminated union over the items[] element kinds.
@@ -135,28 +145,6 @@ type Block struct {
 	Status  *StatusBlock
 }
 
-func (b Block) MarshalJSON() ([]byte, error) {
-	switch b.Type {
-	case "app":
-		return json.Marshal(b.App)
-	case "heading":
-		return json.Marshal(b.Heading)
-	case "divider":
-		return json.Marshal(DividerBlock{Type: "divider"})
-	case "notice":
-		return json.Marshal(b.Notice)
-	case "details":
-		return json.Marshal(b.Details)
-	case "raw":
-		return json.Marshal(b.Raw)
-	case "bar":
-		return json.Marshal(b.Bar)
-	case "status":
-		return json.Marshal(b.Status)
-	}
-	return nil, fmt.Errorf("unknown block type %q", b.Type)
-}
-
 func (b *Block) UnmarshalJSON(data []byte) error {
 	var t struct {
 		Type string `json:"type"`
@@ -169,33 +157,35 @@ func (b *Block) UnmarshalJSON(data []byte) error {
 	switch t.Type {
 	case "app":
 		var v AppItem
-		err = json.Unmarshal(data, &v)
+		err = strictUnmarshal(data, &v)
 		b.App = &v
 	case "heading":
 		var v HeadingBlock
-		err = json.Unmarshal(data, &v)
+		err = strictUnmarshal(data, &v)
 		b.Heading = &v
 	case "divider":
-		// no fields
+		err = strictUnmarshal(data, &struct {
+			Type string `json:"type"`
+		}{})
 	case "notice":
 		var v NoticeBlock
-		err = json.Unmarshal(data, &v)
+		err = strictUnmarshal(data, &v)
 		b.Notice = &v
 	case "details":
 		var v DetailsBlock
-		err = json.Unmarshal(data, &v)
+		err = strictUnmarshal(data, &v)
 		b.Details = &v
 	case "raw":
 		var v RawBlock
-		err = json.Unmarshal(data, &v)
+		err = strictUnmarshal(data, &v)
 		b.Raw = &v
 	case "bar":
 		var v BarBlock
-		err = json.Unmarshal(data, &v)
+		err = strictUnmarshal(data, &v)
 		b.Bar = &v
 	case "status":
 		var v StatusBlock
-		err = json.Unmarshal(data, &v)
+		err = strictUnmarshal(data, &v)
 		b.Status = &v
 	default:
 		err = fmt.Errorf("unknown block type %q", t.Type)
@@ -206,17 +196,42 @@ func (b *Block) UnmarshalJSON(data []byte) error {
 // ---------- table + section ----------
 
 type Table struct {
-	ID         string  `json:"id,omitempty"`
-	Name       string  `json:"name"`
-	Class      string  `json:"class,omitempty"`
-	ClassFirst bool    `json:"class_first,omitempty"`
-	BackToTop  *bool   `json:"back_to_top,omitempty"` // omitted => true
-	TocLabel   string  `json:"toc_label,omitempty"`
-	Items      []Block `json:"items"`
-	// NotesTitle: omitted => "Notes"; "" => no <h4> line at all (features table);
-	// any other string is used verbatim (e.g. "Legend" for the ease table).
+	ID        string  `json:"id,omitempty"`
+	Name      string  `json:"name"`
+	Class     string  `json:"class,omitempty"`       // extra words become shelf--<word> modifier classes
+	BackToTop *bool   `json:"back_to_top,omitempty"` // omitted => true
+	TocLabel  string  `json:"toc_label,omitempty"`
+	Items     []Block `json:"items"`
+	// NotesTitle: omitted => "Notes"; "" => no title line; any other string
+	// is used verbatim.
 	NotesTitle *string `json:"notes_title,omitempty"`
 	NotesHTML  *string `json:"notes_html,omitempty"`
+	// Icon is a Boxicons class shown beside the table title and on its
+	// Apps category tile.
+	Icon string `json:"icon,omitempty"`
+	// Legend and Scale describe the ease table (all items "bar"): Legend
+	// names what each item colour means (app availability), Scale lists the
+	// readiness tiers by minimum percent.
+	Legend []ChartLegend `json:"legend,omitempty"`
+	Scale  []ChartTick   `json:"scale,omitempty"`
+}
+
+// ChartLegend names what one palette colour means for the ease table
+// (app availability), with an optional icon.
+type ChartLegend struct {
+	Color string `json:"color"`
+	Label string `json:"label"`
+	Icon  string `json:"icon,omitempty"`
+}
+
+// ChartTick is one readiness tier of the ease table: items whose percent is
+// >= Value (and below the next tier) land here.
+type ChartTick struct {
+	Value  int    `json:"value"`
+	Label  string `json:"label"`
+	Detail string `json:"detail,omitempty"`
+	Color  string `json:"color,omitempty"`
+	Icon   string `json:"icon,omitempty"`
 }
 
 func (t *Table) HasBackToTop() bool { return t.BackToTop == nil || *t.BackToTop }
@@ -224,19 +239,15 @@ func (t *Table) HasBackToTop() bool { return t.BackToTop == nil || *t.BackToTop 
 type TocLink struct {
 	Anchor string `json:"anchor"`
 	Label  string `json:"label"`
+	Icon   string `json:"icon,omitempty"`
 }
 
-type LegendEntry struct {
-	Tag     Tag    `json:"tag"`
-	Meaning string `json:"meaning"`
-}
-
+// Section is a data directory's _section.json: the page order of its files
+// (every non-"_" JSON file must be listed) and, for apps, extra links for
+// the category strip.
 type Section struct {
-	SectionID     string        `json:"section_id"`
-	Order         []string      `json:"order"`
-	TocTitle      string        `json:"toc_title,omitempty"`
-	ExtraTocLinks []TocLink     `json:"extra_toc_links,omitempty"`
-	Legend        []LegendEntry `json:"legend,omitempty"`
+	Order         []string  `json:"order"`
+	ExtraTocLinks []TocLink `json:"extra_toc_links,omitempty"`
 }
 
 // ---------- loading / saving ----------
@@ -246,26 +257,17 @@ func readJSON(path string, v any) error {
 	if err != nil {
 		return err
 	}
-	if err := json.Unmarshal(data, v); err != nil {
+	if err := strictUnmarshal(data, v); err != nil {
 		return fmt.Errorf("%s: %w", path, err)
 	}
 	return nil
 }
 
-// writeJSON marshals with 2-space indent, no HTML escaping (Python
-// json.dumps(indent=2, ensure_ascii=False) compatible), trailing newline.
-func writeJSON(path string, v any) error {
-	var buf bytes.Buffer
-	enc := json.NewEncoder(&buf)
-	enc.SetEscapeHTML(false)
-	enc.SetIndent("", "  ")
-	if err := enc.Encode(v); err != nil {
-		return err
-	}
-	if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
-		return err
-	}
-	return os.WriteFile(path, buf.Bytes(), 0o644)
+// strictUnmarshal decodes JSON, rejecting unknown fields.
+func strictUnmarshal(data []byte, v any) error {
+	d := json.NewDecoder(bytes.NewReader(data))
+	d.DisallowUnknownFields()
+	return d.Decode(v)
 }
 
 // loadSection reads _section.json then each table file in configured order
@@ -328,11 +330,10 @@ func findRoot() (string, error) {
 
 // ---------- section-body model (state / gaming / desktops / distros / resources) ----------
 
-// Shot is one screenshot img in a gallery block.
+// Shot is one screenshot in a gallery block.
 type Shot struct {
-	Src   string `json:"src"`
-	Alt   string `json:"alt"`
-	Class string `json:"class"` // full | full space-top | center space-top
+	Src string `json:"src"`
+	Alt string `json:"alt"`
 }
 
 // Video is the gallery video block (Hyprland webm).
@@ -345,7 +346,7 @@ type Video struct {
 }
 
 // GalleryBlock is a per-DE / per-distro-family expandable <details> section:
-// summary + nested box-table + optional Screenshots divider/h4/imgs/video.
+// summary + screenshot strip (optional video first) + nested table.
 type GalleryBlock struct {
 	Type    string `json:"type"` // "gallery"
 	Summary string `json:"summary"`
@@ -354,28 +355,14 @@ type GalleryBlock struct {
 	Video   *Video `json:"video,omitempty"`
 }
 
-// BodyBlock is one element of a generated section body: a box-table, a
-// gallery <details> block, a section-level notice, or a raw passthrough.
+// BodyBlock is one element of a generated section body: a table, a gallery
+// block, a section-level notice, or a raw passthrough.
 type BodyBlock struct {
 	Type    string
 	Table   *Table
 	Gallery *GalleryBlock
 	Notice  *NoticeBlock
 	Raw     *RawBlock
-}
-
-func (b BodyBlock) MarshalJSON() ([]byte, error) {
-	switch b.Type {
-	case "table":
-		return json.Marshal(b.Table)
-	case "gallery":
-		return json.Marshal(b.Gallery)
-	case "notice":
-		return json.Marshal(b.Notice)
-	case "raw":
-		return json.Marshal(b.Raw)
-	}
-	return nil, fmt.Errorf("unknown body block type %q", b.Type)
 }
 
 func (b *BodyBlock) UnmarshalJSON(data []byte) error {
@@ -389,21 +376,21 @@ func (b *BodyBlock) UnmarshalJSON(data []byte) error {
 	}
 	var err error
 	switch typeField {
-	case "": // no type key => a plain box-table file (apps/gaming-apps convention)
+	case "": // no type key => a plain table file (apps/gaming-apps convention)
 		var t Table
-		err = json.Unmarshal(data, &t)
+		err = strictUnmarshal(data, &t)
 		b.Type, b.Table = "table", &t
 	case "gallery":
 		var g GalleryBlock
-		err = json.Unmarshal(data, &g)
+		err = strictUnmarshal(data, &g)
 		b.Type, b.Gallery = "gallery", &g
 	case "notice":
 		var n NoticeBlock
-		err = json.Unmarshal(data, &n)
+		err = strictUnmarshal(data, &n)
 		b.Type, b.Notice = "notice", &n
 	case "raw":
 		var r RawBlock
-		err = json.Unmarshal(data, &r)
+		err = strictUnmarshal(data, &r)
 		b.Type, b.Raw = "raw", &r
 	default:
 		err = fmt.Errorf("unknown body block type %q", typeField)

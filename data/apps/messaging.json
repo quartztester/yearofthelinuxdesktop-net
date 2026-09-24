@@ -4,25 +4,19 @@
   "items": [
     {
       "type": "heading",
-      "text": "Group Communication and Conferencing",
-      "color": "halt"
+      "text": "Group Communication and Conferencing"
     },
     {
       "type": "app",
       "name": "Discord",
-      "name_color": "nebula",
       "detail": "Free",
       "icon": "include/img/icons/apps/discord.avif",
       "tags": [
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Web App Option",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App Option"
         }
       ],
       "flatpak_id": "com.discordapp.Discord",
@@ -31,14 +25,11 @@
     {
       "type": "app",
       "name": "Slack",
-      "name_color": "loonix",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/slack.avif",
       "tags": [
         {
-          "text": "Web App Option",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App Option"
         }
       ],
       "flatpak_id": "com.slack.Slack",
@@ -47,19 +38,14 @@
     {
       "type": "app",
       "name": "Rocket Chat",
-      "name_color": "halt",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/rocketchat.avif",
       "tags": [
         {
-          "text": "Self-Hostable",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable"
         },
         {
-          "text": "Web App Option",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App Option"
         }
       ],
       "flatpak_id": "chat.rocket.RocketChat",
@@ -68,7 +54,6 @@
     {
       "type": "app",
       "name": "Zoom",
-      "name_color": "winblows",
       "detail": "Freemium",
       "icon": "include/img/icons/apps/zoom.avif",
       "flatpak_id": "us.zoom.Zoom",
@@ -77,19 +62,14 @@
     {
       "type": "app",
       "name": "Jitsi Meet",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/jitsi.avif",
       "tags": [
         {
-          "text": "Self-Hostable",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable"
         },
         {
-          "text": "Web App Option",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App Option"
         }
       ],
       "flatpak_id": "org.jitsi.jitsi-meet",
@@ -98,19 +78,14 @@
     {
       "type": "app",
       "name": "Zulip",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/zulip.avif",
       "tags": [
         {
-          "text": "Self-Hostable",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable"
         },
         {
-          "text": "Web App Option",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App Option"
         }
       ],
       "flatpak_id": "org.zulip.Zulip",
@@ -119,14 +94,11 @@
     {
       "type": "app",
       "name": "Teams",
-      "name_color": "nebula",
       "detail": "Paid",
       "icon": "include/img/icons/apps/teams.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         }
       ],
       "flatpak_id": "com.github.IsmaelMartinez.teams_for_linux",
@@ -139,7 +111,6 @@
     {
       "type": "app",
       "name": "Cisco Webex",
-      "name_color": "winblows",
       "detail": "Free",
       "icon": "include/img/icons/apps/webex.avif",
       "copy_box": {
@@ -155,14 +126,11 @@
     {
       "type": "app",
       "name": "Google Meet",
-      "name_color": "terminal",
       "detail": "Free",
       "icon": "include/img/icons/apps/googlemeet.avif",
       "tags": [
         {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
+          "text": "Web App"
         }
       ],
       "copy_box": {
@@ -178,17 +146,15 @@
     {
       "type": "app",
       "name": "Tencent Wemeet",
-      "name_color": "winblows",
       "detail": "Free",
       "icon": "include/img/icons/apps/wemeet.avif",
       "tags": [
         {
-          "text": "Chinese Only",
-          "class": "color halt"
+          "text": "Chinese Only"
         },
         {
           "text": "Tencent / Chinese Services",
-          "class": "bg hollow halt"
+          "caution": true
         }
       ],
       "flatpak_id": "com.tencent.wemeet",
@@ -197,30 +163,22 @@
     },
     {
       "type": "heading",
-      "text": "Messaging Apps",
-      "color": "winblows"
+      "text": "Messaging Apps"
     },
     {
       "type": "app",
       "name": "Signal",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/signal.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         }
       ],
       "flatpak_id": "org.signal.Signal",
@@ -229,24 +187,17 @@
     {
       "type": "app",
       "name": "Telegram",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/telegram.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "Cloud Encrypted (not E2EE)"
         }
       ],
       "flatpak_id": "org.telegram.desktop",
@@ -255,23 +206,17 @@
     {
       "type": "app",
       "name": "Session",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/session.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
-          "text": "Lokinet",
-          "class": "bg hollow terminal"
+          "text": "Lokinet"
         }
       ],
       "flatpak_id": "network.loki.Session",
@@ -280,18 +225,14 @@
     {
       "type": "app",
       "name": "SimpleX",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/simplex.avif",
       "tags": [
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
-          "text": "SimpleX",
-          "class": "bg hollow terminal"
+          "text": "SimpleX"
         }
       ],
       "flatpak_id": "chat.simplex.simplex",
@@ -300,18 +241,14 @@
     {
       "type": "app",
       "name": "Mixin Messenger",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/mixin.avif",
       "tags": [
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
-          "text": "Signal",
-          "class": "bg hollow winblows"
+          "text": "Signal"
         }
       ],
       "flatpak_id": "one.mixin.messenger",
@@ -321,23 +258,17 @@
     {
       "type": "app",
       "name": "ZapZap",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/zapzap.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
-          "text": "WhatsApp",
-          "class": "bg hollow terminal"
+          "text": "WhatsApp"
         }
       ],
       "flatpak_id": "com.rtosta.zapzap",
@@ -346,18 +277,14 @@
     {
       "type": "app",
       "name": "WhatSie",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/whatsie.avif",
       "tags": [
         {
-          "text": "End-to-End Encrypted",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-lock"
+          "text": "End-to-End Encrypted"
         },
         {
-          "text": "WhatsApp",
-          "class": "bg hollow terminal"
+          "text": "WhatsApp"
         }
       ],
       "flatpak_id": "com.ktechpit.whatsie",
@@ -366,13 +293,12 @@
     {
       "type": "app",
       "name": "Tencent WeChat",
-      "name_color": "terminal",
       "detail": "Free",
       "icon": "include/img/icons/apps/wechat.avif",
       "tags": [
         {
           "text": "Tencent / Chinese Services",
-          "class": "bg hollow halt"
+          "caution": true
         }
       ],
       "flatpak_id": "com.tencent.WeChat",
@@ -381,34 +307,25 @@
     },
     {
       "type": "heading",
-      "text": "Matrix Clients",
-      "color": "neutron"
+      "text": "Matrix Clients"
     },
     {
       "type": "app",
       "name": "Cinny",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/cinny.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Mike's Pick",
-          "class": "bg hollow terminal",
-          "icon": "bxf bx-badge-check"
+          "text": "Mike's Pick"
         },
         {
-          "text": "Matrix",
-          "class": "bg hollow neutron"
+          "text": "Matrix"
         },
         {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable Server"
         }
       ],
       "flatpak_id": "in.cinny.Cinny",
@@ -417,23 +334,17 @@
     {
       "type": "app",
       "name": "Element",
-      "name_color": "terminal",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/element.avif",
       "tags": [
         {
-          "text": "RECOMMENDED",
-          "class": "bg hollow winblows",
-          "icon": "bxf bx-star"
+          "text": "RECOMMENDED"
         },
         {
-          "text": "Matrix",
-          "class": "bg hollow neutron"
+          "text": "Matrix"
         },
         {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable Server"
         }
       ],
       "flatpak_id": "im.riot.Riot",
@@ -442,18 +353,14 @@
     {
       "type": "app",
       "name": "Fluffychat",
-      "name_color": "nebula",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/fluffychat.avif",
       "tags": [
         {
-          "text": "Matrix",
-          "class": "bg hollow neutron"
+          "text": "Matrix"
         },
         {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable Server"
         }
       ],
       "flatpak_id": "im.fluffychat.Fluffychat",
@@ -462,18 +369,14 @@
     {
       "type": "app",
       "name": "NeoChat",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/neochat.avif",
       "tags": [
         {
-          "text": "Matrix",
-          "class": "bg hollow neutron"
+          "text": "Matrix"
         },
         {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable Server"
         }
       ],
       "flatpak_id": "org.kde.neochat",
@@ -482,18 +385,14 @@
     {
       "type": "app",
       "name": "nheko",
-      "name_color": "neutron",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/nheko.avif",
       "tags": [
         {
-          "text": "Matrix",
-          "class": "bg hollow neutron"
+          "text": "Matrix"
         },
         {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable Server"
         }
       ],
       "flatpak_id": "im.nheko.Nheko",
@@ -502,53 +401,21 @@
     {
       "type": "app",
       "name": "Fractal",
-      "name_color": "winblows",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/fractal.avif",
       "tags": [
         {
-          "text": "Matrix",
-          "class": "bg hollow neutron"
+          "text": "Matrix"
         },
         {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
+          "text": "Self-Hostable Server"
         }
       ],
       "flatpak_id": "org.gnome.Fractal",
       "website": "https://gitlab.gnome.org/World/fractal"
-    },
-    {
-      "type": "app",
-      "name": "SchildiChat",
-      "name_color": "loonix",
-      "detail": "Open Source",
-      "icon": "include/img/icons/apps/schildichat.avif",
-      "tags": [
-        {
-          "text": "NOT RECOMMENDED",
-          "class": "bg hollow loonix",
-          "icon": "bxf bx-alert-triangle"
-        },
-        {
-          "text": "Matrix",
-          "class": "bg hollow neutron"
-        },
-        {
-          "text": "Self-Hostable Server",
-          "class": "bg hollow firefox",
-          "icon": "bx bx-server"
-        },
-        {
-          "text": "Web App",
-          "class": "bg hollow loonix",
-          "icon": "bx bx-globe"
-        }
-      ],
-      "flatpak_id": "chat.schildi.desktop",
-      "website": "https://schildi.chat"
     }
   ],
-  "notes_html": "                        <p>I won't put a recommendation on the group messaging as that depends on you. All my friends are using Discord for a while and at the moment.</p>\n                        <p>Rocket Chat, Jitsi, and Zulip are open source slef hostable options that are quite good for those that care.</p>\n                        <p>Messaging Apps are Messaging Apps. You probably need most of them to keep in touch with specific people. Do know that Signal is one of the only apps that has the most trusted encryption setup.</p>\n                        <p>For Matrix, it's honestly a mess and toss up. Element has the most features but it's slow. Cinny is very nice and fast and almost as feature complete. Fluffychat is nice but a little more simple.</p>"
+  "notes_html": "                        <p>I won't put a recommendation on the group messaging as that depends on you. All my friends have been on Discord for a while now.</p>\n                        <p>Rocket Chat, Jitsi, and Zulip are open source, self-hostable options that are quite good for those that care.</p>\n                        <p>Messaging Apps are Messaging Apps. You probably need most of them to keep in touch with specific people. Do know that Signal is one of the only apps that has the most trusted encryption setup. Telegram chats are only encrypted between you and Telegram's servers, not end to end, and its desktop app has no secret chats.</p>\n                        <p>For Matrix, it's honestly a mess and a toss-up. Element has the most features but it's slow. Cinny is very nice and fast and almost as feature complete. Fluffychat is nice but a little more simple.</p>",
+  "icon": "bx bx-message-bubble-dots",
+  "toc_label": "Messaging"
 }

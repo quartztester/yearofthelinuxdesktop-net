@@ -31,7 +31,7 @@ type imgDim struct{ w, h int }
 var (
 	imgRoot    string
 	imgCache   map[string]imgDim
-	imgSniffed map[string]error // src -> sniff failure (exists but unparseable)
+	imgSniffed map[string]error // src -> sniff failure (exists but unparsable)
 )
 
 // setImgRoot (re)arms the resolver for a repo root; build/validate call this
@@ -198,8 +198,8 @@ func sniffWebP(path string) (imgDim, error) {
 	}
 	switch chunk := string(data[12:16]); chunk {
 	case "VP8X": // extended: canvas (w-1, h-1) as 24-bit LE at payload+4/+7
-		w := 1 + int(data[24]) | int(data[25])<<8 | int(data[26])<<16
-		h := 1 + int(data[27]) | int(data[28])<<8 | int(data[29])<<16
+		w := 1 + (int(data[24]) | int(data[25])<<8 | int(data[26])<<16)
+		h := 1 + (int(data[27]) | int(data[28])<<8 | int(data[29])<<16)
 		return imgDim{w, h}, nil
 	case "VP8 ": // lossy: 0x9d012a start code, then 14-bit LE w/h
 		idx := bytes.Index(data[20:], []byte{0x9d, 0x01, 0x2a})
