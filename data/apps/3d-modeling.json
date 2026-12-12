@@ -209,6 +209,56 @@
         "href": "https://app.vectary.com"
       },
       "website": "https://www.vectary.com"
+    },
+    {
+      "type": "app",
+      "name": "TextureCraft",
+      "detail": "3D texture painting",
+      "icon": "include/img/icons/apps/texturecraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Substance 3D Painter alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/texturecraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
+    },
+    {
+      "type": "app",
+      "name": "MaterialCraft",
+      "detail": "Procedural materials",
+      "icon": "include/img/icons/apps/materialcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Substance 3D Designer alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/materialcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>Blender is an industry leading 3D modeling and animation app that's popular and gaining a lot of traction. Many game studios and animation studios are using Blender in-house.</p>\n                        <p>SideFX Houdini is an industry leading movie grade Visual FX, 3D Modeling, and Physics Simulation tool used for actual movies.</p>\n                        <p>JangaFX specializes in real-time GPU accelerated elemental physics simulation VFX that is heavily used in video games and 3D animated projects.</p>\n                        <p>Foundry makes movie-industry tools that run on Linux: Mari for painting textures on 3D models, plus Nuke for compositing and Katana for lighting. (Its Modo modeler has been discontinued.)</p>\n                        <p>Autodesk Maya works on Linux. It's one of the only Autodesk tools that does, though.</p>\n                        <p>Bforartists is a fork of Blender with a more user-friendly UI.</p>",

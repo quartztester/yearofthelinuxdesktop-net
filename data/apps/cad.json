@@ -90,6 +90,25 @@
     },
     {
       "type": "app",
+      "name": "SolidCraft",
+      "detail": "Open-source parametric 3D CAD",
+      "icon": "include/img/icons/apps/solidcraft.png",
+      "tags": [
+        {
+          "text": "AppImage"
+        },
+        {
+          "text": "Browser version"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://solidcraft.io/download"
+      },
+      "website": "https://github.com/tangency-labs/solidcraft"
+    },
+    {
+      "type": "app",
       "name": "KiCad",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/kicad.avif",
@@ -263,6 +282,31 @@
       ],
       "flatpak_id": "org.horizon_eda.HorizonEDA",
       "website": "https://horizon-eda.org"
+    },
+    {
+      "type": "app",
+      "name": "CADCraft",
+      "detail": "Computer-aided drafting",
+      "icon": "include/img/icons/apps/cadcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "AutoCAD alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/cadcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>OpenSCAD is CAD for programmers — you write code instead of drawing. QCAD and LibreCAD cover 2D drafting, while Horizon EDA and KiCad handle PCB design.</p>",

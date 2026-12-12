@@ -252,6 +252,56 @@
       "website": "https://www.openshot.org/"
     },
     {
+      "type": "app",
+      "name": "FilmCraft",
+      "detail": "Video editing",
+      "icon": "include/img/icons/apps/filmcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Premiere Pro alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/filmcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
+    },
+    {
+      "type": "app",
+      "name": "EffectCraft",
+      "detail": "Motion graphics and visual effects",
+      "icon": "include/img/icons/apps/effectcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "After Effects alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/effectcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
+    },
+    {
       "type": "heading",
       "text": "Video Trimming",
       "divider": true

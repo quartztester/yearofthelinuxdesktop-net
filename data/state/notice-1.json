@@ -1,6 +1,6 @@
 {
   "type": "notice",
   "style": "info",
-  "heading_html": "<i class='bxf bx-info-square'></i> What keeps a task from Ready",
-  "content_html": "                <ul>\n                    <li>Popular apps that don't support Linux, so you switch to alternatives that may not be as good (or that you'd rather not need).</li>\n                    <li>Games that can't run because the developer blocks Linux. Most Steam games run on Linux, but some developers choose to disable Linux support in anti-cheat software that already supports it.</li>\n                </ul>"
+  "heading_html": "<i class='bxf bx-info-square'></i> What to test before you switch",
+  "content_html": "                <p>Try one real task from start to finish. Open a shared file, make a change and send it back. For a game, join an online match. For a video call, share your screen and check your microphone.</p>"
 }

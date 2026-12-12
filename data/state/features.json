@@ -11,61 +11,161 @@
       "type": "status",
       "status": "works",
       "name": "HDR",
-      "detail": "HDR Display Support"
+      "detail": "HDR Display Support",
+      "note": "On an HDR monitor, enable HDR in your Wayland desktop's display settings. Games and video players also need HDR support.",
+      "sources": [
+        {
+          "text": "HDR setup",
+          "icon": "bx bx-link",
+          "href": "https://wiki.archlinux.org/title/HDR_monitor_support"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
-      "name": "Raytracing - AMD",
-      "detail": "Vulkan Raytracing in Games"
+      "name": "Ray Tracing - AMD",
+      "detail": "Vulkan ray tracing in games",
+      "note": "Mesa's RADV driver supports Vulkan ray tracing on compatible Radeon cards, including the RX 6000 series.",
+      "sources": [
+        {
+          "text": "Mesa drivers",
+          "icon": "bx bx-link",
+          "href": "https://cgit.freedesktop.org/mesa/mesa/tree/docs/features.txt"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
-      "name": "Raytracing - NVIDIA",
-      "detail": "Vulkan Raytracing in Games"
+      "name": "Ray Tracing - NVIDIA",
+      "detail": "Vulkan ray tracing in games",
+      "note": "GeForce RTX cards support Vulkan ray tracing with NVIDIA's Linux driver.",
+      "sources": [
+        {
+          "text": "NVIDIA Vulkan",
+          "icon": "bx bx-link",
+          "href": "https://developer.nvidia.com/vulkan-driver"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
-      "name": "Raytracing - Intel",
-      "detail": "Vulkan Raytracing in Games"
+      "name": "Ray Tracing - Intel",
+      "detail": "Vulkan ray tracing in games",
+      "note": "Intel Arc GPUs support Vulkan ray tracing through Mesa's ANV driver.",
+      "sources": [
+        {
+          "text": "Mesa drivers",
+          "icon": "bx bx-link",
+          "href": "https://cgit.freedesktop.org/mesa/mesa/tree/docs/features.txt"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
       "name": "AMD FSR",
-      "detail": "AMD Game Upscaling"
+      "detail": "AMD Game Upscaling",
+      "note": "Look for FSR in the game's graphics settings. A game can offer upscaling without offering frame generation.",
+      "sources": [
+        {
+          "text": "AMD GPUOpen",
+          "icon": "bx bx-link",
+          "href": "https://gpuopen.com/fidelityfx-super-resolution-3/"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
       "name": "NVIDIA DLSS",
-      "detail": "NVIDIA Game Upscaling & Frame Generation"
+      "detail": "NVIDIA Game Upscaling & Frame Generation",
+      "note": "RTX cards can use DLSS in supported games through Proton. The generation of your GPU determines which frame generation modes are available.",
+      "sources": [
+        {
+          "text": "NVIDIA",
+          "icon": "bx bx-link",
+          "href": "https://github.com/NVIDIA/DLSS"
+        },
+        {
+          "text": "DXVK-NVAPI",
+          "icon": "bx bx-link",
+          "href": "https://github.com/jp7677/dxvk-nvapi"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Wayland - Screen Capture",
-      "detail": "Stream and Capture on Wayland"
+      "detail": "Stream and Capture on Wayland",
+      "note": "In OBS, choose the PipeWire source and select the window or display you want to share.",
+      "sources": [
+        {
+          "text": "OBS Studio",
+          "icon": "bx bx-link",
+          "href": "https://obsproject.com/blog/obs-studio-27-release-notes"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Wayland - Global Hotkeys",
-      "detail": "Use global hotkeys for apps"
+      "detail": "Global shortcuts on KDE Plasma and GNOME",
+      "note": "KDE Plasma and GNOME 48 or later let apps register shortcuts that work in the background. The app needs to use the shortcuts portal. On GNOME, approve the request when prompted.",
+      "sources": [
+        {
+          "text": "GNOME 48",
+          "href": "https://release.gnome.org/48/developers/",
+          "icon": "bx bx-link"
+        },
+        {
+          "text": "KDE Plasma",
+          "href": "https://github.com/KDE/xdg-desktop-portal-kde/blob/master/src/globalshortcuts.cpp",
+          "icon": "bx bx-link"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
       "name": "NVIDIA on Wayland",
-      "detail": "NVIDIA GPUs on Wayland Sessions"
+      "detail": "NVIDIA GPUs on Wayland Sessions",
+      "note": "Use the driver your distro recommends for your GPU. Older driver branches can cause flickering in games that run through XWayland.",
+      "sources": [
+        {
+          "text": "ArchWiki",
+          "icon": "bx bx-link",
+          "href": "https://wiki.archlinux.org/title/NVIDIA"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "works",
       "name": "Full Disk Encryption",
-      "detail": "LUKS Disk Encryption"
+      "detail": "LUKS Disk Encryption",
+      "note": "Many installers offer LUKS encryption when you choose where to install Linux. Check which partitions the installer will encrypt.",
+      "sources": [
+        {
+          "text": "Cryptsetup",
+          "icon": "bx bx-link",
+          "href": "https://gitlab.com/cryptsetup/cryptsetup"
+        }
+      ],
+      "checked": "2026-12"
     },
     {
       "type": "heading",
@@ -76,81 +176,93 @@
       "type": "status",
       "status": "partial",
       "name": "Variable Refresh Rate",
-      "detail": "VRR, Freesync, GSYNC Display Support",
-      "note": "Solid on KDE Plasma and most Wayland compositors; GNOME 50 moved it into normal Display settings (still off by default); X11 sessions are spotty.",
+      "detail": "Adaptive sync, including FreeSync and G-SYNC",
+      "note": "KDE Plasma and GNOME 50 offer VRR in Display settings. Enable adaptive sync on the monitor and check the setting for that display.",
       "sources": [
         {
-          "text": "Arch Wiki",
+          "text": "GNOME 50",
           "icon": "bx bx-link",
-          "href": "https://wiki.archlinux.org/title/Variable_refresh_rate"
+          "href": "https://release.gnome.org/50/"
         },
         {
-          "text": "GNOME 50 VRR",
-          "icon": "bx bx-news",
-          "href": "https://www.phoronix.com/news/GNOME-50-VRR-Not-Experimental"
+          "text": "ArchWiki",
+          "icon": "bx bx-link",
+          "href": "https://wiki.archlinux.org/title/Variable_refresh_rate"
         }
       ],
-      "checked": "2026-09"
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "partial",
       "name": "Fractional Scaling",
       "detail": "Fractional Display Scaling on Wayland",
-      "note": "Works on Wayland in KDE Plasma and GNOME; X11 sessions rely on hacky workarounds.",
-      "checked": "2026-08"
+      "note": "KDE Plasma and GNOME let you set different scales for each display. At 125% or 150%, some older X11 apps can look blurry under XWayland.",
+      "checked": "2026-12",
+      "sources": [
+        {
+          "text": "GNOME 50",
+          "icon": "bx bx-link",
+          "href": "https://release.gnome.org/50/"
+        },
+        {
+          "text": "HiDPI",
+          "icon": "bx bx-link",
+          "href": "https://wiki.archlinux.org/title/HiDPI"
+        }
+      ]
     },
     {
       "type": "status",
       "status": "partial",
       "name": "Secure Boot",
       "detail": "UEFI Secure Boot with Linux",
-      "note": "Works out of the box on Ubuntu, Fedora and friends via shim; on Arch-likes you enroll your own keys with sbctl.",
+      "note": "Ubuntu boots with Secure Boot enabled. Third-party drivers may ask you to enroll a key on reboot. Other distros can require manual setup.",
       "sources": [
         {
-          "text": "Arch Wiki",
+          "text": "Ubuntu",
           "icon": "bx bx-link",
-          "href": "https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot"
+          "href": "https://documentation.ubuntu.com/security/security-features/platform-protections/secure-boot/"
         }
       ],
-      "checked": "2026-08"
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "partial",
       "name": "Fingerprint Login",
       "detail": "Fingerprint Reader Login (fprintd)",
-      "note": "Works well on supported readers (most ThinkPad/Dell/Framework sensors); check the supported-device list before buying.",
+      "note": "Check the reader's USB ID against the libfprint list. The list covers the development version, so your distro may need a newer package.",
       "sources": [
         {
-          "text": "Supported Devices",
+          "text": "Supported readers",
           "icon": "bx bx-link",
           "href": "https://fprint.freedesktop.org/supported-devices.html"
         }
       ],
-      "checked": "2026-08"
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "partial",
       "name": "HDR Gaming",
       "detail": "HDR in Games (Gamescope/Proton)",
-      "note": "Works through Gamescope on HDR-capable Wayland desktops like KDE Plasma; per-game setup can still be fiddly.",
+      "note": "Some Wine and Proton builds can send HDR directly to Wayland. Other games need Gamescope or launch options. Check the game’s HDR setting once it starts.",
       "sources": [
         {
-          "text": "Arch Wiki",
+          "text": "HDR gaming",
           "icon": "bx bx-link",
           "href": "https://wiki.archlinux.org/title/HDR_monitor_support"
         }
       ],
-      "checked": "2026-08"
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "partial",
       "name": "Wayland - Color Management",
       "detail": "Color Management Protocol on Wayland",
-      "note": "Big progress: the color-management-v1 protocol is merged and KDE Plasma, GNOME and Mesa have landed support — app adoption is the remaining gap.",
+      "note": "Wayland apps can tell the desktop which color space they use. Both the app and the compositor need to support the protocol for colors to display as intended.",
       "sources": [
         {
           "text": "Protocol",
@@ -158,22 +270,22 @@
           "href": "https://wayland.app/protocols/color-management-v1"
         }
       ],
-      "checked": "2026-08"
+      "checked": "2026-12"
     },
     {
       "type": "status",
       "status": "partial",
       "name": "Android Apps - Waydroid",
       "detail": "Run Android Apps via Waydroid",
-      "note": "Works on Wayland desktops with a manual setup step; Google Play certification needs extra hoop-jumping.",
+      "note": "Waydroid runs Android apps on Wayland. If you install the image with Google apps, register the device ID with Google to use the Play Store.",
       "sources": [
         {
-          "text": "Waydroid Docs",
+          "text": "Play certification",
           "icon": "bx bx-link",
-          "href": "https://docs.waydro.id"
+          "href": "https://docs.waydro.id/faq/google-play-certification"
         }
       ],
-      "checked": "2026-08"
+      "checked": "2026-12"
     },
     {
       "type": "heading",
@@ -185,20 +297,20 @@
       "status": "dev",
       "name": "HDMI 2.1 - AMD",
       "detail": "4K above 60Hz over HDMI on AMD GPUs",
-      "note": "The HDMI Forum blocked an open source HDMI 2.1 driver for years. AMD's support landed in Linux 7.2 but is off by default until Linux 7.4 (around the end of 2026), with VRR over HDMI still being finished. Until then, use DisplayPort for 4K 120Hz on AMD. NVIDIA's driver already supports HDMI 2.1.",
+      "note": "Linux 7.4 release candidates enable HDMI Fixed Rate Link (FRL) by default on supported Radeon GPUs. On earlier kernels, DisplayPort is the simpler way to get 4K at 120 Hz if your display has it.",
       "sources": [
         {
-          "text": "Phoronix",
-          "icon": "bx bx-news",
-          "href": "https://www.phoronix.com/news/AMDGPU-HDMI-2.1-FRL-Default"
+          "text": "AMDGPU driver",
+          "icon": "bx bx-link",
+          "href": "https://github.com/torvalds/linux/blob/v7.4-rc6/drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c#L219-L224"
         },
         {
-          "text": "GamingOnLinux",
-          "icon": "bx bx-news",
-          "href": "https://www.gamingonlinux.com/2026/05/expanded-amd-hdmi-2-1-support-is-coming-to-linux/"
+          "text": "Kernel releases",
+          "icon": "bx bx-link",
+          "href": "https://www.kernel.org/"
         }
       ],
-      "checked": "2026-09"
+      "checked": "2026-12"
     },
     {
       "type": "heading",
@@ -209,16 +321,16 @@
       "type": "status",
       "status": "broken",
       "name": "4K Streaming Services",
-      "detail": "4K and HDR on Netflix and other DRM streaming sites",
-      "note": "Linux browsers only get software DRM (Widevine L3), so Netflix tops out at 1080p and no major service streams 4K or HDR to Linux. On Windows, 4K Netflix needs Edge or the Netflix app.",
+      "detail": "Netflix in a Linux browser",
+      "note": "Netflix lists a maximum of 1080p on Linux, depending on the browser. For 4K Netflix, use a supported TV or streaming device. This limit doesn't apply to local 4K video.",
       "sources": [
         {
           "text": "Netflix Help",
           "icon": "bx bx-link",
-          "href": "https://help.netflix.com/en/node/23742"
+          "href": "https://help.netflix.com/en/node/30081"
         }
       ],
-      "checked": "2026-09"
+      "checked": "2026-12"
     }
   ]
 }

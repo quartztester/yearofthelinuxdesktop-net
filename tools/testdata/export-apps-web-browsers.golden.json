@@ -98,6 +98,26 @@
       "sets": []
     },
     {
+      "slug": "ladybird",
+      "name": "Ladybird",
+      "detail": "Open Source",
+      "website": "https://ladybird.org/",
+      "icon": "include/img/icons/apps/ladybird.avif",
+      "tags": [
+        "ALPHA STATUS",
+        "LibWeb",
+        "Independent browser engine"
+      ],
+      "recommended": false,
+      "mikes_pick": false,
+      "alpha": true,
+      "beta": false,
+      "advanced": false,
+      "web_app": false,
+      "unavailable": false,
+      "sets": []
+    },
+    {
       "slug": "brave",
       "name": "Brave",
       "detail": "Open Source",
@@ -259,26 +279,6 @@
       "advanced": false,
       "web_app": false,
       "unavailable": false,
-      "sets": []
-    },
-    {
-      "slug": "ladybird",
-      "name": "Ladybird",
-      "detail": "Open Source",
-      "website": "https://ladybird.org/",
-      "icon": "include/img/icons/apps/ladybird.avif",
-      "tags": [
-        "NOT RECOMMENDED",
-        "LibWeb",
-        "Compile from Git"
-      ],
-      "recommended": false,
-      "mikes_pick": false,
-      "alpha": false,
-      "beta": false,
-      "advanced": false,
-      "web_app": false,
-      "unavailable": true,
       "sets": []
     }
   ]

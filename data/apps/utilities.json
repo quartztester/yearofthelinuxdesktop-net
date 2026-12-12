@@ -229,6 +229,25 @@
     },
     {
       "type": "app",
+      "name": "disktree",
+      "detail": "Disk usage analyzer",
+      "icon": "include/img/icons/apps/disktree.svg",
+      "tags": [
+        {
+          "text": "Interactive treemap"
+        },
+        {
+          "text": "Space cleanup"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/tobi/disktree/releases/latest"
+      },
+      "website": "https://github.com/tobi/disktree"
+    },
+    {
+      "type": "app",
       "name": "KDiskMark",
       "detail": "Disk Benchmark",
       "icon": "include/img/icons/apps/kdiskmark.avif",
@@ -253,6 +272,25 @@
       "flatpak_id": "de.swsnr.turnon",
       "slug": "turnon",
       "website": "https://codeberg.org/swsnr/turnon"
+    },
+    {
+      "type": "app",
+      "name": "Hex",
+      "detail": "Local voice dictation",
+      "icon": "include/img/icons/apps/hex.svg",
+      "tags": [
+        {
+          "text": "Speech to text"
+        },
+        {
+          "text": "Keyboard shortcut"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://anoma.ly/hex/linux"
+      },
+      "website": "https://anoma.ly/hex/"
     },
     {
       "type": "app",

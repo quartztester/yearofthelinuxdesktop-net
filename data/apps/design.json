@@ -75,6 +75,55 @@
       ],
       "flatpak_id": "com.icons8.Lunacy",
       "website": "https://icons8.com/lunacy"
+    },
+    {
+      "type": "app",
+      "name": "DesignCraft",
+      "detail": "Page layout and publishing",
+      "icon": "include/img/icons/apps/designcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "InDesign alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/designcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
+    },
+    {
+      "type": "app",
+      "name": "FigCraft",
+      "detail": "Interface design and prototyping",
+      "icon": "include/img/icons/apps/figcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Figma alternative"
+        },
+        {
+          "text": "ALPHA STATUS"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/figcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>Figma is the industry standard for app UI design.</p>\n                        <p>Canva is popular for marketing, social media, and planning.</p>",

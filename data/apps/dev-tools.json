@@ -162,6 +162,29 @@
       ],
       "flatpak_id": "org.wireshark.Wireshark",
       "website": "https://www.wireshark.org"
+    },
+    {
+      "type": "app",
+      "name": "simbox",
+      "detail": "Apple platform simulators on Linux",
+      "tags": [
+        {
+          "text": "SwiftUI and XCTest"
+        },
+        {
+          "text": "Python 3.12+"
+        },
+        {
+          "text": "Apple software licensing",
+          "href": "https://github.com/anshpay/simbox/blob/main/NOTICE.md#apple-licensing-risks",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://github.com/anshpay/simbox#quickstart"
+      },
+      "website": "https://github.com/anshpay/simbox"
     }
   ],
   "notes_html": "                        <p>Bruno is the open-source Postman alternative that stores your API collections as plain files you can commit to git. DBeaver Community and Beekeeper Studio cover most database GUI needs.</p>",

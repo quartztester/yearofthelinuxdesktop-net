@@ -30,6 +30,25 @@
     },
     {
       "type": "app",
+      "name": "Sonora",
+      "detail": "Open-source music player",
+      "icon": "include/img/icons/apps/sonora.png",
+      "tags": [
+        {
+          "text": "Spotify, Apple Music and YouTube Music"
+        },
+        {
+          "text": "Jellyfin, Plex and local files"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://sonorahq.org/#steps"
+      },
+      "website": "https://sonorahq.org/"
+    },
+    {
+      "type": "app",
       "name": "Cider",
       "detail": "Proprietary - Paid",
       "icon": "include/img/icons/apps/cider2.avif",

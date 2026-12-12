@@ -10,7 +10,7 @@
       "color": "terminal",
       "percent": 100,
       "short": "Everyday use",
-      "note": "Every major browser runs, including Chrome and Edge. Spotify has a desktop app, and Apple Music works through Cider.",
+      "note": "Firefox, Chrome and Edge run natively. Spotify has a desktop app, and you can listen to Apple Music in a browser or through Cider.",
       "links": [
         {
           "text": "Web browsers",
@@ -33,7 +33,7 @@
       "color": "terminal",
       "percent": 100,
       "short": "Chat &amp; calls",
-      "note": "Discord, Slack, Zoom, Signal, and Telegram have Linux apps, and Teams and Google Meet run in the browser.",
+      "note": "Discord, Slack, Zoom, Signal and Telegram have Linux apps. Teams and Google Meet work in a browser. Try sharing a window before your first call.",
       "links": [
         {
           "text": "Messaging",
@@ -46,9 +46,9 @@
       "label": "General Office Work",
       "icon": "bx bx-briefcase",
       "color": "winblows",
-      "percent": 100,
+      "percent": 90,
       "short": "Office work",
-      "note": "Google Docs and Microsoft 365 run in the browser, and OnlyOffice and LibreOffice run natively.",
+      "note": "LibreOffice and ONLYOFFICE work offline. ArtCraft also offers WordCraft, GridCraft and DeckCraft as alternatives to Word, Excel and PowerPoint. Test complex files first, especially if you use VBA macros. Excel for the web can't run them.",
       "links": [
         {
           "text": "Office suites",
@@ -71,7 +71,7 @@
       "color": "loonix",
       "percent": 75,
       "short": "Accounting",
-      "note": "Web apps like Wave, FreshBooks, and QuickBooks Online work, and Frappe Books runs natively. Windows-only desktop accounting software, like QuickBooks Desktop, doesn't.",
+      "note": "QuickBooks Online, Wave and FreshBooks work in a browser. Frappe Books runs locally. If your accountant needs a QuickBooks Desktop company file, agree on a way to exchange data first.",
       "links": [
         {
           "text": "Finance &amp; accounting",
@@ -90,11 +90,11 @@
       "color": "winblows",
       "percent": 90,
       "short": "Gaming",
-      "note": "Most Steam games run through Proton. Games whose anti-cheat blocks Linux won't, so check yours first.",
+      "note": "Steam runs many Windows games through Proton. Fortnite is now in Linux beta through the Epic Games Launcher, Proton and Easy Anti-Cheat Linux v2. Check Epic's distro requirements first. Other multiplayer games still vary.",
       "links": [
         {
-          "text": "Gaming on Linux",
-          "href": "#gaming"
+          "text": "Game compatibility",
+          "href": "#gaming-resources"
         },
         {
           "text": "Launchers",
@@ -109,7 +109,7 @@
       "color": "terminal",
       "percent": 100,
       "short": "Programming",
-      "note": "The same editors and tools you already use, like VS Code, JetBrains IDEs, and Neovim, with every language running natively.",
+      "note": "VS Code, JetBrains IDEs and Neovim run natively. For iOS work, simbox lets you test SwiftUI apps on Linux. You'll still need macOS for Xcode itself.",
       "links": [
         {
           "text": "Code editors",
@@ -128,7 +128,7 @@
       "color": "terminal",
       "percent": 90,
       "short": "AI tools",
-      "note": "Terminal agents like Claude Code and Codex, and AI editors like Cursor and Windsurf, run natively. The ChatGPT and Claude desktop apps are still in preview and beta on Linux (Claude's only on Ubuntu and Debian).",
+      "note": "Grok Build Desktop (formerly Cursor) and Devin Desktop (formerly Windsurf) run on Linux. Google Antigravity offers a desktop app and a CLI. For a desktop assistant, check whether Grok Bot, ChatGPT or Claude supports your distro.",
       "links": [
         {
           "text": "AI agent tools",
@@ -143,7 +143,7 @@
       "color": "loonix",
       "percent": 90,
       "short": "Graphic design",
-      "note": "Adobe apps don't run on Linux. Photopea and Figma work in the browser, and GIMP and Inkscape are capable, if not quite Affinity-level.",
+      "note": "For Photoshop and Illustrator work, try GIMP and Inkscape or ArtCraft's PhotoCraft and VectorCraft. The ArtCraft apps are still in development. Test layers, fonts and effects before exchanging files with clients.",
       "links": [
         {
           "text": "Image editors",
@@ -166,7 +166,7 @@
       "color": "loonix",
       "percent": 90,
       "short": "Photography",
-      "note": "Lightroom doesn't run on Linux. darktable and RawTherapee are the RAW editors to use instead.",
+      "note": "darktable, RawTherapee and ArtCraft's LightCraft develop RAW photos. Check your camera support and try a few edits before moving a Lightroom library. Lightroom adjustments won't transfer exactly.",
       "links": [
         {
           "text": "Image tools",
@@ -185,7 +185,7 @@
       "color": "winblows",
       "percent": 100,
       "short": "Drawing",
-      "note": "Krita, the painting app many artists already use on Windows and macOS, runs natively.",
+      "note": "Krita runs natively. Test pressure sensitivity and the buttons on your drawing tablet with your usual brushes.",
       "links": [
         {
           "text": "Painting &amp; drawing",
@@ -200,7 +200,7 @@
       "color": "winblows",
       "percent": 100,
       "short": "3D modeling",
-      "note": "Blender, Houdini, Maya, and Foundry's tools all run natively.",
+      "note": "Blender, Houdini and Maya run natively. Check that your renderer and any plug-ins your team uses have Linux builds.",
       "links": [
         {
           "text": "3D modeling",
@@ -215,7 +215,7 @@
       "color": "loonix",
       "percent": 75,
       "short": "CAD",
-      "note": "FreeCAD, Onshape, BricsCAD, and KiCad work, but AutoCAD, SolidWorks, Fusion, and Revit don't.",
+      "note": "For AutoCAD-style drafting, try BricsCAD, LibreCAD or ArtCraft's CADCraft. FreeCAD and SolidCraft handle parametric modeling and KiCad covers circuit boards. Test a real drawing with your team before switching.",
       "links": [
         {
           "text": "CAD",
@@ -230,7 +230,7 @@
       "color": "terminal",
       "percent": 100,
       "short": "Game dev",
-      "note": "Unreal, Unity, and Godot all run on Linux.",
+      "note": "Godot, Unity and Unreal Engine have Linux editors. Check the build tools for your target platform before committing to a project.",
       "links": [
         {
           "text": "Game development",
@@ -245,7 +245,7 @@
       "color": "winblows",
       "percent": 90,
       "short": "Video editing",
-      "note": "DaVinci Resolve and Lightworks run natively, and Kdenlive is a great free option. The free Resolve can't open the H.264/H.265 video and AAC audio most phones and OBS record, so convert that footage first or use Kdenlive.",
+      "note": "Kdenlive handles common phone and screen recordings. If you use the free Linux version of DaVinci Resolve, try a sample clip first. H.264, H.265 or AAC tracks may need conversion.",
       "links": [
         {
           "text": "Video editing",
@@ -264,7 +264,7 @@
       "color": "terminal",
       "percent": 100,
       "short": "Streaming",
-      "note": "OBS Studio, which nearly every Twitch and YouTube streamer uses, runs natively, and GPU Screen Recorder is great for capturing games.",
+      "note": "OBS Studio records and streams natively. On Wayland, use its PipeWire capture source to select a screen or window. GPU Screen Recorder is another option for game clips.",
       "links": [
         {
           "text": "Screen capture",
@@ -279,7 +279,7 @@
       "color": "winblows",
       "percent": 90,
       "short": "Audio &amp; DJing",
-      "note": "Bitwig, REAPER, Mixbus, and Ardour for production, Audacity for quick edits, and Mixxx for DJing. Ableton, FL Studio, and Pro Tools don't run on Linux, and most commercial VST plugins are Windows-only (yabridge runs many of them).",
+      "note": "Bitwig, REAPER and Ardour cover production, and Mixxx handles DJ sets. Check your audio interface and plug-ins first. Some Windows VSTs work through yabridge, but Ableton Live has no native Linux version.",
       "links": [
         {
           "text": "Audio &amp; DAWs",
@@ -292,9 +292,9 @@
       "label": "Remote Desktop & IT Support",
       "icon": "bx bx-devices",
       "color": "terminal",
-      "percent": 100,
+      "percent": 90,
       "short": "Remote desktop",
-      "note": "RustDesk and AnyDesk handle remote support, and Remmina connects to Windows Remote Desktop (RDP).",
+      "note": "Remmina connects to Windows over RDP. AnyDesk can start a session from Wayland, but the Linux PC receiving an AnyDesk connection needs Xorg. Check both ends before relying on unattended access.",
       "links": [
         {
           "text": "Remote desktop",

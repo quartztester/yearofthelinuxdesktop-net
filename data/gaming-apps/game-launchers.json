@@ -64,8 +64,8 @@
           "icon": "include/img/icons/distros/ubuntu.avif",
           "detail": "Ubuntu, Kubuntu, Linux Mint — from the multiverse repo (in Mint's Software Manager, pick the System Package version, not Flathub)",
           "command": "sudo apt install steam-installer",
-          "website": "https://packages.ubuntu.com/noble/steam-installer",
-          "website_text": "Guide"
+          "website": "https://launchpad.net/ubuntu/+source/steam-installer",
+          "website_text": "Ubuntu package"
         },
         {
           "type": "app",
@@ -114,27 +114,29 @@
     {
       "type": "app",
       "name": "Epic Games Launcher",
-      "detail": "Game Store & Launcher — native Linux version in development",
+      "detail": "Official Linux launcher preview",
       "icon": "include/img/icons/apps/epicgames.avif",
       "tags": [
         {
-          "text": "COMING SOON"
+          "text": "Fortnite Linux beta",
+          "href": "https://www.epicgames.com/help/c-34254770/c-38015632/can-i-play-fortnite-on-linux-a22610900"
         },
         {
-          "text": "Announcement",
-          "href": "https://www.tweaktown.com/news/113119/linux-support-is-coming-to-the-reworked-epic-games-launcher-new-app-will-run-on-tauri-instead-of-unreal-engine/index.html"
+          "text": "Easy Anti-Cheat Linux v2 setup",
+          "href": "https://www.easy.ac/support/articles#linux-setup"
         },
         {
-          "text": "Tauri Rewrite"
+          "text": "Secure Boot required",
+          "caution": true
+        },
+        {
+          "text": "Steam Deck and Steam Machine unsupported",
+          "caution": true
         }
       ],
-      "copy_box": {
-        "state": "unavailable",
-        "value": "not released yet"
-      },
       "install": {
         "label": "Install",
-        "state": "unavailable"
+        "href": "https://launcher.epicgames.com/"
       },
       "website": "https://store.epicgames.com"
     },

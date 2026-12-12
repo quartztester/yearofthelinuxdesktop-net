@@ -71,6 +71,31 @@
       "flatpak_id": "org.kde.digikam",
       "slug": "digikam",
       "website": "https://www.digikam.org/"
+    },
+    {
+      "type": "app",
+      "name": "LightCraft",
+      "detail": "RAW processing and photo library",
+      "icon": "include/img/icons/apps/lightcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Lightroom alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/lightcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>darktable and RawTherapee are raw image processors and alternatives to Lightroom.</p>",

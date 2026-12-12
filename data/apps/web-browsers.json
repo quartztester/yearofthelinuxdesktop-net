@@ -91,6 +91,28 @@
     },
     {
       "type": "app",
+      "name": "Ladybird",
+      "detail": "Open Source",
+      "icon": "include/img/icons/apps/ladybird.avif",
+      "tags": [
+        {
+          "text": "ALPHA STATUS"
+        },
+        {
+          "text": "LibWeb"
+        },
+        {
+          "text": "Independent browser engine"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://ladybird.org/download/"
+      },
+      "website": "https://ladybird.org/"
+    },
+    {
+      "type": "app",
       "name": "Brave",
       "detail": "Open Source",
       "icon": "include/img/icons/apps/brave.avif",
@@ -208,35 +230,9 @@
       ],
       "flatpak_id": "com.opera.Opera",
       "website": "https://www.opera.com/opera"
-    },
-    {
-      "type": "app",
-      "name": "Ladybird",
-      "detail": "Open Source",
-      "icon": "include/img/icons/apps/ladybird.avif",
-      "tags": [
-        {
-          "text": "NOT RECOMMENDED"
-        },
-        {
-          "text": "LibWeb"
-        },
-        {
-          "text": "Compile from Git"
-        }
-      ],
-      "copy_box": {
-        "state": "unavailable",
-        "value": "flatpak unavailable"
-      },
-      "install": {
-        "label": "Install",
-        "state": "unavailable"
-      },
-      "website": "https://ladybird.org/"
     }
   ],
-  "notes_html": "                        <p>Helium is still in beta, and its Linux AppImage doesn't update itself: check for new versions yourself (or let an AppImage manager like Gear Lever do it), because an out-of-date browser is a security risk.</p>\n                        <p>I love Vivaldi. It's a power user's dream browser. Zen is a fork of Firefox with a minimalist UI. Base Chromium is fine but it is missing some things included in other Chromium-based browsers.</p>\n                        <p>Ladybird is only here out of respect for the game, not for you to consider in its current state.</p>\n                        <p>Browsers tied to a company's services, and privacy-invasive because of it, carry a warning line.</p>",
+  "notes_html": "                        <p>Helium is still in beta, and its Linux AppImage doesn't update itself: check for new versions yourself (or let an AppImage manager like Gear Lever do it), because an out-of-date browser is a security risk.</p>\n                        <p>I love Vivaldi. It's a power user's dream browser. Zen is a fork of Firefox with a minimalist UI. Base Chromium is fine but it is missing some things included in other Chromium-based browsers.</p>\n                        <p>Ladybird is in open alpha. You can try its independent browser engine on Linux without compiling it. Keep a second browser handy for sites that still have compatibility issues.</p>\n                        <p>Browsers tied to a company's services, and privacy-invasive because of it, carry a warning line.</p>",
   "icon": "bx bx-globe",
   "toc_label": "Web Browsers"
 }

@@ -95,6 +95,55 @@
         "href": "https://editor.graphite.art/"
       },
       "website": "https://graphite.art"
+    },
+    {
+      "type": "app",
+      "name": "VectorCraft",
+      "detail": "Vector illustration",
+      "icon": "include/img/icons/apps/vectorcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Illustrator alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/vectorcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
+    },
+    {
+      "type": "app",
+      "name": "AniCraft",
+      "detail": "2D vector animation",
+      "icon": "include/img/icons/apps/anicraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Animate alternative"
+        },
+        {
+          "text": "ALPHA STATUS"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/anicraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>Inkscape has changed a lot over the years to be a nice vector illustration editor. But I still think it needs a bit more work to match Affinity Designer. There's a reason I bought the Affinity Suite for my Mac.</p>\n                        <p>Boxy SVG looks to be great for SVG editing work for web designers, icons, and logo creation. It's free to use when you install the Flatpak. The online web app version requires a subscription.</p>",

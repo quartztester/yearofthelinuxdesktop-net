@@ -82,6 +82,44 @@
     },
     {
       "type": "app",
+      "name": "Grok Bot",
+      "detail": "Desktop assistant",
+      "icon": "include/img/icons/apps/grok.svg",
+      "tags": [
+        {
+          "text": "Grok"
+        },
+        {
+          "text": "Linux x64 and ARM64"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://grok.com/product/download"
+      },
+      "website": "https://docs.grok.com/grok-bot/get-started"
+    },
+    {
+      "type": "app",
+      "name": "Antigravity Desktop",
+      "detail": "Google Antigravity app",
+      "icon": "include/img/icons/apps/antigravity.png",
+      "tags": [
+        {
+          "text": "Coding agents"
+        },
+        {
+          "text": "Linux x64 and ARM64"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://antigravity.google/download/"
+      },
+      "website": "https://antigravity.google/"
+    },
+    {
+      "type": "app",
       "name": "ZCode",
       "detail": "Freemium - Z.ai",
       "icon": "include/img/icons/apps/zcode.avif",
@@ -110,26 +148,22 @@
     },
     {
       "type": "app",
-      "name": "Cursor",
-      "detail": "Freemium",
-      "icon": "include/img/icons/apps/cursorai.avif",
+      "name": "Grok Build Desktop",
+      "detail": "AI code editor",
+      "icon": "include/img/icons/apps/grok.svg",
       "tags": [
         {
-          "text": "AI Services"
+          "text": "Formerly Cursor"
         },
         {
-          "text": "VS Code"
+          "text": "Coding agents"
         }
       ],
-      "copy_box": {
-        "state": "unavailable",
-        "value": "Download AppImage"
-      },
       "install": {
         "label": "Install",
-        "href": "https://www.cursor.com"
+        "href": "https://grok.com/product/download"
       },
-      "website": "https://www.cursor.com"
+      "website": "https://grok.com/product/build"
     },
     {
       "type": "app",
@@ -156,26 +190,22 @@
     },
     {
       "type": "app",
-      "name": "Windsurf",
-      "detail": "Freemium",
-      "icon": "include/img/icons/apps/windsurf.avif",
+      "name": "Devin Desktop",
+      "detail": "AI code editor",
+      "icon": "include/img/icons/apps/devin.png",
       "tags": [
         {
-          "text": "AI Services"
+          "text": "Formerly Windsurf"
         },
         {
-          "text": "VS Code"
+          "text": "Local and cloud agents"
         }
       ],
-      "copy_box": {
-        "state": "unavailable",
-        "value": "Download AppImage"
-      },
       "install": {
         "label": "Install",
-        "href": "https://windsurf.com/editor/download-linux"
+        "href": "https://devin.ai/download"
       },
-      "website": "https://windsurf.com"
+      "website": "https://devin.ai/desktop"
     },
     {
       "type": "heading",
@@ -219,6 +249,26 @@
       ],
       "command": "curl -fsSL https://claude.ai/install.sh | bash",
       "website": "https://www.anthropic.com/claude-code"
+    },
+    {
+      "type": "app",
+      "name": "Antigravity CLI",
+      "detail": "Google Antigravity for the terminal",
+      "icon": "include/img/icons/apps/antigravity.png",
+      "tags": [
+        {
+          "text": "ADVANCED"
+        },
+        {
+          "text": "agy"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://antigravity.google/download/"
+      },
+      "command": "curl -fsSL https://antigravity.google/cli/install.sh | bash",
+      "website": "https://antigravity.google/product/antigravity-cli/"
     },
     {
       "type": "app",
@@ -298,7 +348,7 @@
     },
     {
       "type": "app",
-      "name": "Grok Build",
+      "name": "Grok Build CLI",
       "detail": "Open Source - Apache-2.0",
       "icon": "include/img/icons/apps/grokbuild.avif",
       "tags": [

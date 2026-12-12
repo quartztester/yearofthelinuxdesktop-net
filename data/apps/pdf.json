@@ -109,6 +109,30 @@
       ],
       "flatpak_id": "com.github.xournalpp.xournalpp",
       "website": "https://xournalpp.github.io"
+    },
+    {
+      "type": "app",
+      "name": "PdfCraft",
+      "detail": "PDF editing and organization",
+      "icon": "include/img/icons/apps/pdfcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Acrobat alternative"
+        },
+        {
+          "text": "ALPHA STATUS"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/pdfcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>Web browsers have great PDF viewers built in. Okular is fast for viewing PDFs locally. OnlyOffice is good for making interactive PDF forms or fillable PDFs.</p>\n                        <p>PDF Arranger merges, splits, rotates, and reorders pages. Xournal++ lets you write on, annotate, and sign PDFs, great with a pen tablet. Papers replaced Evince as GNOME's document viewer.</p>",

@@ -13,7 +13,7 @@
       "type": "app",
       "name": "Are We Anti-Cheat Yet?",
       "detail": "Linux Game Anti-Cheat Compatibility DB",
-      "description": "Detailed list table of what games with Anti-Cheat work and don't work.",
+      "description": "Check whether a game's anti-cheat allows multiplayer on Linux.",
       "website": "https://areweanticheatyet.com"
     },
     {

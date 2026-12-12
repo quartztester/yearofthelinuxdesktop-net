@@ -176,7 +176,7 @@
       "type": "app",
       "name": "Audacity",
       "detail": "Open Source",
-      "icon": "include/img/icons/apps/audacity.avif",
+      "icon": "include/img/icons/apps/audacity.png",
       "tags": [
         {
           "text": "RECOMMENDED"
@@ -232,6 +232,31 @@
         "href": "https://github.com/robbert-vdh/yabridge#readme"
       },
       "website": "https://github.com/robbert-vdh/yabridge"
+    },
+    {
+      "type": "app",
+      "name": "SoundCraft",
+      "detail": "Audio recording and mixing",
+      "icon": "include/img/icons/apps/soundcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Audition alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/soundcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>Zrythm and Ardour are free and open source digital audio workstations and work well for most project needs. Zrythm's Flatpak is no longer maintained, so get it from its website.</p>\n                        <p>Ableton Live, FL Studio, and Pro Tools don't run on Linux, and most commercial VST plugins are Windows-only. yabridge runs many Windows VST plugins inside a Linux DAW through Wine; expect some setup and the odd plugin that won't work.</p>\n                        <p>Mixbus is used in studios for recording and has Dolby Atmos spatial audio functionality.</p>\n                        <p>Waveform seems to have a ton of features in the pro version with a capable free version.</p>\n                        <p>Bitwig and REAPER offer a professional audio workstation experience.</p>\n                        <p>For most typical audio editing needs, Audacity is more than enough.</p>\n                        <p>Mixxx is full-featured DJ software for live and recorded sets.</p>",

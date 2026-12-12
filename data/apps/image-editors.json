@@ -103,6 +103,30 @@
       ],
       "flatpak_id": "com.fogpanther.FogPanther",
       "website": "https://www.fogpanther.com"
+    },
+    {
+      "type": "app",
+      "name": "PhotoCraft",
+      "detail": "Image editing",
+      "icon": "include/img/icons/apps/photocraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Photoshop alternative"
+        },
+        {
+          "text": "ALPHA STATUS"
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/photocraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>If you're looking for a Photoshop alternative, Photopea is great and just runs in your browser. Free, but has a small subscription to remove ads. I never used Adobe Photoshop in an advanced way so I don't know what may be missing for you.</p>\n                        <p>GIMP is quite good despite its flaws. It gets the job done and it's perfectly useful for the vast majority of people. If PewDiePie can make his YouTube clickbait thumbnails in it, so can you.</p>\n                        <p>Krita is amazing for painting and image editing but it's not as good with text.</p>\n                        <p>Pinta is a great choice for simple and fast image editing with a nice and easy UI.</p>",

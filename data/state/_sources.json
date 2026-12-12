@@ -1,6 +1,6 @@
 {
   "_comment": "AGENT-FACING WATCH FILE — not rendered, not loaded by the build (underscore-prefixed files are skipped by tools/data.go's loaders). How to refresh the State of Linux Desktop Features table: (1) for each entry below, open the watch URLs and skim recent activity/releases; (2) if the situation changed, edit data/state/features.json — set status (works|partial|dev|broken), update note/sources, and bump checked to YYYY-MM; (3) bump checked here too; (4) go run ./tools build. Keep notes one line, honest, and link primary sources only.",
-  "checked": "2026-09",
+  "checked": "2026-12",
   "features": {
     "HDR": {
       "status": "works",
@@ -13,32 +13,31 @@
     "Variable Refresh Rate": {
       "status": "partial",
       "watch": [
-        "https://wiki.archlinux.org/title/Variable_refresh_rate",
-        "https://gitlab.gnome.org/GNOME/mutter/-/issues?q=variable+refresh",
-        "https://www.phoronix.com/news/GNOME-50-VRR-Not-Experimental"
+        "https://release.gnome.org/50/",
+        "https://wiki.archlinux.org/title/Variable_refresh_rate"
       ],
-      "note": "GNOME 50 moved VRR into normal Display settings but keeps it off by default. Promote to works when GNOME turns it on by default and X11 stops mattering."
+      "note": "Track VRR behavior on mixed-refresh displays and X11."
     },
     "Fractional Scaling": {
       "status": "partial",
       "watch": [
+        "https://release.gnome.org/50/",
         "https://wiki.archlinux.org/title/HiDPI"
       ],
-      "note": "Wayland-only in practice; X11 will never get this properly."
+      "note": "Track XWayland scaling and legacy app sharpness."
     },
     "Secure Boot": {
       "status": "partial",
       "watch": [
-        "https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot",
-        "https://wiki.ubuntu.com/UEFI/SecureBoot"
+        "https://documentation.ubuntu.com/security/security-features/platform-protections/secure-boot/",
+        "https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot"
       ],
-      "note": " shim-based distros fine; watch TPM-bound setups and UKI adoption (systemd-boot)."
+      "note": "Track distro defaults and key enrollment for third-party modules."
     },
     "Fingerprint Login": {
       "status": "partial",
       "watch": [
-        "https://fprint.freedesktop.org/supported-devices.html",
-        "https://gitlab.freedesktop.org/libfprint/libfprint/-/issues"
+        "https://fprint.freedesktop.org/supported-devices.html"
       ],
       "note": "Driven by libfprint device support; re-check after big libfprint releases."
     },
@@ -62,6 +61,7 @@
     "Android Apps - Waydroid": {
       "status": "partial",
       "watch": [
+        "https://docs.waydro.id/faq/google-play-certification",
         "https://docs.waydro.id",
         "https://github.com/waydroid/waydroid/releases"
       ],
@@ -71,32 +71,85 @@
       "status": "works",
       "watch": [
         "https://github.com/NVIDIA/DLSS",
+        "https://github.com/jp7677/dxvk-nvapi",
         "https://www.gamingonlinux.com"
       ],
-      "note": "Full parity incl. frame gen + multi frame gen via Proton; Vulkan-native; FSR 4 still DX12-only (translated under Proton)."
+      "note": "Check game integration, GPU requirements and Proton support for new versions."
     },
     "AMD FSR": {
       "status": "works",
       "watch": [
+        "https://gpuopen.com/fidelityfx-super-resolution-3/",
         "https://github.com/GPUOpen-LibrariesAndSDKs",
         "https://www.gamingonlinux.com"
       ],
-      "note": "FSR 1-3 API-agnostic; FSR 4 lacks native Vulkan (runs via Proton translation). Promote detail if FSR 4 gets official Vulkan."
+      "note": "Check game integration, GPU requirements and Proton support for new versions."
     },
     "HDMI 2.1 - AMD": {
       "status": "dev",
       "watch": [
-        "https://www.phoronix.com/news/AMDGPU-HDMI-2.1-FRL-Default",
-        "https://www.phoronix.com/linux/AMD"
+        "https://github.com/torvalds/linux/blob/v7.4-rc6/drivers/gpu/drm/amd/amdgpu/amdgpu_drv.c#L219-L224",
+        "https://www.kernel.org/"
       ],
-      "note": "FRL landed in Linux 7.2 behind a default-off switch; promote to partial when Linux 7.4 turns it on by default (and distros ship it), to works once DSC and VRR over HDMI land."
+      "note": "FRL is enabled by default in 7.4-rc6. Recheck when stable kernels ship in distros."
     },
     "4K Streaming Services": {
       "status": "broken",
       "watch": [
-        "https://help.netflix.com/en/node/23742"
+        "https://help.netflix.com/en/node/30081"
       ],
-      "note": "Blocked by DRM: needs hardware-backed Widevine (L1) on Linux desktops. Watch Netflix's supported-browsers page for a Linux resolution change."
+      "note": "Watch Netflix browser limits for GNU/Linux."
+    },
+    "Wayland - Screen Capture": {
+      "status": "works",
+      "watch": [
+        "https://obsproject.com/blog/obs-studio-27-release-notes"
+      ],
+      "note": "In OBS, choose the PipeWire source and select the window or display you want to share."
+    },
+    "Wayland - Global Hotkeys": {
+      "status": "works",
+      "watch": [
+        "https://release.gnome.org/48/developers/",
+        "https://github.com/KDE/xdg-desktop-portal-kde/blob/master/src/globalshortcuts.cpp",
+        "https://flatpak.github.io/xdg-desktop-portal/docs/doc-org.freedesktop.portal.GlobalShortcuts.html"
+      ],
+      "note": "KDE Plasma and GNOME 48+ implement GlobalShortcuts. Track desktop support separately from app adoption."
+    },
+    "Raytracing - AMD": {
+      "status": "works",
+      "watch": [
+        "https://cgit.freedesktop.org/mesa/mesa/tree/docs/features.txt"
+      ],
+      "note": "Mesa's RADV driver supports Vulkan ray tracing on compatible Radeon cards, including the RX 6000 series."
+    },
+    "Raytracing - NVIDIA": {
+      "status": "works",
+      "watch": [
+        "https://developer.nvidia.com/vulkan-driver"
+      ],
+      "note": "GeForce RTX cards support Vulkan ray tracing with NVIDIA's Linux driver."
+    },
+    "Raytracing - Intel": {
+      "status": "works",
+      "watch": [
+        "https://cgit.freedesktop.org/mesa/mesa/tree/docs/features.txt"
+      ],
+      "note": "Intel Arc GPUs support Vulkan ray tracing through Mesa's ANV driver."
+    },
+    "NVIDIA on Wayland": {
+      "status": "works",
+      "watch": [
+        "https://wiki.archlinux.org/title/NVIDIA"
+      ],
+      "note": "Use the driver your distro recommends for your GPU. Older driver branches can cause flickering in games that run through XWayland."
+    },
+    "Full Disk Encryption": {
+      "status": "works",
+      "watch": [
+        "https://gitlab.com/cryptsetup/cryptsetup"
+      ],
+      "note": "Many installers offer LUKS encryption when you choose where to install Linux. Check which partitions the installer will encrypt."
     }
   }
 }

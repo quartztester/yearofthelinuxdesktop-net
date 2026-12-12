@@ -59,7 +59,9 @@
           "text": "Business"
         },
         {
-          "text": "Business IT"
+          "text": "Incoming sessions require Xorg",
+          "caution": true,
+          "href": "https://support.anydesk.com/anydesk-for-linux-raspberry-pi"
         }
       ],
       "flatpak_id": "com.anydesk.Anydesk",

@@ -120,6 +120,81 @@
         "href": "https://www.softmaker.com/en/products/softmaker-office"
       },
       "website": "https://www.freeoffice.com/en/"
+    },
+    {
+      "type": "app",
+      "name": "WordCraft",
+      "detail": "Word processing",
+      "icon": "include/img/icons/apps/wordcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Word alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/wordcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
+    },
+    {
+      "type": "app",
+      "name": "GridCraft",
+      "detail": "Spreadsheets",
+      "icon": "include/img/icons/apps/gridcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "Excel alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/gridcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
+    },
+    {
+      "type": "app",
+      "name": "DeckCraft",
+      "detail": "Presentations",
+      "icon": "include/img/icons/apps/deckcraft.webp",
+      "tags": [
+        {
+          "text": "ArtCraft",
+          "href": "https://www.getartcraft.com/apps"
+        },
+        {
+          "text": "PowerPoint alternative"
+        },
+        {
+          "text": "In development",
+          "caution": true
+        }
+      ],
+      "install": {
+        "label": "Install",
+        "href": "https://www.getartcraft.com/apps/deckcraft"
+      },
+      "website": "https://github.com/storytold/craft-launcher",
+      "website_text": "Suite launcher"
     }
   ],
   "notes_html": "                        <p>Most people today just use Google Docs. OnlyOffice provides great local document apps. Microsoft Office 365 is web based. WPS Office and SoftMaker make Microsoft Office-like clones and are quite good. LibreOffice is decent but leaves much to be desired, though it has an Access-like database app.</p>",
